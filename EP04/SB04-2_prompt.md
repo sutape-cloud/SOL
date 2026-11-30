@@ -9,7 +9,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame, and @Video1 shows its last two seconds. In the dressing room, Aoy, made up and in her red qipao, has followed Win along the wall, the black stockings she had taken off in her hand, and has leaned her face right up to his and asked him whether it really looks revealing. She knows exactly who he is. Win, disguised as her old uncle, has his back to the wall and has been trying hard to keep his eyes on her face.
 
 SCENE
-Win cannot hold her gaze any longer and looks up at the ceiling to get away from it. The moment he looks away, Aoy lets go of the face she was holding and laughs silently, keeping it to herself, while Win stares at the ceiling. She tries to get that face back, still holding in her laugh, and asks him what he is looking at. He brings his eyes down only as far as her eyebrows and says he is looking. She catches him at it.
+Win cannot hold her gaze any longer and looks up at the ceiling to get away from it. The moment he looks away, Aoy lets go of the face she was holding and laughs silently, keeping it to herself, while Win stares at the ceiling. She tries to get that face back, still holding in her laugh, and asks him what he is looking at. As he answers that he is looking, he tips his head down from the ceiling and looks right at her eyebrows. She catches him at it.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair, FROM THREE-QUARTER VIEW. 100% matches the reference, and @Image3 is the authority for what she is wearing today. THIS REFERENCE IS THE AUTHORITY FOR HER MAKEUP.
@@ -45,7 +45,7 @@ Picture, in this order:
 - 5. 5.2–7.2 s: Aoy asks him what he is looking at.
   - Aoy: "ลุงมองอะไรคะ หนูอยู่ตรงนี้"
   - Emotion from the script: 明知故问，忍俊不禁.
-- 6. 7.2–9.0 s: Win slowly brings his head down from the ceiling until he is looking at her eyebrows, and holds there; he answers her.
+- 6. 7.2–9.0 s: Win answers her. On "ก็" he tips his head down from the ceiling; on "มองอยู่" he is looking right at her eyebrows, and he holds his eyes there.
   - Win: "ก็ มองอยู่"
   - Emotion from the script: 强装镇定，僵硬死撑.
 - 7. 9.0–12.0 s: Aoy catches him: he is looking at her eyebrows. Win's eyes stay on her eyebrows.
@@ -96,3 +96,4 @@ DIALOGUE, IN THIS ORDER
 - user *"The act she has kept up all the way from the dressing table falls apart SD จะรู้หรอว่า act อะไร แล้วเดินมาจากโต๊ะอะไรของแก อันนี้กูบอกมึง ไม่ใช่ให้ไปบอก sd"* → ตัด act / dressing table / teasing ออกจาก BEFORE · SCENE · บีต 1, 2, 4 · ชี้ไปที่ของที่ SD เห็นได้แทน (หน้าใน @Image6, เพดาน) · ราคา key `-b` ใช้ไม่ได้
 - ตรวจราคาใหม่ 105.7 · key `sb04-2-v1-20261130-c` · รอ user ตรวจก่อนยิง
 - user *""ก็ มองอยู่" ให้วินลดระดับการเงยมองฝ้า มามองคิ้วของอลิซจริงๆมั้ย?"* → บีต 6: ลดหัวลงจากเพดานมามองคิ้ว (เดิมบอกแค่ลดสายตา)
+- user *"ระหว่างพูดคำว่า "ก็..." ก็ลดเลย มองอยู่ คือพอดีมองจริงๆ"* → บีต 6: "ก็" = ลดหัวลงจากเพดาน · "มองอยู่" = มองที่คิ้วอลิซพอดี
