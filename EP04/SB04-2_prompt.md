@@ -6,10 +6,10 @@ LIP SYNC
 The voice file @Audio1 plays exactly once, from 0.0 s, and holds three lines: Aoy from 5.2 s to 7.2 s, Win from 7.9 s to 9.0 s, Aoy again from 9.6 s to 11.4 s. From 0.0 s to 5.2 s the room is silent. Each speaker's lips are synced to their own voice; the other one's lips stay closed. Everything ends within 12 seconds.
 
 BEFORE THIS VIDEO
-All of this has already happened before the first frame, and @Video1 shows its last two seconds. In the dressing room, Aoy, made up and in her red qipao, has followed Win along the wall, the black stockings she had taken off in her hand, and has leaned her face right up to his and asked him whether it really looks revealing. She has been putting on an act all the way from the dressing table: she knows exactly who he is, and she is teasing him. Win, disguised as her old uncle, has his back to the wall and has been trying hard to keep his eyes on her face.
+All of this has already happened before the first frame, and @Video1 shows its last two seconds. In the dressing room, Aoy, made up and in her red qipao, has followed Win along the wall, the black stockings she had taken off in her hand, and has leaned her face right up to his and asked him whether it really looks revealing. She knows exactly who he is. Win, disguised as her old uncle, has his back to the wall and has been trying hard to keep his eyes on her face.
 
 SCENE
-Win cannot hold her gaze any longer and looks up at the ceiling to get away from it. The moment he looks away, Aoy's act falls apart and she laughs, silently, keeping it to herself; the audience sees that she has been teasing him from the start, while Win stares at the ceiling. She tries to put the act back on, still holding in her laugh, and asks him what he is looking at. He brings his eyes down only as far as her eyebrows and says he is looking. She catches him at it.
+Win cannot hold her gaze any longer and looks up at the ceiling to get away from it. The moment he looks away, Aoy lets go of the face she was holding and laughs silently, keeping it to herself, while Win stares at the ceiling. She tries to get that face back, still holding in her laugh, and asks him what he is looking at. He brings his eyes down only as far as her eyebrows and says he is looking. She catches him at it.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair, FROM THREE-QUARTER VIEW. 100% matches the reference, and @Image3 is the authority for what she is wearing today. THIS REFERENCE IS THE AUTHORITY FOR HER MAKEUP.
@@ -31,16 +31,16 @@ WHERE EVERYONE IS
 - WIN ON THE LEFT OF FRAME, HIS BACK TO THE WALL, FACING RIGHT; AOY ON THE RIGHT OF FRAME, FACING LEFT. BOTH OF THEM IN THE PICTURE FOR EVERY SECOND OF THIS VIDEO.
 
 SHOT
-Shot 1 — 0.0–12.0 s — THE ACT FALLS APART · the two of them
+Shot 1 — 0.0–12.0 s — SHE LAUGHS, HE LOOKS UP · the two of them
 Picture, in this order:
-- 1. 0.0–1.0 s: The first frame is @Image6 exactly, straight on from the last frame of @Video1: Aoy still holds the face she has put on, close to his. Win cannot hold her gaze any longer and tips his head back to look up at the ceiling, away from her.
+- 1. 0.0–1.0 s: The first frame is @Image6 exactly, straight on from the last frame of @Video1: Aoy still holds the face of @Image6, close to his. Win cannot hold her gaze any longer and tips his head back to look up at the ceiling, away from her.
   - Aoy, emotion: 撩人凝视.
   - Win, emotion: 不敢对视，仰头躲开.
-- 2. 1.0–2.5 s: Aoy sees that he is looking away from her. The act she has kept up all the way from the dressing table falls apart; the laugh comes up in her, and she keeps it to herself.
+- 2. 1.0–2.5 s: Aoy sees that he is looking up at the ceiling, away from her. She lets go of the face she was holding; the laugh comes up in her, and she keeps it to herself.
   - Aoy, emotion: 假装的妩媚瓦解，憋不住无声偷笑，变回原本的自己.
 - 3. 2.5–4.0 s: She keeps laughing silently, keeping it to herself. Win is still looking up at the ceiling.
   - Aoy, emotion: 抬手半掩着嘴偷笑.
-- 4. 4.0–5.2 s: Aoy tries to put the act back on and turns back to him, still holding in her laugh. Win is still looking up at the ceiling.
+- 4. 4.0–5.2 s: Aoy tries to get the face of @Image6 back and turns back to him, still holding in her laugh. Win is still looking up at the ceiling.
   - Aoy, emotion: 想重新摆出撩人姿态，却还憋着笑.
 - 5. 5.2–7.2 s: Aoy asks him what he is looking at.
   - Aoy: "ลุงมองอะไรคะ หนูอยู่ตรงนี้"
@@ -93,3 +93,5 @@ DIALOGUE, IN THIS ORDER
 - roles `cf0238e3` 5 ภาพ + วิดีโอ + เสียง · valid:true · ตรวจราคา 105.7 · key `sb04-2-v1-20261130-a` · รอ user ตรวจก่อนยิง
 - user *"เพิ่มเฟรมสุดท้ายเป็นเรฟด้วย"* (หลังถามว่าทำไม 39j2 ไม่ต่อ) → @Image6 = เฟรมสุดท้าย 39j3 V1 `EP04/frames/SB03-39j3_V1_last.png` · Mix Stage `63df4ce7` · เฟรมแรกของคลิป · ราคา 105.7 (key `-a`) ใช้ไม่ได้แล้ว
 - roles `cf0238e3` 6 ภาพ + วิดีโอ + เสียง (@6 `63df4ce7`) · valid:true · ตรวจราคา 105.7 · key `sb04-2-v1-20261130-b` · รอ user ตรวจก่อนยิง
+- user *"The act she has kept up all the way from the dressing table falls apart SD จะรู้หรอว่า act อะไร แล้วเดินมาจากโต๊ะอะไรของแก อันนี้กูบอกมึง ไม่ใช่ให้ไปบอก sd"* → ตัด act / dressing table / teasing ออกจาก BEFORE · SCENE · บีต 1, 2, 4 · ชี้ไปที่ของที่ SD เห็นได้แทน (หน้าใน @Image6, เพดาน) · ราคา key `-b` ใช้ไม่ได้
+- ตรวจราคาใหม่ 105.7 · key `sb04-2-v1-20261130-c` · รอ user ตรวจก่อนยิง
