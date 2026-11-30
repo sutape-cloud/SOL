@@ -17,22 +17,23 @@ ACTIVE REFERENCES
 @Image3 — HER FULL BODY IN THE RED QIPAO WITH BARE LEGS, FROM THE FRONT, THE SIDE AND BEHIND. 100% matches the reference for her dress and for how she looks from behind. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image1.
 @Image4 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image5 is the authority for what he is wearing today.
 @Image5 — HIS FULL BODY, IN THE JACKET TURNED INSIDE OUT AND THE PINK KNITTED HAT. 100% matches the reference for his clothes and the hat. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image4.
+@Image6 — THE LAST FRAME OF THE PREVIOUS SHOT. THE FIRST FRAME OF THIS SHOT IS THIS PICTURE EXACTLY: THE SAME CAMERA, THE SAME FRAMING, THE SAME DISTANCE BETWEEN THEIR TWO FACES.
 @Video1 — THE LAST TWO SECONDS OF THE PREVIOUS SHOT. THIS REFERENCE IS THE AUTHORITY FOR THE CAMERA, THE FRAMING, THE LIGHT, THE WALL BEHIND THEM AND WHERE AOY AND WIN ARE. THIS SHOT CONTINUES STRAIGHT ON FROM THE LAST FRAME OF @Video1, WITH THE SAME CAMERA.
 @Audio1 — THE VOICES OF AOY AND WIN: AOY'S TWO LINES AND WIN'S ONE LINE.
-@Image1 and @Image2 carry Aoy's face, and her makeup comes from @Image1; @Image3 carries her clothes. @Image4 carries Win's face; @Image5 carries his clothes. @Video1 carries the camera, the place and where they both are.
+@Image1 and @Image2 carry Aoy's face, and her makeup comes from @Image1; @Image3 carries her clothes. @Image4 carries Win's face; @Image5 carries his clothes. @Image6 is the first frame of this shot; @Video1 carries the camera, the place and where they both are.
 
 WHAT THEY WEAR, AS IN @Image1 TO @Image5 AND @Video1
 - Aoy: the short deep red jacquard qipao of @Image3 with pink and gold embroidery, gold piping, the mandarin collar with gold frog buttons; a high black ponytail with the gold hairpin and its strands of red beads; red bead drop earrings; the soft makeup of @Image1 with soft red lips.
 - Win: his jacket turned inside out, so it is now a glossy white nylon jacket with green trim; a white crew-neck T-shirt; on his head, the pink knitted hat of @Video1.
 
 WHERE EVERYONE IS
-- Exactly as in the last frame of @Video1: close on their two faces, near each other, against the walnut wall of the dressing room.
+- Exactly as in @Image6, the last frame of @Video1: close on their two faces, near each other, against the walnut wall of the dressing room.
 - WIN ON THE LEFT OF FRAME, HIS BACK TO THE WALL, FACING RIGHT; AOY ON THE RIGHT OF FRAME, FACING LEFT. BOTH OF THEM IN THE PICTURE FOR EVERY SECOND OF THIS VIDEO.
 
 SHOT
 Shot 1 — 0.0–12.0 s — THE ACT FALLS APART · the two of them
 Picture, in this order:
-- 1. 0.0–1.0 s: Straight on from the last frame of @Video1: Aoy still holds the face she has put on, close to his. Win cannot hold her gaze any longer and tips his head back to look up at the ceiling, away from her.
+- 1. 0.0–1.0 s: The first frame is @Image6 exactly, straight on from the last frame of @Video1: Aoy still holds the face she has put on, close to his. Win cannot hold her gaze any longer and tips his head back to look up at the ceiling, away from her.
   - Aoy, emotion: 撩人凝视.
   - Win, emotion: 不敢对视，仰头躲开.
 - 2. 1.0–2.5 s: Aoy sees that he is looking away from her. The act she has kept up all the way from the dressing table falls apart; the laugh comes up in her, and she keeps it to herself.
@@ -90,3 +91,5 @@ DIALOGUE, IN THIS ORDER
 - A8 แก้ประโยคปฏิเสธ (nobody speaks / is not looking / will not know / sees nothing / does not see) เป็นบอกเล่า · A23 *teasing* = user *"อลิซแกล้งมาตั้งแต่ต้น"* · *trying hard* (BEFORE) = บท *"วินพยายามบังคับสายตาไม่ให้มองลงอย่างสุดกำลัง"*
 - ด่านยกเว้น: A23 *teasing* (BEFORE/SCENE) = user *"เฉลยให้คนดูเห็นว่า อลิซแกล้งมาตั้งแต่ต้น"* · *trying hard* = บท *"วินพยายามบังคับสายตาไม่ให้มองลงอย่างสุดกำลัง"*
 - roles `cf0238e3` 5 ภาพ + วิดีโอ + เสียง · valid:true · ตรวจราคา 105.7 · key `sb04-2-v1-20261130-a` · รอ user ตรวจก่อนยิง
+- user *"เพิ่มเฟรมสุดท้ายเป็นเรฟด้วย"* (หลังถามว่าทำไม 39j2 ไม่ต่อ) → @Image6 = เฟรมสุดท้าย 39j3 V1 `EP04/frames/SB03-39j3_V1_last.png` · Mix Stage `63df4ce7` · เฟรมแรกของคลิป · ราคา 105.7 (key `-a`) ใช้ไม่ได้แล้ว
+- roles `cf0238e3` 6 ภาพ + วิดีโอ + เสียง (@6 `63df4ce7`) · valid:true · ตรวจราคา 105.7 · key `sb04-2-v1-20261130-b` · รอ user ตรวจก่อนยิง
