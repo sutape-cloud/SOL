@@ -45,7 +45,7 @@ Picture, in this order:
 - 5. 5.2–7.2 s: Aoy asks him what he is looking at.
   - Aoy: "ลุงมองอะไรคะ หนูอยู่ตรงนี้"
   - Emotion from the script: 明知故问，忍俊不禁.
-- 6. 7.2–9.0 s: Win brings his eyes down, only as far as her eyebrows, and holds them there; he answers her.
+- 6. 7.2–9.0 s: Win slowly brings his head down from the ceiling until he is looking at her eyebrows, and holds there; he answers her.
   - Win: "ก็ มองอยู่"
   - Emotion from the script: 强装镇定，僵硬死撑.
 - 7. 9.0–12.0 s: Aoy catches him: he is looking at her eyebrows. Win's eyes stay on her eyebrows.
@@ -95,3 +95,4 @@ DIALOGUE, IN THIS ORDER
 - roles `cf0238e3` 6 ภาพ + วิดีโอ + เสียง (@6 `63df4ce7`) · valid:true · ตรวจราคา 105.7 · key `sb04-2-v1-20261130-b` · รอ user ตรวจก่อนยิง
 - user *"The act she has kept up all the way from the dressing table falls apart SD จะรู้หรอว่า act อะไร แล้วเดินมาจากโต๊ะอะไรของแก อันนี้กูบอกมึง ไม่ใช่ให้ไปบอก sd"* → ตัด act / dressing table / teasing ออกจาก BEFORE · SCENE · บีต 1, 2, 4 · ชี้ไปที่ของที่ SD เห็นได้แทน (หน้าใน @Image6, เพดาน) · ราคา key `-b` ใช้ไม่ได้
 - ตรวจราคาใหม่ 105.7 · key `sb04-2-v1-20261130-c` · รอ user ตรวจก่อนยิง
+- user *""ก็ มองอยู่" ให้วินลดระดับการเงยมองฝ้า มามองคิ้วของอลิซจริงๆมั้ย?"* → บีต 6: ลดหัวลงจากเพดานมามองคิ้ว (เดิมบอกแค่ลดสายตา)
