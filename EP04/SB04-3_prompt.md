@@ -35,6 +35,7 @@ WHERE EVERYONE IS
 - The hall outside the dressing room, high up in an office tower, as in @Image1: a polished white marble floor; walnut wall panels divided by thin brass lines; a potted olive tree on the left; on the right, the brass floor lamp and the cream leather armchairs. In the middle, the dressing-room door: a walnut door with a tall vertical brass handle, set into a panel of white marble. At the start it is shut.
 - Juk and the two stylists come in from the left of frame. Juk stops just in front of the door, a little to the left of it, turned toward it, three-quarter to the camera. The two stylists stop behind him on the left of frame with the covered dress form between them.
 - The door opens inward, a crack, on the side of the brass handle; Aoy's head comes out of that gap.
+- JUK, AT THE LEFT OF THE DOOR, LOOKS TO THE RIGHT OF FRAME, AT THE DOOR. THE TWO STYLISTS, BEHIND HIM ON THE LEFT, LOOK TO THE RIGHT OF FRAME, AT THE DOOR. AOY'S HEAD COMES OUT ON THE RIGHT SIDE OF THE DOOR AND LOOKS TO THE LEFT OF FRAME, AT JUK.
 
 SHOT
 Shot 1 — 0.0–11.0 s — AT THE DOOR · Juk, the stylists, Aoy's head
@@ -52,7 +53,7 @@ Picture, in this order:
   - Emotion from the script: 提高音量，甜美拖延.
 - 8. 10.1–11.0 s: Aoy pulls her head back in and the door shuts. Juk is left standing at the door, his hand still half raised, with the two stylists and the covered dress form behind him.
 Camera: FS, 130 cm high, eye level, 35mm lens, locked-off; in the hall, facing the dressing-room door, framed exactly as in @Image1.
-Composition: the dressing-room door in the middle of the frame; Juk just left of the door, three-quarter to the camera; the two stylists and the covered dress form behind him on the left of frame; the cream leather armchair on the right of frame.
+Composition: the dressing-room door in the middle of the frame; Juk just left of the door, three-quarter to the camera, looking right at the door; the two stylists and the covered dress form behind him on the left of frame, looking right at the door; when the door opens, Aoy's head on the right side of the door, looking left at Juk; the cream leather armchair on the right of frame.
 
 THE LAST FRAME
 The shut dressing-room door in the middle; Juk standing in front of it, a little to its left; the two stylists and the covered dress form behind him on the left of frame.
@@ -83,3 +84,4 @@ DIALOGUE, IN THIS ORDER
 - ช็อตที่ใช้ยิง: insert ใน SB03-37 (`ae110bf7` ฉากหน้าห้อง)
 - A8 แก้ *nobody can see / nothing happens / Nothing from inside* เป็นบอกเล่า
 - roles `ae110bf7` 9 ภาพ + 2 เสียง · valid:true · 97.2 · key `sb04-3-v1-20261130-a` · รอ user ตรวจก่อนยิง
+- user *"ทำไมไม่มีขนาดภาพในตาราง แกใช้สกิลป่าว ใครมองซ้ายมองขวาด้วย"* → เพิ่มทิศสายตาใน WHERE + Composition: แจ็ค/ST มองขวา (ประตู) · หัวอลิซโผล่ขวาของประตู มองซ้าย (แจ็ค) · ตารางบีตครบตามสกิลขั้น 8
