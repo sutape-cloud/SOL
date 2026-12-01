@@ -72,7 +72,7 @@ Picture, in this order:
 - 8. 12.3–15.0 s: Aoy goes on, putting on a sure face.
   - Aoy: "ไม่ใช่ หนูเองนี่แหละ เวลาโกรธหนูหายใจแรง"
   - Emotion from the script: 强装理直气壮.
-- 9. 15.0–16.5 s: In time with the two hard breaths at the end of @Audio4, Aoy shows him: two big, hard huffs through her nose, her shoulders lifting with each one.
+- 9. 15.0–16.5 s: Aoy breathes hard twice, in time with the two hard breaths at the end of @Audio4.
   - Aoy, emotion: 故意用力喘两下，还是很可爱.
 Camera: MCU of Aoy, 155 cm high, eye level, 50mm lens, locked-off; Aoy in three-quarter view, looking left; the back of the room of @Image2 soft behind her.
 Composition: Aoy on the right third of the frame, looking left; the wardrobe assistant soft behind her, a little to the left, until she hurries out of the frame on the left.
@@ -122,3 +122,4 @@ DIALOGUE, IN THIS ORDER
 - ⚠ ผมตัดไฟล์อลิซผิด (aoy2a/aoy2b) · user *"มั่วแล้ว ก้อนแจ็ค มีอลิซตอบอยู่ในนั้นแล้ว"* → `jack2` = แจ็ค "เสียงอะไร" (~0.1–0.75) + อลิซ "เอ่อ เสียงหนูค่ะ" ต่อกัน · `aoy2` = "ไม่ใช่ หนูเองนี่แหละ เวลาโกรธหนูหายใจแรง" เต็มไฟล์ ไม่ตัด (`6f425f2f`) · คัท 3→4 ตัดตรงเปลี่ยนคนพูดใน @Audio3 · ว้าย/ขำ อยู่ระหว่าง @Audio3 จบกับ @Audio4
 - user *"แกพิมพ์บทพูดตามบทนะ ไม่ใช่ตามกู"* → ไลน์อลิซ = บท *"...ไม่ใช่ หนูเองนี่แหละ เวลาโกรธหนูหายใจแรง"*
 - user *"ในไฟล์ "หายใจแรง" แล้วมีเสียงอลิซทำเสียงหายใจแรง ฟืด ฟืด 2 ทีนะ ต้องเล่นตามเสียงด้วย"* → beat 9 หายใจแรง 2 ที ตามเสียงท้าย @Audio4
+- user *""ทางจมูก 2 ที ไหล่ยกขึ้นทุกครั้ง" จะใส่ไปทำไมวะ"* → ตัดรายละเอียดท่า เหลือแค่หายใจแรงสองทีตามเสียง
