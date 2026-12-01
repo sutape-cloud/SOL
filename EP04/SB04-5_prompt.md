@@ -1,5 +1,5 @@
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. 11 seconds.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. 9 seconds.
 Seconds 0 to 5 are one short, fast, playful jump-cut montage in the style of Edgar Wright, from the very first frame until she opens the door: many quick cuts, each one a close, tight shot of one single action of Aoy in a real rush to put her stockings back on and get to the door, every cut landing on its own sharp, exaggerated sound effect; you choose the camera angle of every cut. At least three of these cuts are sexy and elegant: the pointed toes slipping into the stocking, her hands drawing the sheer black stocking up along her calf, a leg stretched out long and smooth in the black stocking. The camera never shows her inner thighs and never shows anything under the hem of her qipao; the qipao always covers her to the middle of her thighs. From 5 seconds on, the pace becomes normal, real-time.
 All the acting is natural and real, at the size of real life. The light in the dressing room is the warm hidden lights along the edge of the ceiling, the downlights, the brass floor lamp and the warm bulbs around the round mirror; the air is clear and clean. Every face keeps its natural skin tone. Aoy's makeup is exactly the soft makeup of @Image3; her face, her high ponytail, the gold hairpin and the red bead earrings are exactly as in @Image3 and @Image4. Whenever Aoy smiles, it is a closed-lip smile. Aoy's eyes stay soft and natural; she never glares. Every person has two arms and two legs, natural and correct.
 
@@ -10,7 +10,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy has just hidden Win in the wardrobe. Juk, her manager, is waiting outside the dressing-room door with two stylists and a covered dress form on wheels; she told him to wait because she is changing. She took her black stockings off earlier and has them in her hand.
 
 SCENE
-Aoy rushes to put her stockings back on before Juk comes in: she drops onto the white chair at the dressing table, pulls them on in a quick, sexy flurry, hurries to the door, gives the hem of her qipao one quick brush down and opens the door with a sweet smile as if she has been waiting there for half an hour. Juk walks straight in past her and out of frame, the two stylists behind him wheeling the covered dress form past her and out of frame too; Aoy pushes the door shut and is left alone in frame, looking after the covered dress form, puzzled about what they have brought.
+Aoy rushes to put her stockings back on before Juk comes in: she drops onto the white chair at the dressing table, pulls them on in a quick, sexy flurry, hurries to the door, gives the hem of her qipao one quick brush down and opens the door with a sweet smile as if she has been waiting there for half an hour. Juk walks straight in past her and out of frame, the two stylists behind him wheeling the covered dress form past her and out of frame too; Aoy, by the open door, looks after the covered dress form, puzzled about what they have brought.
 
 ACTIVE REFERENCES
 @Image1 — THE DRESSING TABLE END OF THE DRESSING ROOM: THE DRESSING TABLE WITH THE ROUND MIRROR RINGED WITH BULBS, THE WHITE BOUCLÉ CHAIR IN FRONT OF IT, THE DRESSING-ROOM DOOR AT THE FAR END. THIS REFERENCE IS THE ONLY BACKGROUND FOR THE MONTAGE, SECONDS 0 TO 5, AND FOR THE ROOM SIDE OF THE DOOR AT THE END.
@@ -41,14 +41,13 @@ PICTURE, IN THIS ORDER
   - Aoy, emotion: 匆匆一拍裙摆.
 - 2. 5.0–7.0 s: Aoy opens the door with a sweet smile, as if she has been standing there waiting for half an hour; through the doorway, the hall exactly as in @Image2, glass wall on the left, walnut wall on the right, with Juk right outside and the two stylists behind him with the covered dress form.
   - Aoy, emotion: 若无其事，甜甜一笑.
-- 3. 7.0–9.0 s: Juk walks straight into the dressing room past her, comes on toward the camera and passes close by it, out of the frame; the two stylists follow him in, wheeling the one covered dress form, and they too pass close by the camera and out of the frame.
+- 3. 7.0–9.0 s: Juk walks straight into the dressing room past her, comes on toward the camera and passes close by it, out of the frame; the two stylists follow him in, wheeling the one covered dress form, and they too pass close by the camera and out of the frame. Aoy, still by the open door, follows the covered dress form out of the frame with her eyes and tilts her head a little, puzzled, wondering what they have brought.
   - Juk, emotion: 风风火火地走进来.
-- 4. 9.0–11.0 s: Aoy pushes the door shut behind them and is left alone in frame by the shut door; her eyes follow the covered dress form out of the frame; she tilts her head a little, puzzled, wondering what they have brought.
   - Aoy, emotion: 一脸疑惑，这是推来了什么.
 Camera, from 5.0 s: inside the dressing room, by the door, so the door, Aoy and the hall of @Image2 through the doorway are all in frame; you choose the angle.
 
 THE LAST FRAME
-Aoy alone in frame by the shut door, looking off frame after the covered dress form, puzzled; everyone else has gone out of the frame.
+Aoy alone in frame by the open door, looking off frame after the covered dress form, puzzled; everyone else has gone out of the frame.
 
 ---
 
@@ -79,3 +78,4 @@ Aoy alone in frame by the shut door, looking off frame after the covered dress f
 - user *"9 วิ นานไปป่าว ไรท์ ไม่น่าทำนานขนาดนั้น"* → มอนทาจ 0–5 · รวม 11 วิ
 - user *"แจ็คเข้ามาแล้วออกเฟรม (เฉียดกล้อง?) ใช่มั้ย?"* → แจ็คเดินผ่านอลิซ เข้าหากล้อง เฉียดกล้องออกเฟรม
 - user *"แจ็คเข้ามาแล้วออกเฟรม (เฉียดกล้อง?) ใช่มั้ย? จบบ็อกที่ไหน อลิซคนเดียว คนอื่นเดิมเข้ามาแล้วออกเฟรมหมด ประตูปิดมั้ย?"* → ทุกคนเฉียดกล้องออกเฟรม · อลิซปิดประตู จบอลิซคนเดียวหน้าประตูที่ปิด มองตามหุ่นออกเฟรม (ปิดประตู = ผมเสนอ)
+- user *"จบที่ 9 วิพอ ให้อลิซมองตามหุ่นที่ออกเฟรมไป ไม่ต้องปิดประตู คัท แล้วไปขึ้นบ็อกใหม่ (อลิซเดินไปคุยกับแจ็ค กลางห้อง)"* → 9 วิ · ตัด beat ปิดประตู
