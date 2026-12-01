@@ -49,7 +49,7 @@ Picture, in this order:
 - 4. 9.0–13.0 s: Juk answers her.
   - Juk: "ไม่มีข่าวร้าย มีแต่ข่าวใหม่ ผู้บริหารขอเปลี่ยนแบบชุดนิดเดียว"
   - Emotion from the script: 嘻皮笑脸，敷衍哄骗.
-- 5. 13.0–13.5 s: The moment Juk finishes, the two stylists pull the ivory cloth off the dress form; the cloth flies up.
+- 5. 13.0–13.5 s: As he says the last word, Juk gives the two stylists a quick nod, the signal; on his nod they pull the ivory cloth off the dress form, and the cloth flies up.
 Camera: MS, 150 cm high, eye level, 35mm lens, locked-off; in the dressing room on the door side, facing into the room, as in @Image1.
 Composition: Juk on the left of frame; the one dress form in the middle with the two stylists just behind it; Aoy on the right of frame; the wardrobes along the right wall behind them.
 
@@ -93,3 +93,4 @@ DIALOGUE, IN THIS ORDER
 - user *"กล้องค่อยๆ ดอลลี่เข้าไปที่ช่องเว้าลึกตรงอก"* → dollies in · *"ถุงน่องเรฟใส่ทำไม ชุดอลิซเป็นชุดใส่ถุงน่องแล้ว"* → ตัด `a747a525` · ชุด `65bb3ce9` (ขาเปล่า) → `5fc621e2` (ชุด+ถุงน่องดำ)
 - user *"คัท 2 ต้องมี 2 สาวชุดดำ ต่อเนื่องจากคัท 1 นะ ไม่ใช่หายไปดื้อๆ"* → beat 6 สองสาวยืนหลังหุ่นคนละข้าง ยังถือผ้า · composition ดอลลี่เข้าแล้วหลุดขอบเฟรมเอง
 - user *"14.5-18 ยาวไปมั้ย? มันเป็นแค่มุกนะ ภาพก็ชัดแล้ว"* → ดอลลี่ 14.5–16 · รวม 16 วิ
+- user *"แจ็คพูดจบพร้อมกันให้สัญญาณ 2 สาวเปิดผ้านะ"* → beat 5 แจ็คพยักหน้าส่งสัญญาณตอนคำสุดท้าย (บท *"แจ็คพยักหน้า สาวชุดดำดึงผ้าคลุมออก"*)
