@@ -24,7 +24,7 @@ ACTIVE REFERENCES
 @Audio1 — JUK'S VOICE, HIS ONE LINE, IN SHOT 1.
 @Audio2 — AOY'S VOICE, HER LINE IN SHOT 2.
 @Audio3 — JUK'S VOICE, HIS QUESTION IN SHOT 3, THEN AOY'S VOICE, THE START OF HER ANSWER IN SHOT 4.
-@Audio4 — AOY'S VOICE, THE REST OF HER ANSWER, IN SHOT 4.
+@Audio4 — AOY'S VOICE, THE REST OF HER ANSWER, IN SHOT 4, ENDING WITH HER TWO HARD BREATHS.
 
 WHAT THEY WEAR
 - Aoy: the short deep red jacquard qipao of @Image5 with pink and gold embroidery, gold piping, the mandarin collar with gold frog buttons, puffed three-quarter sleeves; the sheer black stockings of @Image5; a high black ponytail with the gold hairpin and its strands of red beads; red bead drop earrings; the soft makeup of @Image3.
@@ -69,9 +69,11 @@ Picture, in this order:
   - Wardrobe assistant, emotion: 以为有老鼠，小声惊叫，赶紧躲开.
 - 7. 11.5–12.1 s: Aoy cannot help one tiny, closed-lip laugh, and at once straightens her face again.
   - Aoy, emotion: 没忍住笑了一下，马上又绷住.
-- 8. 12.3–16.5 s: Aoy goes on, putting on a sure face.
+- 8. 12.3–15.0 s: Aoy goes on, putting on a sure face.
   - Aoy: "ไม่ใช่ หนูเองนี่แหละ เวลาโกรธหนูหายใจแรง"
   - Emotion from the script: 强装理直气壮.
+- 9. 15.0–16.5 s: In time with the two hard breaths at the end of @Audio4, Aoy shows him: two big, hard huffs through her nose, her shoulders lifting with each one.
+  - Aoy, emotion: 故意用力喘两下，还是很可爱.
 Camera: MCU of Aoy, 155 cm high, eye level, 50mm lens, locked-off; Aoy in three-quarter view, looking left; the back of the room of @Image2 soft behind her.
 Composition: Aoy on the right third of the frame, looking left; the wardrobe assistant soft behind her, a little to the left, until she hurries out of the frame on the left.
 
@@ -99,6 +101,7 @@ DIALOGUE, IN THIS ORDER
 | `以为有老鼠，小声惊叫，赶紧躲开` | นึกว่ามีหนู ร้องว้ายเบาๆ รีบหลบ | user *"ทำให้สาวชุดดำข้างหลัง ร้องว้าย (เบาๆ) ตกใจแล้วรีบเดินออกเฟรมไปอยู่กับเพื่อนอีกฝั่ง"* |
 | `没忍住笑了一下，马上又绷住` | เผลอหลุดขำนิดเดียว แล้วรีบเก๊ก | user *"อลิซเผลอหลุดขำนิดเดียวแล้วรีบเก๊กหน้า"* |
 | `强装理直气壮` | แกล้งทำเป็นมั่นใจ | บท 3-6 (ครึ่งหลัง) |
+| `故意用力喘两下，还是很可爱` | จงใจหายใจแรงฟืดๆ สองที ยังน่ารัก | user *"มีเสียงอลิซทำเสียงหายใจแรง ฟืด ฟืด 2 ทีนะ ต้องเล่นตามเสียงด้วย"* · บท *"อลิซหายใจแรงให้ดูหนึ่งที"* |
 | `一惊，回头看` | สะดุ้ง หันกลับไปมอง | ผมเสนอ · user *"อลิซและสาวชุดดำที่ยืนหลังหันไปที่ตู้ทางหลัง"* |
 
 ก๊อปจาก `SB04-6_prompt.md`
@@ -118,3 +121,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A23 sweet / cute / angry = user *"บอกมันว่าโกรธแต่ก็ยังดูน่ารัก"* · SCENE ใช้คำจากบท (ข่มอารมณ์ = 压抑怒火)
 - ⚠ ผมตัดไฟล์อลิซผิด (aoy2a/aoy2b) · user *"มั่วแล้ว ก้อนแจ็ค มีอลิซตอบอยู่ในนั้นแล้ว"* → `jack2` = แจ็ค "เสียงอะไร" (~0.1–0.75) + อลิซ "เอ่อ เสียงหนูค่ะ" ต่อกัน · `aoy2` = "ไม่ใช่ หนูเองนี่แหละ เวลาโกรธหนูหายใจแรง" เต็มไฟล์ ไม่ตัด (`6f425f2f`) · คัท 3→4 ตัดตรงเปลี่ยนคนพูดใน @Audio3 · ว้าย/ขำ อยู่ระหว่าง @Audio3 จบกับ @Audio4
 - user *"แกพิมพ์บทพูดตามบทนะ ไม่ใช่ตามกู"* → ไลน์อลิซ = บท *"...ไม่ใช่ หนูเองนี่แหละ เวลาโกรธหนูหายใจแรง"*
+- user *"ในไฟล์ "หายใจแรง" แล้วมีเสียงอลิซทำเสียงหายใจแรง ฟืด ฟืด 2 ทีนะ ต้องเล่นตามเสียงด้วย"* → beat 9 หายใจแรง 2 ที ตามเสียงท้าย @Audio4
