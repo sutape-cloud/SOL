@@ -55,10 +55,10 @@ Composition: Juk on the left of frame; the one dress form in the middle with the
 
 Shot 2 — 13.5–18.0 s — THE NEW DRESS · the dress form
 Picture, in this order:
-- 6. 13.5–14.5 s: Straight on from the end of Shot 1: the ivory cloth, still flying up, sweeps up and out of the top of the frame like a natural wipe, uncovering the new qipao on the dress form, exactly as in @Image10.
+- 6. 13.5–14.5 s: Straight on from the end of Shot 1, the same moment: the two stylists, standing just behind the dress form, one on each side of it, are still lifting the ivory cloth off it; the cloth, still flying up in their hands, sweeps up and out of the top of the frame like a natural wipe, uncovering the new qipao on the dress form, exactly as in @Image10. The two stylists stay standing behind the dress form, one on each side, holding the cloth.
 - 7. 14.5–18.0 s: The camera slowly dollies in toward the chest of the dress, to the very deep cut-out at the chest.
 Camera: from the front of the dress form, 130 cm high, 50mm lens; it starts on the whole dress, from the collar down to the hem at the thighs, and slowly dollies in to the chest. The pole, the base and the wheels of the dress form stay out of frame.
-Composition: the whole qipao of @Image10 filling the frame at first; at the end, the deep cut-out at the chest filling the frame; the room soft and blurred behind.
+Composition: the whole qipao of @Image10 in the middle of the frame at first, the two stylists in black just behind it, one on each side, soft; as the camera dollies in, they slide out of the edges of the frame; at the end, the deep cut-out at the chest filling the frame; the room soft and blurred behind.
 
 THE LAST FRAME
 Close on the chest of the new qipao on the dress form, the very deep cut-out at the chest filling the frame.
@@ -91,3 +91,4 @@ DIALOGUE, IN THIS ORDER
 - ช็อตที่ใช้ยิง: insert ใน SB03-39 (`cf0238e3`)
 - ด่านยกเว้น: A8 never glares = user สั่งห้ามตาถลึง · A20 ผ้าคลุมกวาดออกบนเฟรม = user สั่ง wipe up
 - user *"กล้องค่อยๆ ดอลลี่เข้าไปที่ช่องเว้าลึกตรงอก"* → dollies in · *"ถุงน่องเรฟใส่ทำไม ชุดอลิซเป็นชุดใส่ถุงน่องแล้ว"* → ตัด `a747a525` · ชุด `65bb3ce9` (ขาเปล่า) → `5fc621e2` (ชุด+ถุงน่องดำ)
+- user *"คัท 2 ต้องมี 2 สาวชุดดำ ต่อเนื่องจากคัท 1 นะ ไม่ใช่หายไปดื้อๆ"* → beat 6 สองสาวยืนหลังหุ่นคนละข้าง ยังถือผ้า · composition ดอลลี่เข้าแล้วหลุดขอบเฟรมเอง
