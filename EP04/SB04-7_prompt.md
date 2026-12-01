@@ -12,8 +12,8 @@ SCENE
 Juk, caught out, tries to talk the dress up: it was changed, and now there is only a little of it, but she will look beautiful in it. Aoy holds her temper and says she will be straight with him. The moment she says it, a clatter comes from the back of the room, and she and the stylist behind her turn round toward it. Juk asks what that noise was. Aoy quickly says it was "หนู" — she means herself, but "หนู" is also the Thai word for a mouse: the wardrobe assistant behind her takes it for a mouse, gives a small squeal and hurries away to her colleague on the other side. Aoy cannot help a tiny laugh, quickly straightens her face and goes on: no, it was her own noise; when she is angry she breathes hard.
 
 ACTIVE REFERENCES
-@Image1 — THE DRESSING ROOM, SEEN FROM THE DOOR SIDE LOOKING IN. THIS REFERENCE IS THE ROOM FOR BOTH SHOTS AND THE ONLY BACKGROUND FOR SHOT 1, SOFT AND BLURRED BEHIND JUK.
-@Image2 — THE BACK OF THE DRESSING ROOM, CLOSE: THE TALL WALNUT WARDROBES ON THE FAR WALL, THE OPEN HANGING RAIL. THIS REFERENCE IS THE BACK OF THE ROOM SEEN BEHIND AOY IN SHOT 2.
+@Image1 — THE DRESSING ROOM, SEEN FROM THE DOOR SIDE LOOKING IN. THIS REFERENCE IS THE ROOM FOR ALL FOUR SHOTS AND THE ONLY BACKGROUND FOR SHOTS 1 AND 3, SOFT AND BLURRED BEHIND JUK.
+@Image2 — THE BACK OF THE DRESSING ROOM, CLOSE: THE TALL WALNUT WARDROBES ON THE FAR WALL, THE OPEN HANGING RAIL. THIS REFERENCE IS THE BACK OF THE ROOM SEEN BEHIND AOY IN SHOTS 2 AND 4.
 @Image3 — AOY: 26, Thai, pretty, long straight jet-black hair, FROM THREE-QUARTER VIEW. 100% matches the reference, and @Image5 is the authority for what she is wearing today. THIS REFERENCE IS THE AUTHORITY FOR HER MAKEUP.
 @Image4 — HER FACE FROM THE FRONT. 100% matches the reference for the shape of her face. HER MAKEUP COMES ONLY FROM @Image3.
 @Image5 — HER FULL BODY IN THE RED QIPAO AND THE SHEER BLACK STOCKINGS, FROM THE FRONT, THE SIDE AND BEHIND. 100% matches the reference for her dress and her stockings. HER FACE COMES ONLY FROM @Image3.
