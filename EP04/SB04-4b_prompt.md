@@ -31,7 +31,7 @@ ACTIVE REFERENCES
 
 WHAT THEY WEAR, AS IN @Image4 TO @Image9
 - Aoy: the short deep red jacquard qipao of @Image6 with pink and gold embroidery, gold piping, the mandarin collar with gold frog buttons, puffed three-quarter sleeves; a high black ponytail with the gold hairpin and its strands of red beads; red bead drop earrings; the soft makeup of @Image4 with soft red lipstick. In one hand, the stockings of @Image7.
-- Win: his jacket turned inside out, so it is now a glossy white nylon jacket with green trim; a white crew-neck T-shirt; the pink knitted hat; Aoy's lipstick print on his left cheek.
+- Win: his green jacket turned inside out, so it is now a glossy white nylon jacket with green trim; because it is the inside of the jacket, the back is plain glossy white all over, with no writing, no letters and no logo on it; a white crew-neck T-shirt; the pink knitted hat; Aoy's lipstick print on his left cheek.
 
 WHERE EVERYONE IS
 - The far end of the dressing room, as in @Image1. On the far wall, the one wardrobe they go to: the tall walnut double-door wardrobe on the right of the far wall, in the corner beside the glass-fronted cabinet. It is the only wardrobe they open. Inside it, evening gowns hang on both sides with an empty space in the middle, lit by one small warm bulb inside the wardrobe.
@@ -118,3 +118,4 @@ DIALOGUE, IN THIS ORDER
 - user *"ตาถลึงนี่ ต้องสั่งเลยห้ามทำ"* → GLOBAL "never widens or glares her eyes"
 - ด่านยกเว้น: A1/A4/A8 ตาอลิซ = user สั่งห้ามตาถลึงตรงๆ
 - user *"ไม่เอาขอบคม เอาแบบสมจริง"* → รอยจูบจริงบนผิว ขอบนุ่ม สีเข้มตรงกลางจางที่ขอบ เห็นลายริมฝีปาก
+- V1 หลังเสื้อวินมีตัวหนังสือ · user *"คัท 3 หลังวิน ไม่ควรมีตัวหนังสือนะ เพราะเป็นเสื้อเขียวที่กลับด้านใส่"* → WHAT THEY WEAR หลังเสื้อขาวเรียบ ไม่มีตัวหนังสือ/โลโก้
