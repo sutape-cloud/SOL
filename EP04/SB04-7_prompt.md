@@ -1,6 +1,6 @@
 GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 8 seconds, at real-time speed.
-All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The light in the dressing room is the warm hidden lights along the edge of the ceiling, the downlights, the brass floor lamp and the warm bulbs around the round mirror; the air is clear and clean. Every face keeps its natural skin tone. Aoy's makeup is exactly the soft makeup of @Image3; her face, her high ponytail, the gold hairpin and the red bead earrings are exactly as in @Image3 and @Image4. Aoy's eyes stay soft and natural; she never glares. Every person has two arms and two legs, natural and correct. There is only ONE dress form in this video. Each shot keeps one fixed focal length.
+All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The light in the dressing room is the warm hidden lights along the edge of the ceiling, the downlights, the brass floor lamp and the warm bulbs around the round mirror; the air is clear and clean. Every face keeps its natural skin tone. Aoy's makeup is exactly the soft makeup of @Image3; her face, her high ponytail, the gold hairpin and the red bead earrings are exactly as in @Image3 and @Image4. Aoy's eyes stay soft and natural; she never glares. Aoy is a sweet young woman: even when she is angry, the anger is small and held in, and she still looks cute; her face stays soft and pretty. Every person has two arms and two legs, natural and correct. There is only ONE dress form in this video. Each shot keeps one fixed focal length.
 
 LIP SYNC
 Two voice files, each played exactly once. @Audio1 is Juk's line, in Shot 1, from about 0.2 s. @Audio2 is Aoy's line, in Shot 2, from about 4.0 s. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Right after Aoy's line, at about 6.6 s, a clatter comes from inside a wardrobe at the back of the room: the sound of a phone dropping on wood. Otherwise only the quiet real sound of the room.
@@ -43,6 +43,7 @@ Picture, in this order:
 - 2. 4.0–6.4 s: Aoy, holding her temper, looking left at Juk, out of the frame, says it.
   - Aoy: "พี่แจ็ค ขอพูดตรงๆ นะ"
   - Emotion from the script: 压抑怒火，准备摊牌.
+  - Aoy, emotion: 气鼓鼓的，但还是很可爱.
 - 3. 6.6–8.0 s: The clatter from the back of the room; Aoy and the wardrobe assistant both turn round toward the back of the room.
   - Aoy, emotion: 一惊，回头看.
   - Wardrobe assistant, emotion: 一惊，回头看.
@@ -64,6 +65,7 @@ DIALOGUE, IN THIS ORDER
 |---|---|---|
 | `心虚改口，强行吹捧` | แก้ตัวมีพิรุธ รีบเยินยอกลบเกลื่อน | บท 3-6 |
 | `压抑怒火，准备摊牌` | ข่มอารมณ์โกรธ เตรียมพูดแตกหัก | บท 3-6 |
+| `气鼓鼓的，但还是很可爱` | โกรธแก้มป่อง แต่ยังน่ารัก | user *"บอกมันว่าโกรธแต่ก็ยังดูน่ารัก"* |
 | `一惊，回头看` | สะดุ้ง หันกลับไปมอง | ผมเสนอ · user *"อลิซและสาวชุดดำที่ยืนหลังหันไปที่ตู้ทางหลัง"* |
 
 ก๊อปจาก `SB04-6_prompt.md`
@@ -76,3 +78,4 @@ DIALOGUE, IN THIS ORDER
 - เรฟ: @1 `ed8d0482` @2 `517e39eb` @3 `d7225696` @4 `f4cb7681` @5 `5fc621e2` @6 `a34d98fc` @7 `6bf2d2ca` @8 `873cb52b` @9 `0660f58c` · @Audio1 `02af97a0` @Audio2 `8ee47c68`
 - ช็อตที่ใช้ยิง: insert ใน SB03-39 (`cf0238e3`)
 - ด่านยกเว้น: A8 never glares = user สั่ง
+- user *"อย่าให้อลิซหน้าดุ ต้องบอก SD เพราะมันเห็นหน้าใส่เมคอัพเป็นงิ้ว เลยใส่เต็มทุกที บอกมันว่าโกรธแต่ก็ยังดูน่ารัก"* → GLOBAL + แท็ก 气鼓鼓的，但还是很可爱
