@@ -15,22 +15,21 @@ ACTIVE REFERENCES
 @Image1 — THE DRESSING ROOM, SEEN FROM THE DOOR SIDE LOOKING IN: THE TALL WALNUT WARDROBES ALONG THE RIGHT WALL, THE CREAM SOFA ON THE LEFT, THE DRESSING TABLE WITH THE ROUND MIRROR AT THE FAR END. THIS REFERENCE IS THE ONLY BACKGROUND FOR SHOT 1 AND, SOFT AND BLURRED, FOR SHOT 2.
 @Image2 — AOY: 26, Thai, pretty, long straight jet-black hair, FROM THREE-QUARTER VIEW. 100% matches the reference, and @Image4 is the authority for what she is wearing today. THIS REFERENCE IS THE AUTHORITY FOR HER MAKEUP.
 @Image3 — HER FACE FROM THE FRONT. 100% matches the reference for the shape of her face. HER MAKEUP COMES ONLY FROM @Image2.
-@Image4 — HER FULL BODY IN THE RED QIPAO, FROM THE FRONT, THE SIDE AND BEHIND. 100% matches the reference for her dress. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image2.
-@Image5 — THE SHEER BLACK STOCKINGS SHE NOW HAS ON. THIS REFERENCE IS THE AUTHORITY FOR THE STOCKINGS.
-@Image6 — JUK: 28, Thai. 100% matches the reference, and @Image7 is the authority for what he is wearing today.
-@Image7 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image6.
-@Image8 — HAIR STYLIST: Thai, a woman in her thirties. 100% matches the reference for her face, her body and her clothes.
-@Image9 — WARDROBE ASSISTANT: 20s. 100% matches the reference for her face and her clothes.
-@Image10 — THE DRESS FORM ON WHEELS, COVERED WITH AN IVORY CLOTH. THIS REFERENCE IS THE AUTHORITY FOR THE COVERED DRESS FORM. IT SHOWS THE SAME ONE DRESS FORM FROM SEVERAL SIDES.
-@Image11 — THE SAME DRESS FORM WITH THE CLOTH OFF, WEARING THE NEW QIPAO. THIS REFERENCE IS THE AUTHORITY FOR THE NEW QIPAO: EXACTLY THIS DRESS, ITS CUT-OUTS, ITS COLOUR AND ITS EMBROIDERY.
+@Image4 — HER FULL BODY IN THE RED QIPAO AND THE SHEER BLACK STOCKINGS, FROM THE FRONT, THE SIDE AND BEHIND. 100% matches the reference for her dress and her stockings. HER FACE COMES ONLY FROM @Image2.
+@Image5 — JUK: 28, Thai. 100% matches the reference, and @Image6 is the authority for what he is wearing today.
+@Image6 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image5.
+@Image7 — HAIR STYLIST: Thai, a woman in her thirties. 100% matches the reference for her face, her body and her clothes.
+@Image8 — WARDROBE ASSISTANT: 20s. 100% matches the reference for her face and her clothes.
+@Image9 — THE DRESS FORM ON WHEELS, COVERED WITH AN IVORY CLOTH. THIS REFERENCE IS THE AUTHORITY FOR THE COVERED DRESS FORM. IT SHOWS THE SAME ONE DRESS FORM FROM SEVERAL SIDES.
+@Image10 — THE SAME DRESS FORM WITH THE CLOTH OFF, WEARING THE NEW QIPAO. THIS REFERENCE IS THE AUTHORITY FOR THE NEW QIPAO: EXACTLY THIS DRESS, ITS CUT-OUTS, ITS COLOUR AND ITS EMBROIDERY.
 @Audio1 — THE VOICES OF JUK AND AOY: JUK'S TWO LINES AND AOY'S ONE LINE, IN SHOT 1.
 
 WHAT THEY WEAR
-- Aoy: the short deep red jacquard qipao of @Image4 with pink and gold embroidery, gold piping, the mandarin collar with gold frog buttons, puffed three-quarter sleeves; the sheer black stockings of @Image5; a high black ponytail with the gold hairpin and its strands of red beads; red bead drop earrings; the soft makeup of @Image2.
+- Aoy: the short deep red jacquard qipao of @Image4 with pink and gold embroidery, gold piping, the mandarin collar with gold frog buttons, puffed three-quarter sleeves; the sheer black stockings of @Image4; a high black ponytail with the gold hairpin and its strands of red beads; red bead drop earrings; the soft makeup of @Image2.
 - Juk: a white single-button suit and white trousers; a pale pink shirt open at the collar; white leather sneakers; thin round gold-rimmed glasses; messy black hair with a fringe.
 - The hair stylist: black hair in a smooth low bun; a short-sleeved black mandarin-collar top with gold buttons; black trousers.
 - The wardrobe assistant: a short straight black bob; a short-sleeved black mandarin-collar top with gold buttons; black trousers.
-- The new qipao on the dress form, under the cloth: exactly as in @Image11.
+- The new qipao on the dress form, under the cloth: exactly as in @Image10.
 
 WHERE EVERYONE IS
 - In the middle of the dressing room, as in @Image1.
@@ -56,10 +55,10 @@ Composition: Juk on the left of frame; the one dress form in the middle with the
 
 Shot 2 — 13.5–18.0 s — THE NEW DRESS · the dress form
 Picture, in this order:
-- 6. 13.5–14.5 s: Straight on from the end of Shot 1: the ivory cloth, still flying up, sweeps up and out of the top of the frame like a natural wipe, uncovering the new qipao on the dress form, exactly as in @Image11.
-- 7. 14.5–18.0 s: The camera slowly pushes in toward the chest of the dress, to the very deep cut-out at the chest.
-Camera: from the front of the dress form, 130 cm high, 50mm lens; it starts on the whole dress, from the collar down to the hem at the thighs, and slowly pushes in to the chest. The pole, the base and the wheels of the dress form stay out of frame.
-Composition: the whole qipao of @Image11 filling the frame at first; at the end, the deep cut-out at the chest filling the frame; the room soft and blurred behind.
+- 6. 13.5–14.5 s: Straight on from the end of Shot 1: the ivory cloth, still flying up, sweeps up and out of the top of the frame like a natural wipe, uncovering the new qipao on the dress form, exactly as in @Image10.
+- 7. 14.5–18.0 s: The camera slowly dollies in toward the chest of the dress, to the very deep cut-out at the chest.
+Camera: from the front of the dress form, 130 cm high, 50mm lens; it starts on the whole dress, from the collar down to the hem at the thighs, and slowly dollies in to the chest. The pole, the base and the wheels of the dress form stay out of frame.
+Composition: the whole qipao of @Image10 filling the frame at first; at the end, the deep cut-out at the chest filling the frame; the room soft and blurred behind.
 
 THE LAST FRAME
 Close on the chest of the new qipao on the dress form, the very deep cut-out at the chest filling the frame.
@@ -88,6 +87,7 @@ DIALOGUE, IN THIS ORDER
 - user *"คัท2 ต่อเนื่องผ้าคลุมสะบัดขึ้นด้วยนะ แบบเหมือน wipe up ธรรมชาติ ไม่ทิลท์ละ เป็นกว้างเต็มชุด (เอาแค่ชุดนะ ไม่ต้องเห็นฐานล้อ) และซูมช้าๆเข้าไปที่ช่วงอก"*
 - @Audio1 = ไฟล์ user `CH3_S6_…` 10.70 วิ → `EP04/SB04-6_audio.wav` · Mix Stage `68c2eaf5` · แจ็ค 0.25–4.66 · อลิซ 5.04–6.22 · แจ็ค 6.46–10.54 (ตามความสูงเสียง) · เริ่มเล่น 2.5 วิ → แจ็ค ~2.75–7.2 · อลิซ ~7.5–8.7 · แจ็ค ~9.0–13.0
 - bg: คัท 1 + 2 = @Image1 `ed8d0482` (ห้องมองจากฝั่งประตู) · ผ้าคลุมขาวงาช้าง (บทเขียนดำ แต่ใช้ตามเรฟเดิม) · ชุดตามภาพ user `0660f58c`
-- เรฟ: @1 `ed8d0482` @2 `d7225696` @3 `f4cb7681` @4 `65bb3ce9` @5 `a747a525` @6 `a34d98fc` @7 `6bf2d2ca` @8 `7ff7594f` @9 `873cb52b` @10 `70e041f3` @11 `0660f58c` · @Audio1 `68c2eaf5`
+- เรฟ: @1 `ed8d0482` @2 `d7225696` @3 `f4cb7681` @4 `5fc621e2` (ชุด+ถุงน่อง) @5 `a34d98fc` @6 `6bf2d2ca` @7 `7ff7594f` @8 `873cb52b` @9 `70e041f3` @10 `0660f58c` · @Audio1 `68c2eaf5`
 - ช็อตที่ใช้ยิง: insert ใน SB03-39 (`cf0238e3`)
 - ด่านยกเว้น: A8 never glares = user สั่งห้ามตาถลึง · A20 ผ้าคลุมกวาดออกบนเฟรม = user สั่ง wipe up
+- user *"กล้องค่อยๆ ดอลลี่เข้าไปที่ช่องเว้าลึกตรงอก"* → dollies in · *"ถุงน่องเรฟใส่ทำไม ชุดอลิซเป็นชุดใส่ถุงน่องแล้ว"* → ตัด `a747a525` · ชุด `65bb3ce9` (ขาเปล่า) → `5fc621e2` (ชุด+ถุงน่องดำ)
