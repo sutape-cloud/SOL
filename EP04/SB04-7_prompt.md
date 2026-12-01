@@ -9,7 +9,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. In the middle of the dressing room, the stylists have just pulled the cloth off a dress form: the new qipao Juk, Aoy's manager, has brought her, with a very deep cut-out at the chest. Juk called it "only a little change". Aoy stares at it. Win is hiding in a wardrobe at the back of the room; nobody knows he is there.
 
 SCENE
-Juk, caught out, tries to talk the dress up: it was changed, and now there is only a little of it, but she will look beautiful in it. Aoy holds her temper and says she will be straight with him. The moment she says it, a clatter comes from the back of the room, and she and the stylist behind her turn round toward it. Juk asks what that noise was. Aoy, flustered, says it was "หนู" — she means herself, but "หนู" is also the Thai word for a mouse: the wardrobe assistant behind her takes it for a mouse, gives a small squeal and hurries away to her colleague on the other side. Aoy cannot help a tiny laugh, quickly straightens her face and goes on: no, it was her own noise; when she is angry she breathes hard.
+Juk, caught out, tries to talk the dress up: it was changed, and now there is only a little of it, but she will look beautiful in it. Aoy holds her temper and says she will be straight with him. The moment she says it, a clatter comes from the back of the room, and she and the stylist behind her turn round toward it. Juk asks what that noise was. Aoy quickly says it was "หนู" — she means herself, but "หนู" is also the Thai word for a mouse: the wardrobe assistant behind her takes it for a mouse, gives a small squeal and hurries away to her colleague on the other side. Aoy cannot help a tiny laugh, quickly straightens her face and goes on: no, it was her own noise; when she is angry she breathes hard.
 
 ACTIVE REFERENCES
 @Image1 — THE DRESSING ROOM, SEEN FROM THE DOOR SIDE LOOKING IN. THIS REFERENCE IS THE ROOM FOR BOTH SHOTS AND THE ONLY BACKGROUND FOR SHOT 1, SOFT AND BLURRED BEHIND JUK.
@@ -116,3 +116,4 @@ DIALOGUE, IN THIS ORDER
 - user เพิ่ม 2 คัท *"แจ็ค MCU เดิม "เสียงอะไร" และ อลิซ MCU เสียงหนูค่ะ ทำให้สาวชุดดำข้างหลัง ร้องว้าย (เบาๆ) ตกใจแล้วรีบเดินออกเฟรมไปอยู่กับเพื่อนอีกฝั่ง อลิซเผลอหลุดขำนิดเดียวแล้วรีบเก๊กหน้าพูดต่อว่า "ไม่ใช่ เสียงหนูเองนี่แหละ เวลา...""* → 8 → 17 วิ
 - เสียงเพิ่ม: `SB04-7_jack2.wav` 2.08 วิ (`424cab51`) · `SB04-7_aoy2.wav` 4.18 วิ ตัดที่ 1.18 → `aoy2a` 0–1.18 เติมเงียบหลังเป็น 2.0 วิ (`b06fd948`) · `aoy2b` 1.18–4.18 (`b491ee7a`) · เสียงว้ายให้ SD ทำ
 - มุก "หนู" = ตัวเอง/หนู (สัตว์) → เขียนอธิบายใน SCENE ให้ SD รู้ว่าทำไมสาวชุดดำตกใจ
+- ด่านยกเว้น: A23 sweet / cute / angry = user *"บอกมันว่าโกรธแต่ก็ยังดูน่ารัก"* · SCENE ใช้คำจากบท (ข่มอารมณ์ = 压抑怒火)
