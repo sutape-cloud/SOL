@@ -1,10 +1,10 @@
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. 15 seconds.
-Seconds 0 to 9 are one fast, playful jump-cut montage in the style of Edgar Wright, from the very first frame until she opens the door: many quick cuts, each one a close, tight shot of one single action of Aoy in a real rush to put her stockings back on and get to the door, every cut landing on its own sharp, exaggerated sound effect; you choose the camera angle of every cut. At least three of these cuts are sexy and elegant: the pointed toes slipping into the stocking, her hands drawing the sheer black stocking up along her calf, a leg stretched out long and smooth in the black stocking. The camera never shows her inner thighs and never shows anything under the hem of her qipao; the qipao always covers her to the middle of her thighs. From 9 seconds on, the pace becomes normal, real-time.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. 11 seconds.
+Seconds 0 to 5 are one short, fast, playful jump-cut montage in the style of Edgar Wright, from the very first frame until she opens the door: many quick cuts, each one a close, tight shot of one single action of Aoy in a real rush to put her stockings back on and get to the door, every cut landing on its own sharp, exaggerated sound effect; you choose the camera angle of every cut. At least three of these cuts are sexy and elegant: the pointed toes slipping into the stocking, her hands drawing the sheer black stocking up along her calf, a leg stretched out long and smooth in the black stocking. The camera never shows her inner thighs and never shows anything under the hem of her qipao; the qipao always covers her to the middle of her thighs. From 5 seconds on, the pace becomes normal, real-time.
 All the acting is natural and real, at the size of real life. The light in the dressing room is the warm hidden lights along the edge of the ceiling, the downlights, the brass floor lamp and the warm bulbs around the round mirror; the air is clear and clean. Every face keeps its natural skin tone. Aoy's makeup is exactly the soft makeup of @Image3; her face, her high ponytail, the gold hairpin and the red bead earrings are exactly as in @Image3 and @Image4. Whenever Aoy smiles, it is a closed-lip smile. Aoy's eyes stay soft and natural; she never glares. Every person has two arms and two legs, natural and correct.
 
 SOUND
-No one speaks. In the montage, a quick, cheeky, playful music beat, and on every cut its own crisp, exaggerated sound: the snap of the stocking, the swish of nylon, the slap of a bare foot on the floor, the rustle of the qipao, the creak of the chair. The music stops dead the moment the door opens at about 9 s; after that, only the real sound of the room: the door, footsteps, the squeak of the dress form's wheels.
+No one speaks. In the montage, a quick, cheeky, playful music beat, and on every cut its own crisp, exaggerated sound: the snap of the stocking, the swish of nylon, the slap of a bare foot on the floor, the rustle of the qipao, the creak of the chair. The music stops dead the moment the door opens at about 5 s; after that, only the real sound of the room: the door, footsteps, the squeak of the dress form's wheels.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy has just hidden Win in the wardrobe. Juk, her manager, is waiting outside the dressing-room door with two stylists and a covered dress form on wheels; she told him to wait because she is changing. She took her black stockings off earlier and has them in her hand.
@@ -13,8 +13,8 @@ SCENE
 Aoy rushes to put her stockings back on before Juk comes in: she drops onto the white chair at the dressing table, pulls them on in a quick, sexy flurry, hurries to the door, gives the hem of her qipao one quick brush down and opens the door with a sweet smile as if she has been waiting there for half an hour. Juk walks straight in, the two stylists behind him wheeling the covered dress form, and Aoy looks at it, puzzled about what they have brought.
 
 ACTIVE REFERENCES
-@Image1 — THE DRESSING TABLE END OF THE DRESSING ROOM: THE DRESSING TABLE WITH THE ROUND MIRROR RINGED WITH BULBS, THE WHITE BOUCLÉ CHAIR IN FRONT OF IT, THE DRESSING-ROOM DOOR AT THE FAR END. THIS REFERENCE IS THE ONLY BACKGROUND FOR THE MONTAGE, SECONDS 0 TO 9, AND FOR THE ROOM SIDE OF THE DOOR AT THE END.
-@Image2 — THE HALL OUTSIDE, SEEN FROM THE DRESSING-ROOM DOOR LOOKING OUT: THE FLOOR-TO-CEILING GLASS WALL WITH THE CITY ON THE LEFT, THE WALNUT WALL ON THE RIGHT, THE POLISHED WHITE MARBLE FLOOR RUNNING AWAY. THIS REFERENCE IS ONLY THE HALL SEEN THROUGH THE OPEN DOOR, FROM 9 S ON. THE PEOPLE IN IT ARE NOT PART OF THIS SCENE.
+@Image1 — THE DRESSING TABLE END OF THE DRESSING ROOM: THE DRESSING TABLE WITH THE ROUND MIRROR RINGED WITH BULBS, THE WHITE BOUCLÉ CHAIR IN FRONT OF IT, THE DRESSING-ROOM DOOR AT THE FAR END. THIS REFERENCE IS THE ONLY BACKGROUND FOR THE MONTAGE, SECONDS 0 TO 5, AND FOR THE ROOM SIDE OF THE DOOR AT THE END.
+@Image2 — THE HALL OUTSIDE, SEEN FROM THE DRESSING-ROOM DOOR LOOKING OUT: THE FLOOR-TO-CEILING GLASS WALL WITH THE CITY ON THE LEFT, THE WALNUT WALL ON THE RIGHT, THE POLISHED WHITE MARBLE FLOOR RUNNING AWAY. THIS REFERENCE IS ONLY THE HALL SEEN THROUGH THE OPEN DOOR, FROM 5 S ON. THE PEOPLE IN IT ARE NOT PART OF THIS SCENE.
 @Image3 — AOY: 26, Thai, pretty, long straight jet-black hair, FROM THREE-QUARTER VIEW. 100% matches the reference, and @Image5 is the authority for what she is wearing today. THIS REFERENCE IS THE AUTHORITY FOR HER MAKEUP.
 @Image4 — HER FACE FROM THE FRONT. 100% matches the reference for the shape of her face. HER MAKEUP COMES ONLY FROM @Image3.
 @Image5 — HER FULL BODY IN THE RED QIPAO, FROM THE FRONT, THE SIDE AND BEHIND. 100% matches the reference for her dress. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image3.
@@ -32,19 +32,19 @@ WHAT THEY WEAR
 - The wardrobe assistant: a short straight black bob; a short-sleeved black mandarin-collar top with gold buttons; black trousers.
 
 PICTURE, IN THIS ORDER
-- 1. 0.0–9.0 s: The montage, quick cuts from the very first frame, each one action, Aoy rushing the whole time:
+- 1. 0.0–5.0 s: The montage, quick cuts from the very first frame, each one action, Aoy rushing the whole time:
   - Aoy drops down onto the white chair at the dressing table, the stockings in her hand; the back of the chair hides her thighs.
   - Aoy, emotion: 一屁股坐下，争分夺秒.
   - The pointed toes slipping into the stocking; her hands drawing the sheer black stocking up along her calf; the other leg; both legs lifted together, long and straight, as she draws the stockings up until they are smooth and taut; she springs up from the chair; she hurries to the door.
   - Aoy, emotion: 手忙脚乱又利落.
   - At the door, one quick brush down the hem of her qipao, and at once her hand goes to the handle.
   - Aoy, emotion: 匆匆一拍裙摆.
-- 2. 9.0–11.0 s: Aoy opens the door with a sweet smile, as if she has been standing there waiting for half an hour; through the doorway, the hall exactly as in @Image2, glass wall on the left, walnut wall on the right, with Juk right outside and the two stylists behind him with the covered dress form.
+- 2. 5.0–7.0 s: Aoy opens the door with a sweet smile, as if she has been standing there waiting for half an hour; through the doorway, the hall exactly as in @Image2, glass wall on the left, walnut wall on the right, with Juk right outside and the two stylists behind him with the covered dress form.
   - Aoy, emotion: 若无其事，甜甜一笑.
-- 3. 11.0–15.0 s: Juk walks straight into the dressing room past her; the two stylists follow him in, wheeling the one covered dress form. Aoy's eyes follow the covered dress form; she tilts her head a little, puzzled, wondering what they have brought.
+- 3. 7.0–11.0 s: Juk walks straight into the dressing room past her; the two stylists follow him in, wheeling the one covered dress form. Aoy's eyes follow the covered dress form; she tilts her head a little, puzzled, wondering what they have brought.
   - Juk, emotion: 风风火火地走进来.
   - Aoy, emotion: 一脸疑惑，这是推来了什么.
-Camera, from 9.0 s: inside the dressing room, by the door, so the door, Aoy and the hall of @Image2 through the doorway are all in frame; you choose the angle.
+Camera, from 5.0 s: inside the dressing room, by the door, so the door, Aoy and the hall of @Image2 through the doorway are all in frame; you choose the angle.
 
 THE LAST FRAME
 Aoy by the open door, looking at the covered dress form being wheeled in, puzzled; Juk already inside the room.
@@ -75,3 +75,4 @@ Aoy by the open door, looking at the covered dress form being wheeled in, puzzle
 - ด่านยกเว้น: A8 ห้ามเห็นต้นขาด้านใน/ใต้ชาย = user สั่ง · A1 ปลายเท้า/มือ/ขา = แอคชั่นใส่ถุงน่องที่ user สั่ง
 - user *"มอนตาจตั้งแต่แรกเลย อลิซต้องรีบสิ และยาวรวมไปถึงจัดปลายชุดกี่เพ้า ที่นางยืนอยู่หน้าประตูแล้ว ปัดทีเดียวแล้วเปิดประตูเลย ไม่เอาแต่งหน้าทำผมแล้ว ชักช้าอะ"* → มอนทาจ 0–9 รวมทิ้งตัวนั่ง ถึงปัดชายที่ประตู · ตัดจัดผม/กระจก
 - user *"จะมีหุ่น 2 ตัวอีกมั้ย?"* (บทเรียน SB04-3) → @Image11 เขียนว่าเป็นหุ่นตัวเดียวหลายมุม + "the one covered dress form"
+- user *"9 วิ นานไปป่าว ไรท์ ไม่น่าทำนานขนาดนั้น"* → มอนทาจ 0–5 · รวม 11 วิ
