@@ -1,6 +1,6 @@
 GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 19 seconds, at real-time speed.
-All the acting is natural and real, at the size of real life: small and natural. Every reaction is small and real. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The only light in the dressing room is the warm hidden lights along the edge of the ceiling, the downlights, the brass floor lamp and the warm bulbs around the round mirror; the air is clear and clean. Aoy is barefoot for the whole video, and the sheer black stockings of @Image7 stay in her hand for the whole video. Every face keeps its natural skin tone. Aoy's makeup is exactly the soft makeup of @Image4: light eye shadow, a thin eyeliner, soft red lips; her face, her high ponytail, the gold hairpin and the red bead earrings are exactly as in @Image4 and @Image5. Whenever Aoy smiles, it is a closed-lip smile. Win wears the pink knitted hat on his head for the whole video. On Win's left cheek there is one red lipstick kiss mark, clear and bright, for the whole video. Every person has two arms and two legs, natural and correct. Each shot keeps one fixed focal length. The only sound is the real sound of the room: footsteps, the wardrobe doors, the rustle of the gowns.
+All the acting is natural and real, at the size of real life: small and natural. Every reaction is small and real. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The only light in the dressing room is the warm hidden lights along the edge of the ceiling, the downlights, the brass floor lamp and the warm bulbs around the round mirror; the air is clear and clean. Every shot frames Aoy from the waist up, for the whole video. The sheer black stockings of @Image7 stay in her hand for the whole video. Every face keeps its natural skin tone. Aoy's makeup is exactly the soft makeup of @Image4: light eye shadow, a thin eyeliner, soft red lips; her face, her high ponytail, the gold hairpin and the red bead earrings are exactly as in @Image4 and @Image5. Whenever Aoy smiles, it is a closed-lip smile. Win wears the pink knitted hat on his head for the whole video. On Win's left cheek there is one red lipstick kiss mark, clear and bright, for the whole video. Every person has two arms and two legs, natural and correct. Each shot keeps one fixed focal length. The only sound is the real sound of the room: footsteps, the wardrobe doors, the rustle of the gowns.
 
 LIP SYNC
 The voice file @Audio1 plays exactly once, in Shot 4, starting only once the wardrobe doors are open, at about 10.5 s. It holds three short lines in order: Aoy, then Win, then Aoy. Each speaker's lips are synced to their own voice; the other one's lips stay closed. All three lines are whispered. Everything ends within 19 seconds.
@@ -25,7 +25,7 @@ ACTIVE REFERENCES
 @Image4 and @Image5 carry Aoy's face, and her makeup comes from @Image4; @Image6 carries her clothes; @Image7 is the stockings in her hand. @Image8 carries Win's face; @Image9 carries his clothes and the hat. @Image1 is the room for Shots 1 to 3; @Image2 is the inside of the wardrobe for Shot 4, and @Image3 is the room seen from it.
 
 WHAT THEY WEAR, AS IN @Image4 TO @Image9
-- Aoy: the short deep red jacquard qipao of @Image6 with pink and gold embroidery, gold piping, the mandarin collar with gold frog buttons, puffed three-quarter sleeves; bare legs; bare feet; a high black ponytail with the gold hairpin and its strands of red beads; red bead drop earrings; the soft makeup of @Image4 with soft red lips. In her hand, the sheer black stockings of @Image7.
+- Aoy: the short deep red jacquard qipao of @Image6 with pink and gold embroidery, gold piping, the mandarin collar with gold frog buttons, puffed three-quarter sleeves; a high black ponytail with the gold hairpin and its strands of red beads; red bead drop earrings; the soft makeup of @Image4 with soft red lips. In her hand, the sheer black stockings of @Image7.
 - Win: his jacket turned inside out, so it is now a glossy white nylon jacket with green trim; a white crew-neck T-shirt; black jeans; black leather boots; the pink knitted hat; one red lipstick kiss mark on his left cheek.
 
 WHERE EVERYONE IS
@@ -41,7 +41,7 @@ Picture, in this order:
   - Win, emotion: 一头雾水，照着做.
 - 2. 1.5–4.0 s: Aoy goes to the wardrobe on the right of frame and pulls its door open with her free hand, the stockings still in the other.
   - Aoy, emotion: 急着找地方藏人.
-Camera: MS, 145 cm high, eye level, 35mm lens, handheld; in the dressing room, near the door, facing into the room as in @Image1.
+Camera: MS, from the waist up, 145 cm high, eye level, 35mm lens, handheld; in the dressing room, near the door, facing into the room as in @Image1.
 Composition: Aoy on the left of frame, Win on the right of frame; the tall walnut wardrobes along the right wall behind Win.
 
 Shot 2 — 4.0–6.5 s — FULL · over Aoy's shoulder
@@ -56,21 +56,21 @@ Picture, in this order:
 - 4. 6.5–9.5 s: Aoy grabs Win by the arm with her free hand, the stockings in the other, and pulls him along the room to the wardrobe at the far end of the right wall; the handheld camera follows them. As soon as they get there, she takes hold of its handles to pull the doors open.
   - Aoy, emotion: 急忙拉着他走.
   - Win, emotion: 一头雾水，照着做.
-Camera: MS, the same size and height as Shot 1, 35mm lens, handheld, following them.
+Camera: MS, from the waist up, the same size and height as Shot 1, 35mm lens, handheld, following them.
 Composition: the two of them going along the wardrobes, the camera following.
 
 Shot 4 — 9.5–19.0 s — IN YOU GO · from inside the wardrobe
 Picture, in this order:
-- 5. 9.5–10.5 s: Straight on from the end of Shot 3, the same moment and the same places, now seen from inside the wardrobe, as in @Image2: the double doors swing open, and Aoy and Win stand right in front of them, with the room behind them as in @Image3.
+- 5. 9.5–10.5 s: Straight on from the end of Shot 3, the same moment and the same places, now seen from inside the wardrobe, as in @Image2: the double doors swing open, and Aoy and Win stand right in front of them, seen from the waist up, with the room behind them as in @Image3.
 - 6. 10.5–11.9 s: Aoy whispers to him to get in and hide, one hand on the door, the stockings in the other.
   - Aoy: "ลุงเข้าไปซ่อนเร็ว"
   - Emotion from the script: 压低嗓音，焦急催促.
 - 7. 11.9–12.6 s: Win whispers back, hesitating.
   - Win: "เดี๋ยว"
   - Emotion from the script: 措手不及，低声抗议. Win, emotion: 一愣，有点慌.
-- 8. 12.6–13.6 s: Aoy whispers, cutting him off, her free hand on his arm.
+- 8. 12.6–13.6 s: Aoy whispers, cutting him off, her free hand on his arm, a little smile already showing.
   - Aoy: "ไม่ต้องเดี๋ยว"
-  - Aoy, emotion: 急得小声打断.
+  - Aoy, emotion: 急得小声打断，眼里带着一丝笑意.
 - 9. 13.6–15.5 s: Win does as he is told; Aoy pushes him in between the evening gowns, smiling a little to herself, and shuts the doors.
   - Aoy, emotion: 一边推他进去，一边偷偷抿嘴笑.
   - Win, emotion: 乖乖照做.
@@ -102,7 +102,7 @@ DIALOGUE, IN THIS ORDER
 | `压低嗓音，焦急催促` | ลดเสียงกระซิบ เร่งร้อนใจ | บท 3-6 |
 | `措手不及，低声抗议` | ตั้งตัวไม่ทัน ท้วงเสียงแผ่ว | บท 3-6 |
 | `一愣，有点慌` | เหวอหน่อยๆ | user *"พอบอกให้เข้าไปซ่อนก็เหวอหน่อยๆ"* |
-| `急得小声打断` | ร้อนใจ กระซิบตัดบท | user *"ร้อนรนแต่อย่าดุนะ"* (แทน 斩钉截铁 ในบท) |
+| `急得小声打断，眼里带着一丝笑意` | ร้อนใจ กระซิบตัดบท แววตามีรอยยิ้มนิดๆ | user *"ร้อนรนแต่อย่าดุนะ"* (แทน 斩钉截铁 ในบท) |
 | `一边推他进去，一边偷偷抿嘴笑` | ดันเข้าไป แอบอมยิ้ม | user *"แอบอมยิ้มตอนดันวินเข้าตู้"* |
 | `乖乖照做` | ยอมทำตาม | user *"พอโดนอลิซบอกไม่ต้องเดี๋ยว ก็ทำตาม"* |
 | `认命地叹了口气` | ถอนหายใจแบบยอมจำนน | ผมเสนอ |
@@ -125,4 +125,6 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A13 *whispers* = user สั่งกระซิบทั้งหมด
 - user *"ตอนจบวินมองกล้องทำไมวะ? หันข้างสิ เพิ่มจากถอนใจแล้วหันไปมองลอดช่องดูข้างนอก"* → beat 10 หันข้าง ถอนใจ แล้วเอาตาแนบร่อง · 17 → 19 วิ · บ็อกต่อไปแทนสายตาวิน (บรรทัดกล้องหันกลับหากล้องข้างบนเลิกใช้)
 - แยกคัท 5 ในตู้ = จั๊มพ์ (user *"ใครบอกให้แยก 4-5 แล้วมันก็จั้มสิวะ"*) → คัท 4 ต่อเนื่องคัทเดียว
-- user *"แอบอมยิ้มตอนดันวินเข้าตู้"* · *"อลิซไม่ได้ใส่รองเท้า"* → เท้าเปล่า · *"ถุงน่องในมืออลิซตลอดบ็อก"* → GLOBAL + ทุก beat
+- user *"แอบอมยิ้มตอนดันวินเข้าตู้"* · *"อลิซไม่ได้ใส่รองเท้า"* · *"ถุงน่องในมืออลิซตลอดบ็อก"* → GLOBAL + ทุก beat
+- user *"อลิซต้องเห็นแค่ครึ่งตัว ไม่เห็นขาอ่อนเลย มันโป๊ ดังนั้นไม่เห็นเท้าแน่ๆ"* → GLOBAL ครึ่งตัวทุกช็อต · MS คัท 1/3 + คัท 4 บอก from the waist up · ตัด bare legs/bare feet ออกจาก WHAT THEY WEAR
+- user *""ไม่ต้องเดี๋ยว" ก็แอบมีแววยิ้มด้วย"* → แท็ก 急得小声打断，眼里带着一丝笑意 + "a little smile already showing"
