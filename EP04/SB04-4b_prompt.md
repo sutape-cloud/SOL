@@ -3,7 +3,7 @@ Live-action microdrama, 16:9. Real people, a real place, natural skin. Three sho
 All the acting is natural and real, at the size of real life: small and natural. Every reaction is small and real. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The only light in the dressing room is the warm hidden lights along the edge of the ceiling, the downlights, the brass floor lamp and the warm bulbs around the round mirror; the air is clear and clean. Every shot frames Aoy from the waist up, for the whole video. Every face keeps its natural skin tone. Aoy's makeup is exactly the soft makeup of @Image4: light eye shadow, a thin eyeliner, soft red lipstick; her face, her high ponytail, the gold hairpin and the red bead earrings are exactly as in @Image4 and @Image5. Whenever Aoy smiles, it is a closed-lip smile. From the moment the wardrobe doors open in Shot 2 until she shuts them, Aoy keeps a small, soft smile on her face the whole time, even while she whispers; her face stays relaxed and pretty. Aoy's eyes stay soft and relaxed for the whole video; she never widens or glares her eyes. Win wears the pink knitted hat on his head for the whole video. Every person has two arms and two legs, natural and correct. Each shot keeps one fixed focal length. The only sound is the real sound of the room: footsteps, the wardrobe doors, the rustle of the gowns.
 
 THE LIPSTICK MARK
-On Win's left cheek there is one print of Aoy's lips, left there a moment ago by one kiss from her: the full, soft shape of her own mouth, the size of her own mouth, in the same red as her lipstick, exactly as a real kiss leaves it on skin: soft, natural edges, the red a little fuller where her lips pressed and lighter toward the edges, the fine lines of her lips showing in the print; real and sexy. It is the only mark on his face; the rest of his face is clean, natural skin. It stays exactly the same for the whole video.
+On Win's left cheek there is one print of Aoy's lips, left there a moment ago by one kiss from her, exactly as in @Image10: the same place on the cheek, the same size, shape and red, a real kiss print on skin with soft, natural edges and the fine lines of her lips showing; real and sexy. It is the only mark on his face; the rest of his face is clean, natural skin. It stays exactly the same for the whole video.
 
 THE STOCKINGS
 Aoy holds the sheer black stockings of @Image7 by the waistband in one hand for the whole video; the two long sheer black legs hang down loose from her hand, swinging as she moves.
@@ -27,6 +27,7 @@ ACTIVE REFERENCES
 @Image7 — THE SHEER BLACK STOCKINGS, FULL LENGTH. THIS REFERENCE IS THE AUTHORITY FOR THE STOCKINGS AND THEIR LENGTH.
 @Image8 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image9 is the authority for what he is wearing today.
 @Image9 — HIS FULL BODY, IN THE JACKET TURNED INSIDE OUT AND THE PINK KNITTED HAT. 100% matches the reference for his clothes and the hat. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image8.
+@Image10 — WIN IN THREE-QUARTER VIEW WITH THE LIPSTICK PRINT ON HIS LEFT CHEEK. THIS REFERENCE IS THE AUTHORITY FOR THE LIPSTICK PRINT: WHICH CHEEK, WHERE, ITS SIZE, SHAPE AND COLOUR. HIS HAT AND CLOTHES COME ONLY FROM @Image9.
 @Audio1 — THE VOICES OF AOY AND WIN: AOY'S TWO LINES AND WIN'S ONE LINE, IN SHOT 2.
 
 WHAT THEY WEAR, AS IN @Image4 TO @Image9
@@ -68,14 +69,14 @@ Composition: Aoy and Win side by side in the doorway, both faces clear, the lips
 
 Shot 3 — 9.5–13.0 s — SHUT IN · Win
 Picture, in this order:
-- 7. 9.5–13.0 s: Inside the shut wardrobe, among the gowns, in the warm glow of the one small bulb inside the wardrobe. Win stands side-on to the camera, the cheek with the lipstick print turned toward the camera. He lets out a sigh, then smiles to himself, looking down in front of him.
+- 7. 9.5–13.0 s: Inside the shut wardrobe, among the gowns, in the warm glow of the one small bulb inside the wardrobe. Win is in three-quarter view, as in @Image10, the cheek with the lipstick print turned toward the camera. He lets out a sigh, then smiles to himself, looking down in front of him.
   - Win, as he sighs, emotion: 认命地叹了口气.
   - Win, as he smiles, emotion: 自嘲地笑了笑.
-Camera: CU of Win, side-on, inside the wardrobe, 165 cm high, eye level, 85mm lens, locked-off.
-Composition: Win's face side-on, the cheek with the lipstick print toward the camera and clear in the warm light of the bulb; the gowns soft behind him.
+Camera: CU of Win, three-quarter view as in @Image10, inside the wardrobe, 165 cm high, eye level, 85mm lens, locked-off.
+Composition: Win's face in three-quarter view, the cheek with the lipstick print toward the camera and clear in the warm light of the bulb; the gowns soft behind him.
 
 THE LAST FRAME
-Inside the shut wardrobe, in the warm light of the small bulb, Win side-on, the cheek with the lipstick print toward the camera, smiling to himself.
+Inside the shut wardrobe, in the warm light of the small bulb, Win in three-quarter view, the cheek with the lipstick print toward the camera, smiling to himself.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 2, @Audio1, AOY: "ลุงเข้าไปซ่อนเร็ว"
@@ -119,3 +120,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A1/A4/A8 ตาอลิซ = user สั่งห้ามตาถลึงตรงๆ
 - user *"ไม่เอาขอบคม เอาแบบสมจริง"* → รอยจูบจริงบนผิว ขอบนุ่ม สีเข้มตรงกลางจางที่ขอบ เห็นลายริมฝีปาก
 - V1 หลังเสื้อวินมีตัวหนังสือ · user *"คัท 3 หลังวิน ไม่ควรมีตัวหนังสือนะ เพราะเป็นเสื้อเขียวที่กลับด้านใส่"* → WHAT THEY WEAR หลังเสื้อขาวเรียบ ไม่มีตัวหนังสือ/โลโก้
+- เรฟลิปสติก: ภาพนิ่งที่ user เจนเอง `EP04/refs/win_lipstick_left_cheek_34.png` · Mix Stage `18d20be8` = @Image10 · user *"ได้มั้ย เอาแค่ 3/4 พอเนอะ บอกในพร้อมป์เอา"* → คัท 5 CU 3/4 ตามเรฟ (เดิมหันข้าง) · หมวก/เสื้อมาจาก @Image9 เท่านั้น (ภาพนิ่งไม่ใส่หมวก เสื้อเชิ้ตขาว)
