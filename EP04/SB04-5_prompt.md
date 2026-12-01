@@ -41,13 +41,13 @@ PICTURE, IN THIS ORDER
   - Aoy, emotion: 匆匆一拍裙摆.
 - 2. 5.0–7.0 s: Aoy opens the door with a sweet smile, as if she has been standing there waiting for half an hour; through the doorway, the hall exactly as in @Image2, glass wall on the left, walnut wall on the right, with Juk right outside and the two stylists behind him with the covered dress form.
   - Aoy, emotion: 若无其事，甜甜一笑.
-- 3. 7.0–11.0 s: Juk walks straight into the dressing room past her; the two stylists follow him in, wheeling the one covered dress form. Aoy's eyes follow the covered dress form; she tilts her head a little, puzzled, wondering what they have brought.
+- 3. 7.0–11.0 s: Juk walks straight into the dressing room past her, comes on toward the camera and passes close by it, out of the frame; the two stylists follow him in, wheeling the one covered dress form. Aoy's eyes follow the covered dress form; she tilts her head a little, puzzled, wondering what they have brought.
   - Juk, emotion: 风风火火地走进来.
   - Aoy, emotion: 一脸疑惑，这是推来了什么.
 Camera, from 5.0 s: inside the dressing room, by the door, so the door, Aoy and the hall of @Image2 through the doorway are all in frame; you choose the angle.
 
 THE LAST FRAME
-Aoy by the open door, looking at the covered dress form being wheeled in, puzzled; Juk already inside the room.
+Aoy by the open door, looking at the covered dress form being wheeled in, puzzled; Juk already gone out of the frame.
 
 ---
 
@@ -76,3 +76,4 @@ Aoy by the open door, looking at the covered dress form being wheeled in, puzzle
 - user *"มอนตาจตั้งแต่แรกเลย อลิซต้องรีบสิ และยาวรวมไปถึงจัดปลายชุดกี่เพ้า ที่นางยืนอยู่หน้าประตูแล้ว ปัดทีเดียวแล้วเปิดประตูเลย ไม่เอาแต่งหน้าทำผมแล้ว ชักช้าอะ"* → มอนทาจ 0–9 รวมทิ้งตัวนั่ง ถึงปัดชายที่ประตู · ตัดจัดผม/กระจก
 - user *"จะมีหุ่น 2 ตัวอีกมั้ย?"* (บทเรียน SB04-3) → @Image11 เขียนว่าเป็นหุ่นตัวเดียวหลายมุม + "the one covered dress form"
 - user *"9 วิ นานไปป่าว ไรท์ ไม่น่าทำนานขนาดนั้น"* → มอนทาจ 0–5 · รวม 11 วิ
+- user *"แจ็คเข้ามาแล้วออกเฟรม (เฉียดกล้อง?) ใช่มั้ย?"* → แจ็คเดินผ่านอลิซ เข้าหากล้อง เฉียดกล้องออกเฟรม
