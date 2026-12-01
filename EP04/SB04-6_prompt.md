@@ -56,12 +56,12 @@ Composition: Juk on the left of frame; the one dress form in the middle with the
 Shot 2 — 13.5–16.0 s — THE NEW DRESS · the dress form
 Picture, in this order:
 - 6. 13.5–14.5 s: Straight on from the end of Shot 1, the same moment: the two stylists, standing just behind the dress form, one on each side of it, are still lifting the ivory cloth off it; the cloth, still flying up in their hands, sweeps up and out of the top of the frame like a natural wipe, uncovering the new qipao on the dress form, exactly as in @Image10. The two stylists stay standing behind the dress form, one on each side, holding the cloth.
-- 7. 14.5–16.0 s: The camera dollies in toward the chest of the dress, to the very deep cut-out at the chest.
-Camera: from the front of the dress form, 130 cm high, 50mm lens; it starts on the whole dress, from the collar down to the hem at the thighs, and dollies in to the chest. The pole, the base and the wheels of the dress form stay out of frame.
-Composition: the whole qipao of @Image10 in the middle of the frame at first, the two stylists in black just behind it, one on each side, soft; as the camera dollies in, they slide out of the edges of the frame; at the end, the deep cut-out at the chest filling the frame; the room soft and blurred behind.
+- 7. 14.5–16.0 s: The camera dollies in toward the chest of the dress and its very deep cut-out, only as far as it goes in the time and looks good; you choose the framing.
+Camera: from the front of the dress form, 130 cm high, 50mm lens; it starts on the whole dress, from the collar down to the hem at the thighs, and dollies in toward the chest. The pole, the base and the wheels of the dress form stay out of frame.
+Composition: the whole qipao of @Image10 in the middle of the frame at first, the two stylists in black just behind it, one on each side, soft; as the camera dollies in, they slide out of the edges of the frame; the room soft and blurred behind.
 
 THE LAST FRAME
-Close on the chest of the new qipao on the dress form, the very deep cut-out at the chest filling the frame.
+The new qipao on the dress form, the camera moved in closer toward its chest and the deep cut-out.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, JUK: "ข่าวดี เรื่องถุงน่อง พี่คุยกับผู้บริหารให้แล้วว่าใส่ได้"
@@ -94,3 +94,4 @@ DIALOGUE, IN THIS ORDER
 - user *"คัท 2 ต้องมี 2 สาวชุดดำ ต่อเนื่องจากคัท 1 นะ ไม่ใช่หายไปดื้อๆ"* → beat 6 สองสาวยืนหลังหุ่นคนละข้าง ยังถือผ้า · composition ดอลลี่เข้าแล้วหลุดขอบเฟรมเอง
 - user *"14.5-18 ยาวไปมั้ย? มันเป็นแค่มุกนะ ภาพก็ชัดแล้ว"* → ดอลลี่ 14.5–16 · รวม 16 วิ
 - user *"แจ็คพูดจบพร้อมกันให้สัญญาณ 2 สาวเปิดผ้านะ"* → beat 5 แจ็คพยักหน้าส่งสัญญาณตอนคำสุดท้าย (บท *"แจ็คพยักหน้า สาวชุดดำดึงผ้าคลุมออก"*)
+- user *"ไม่ต้องจบที่ช่องเว้าเป๊ะๆนะ เวลาน้อยเอาเท่าที่สวย ให้ SD จัดการภาพเอง"* → ดอลลี่เข้าหาอกเท่าที่ทัน SD เลือกเฟรมเอง · ภาพสุดท้ายไม่บังคับเต็มเฟรม
