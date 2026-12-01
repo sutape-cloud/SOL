@@ -97,3 +97,4 @@ DIALOGUE, IN THIS ORDER
 - user *"ไม่ต้องจบที่ช่องเว้าเป๊ะๆนะ เวลาน้อยเอาเท่าที่สวย ให้ SD จัดการภาพเอง"* → ดอลลี่เข้าหาอกเท่าที่ทัน SD เลือกเฟรมเอง · ภาพสุดท้ายไม่บังคับเต็มเฟรม
 - user *"only as far as ... ลบทิ้ง เอาแค่ dolly in พอแล้ว"*
 - user *"The camera dollies in toward the chest of the dress"* → beat 7 ตามคำ user
+- ยิง V1: run `2ac51d0a` · insert `97f5ec36` · 141.9 แต้ม · 16.04 วิ
