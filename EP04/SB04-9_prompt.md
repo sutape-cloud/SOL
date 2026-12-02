@@ -1,6 +1,6 @@
 GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 20 seconds, at real-time speed.
-All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling. Every face keeps its natural skin tone. Aoy's makeup is exactly the soft makeup of @Image6; her face, her high ponytail, the gold hairpin and the red bead earrings are exactly as in @Image6 and @Image7. Aoy's eyes stay soft and natural. Aoy is a sweet young woman; every reaction is small and real; her face stays soft and pretty. Aoy never makes a wai: her palms are never pressed together. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct. Every shot is locked-off and keeps one fixed focal length.
+All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling. Every face keeps its natural skin tone. Aoy's makeup is exactly the soft makeup of @Image6; her face, her high ponytail, the gold hairpin and the red bead earrings are exactly as in @Image6 and @Image7. Aoy's eyes stay soft and natural. Aoy is a sweet young woman; every reaction is small and real; her face stays soft and pretty. Aoy never makes a wai: her palms are never pressed together. Every person has two arms and two legs, natural and correct. Every shot is locked-off and keeps one fixed focal length.
 
 LIP SYNC
 Two voice files, each played exactly once. @Audio1 is Aoy's line, in Shot 1, from 0.0 s. @Audio2, from 2.4 s, holds five lines back to back: Aoy, in Shot 2; then Juk, in Shot 3; then Aoy, Juk and Aoy again, all in Shot 4. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the quiet real sound of the hall and of footsteps.
@@ -19,19 +19,13 @@ ACTIVE REFERENCES
 @Image5 — THE SAME HALL WITH THE DRESSING-ROOM DOOR SHUT. THIS REFERENCE IS ONLY HOW THE DRESSING-ROOM DOOR LOOKS WHEN IT IS SHUT, AT THE END OF SHOT 4.
 @Image6 — AOY: 26, Thai, pretty, long straight jet-black hair, FROM THREE-QUARTER VIEW. 100% matches the reference, and @Image8 is the authority for what she is wearing today. THIS REFERENCE IS THE AUTHORITY FOR HER MAKEUP.
 @Image7 — HER FACE FROM THE FRONT. 100% matches the reference for the shape of her face. HER MAKEUP COMES ONLY FROM @Image6.
-@Image8 — HER BODY IN THE RED QIPAO AND THE SHEER BLACK STOCKINGS, BAREFOOT, FROM THE FRONT, THE SIDE AND BEHIND. 100% matches the reference for her dress and her stockings. HER FACE COMES ONLY FROM @Image6.
+@Image8 — HER BODY IN THE RED QIPAO AND THE SHEER BLACK STOCKINGS, FROM THE FRONT, THE SIDE AND BEHIND. 100% matches the reference for her dress and her stockings. HER FACE COMES ONLY FROM @Image6.
 @Image9 — JUK: 28, Thai. 100% matches the reference, and @Image10 is the authority for what he is wearing today.
 @Image10 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image9.
 @Image11 — HAIR STYLIST: Thai, a woman in her thirties. 100% matches the reference for her face, her body and her clothes.
 @Image12 — WARDROBE ASSISTANT: 20s, a short straight black bob. 100% matches the reference for her face and her clothes.
 @Audio1 — AOY'S VOICE, HER LINE IN SHOT 1.
 @Audio2 — AOY'S VOICE IN SHOT 2, JUK'S VOICE IN SHOT 3, THEN AOY, JUK AND AOY IN SHOT 4.
-
-WHAT THEY WEAR
-- Aoy: the short deep red jacquard qipao of @Image8 with pink and gold embroidery, gold piping, the mandarin collar with gold frog buttons, puffed three-quarter sleeves; the sheer black stockings of @Image8, barefoot; a high black ponytail with the gold hairpin and its strands of red beads; red bead drop earrings; the soft makeup of @Image6.
-- Juk: a white single-button suit and white trousers; a pale pink shirt open at the collar; white leather sneakers; thin round gold-rimmed glasses; messy black hair with a fringe.
-- The hair stylist: black hair in a smooth low bun; a short-sleeved black mandarin-collar top with gold buttons; black trousers; black flat shoes.
-- The wardrobe assistant: a short straight black bob; a short-sleeved black mandarin-collar top with gold buttons; black trousers; black flat shoes; a black watch on her left wrist.
 
 WHERE EVERYONE IS
 - In the hall of @Image1, from the left of the frame to the right, exactly as in @Image2: Aoy in front of the cream armchairs and sofa; Juk just to the right of her, facing her; the two stylists side by side on the right of the frame, to the right of Juk and a little closer to the camera than him.
@@ -160,3 +154,4 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา V3 (เรฟเก่า): 177.4 แต้ม · 20 วิ · idempotency `sb04-9-v3-20s-blocking-user` · quote `0e19f9aa`
 - เปิดดูเรฟแล้ว (กฎ 2): ST01 ชีทมีเข็มขัด+ซองห้อยเอว · ST02 ชีทถือของดำในมือ · @Image5 ประตูปิดเป็นมุมกล้องอื่น (ใช้แค่หน้าตาประตูตอนปิด)
 - user *"nothing hanging at her waist งง ก็เอาตามเรฟไปไม่ได้หรอ"* → ลบ "nothing hanging at her waist" และ "her hands empty" ออก ชุด 2 สาวตามเรฟ
+- user *"ทำไมยังต้องบรรยายอีกแล้ว ใส่เรฟคือจบสิ"* → ลบหมวด WHAT THEY WEAR ทั้งหมด ชุดทุกคนมาจากเรฟ
