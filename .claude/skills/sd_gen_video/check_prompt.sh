@@ -14,7 +14,7 @@ flag () { # flag "ชื่อข้อ" "regex" ["regex ข้อยกเว�
 }
 
 echo "=== ตรวจ $F ==="
-flag "A26 บรรยายชุด/ของที่เรฟถืออยู่แล้ว (กฎ 15) — ลบทิ้ง ใส่เรฟคือจบ" '^WHAT THEY WEAR|barefoot|ponytail|hairpin|earrings|nothing (hanging|at)|hands empty'
+flag "A26 บรรยายชุด/ของที่เรฟถืออยู่แล้ว (กฎ 15) — ลบทิ้ง ใส่เรฟคือจบ" '^WHAT THEY WEAR|ponytail|hairpin|earrings|nothing (hanging|at)|hands empty'
 flag "A8 ประโยคปฏิเสธ (เอ่ยชื่อของที่ไม่อยากได้)" '\b(never|is not|are not|does not|do not|no [a-z]|nothing|nobody|without)\b'
 flag "A1 สั่งอวัยวะ" '\b(her eyes|his eyes|eyebrow|her brow|his brow|her lips|his lips|her chin|his chin|eyelid|jaw|her mouth|his mouth|corner of (her|his) mouth|corners of (her|his) mouth)\b' '(height|level|line) of (his|her) eyes|(his|her) eye (line|level)'
 flag "A4 กำหนดสายตา" '\b(looks? (at|toward|up|down|away)|gaze|glances?|eyes (lift|drift|go))\b'

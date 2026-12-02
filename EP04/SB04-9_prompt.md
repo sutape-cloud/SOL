@@ -1,6 +1,6 @@
 GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 20 seconds, at real-time speed.
-All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling. Every face keeps its natural skin tone. Aoy's eyes stay soft and natural. Aoy is a sweet young woman; every reaction is small and real; her face stays soft and pretty. Aoy never makes a wai: her palms are never pressed together. Every person has two arms and two legs, natural and correct. Every shot is locked-off and keeps one fixed focal length.
+All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling. Every face keeps its natural skin tone. Aoy's eyes stay soft and natural. Aoy is a sweet young woman; every reaction is small and real; her face stays soft and pretty. Aoy never makes a wai: her palms are never pressed together. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct. Every shot is locked-off and keeps one fixed focal length.
 
 LIP SYNC
 Two voice files, each played exactly once. @Audio1 is Aoy's line, in Shot 1, from 0.0 s. @Audio2, from 2.4 s, holds five lines back to back: Aoy, in Shot 2; then Juk, in Shot 3; then Aoy, Juk and Aoy again, all in Shot 4. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the quiet real sound of the hall and of footsteps.
@@ -156,3 +156,4 @@ DIALOGUE, IN THIS ORDER
 - user *"nothing hanging at her waist งง ก็เอาตามเรฟไปไม่ได้หรอ"* → ลบ "nothing hanging at her waist" และ "her hands empty" ออก ชุด 2 สาวตามเรฟ
 - user *"ทำไมยังต้องบรรยายอีกแล้ว ใส่เรฟคือจบสิ"* → ลบหมวด WHAT THEY WEAR ทั้งหมด ชุดทุกคนมาจากเรฟ
 - user *"ทำไมยังต้องบรรยายอีกแล้ว ใส่เรฟคือจบสิ"* → ลบหมวด WHAT THEY WEAR ทั้งหมด · ลบประโยคหน้า/ผม/ปิ่น/ต่างหู และ "barefoot" ใน GLOBAL · บรรทัด @Image8 กลับเป็นตาม REF_LINES
+- user *"barefoot ต้องเอาไว้สิ เพราะรูปไม่มี"* → ใส่ "Aoy is barefoot in her sheer black stockings." กลับใน GLOBAL
