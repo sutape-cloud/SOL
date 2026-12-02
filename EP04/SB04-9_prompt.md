@@ -132,3 +132,4 @@ DIALOGUE, IN THIS ORDER
 - เรฟ: @Image1 `9d45e483` @Image2 `d02867a0` @Image3 `e1d24570` @Image4 `d7225696` @Image5 `f4cb7681` @Image6 `586a8f75` @Image7 `a34d98fc` @Image8 `6bf2d2ca` @Image9 `7ff7594f` @Image10 `873cb52b` · @Video1 `92844dcf` (SB04-8 V1 13.04–15.04 ไม่มีเสียง) · @Audio1 `7a9ceb4d` · @Audio2 `a409df70`
 - ช็อตที่ใช้ยิง: insert ใน SB03-39 (`cf0238e3`)
 - ด่านยกเว้น: A23 sweet = GLOBAL เดิม
+- ด่านยกเว้น: A8 "no, nobody was sitting there" = ความหมายของการส่ายหน้า user สั่ง *"ความหมายของส่ายหน้าคืออะไร ไม่ใช่ หรือ ไม่รู้ บอกให้ชัด"*
