@@ -14,7 +14,7 @@ Aoy lets out one long breath and calms herself. She walks over to the new dress 
 ACTIVE REFERENCES
 @Image1 — THE FIRST FRAME OF SHOT 1: JUK FROM BEHIND ON THE LEFT, AOY ON THE RIGHT, IN THE DRESSING ROOM. THIS REFERENCE IS THE ONLY BACKGROUND FOR SHOT 1, FRAMED EXACTLY AS @Image1. THE BLUE PATCH ON THE RIGHT IS ONLY A MASK: NOBODY IS THERE; THE RAIL OF HANGING GOWNS CONTINUES BEHIND IT.
 @Image2 — THE DRESSING-ROOM DOOR SEEN FROM INSIDE THE ROOM: THE DOOR OPENED INWARD, ITS HINGES ON THE RIGHT, THE HANDLE ON THE LEFT EDGE OF THE DOOR LEAF. THIS REFERENCE IS THE ONLY BACKGROUND FOR SHOT 2, FRAMED EXACTLY AS @Image2. THE GREEN IN THE DOORWAY IS ONLY A PLACEHOLDER: THROUGH THE OPEN DOORWAY IS THE HALL OF @Image3.
-@Image3 — THE HALL OUTSIDE THE DRESSING ROOM: WHITE MARBLE FLOOR, WALNUT WALL PANELS, WARM LIGHT ALONG THE CEILING EDGE, TALL WINDOWS. USE ONLY ITS FLOOR, ITS WALLS, ITS LIGHT AND ITS WINDOWS.
+@Image3 — THE HALL OUTSIDE, SEEN FROM THE DRESSING-ROOM DOOR LOOKING OUT: THE FLOOR-TO-CEILING GLASS WALL WITH THE CITY ON THE LEFT, THE WALNUT WALL ON THE RIGHT, THE POLISHED WHITE MARBLE FLOOR RUNNING AWAY. THIS REFERENCE IS ONLY THE HALL SEEN THROUGH THE OPEN DOOR IN SHOT 2. THE PEOPLE IN IT ARE NOT PART OF THIS SCENE.
 @Image4 — AOY: 26, Thai, pretty, long straight jet-black hair, FROM THREE-QUARTER VIEW. 100% matches the reference, and @Image6 is the authority for what she is wearing today. THIS REFERENCE IS THE AUTHORITY FOR HER MAKEUP.
 @Image5 — HER FACE FROM THE FRONT. 100% matches the reference for the shape of her face. HER MAKEUP COMES ONLY FROM @Image4.
 @Image6 — HER FULL BODY IN THE RED QIPAO AND THE SHEER BLACK STOCKINGS, FROM THE FRONT, THE SIDE AND BEHIND. 100% matches the reference for her dress and her stockings. HER FACE COMES ONLY FROM @Image4.
@@ -97,6 +97,8 @@ DIALOGUE, IN THIS ORDER
 - ประตู: user เจนรูปใหม่ ประตูเปิดเข้าใน บานพับขวา มือจับขอบซ้าย ช่องประตูเขียว · user *"แกต้องครอปรูปนี้ส่ง SD นะ ไม่งั้นหุ่นฯจะหาย"* · *"เอาขอบเฟรมเท่าขอบประตู"* → crop B `d57f6cda`
 - ตาราง: หายใจออกอย่างเดียว · แจ็คยิ้มตลอด · ถอยเพราะเห็นอลิซเดินมา · ไม่ใช้ "แกล้ง" · ไม่มีใครออกเฟรม ดอลลี่นิดเดียว จบที่อลิซยังดันอยู่ข้างนอก · ทุกคนเข้าจากหลังกล้องทางขวา
 - เสียง: `EP04/SB04-8_audio.wav` 9.15 วิ ไม่ตัด · อลิซ 0–4.58 · แจ็ค 4.86–6.63 · อลิซ 6.84–8.94 · เริ่ม ~3.8 → ตัดคัทตรงแจ็คจบ ~10.5
-- เรฟ: @1 `3a1ca15e` @2 `d57f6cda` @3 `a828e7cb` @4 `d7225696` @5 `f4cb7681` @6 `5fc621e2` @7 `a34d98fc` @8 `6bf2d2ca` @9 `7ff7594f` @10 `873cb52b` @11 `0660f58c` · @Audio1 `096dfe32`
+- เรฟ: @1 `3a1ca15e` @2 `d57f6cda` @3 `3f26a2ff` (โถงจากประตูมองออก แบบ SB04-5) @4 `d7225696` @5 `f4cb7681` @6 `5fc621e2` @7 `a34d98fc` @8 `6bf2d2ca` @9 `7ff7594f` @10 `873cb52b` @11 `0660f58c` · @Audio1 `096dfe32`
 - ช็อตที่ใช้ยิง: insert ใน SB03-39 (`cf0238e3`)
+- user *"มึงก็ใส่รูปโถงหน้าประตูไปสิ"* · *"ไปดูพร้อมป์ตอนทำรูป 3"* → `a828e7cb` เป็นเฟรมมีคน · เปลี่ยนเป็นเรฟต้นทาง T B `d02867a0` (SB03-32a)
 - ด่านยกเว้น: A8 never glares = user สั่ง · A23 sweet / cute / angry = user *"บอกมันว่าโกรธแต่ก็ยังดูน่ารัก"*
+- user *"รูป3 ที่มีอลิซมองอยู่ซ้าย ไม่ได้ส่งเป็นเรฟใช่มั้ย?"* · *"มึงก็ใส่รูปโถงหน้าปรตูไปสิ"* · *"ไปดูพร้อมป์ตอนทำรูป 3 สิ"* → ถอด `a828e7cb` (เฟรมจาก SB04-5 มีอลิซ+ผู้ช่วย) ใช้ `3f26a2ff` ตัวเดียวกับ SB04-5 + บรรทัดเรฟเดิมของ SB04-5
