@@ -37,7 +37,7 @@ THE ONLY BACKGROUND IN SHOT 1 IS @Image1.
 Picture, in this order:
 - 1. 0.0–1.5 s: First frame exactly as @Image1: Juk from behind, over his left shoulder, on the left of frame; Aoy on the right of frame, facing him. Aoy lets out one long, silent breath and calms down.
   - Aoy, emotion: 长长呼出一口气，平静下来.
-- 2. 1.5–3.5 s: Aoy looks at the dress form, standing on the left, behind Juk, and walks over to it. The camera pans left with her. Juk sees her coming, smiles, and steps back to the left to make way for her, half turning, so his smile shows.
+- 2. 1.5–3.5 s: Aoy looks at the dress form, standing on the left, behind Juk, and walks over to it, and stops beside it, looking at it: the chest of the dress form is at the height of Aoy's chest. The camera pans left with her. Juk sees her coming, smiles, and steps back to the left to make way for her, half turning, so his smile shows.
   - Aoy, emotion: 打定了主意.
   - Juk, emotion: 看她走过来，笑着让开.
 - 3. 3.8–8.4 s: Aoy, standing by the dress form, tells everyone, calm and polite.
@@ -97,8 +97,9 @@ DIALOGUE, IN THIS ORDER
 - ประตู: user เจนรูปใหม่ ประตูเปิดเข้าใน บานพับขวา มือจับขอบซ้าย ช่องประตูเขียว · user *"แกต้องครอปรูปนี้ส่ง SD นะ ไม่งั้นหุ่นฯจะหาย"* · *"เอาขอบเฟรมเท่าขอบประตู"* → crop B `d57f6cda`
 - ตาราง: หายใจออกอย่างเดียว · แจ็คยิ้มตลอด · ถอยเพราะเห็นอลิซเดินมา · ไม่ใช้ "แกล้ง" · ไม่มีใครออกเฟรม ดอลลี่นิดเดียว จบที่อลิซยังดันอยู่ข้างนอก · ทุกคนเข้าจากหลังกล้องทางขวา
 - เสียง: `EP04/SB04-8_audio.wav` 9.15 วิ ไม่ตัด · อลิซ 0–4.58 · แจ็ค 4.86–6.63 · อลิซ 6.84–8.94 · เริ่ม ~3.8 → ตัดคัทตรงแจ็คจบ ~10.5
-- เรฟ: @1 `3a1ca15e` @2 `d57f6cda` @3 `d02867a0` (T B โถงว่าง ไม่มีคน มองจากประตูออกไป) @4 `d7225696` @5 `f4cb7681` @6 `5fc621e2` @7 `a34d98fc` @8 `6bf2d2ca` @9 `7ff7594f` @10 `873cb52b` @11 `0660f58c` · @Audio1 `096dfe32`
+- เรฟ: @1 `3a1ca15e` @2 `d57f6cda` @3 `d02867a0` (T B โถงว่าง ไม่มีคน มองจากประตูออกไป) @4 `d7225696` @5 `f4cb7681` @6 `168599ce` (ครอปรูป CU หน้าตรงออกจาก `5fc621e2`) @7 `a34d98fc` @8 `6bf2d2ca` @9 `7ff7594f` @10 `873cb52b` @11 `0660f58c` · @Audio1 `096dfe32`
 - ช็อตที่ใช้ยิง: insert ใน SB03-39 (`cf0238e3`)
 - ด่านยกเว้น: A8 never glares = user สั่ง · A23 sweet / cute / angry = user *"บอกมันว่าโกรธแต่ก็ยังดูน่ารัก"*
 - user *"รูป3 ที่มีอลิซมองอยู่ซ้าย ไม่ได้ส่งเป็นเรฟใช่มั้ย?"* · *"มึงก็ใส่รูปโถงหน้าปรตูไปสิ"* · *"ไปดูพร้อมป์ตอนทำรูป 3 สิ"* → ถอด `a828e7cb` (เฟรมจาก SB04-5 มีอลิซ+ผู้ช่วย) ใช้ `3f26a2ff` ตัวเดียวกับ SB04-5 + บรรทัดเรฟเดิมของ SB04-5
 - user เห็น `3f26a2ff` มีแจ็ค+ลุง+อลิซ *"เวรกำ มิน่า อลิซไปอยู่นอกห้อง ทำไมไม่ใช้รูปที่ไม่มี 3 คนเป็นเรฟวะ"* → เปลี่ยน @Image3 เป็น T B `d02867a0` โถงว่าง · ตัดประโยค "THE PEOPLE IN IT…"
+- user *"เรฟอลิซเต็มตัว ไม่น่าจะมีรูป cu ตรง ซ้ำป่าว ทำให้มีผลต่อ makeup"* → ครอปช่อง CU ขวาสุดออก `EP04/refs/ALIZ_C2_FS_stockings_noCU.png` → `168599ce` · *"ระดับอกของหุ่นเท่ากับอกของอลิซ ตอนเดินเข้าไปมอง"* → เพิ่มใน beat 2 ด้วย (เดิมอยู่แค่ Composition)
