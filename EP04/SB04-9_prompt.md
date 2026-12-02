@@ -3,16 +3,16 @@ Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shot
 All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling; the dressing room by its warm hidden lights and downlights. Every face keeps its natural skin tone. Aoy's makeup is exactly the soft makeup of @Image4; her face, her high ponytail, the gold hairpin and the red bead earrings are exactly as in @Image4 and @Image5. Aoy's eyes stay soft and natural. Aoy is a sweet young woman; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct. Shots 1 to 3 each keep one fixed focal length.
 
 LIP SYNC
-Two voice files, each played exactly once. @Audio1 is Aoy's line, in Shot 1, from 0.0 s, carrying straight on from her line at the end of @Video1. @Audio2, from 3.0 s, holds five lines back to back: Aoy, in Shot 2; then Juk, in Shot 3; then Aoy, Juk and Aoy again, all in Shot 4. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the quiet real sound of the hall and of footsteps.
+Two voice files, each played exactly once. @Audio1 is Aoy's line, in Shot 1, from 0.0 s, right after the moment of @Video1. @Audio2, from 3.0 s, holds five lines back to back: Aoy, in Shot 2; then Juk, in Shot 3; then Aoy, Juk and Aoy again, all in Shot 4. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the quiet real sound of the hall and of footsteps.
 
 BEFORE THIS VIDEO
-All of this has already happened before the first frame, as in @Video1: Aoy has pushed Juk and the two stylists out of the dressing-room door into the hall, both her hands on Juk's back.
+All of this has already happened before the first frame, as in the reference @Video1: Aoy has pushed Juk and the two stylists out of the dressing-room door into the hall, both her hands on Juk's back.
 
 SCENE
 Out in the hall, Aoy lets go of Juk and asks for a moment to calm down. Then she looks at the cream sofa and armchairs beside the door, and acts shocked, calling out for the person who was waiting there. Juk points at the sofa and asks the stylists whether someone was sitting there just now; they shake their heads: no. Aoy, serious and truly worried, begs them to go and search at once. Juk sends the stylists off in two directions and follows one of them. Aoy gives a heartbroken cry, covers her face and runs back into the dressing room, shuts the door, leans against it and smiles.
 
 ACTIVE REFERENCES
-@Video1 — THE END OF THE PREVIOUS SHOT: AOY PUSHING JUK OUT OF THE DRESSING-ROOM DOOR INTO THE HALL. SHOT 1 CARRIES STRAIGHT ON FROM ITS LAST FRAME: THE SAME PEOPLE, THE SAME CLOTHES, THE SAME MOVEMENT.
+@Video1 — A REFERENCE FOR THE MOMENT JUST BEFORE THIS NEW VIDEO: AOY PUSHING JUK OUT OF THE DRESSING-ROOM DOOR INTO THE HALL, SEEN FROM INSIDE THE ROOM. IT SHOWS WHO IS WHERE, WHAT THEY WEAR AND HOW THEY MOVE. THIS NEW VIDEO IS FILMED FROM THE HALL.
 @Image1 — THE HALL OUTSIDE THE DRESSING ROOM, FACING THE DRESSING-ROOM DOOR. THIS REFERENCE IS ONLY INFORMATION ABOUT THE PLACE, TO KNOW WHAT IS WHERE. EVERY SHOT HAS ITS OWN NEW, CINEMATIC CAMERA ANGLE.
 @Image2 — THE SAME HALL, LOOKING FROM BESIDE THE DRESSING-ROOM DOOR BACK TOWARD THE LONG CORRIDOR. THIS REFERENCE IS ONLY INFORMATION ABOUT THE PLACE, TO KNOW WHAT IS WHERE. EVERY SHOT HAS ITS OWN NEW, CINEMATIC CAMERA ANGLE.
 @Image3 — INSIDE THE DRESSING ROOM, FACING THE DOOR: THE DOOR OPEN INWARD ON THE RIGHT OF THE DOORWAY, THE HALL SEEN THROUGH THE DOORWAY, THE WARDROBE WITH GOWNS ON THE LEFT, THE CREAM SOFA AND THE BRASS FLOOR LAMP ON THE RIGHT. THIS REFERENCE IS THE BACKGROUND FOR THE END OF SHOT 4, ONCE THE CAMERA IS INSIDE THE ROOM.
@@ -40,7 +40,7 @@ WHERE EVERYONE IS
 SHOT-BY-SHOT
 Shot 1 — 0.0–3.1 s — CALM DOWN · Aoy, Juk, the two stylists
 Picture, in this order:
-- 1. 0.0–2.0 s: Straight on from the last frame of @Video1: Aoy lets go of Juk's back, takes one more step and stops on the left of the frame, looking right at them, and says her line. Juk and the two stylists turn round to her.
+- 1. 0.0–2.0 s: In the hall, a moment after @Video1: Aoy lets go of Juk's back, takes one more step and stops on the left of the frame, looking right at them, and says her line. Juk and the two stylists turn round to her.
   - Aoy: "ขอหนูสงบสติอารมณ์นิดนึง"
   - Emotion from the script: 态度坚决，礼貌推辞.
   - Juk, emotion: 回头看她.
@@ -135,3 +135,4 @@ DIALOGUE, IN THIS ORDER
 - user แก้ไฟล์เสียงใหม่ `SB04-9_audio_main_v2.wav` 16.75 วิ (`1160aacd`) · ช่องอลิซ→แจ็ค "โอเคๆ" เหลือ 0.16 วิ · อลิซ "ลุง…" 0.51–0.92 "ลุงหนูหายไปไหน" 1.52–2.38 · แจ็ค 2.56–4.24 "ใช่มั้ย" 4.39–5.04 · ช่องส่ายหน้า 5.04–5.85 · อลิซ 5.85–10.83 · แจ็ค 10.99–14.54 · อลิซ "โธ่ ลุง…" 14.88–16.55 · วาง @Audio2 ที่ 3.0 · ขยับเวลาทุกบีต
 - user *"เอา 21 วิ"* → 22 → 21 วิ · ท้ายคัท 4 เหลือ 1.45 วิหลัง "โธ่ ลุง…"
 - ยิง V1: run `ee76c3ee` · 185.7 แต้ม · 21 วิ
+- V1 run `ee76c3ee` ล้ม `video_extend_required` (SD ตีความ @Video1 เป็นการต่อวิดีโอ) · คืนแต้มแล้ว → เขียนบรรทัด @Video1 ใหม่ให้เป็นเรฟอ้างอิง ไม่ใช่ "carries straight on from its last frame" · บอกว่าวิดีโอใหม่ถ่ายจากโถง
