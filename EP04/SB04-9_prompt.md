@@ -19,11 +19,11 @@ ACTIVE REFERENCES
 @Image5 — THE SAME HALL WITH THE DRESSING-ROOM DOOR SHUT. THIS REFERENCE IS ONLY HOW THE DRESSING-ROOM DOOR LOOKS WHEN IT IS SHUT, AT THE END OF SHOT 4.
 @Image6 — AOY: 26, Thai, pretty, long straight jet-black hair, FROM THREE-QUARTER VIEW. 100% matches the reference, and @Image8 is the authority for what she is wearing today. THIS REFERENCE IS THE AUTHORITY FOR HER MAKEUP.
 @Image7 — HER FACE FROM THE FRONT. 100% matches the reference for the shape of her face. HER MAKEUP COMES ONLY FROM @Image6.
-@Image8 — HER BODY IN THE RED QIPAO AND THE SHEER BLACK STOCKINGS, FROM THE FRONT, THE SIDE AND BEHIND. 100% matches the reference for her dress and her stockings. HER FACE COMES ONLY FROM @Image6.
+@Image8 — HER FULL BODY, FROM THE FRONT, THE SIDE AND BEHIND. 100% matches the reference for her clothes. HER FACE COMES ONLY FROM @Image6.
 @Image9 — JUK: 28, Thai. 100% matches the reference, and @Image10 is the authority for what he is wearing today.
 @Image10 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image9.
-@Image11 — HAIR STYLIST: Thai, a woman in her thirties. 100% matches the reference for her face, her body and her clothes.
-@Image12 — WARDROBE ASSISTANT: 20s, a short straight black bob. 100% matches the reference for her face and her clothes.
+@Image11 — HAIR STYLIST: Thai, a woman in her thirties, the styling team's hairdresser. 100% matches the reference for her face, her body and her clothes, from the front, the side and behind.
+@Image12 — WARDROBE ASSISTANT: 20s, the styling team's assistant. 100% matches the reference for her face and her clothes.
 @Audio1 — AOY'S VOICE, HER LINE IN SHOT 1.
 @Audio2 — AOY'S VOICE IN SHOT 2, JUK'S VOICE IN SHOT 3, THEN AOY, JUK AND AOY IN SHOT 4.
 
@@ -157,3 +157,9 @@ DIALOGUE, IN THIS ORDER
 - user *"ทำไมยังต้องบรรยายอีกแล้ว ใส่เรฟคือจบสิ"* → ลบหมวด WHAT THEY WEAR ทั้งหมด ชุดทุกคนมาจากเรฟ
 - user *"ทำไมยังต้องบรรยายอีกแล้ว ใส่เรฟคือจบสิ"* → ลบหมวด WHAT THEY WEAR ทั้งหมด · ลบประโยคหน้า/ผม/ปิ่น/ต่างหู และ "barefoot" ใน GLOBAL · บรรทัด @Image8 กลับเป็นตาม REF_LINES
 - user *"barefoot ต้องเอาไว้สิ เพราะรูปไม่มี"* → ใส่ "Aoy is barefoot in her sheer black stockings." กลับใน GLOBAL
+- ไล่ check_prompt ทีละข้อ (กฎหัวไฟล์ใหม่):
+  - A14 @Image8 บรรยายชุด → แก้เป็น "HER FULL BODY … for her clothes"
+  - A16 HAIR STYLIST / WARDROBE ASSISTANT ไม่ตรง REF_LINES → แก้ให้ตรงทะเบียน · AOY ใช้บรรทัด "แต่งหน้า C2 แบบ 3/4" ในทะเบียนอยู่แล้ว (ตัวเช็คเทียบกับบรรทัด AOY ปกติ) = ยกเว้น
+  - A8 "never makes a wai" = กฎ 13 user สั่ง · "no, nobody was sitting there" = ความหมายส่ายหน้า user สั่ง = ยกเว้น
+  - A4 สายตาคัท 1–2 มองโซฟา = บทที่ user ผ่าน = ยกเว้น
+  - A20 ตำแหน่งในเฟรม = ตามรูป blocking ของ user และ user สั่ง 2 สาวขวาแจ็ค ใกล้กล้อง = ยกเว้น
