@@ -156,5 +156,6 @@ DIALOGUE, IN THIS ORDER
 - เสียง: @Audio1 `7a9ceb4d` ที่ 0.0 · @Audio2 `1160aacd` ที่ 2.4 → "ลุง…" 2.91–3.32 · "ลุงหนูหายไปไหน" 3.92–4.78 · แจ็ค 4.96–6.64 · "ใช่มั้ย" 6.79–7.44 · ส่ายหน้า 7.45–8.25 · อลิซ 8.25–13.23 · แจ็ค 13.39–16.94 · "โธ่ ลุง…" 17.28–18.95
 - เรฟ V3: @Image1 `49e8db8c` (โถง v3 ประตูเปิด) @Image2 `806dda2e` (blocking user) @Image3 `5f728202` (cut2 sofa) @Image4 `544a4126` (cut3 เสา/ทางเดิน) @Image5 `5a8cab84` (ประตูปิด) @Image6 `d7225696` @Image7 `f4cb7681` @Image8 `586a8f75` @Image9 `a34d98fc` @Image10 `6bf2d2ca` @Image11 `7ff7594f` @Image12 `873cb52b` · @Audio1 `7a9ceb4d` @Audio2 `1160aacd`
 - ด่านยกเว้น: A8 "never makes a wai / never pressed together" = user สั่ง (กฎ 13) · "no, nobody was sitting there" = ความหมายส่ายหน้า · "nothing hanging at her waist / hands empty" = user มาสก์เข็มขัดช่างทำผมในรูป blocking
-- ขอราคา V3: 177.4 แต้ม · 20 วิ · idempotency `sb04-9-v3-20s-blocking-user` · quote `0e19f9aa`
+- user *"คัท 1 4 เอาขนาดภาพตามรูปที่มีคนนะ ภาพ bg มันกว้างไป"* → @Image1 = โถง v3 ครอปให้เฟรมตรงรูป blocking `hall_door_open_v3_crop_blocking.jpg` (369,149,1988,1052) → `2e293418` แทน `49e8db8c` · quote เดิม (177.4) ใช้ไม่ได้ ต้องขอใหม่
+- ขอราคา V3 (เรฟเก่า): 177.4 แต้ม · 20 วิ · idempotency `sb04-9-v3-20s-blocking-user` · quote `0e19f9aa`
 - เปิดดูเรฟแล้ว (กฎ 2): ST01 ชีทมีเข็มขัด+ซองห้อยเอว · ST02 ชีทถือของดำในมือ · @Image5 ประตูปิดเป็นมุมกล้องอื่น (ใช้แค่หน้าตาประตูตอนปิด)
