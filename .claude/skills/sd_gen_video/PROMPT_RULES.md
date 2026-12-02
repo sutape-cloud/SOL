@@ -55,4 +55,6 @@
 - เขียน "THE ONLY BACKGROUND IN SHOT N IS @ImageX" + Camera "framed exactly as @ImageX" · จบ
 - ห้ามเขียนกล้องอ้างสถานที่/ของในฉาก เช่น "from the dressing-room door", "in the hall facing the door" — มันกลายเป็นอีกฉากที่ SD ต้องเดา และชนกับรูปที่แนบ
 - SB04-9 คัท 4 เขียน "From the dressing-room door" ทั้งที่แนบ T B ไว้ → SD วางกล้องในห้อง · user *"มึงแนบ bg ไปแล้ว จะเขียนอ้างไปอีกฉากทำไมวะ กี่ทีแล้วเนี่ย"* (ซ้ำกับบทเรียน SB04-4)
-- ถ้าคัทเดียวต้องเปลี่ยน bg กลางคัท (กล้องเดินจากที่หนึ่งไปอีกที่) = แยกเป็น 2 คัท แต่ละคัทมี bg เดียว
+- "ONLY" ใช้ได้เฉพาะคัทที่กล้องอยู่ที่เดียวทั้งคัท (กันไม่ให้ SD เอา bg ของคัทอื่นมาปน)
+- คัทที่กล้องเคลื่อนข้ามที่ (เช่น ถอยตามอลิซจากโถงเข้าห้อง) ห้ามใช้ ONLY และห้ามแยกคัทเองถ้า user สั่งเป็นช็อตต่อเนื่อง → ผูก bg กับบีต: "while the camera is in the hall (beats 7–8), the background is @Image2; from beat 9, once the camera has backed through the doorway, the background is @Image3"
+- user *"THE ONLY BACKGROUND ทำไมต้อง only แล้วตอนท้าย อลิซเข้ามาในห้อง มันจะ only ได้ไง"*
