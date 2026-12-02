@@ -136,4 +136,4 @@ DIALOGUE, IN THIS ORDER
 - user *"เอา 21 วิ"* → 22 → 21 วิ · ท้ายคัท 4 เหลือ 1.45 วิหลัง "โธ่ ลุง…"
 - ยิง V1: run `ee76c3ee` · 185.7 แต้ม · 21 วิ
 - V1 run `ee76c3ee` ล้ม `video_extend_required` (SD ตีความ @Video1 เป็นการต่อวิดีโอ) · คืนแต้มแล้ว → เขียนบรรทัด @Video1 ใหม่ให้เป็นเรฟอ้างอิง ไม่ใช่ "carries straight on from its last frame" · บอกว่าวิดีโอใหม่ถ่ายจากโถง
-- ยิง V1 ใหม่: run `5e9eef76` · 185.7 แต้ม
+- ยิง V1 ใหม่: run `5e9eef76` · insert `9fdbc340` · 185.7 แต้ม · 21.04 วิ
