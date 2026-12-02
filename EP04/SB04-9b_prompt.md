@@ -65,3 +65,4 @@ DIALOGUE, IN THIS ORDER
 - เรฟ: @Image1 `5c4db74b` (เฟรมแรก user) @Image2 `a34d98fc` @Image3 `6bf2d2ca` @Image4 `7ff7594f` @Image5 `873cb52b` · @Audio1 `e247b029`
 - ช็อตที่ใช้ยิง: insert ใน SB03-39 (`cf0238e3`)
 - check_prompt: A18 / A21 แก้แล้ว (ก๊อปจาก · BEFORE THIS VIDEO ไม่เอ่ยอลิซ เพราะไม่อยู่ในเฟรม) · ยกเว้น A20 ทางออกเฟรมและสายตาแจ็คตามที่ user สั่ง · A16 บรรทัด @Image1 เป็นเรฟเฟรมแรก ไม่ใช่บรรทัดตัวละคร
+- ขอราคา V1: 53.3 แต้ม · 6 วิ · key `sb04-9b-v1-6s-jack-split` · quote `291cc507`
