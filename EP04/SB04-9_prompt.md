@@ -1,5 +1,5 @@
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 22 seconds, at real-time speed.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 21 seconds, at real-time speed.
 All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling; the dressing room by its warm hidden lights and downlights. Every face keeps its natural skin tone. Aoy's makeup is exactly the soft makeup of @Image4; her face, her high ponytail, the gold hairpin and the red bead earrings are exactly as in @Image4 and @Image5. Aoy's eyes stay soft and natural. Aoy is a sweet young woman; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct. Shots 1 to 3 each keep one fixed focal length.
 
 LIP SYNC
@@ -71,7 +71,7 @@ Picture, in this order:
 Camera: MS, 150 cm high, eye level, 50mm lens, locked-off; the camera stands on Aoy's side, facing them.
 Composition: Juk on the left of the frame; the two stylists together on his right.
 
-Shot 4 — 8.8–22.0 s — GO AND LOOK · Aoy, Juk, the two stylists
+Shot 4 — 8.8–21.0 s — GO AND LOOK · Aoy, Juk, the two stylists
 ONCE THE CAMERA IS INSIDE THE DRESSING ROOM, THE BACKGROUND IS @Image3.
 Picture, in this order:
 - 7. 8.85–13.85 s: From the dressing-room door, the camera follows Aoy as she walks to Juk and the two stylists, and moves round her so her face is seen: serious and truly worried, she begs them to go and search.
@@ -82,10 +82,10 @@ Picture, in this order:
   - Emotion from the script: 手忙脚乱，指挥众人.
   - Hair stylist, emotion: 赶紧分头去找.
   - Wardrobe assistant, emotion: 赶紧分头去找.
-- 9. 17.9–19.8 s: The moment Juk finishes, Aoy gives her line, covers her face with both hands as if crying, and runs back to the dressing-room door. The camera backs away ahead of her, through the doorway into the dressing room.
+- 9. 17.9–19.6 s: The moment Juk finishes, Aoy gives her line, covers her face with both hands as if crying, and runs back to the dressing-room door. The camera backs away ahead of her, through the doorway into the dressing room.
   - Aoy: "โธ่ ลุง…"
   - Aoy, emotion: 伤心欲绝，假哭.
-- 10. 19.8–22.0 s: Inside, Aoy shuts the door behind her, leans her back against it, lowers her hands from her face and smiles.
+- 10. 19.6–21.0 s: Inside, Aoy shuts the door behind her, leans her back against it, lowers her hands from her face and smiles.
   - Aoy, emotion: 偷偷笑了.
 Camera: handheld, eye level, 35mm lens; it starts at the dressing-room door looking out into the hall, MS on Aoy from behind, follows her and moves round to see her face; in beat 9 it backs in through the doorway ahead of her; it ends in CU on Aoy leaning against the shut door.
 
@@ -133,3 +133,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A8 "no, nobody was sitting there" = ความหมายของการส่ายหน้า user สั่ง *"ความหมายของส่ายหน้าคืออะไร ไม่ใช่ หรือ ไม่รู้ บอกให้ชัด"*
 - user *"เอาแบบ sb03-32"* → เรฟโถง @Image1/@Image2 = ข้อมูลสถานที่เท่านั้น ทุกช็อตมุมกล้องใหม่ (บรรทัดเรฟเดียวกับ SB03-32) · ไม่แปะห้องในช่องประตู · ข้างในห้องบอกด้วยแสงไฟอุ่นลอดออกมา · ตัดบรรทัด THE ONLY BACKGROUND ของคัท 1–3 · @Image3 ในห้องคงไว้ (user เลือกเอง)
 - user แก้ไฟล์เสียงใหม่ `SB04-9_audio_main_v2.wav` 16.75 วิ (`1160aacd`) · ช่องอลิซ→แจ็ค "โอเคๆ" เหลือ 0.16 วิ · อลิซ "ลุง…" 0.51–0.92 "ลุงหนูหายไปไหน" 1.52–2.38 · แจ็ค 2.56–4.24 "ใช่มั้ย" 4.39–5.04 · ช่องส่ายหน้า 5.04–5.85 · อลิซ 5.85–10.83 · แจ็ค 10.99–14.54 · อลิซ "โธ่ ลุง…" 14.88–16.55 · วาง @Audio2 ที่ 3.0 · ขยับเวลาทุกบีต
+- user *"เอา 21 วิ"* → 22 → 21 วิ · ท้ายคัท 4 เหลือ 1.45 วิหลัง "โธ่ ลุง…"
