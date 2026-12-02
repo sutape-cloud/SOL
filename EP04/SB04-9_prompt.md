@@ -64,9 +64,9 @@ Picture, in this order:
   - Emotion from the script: 心虚发慌，转头求证.
 - 7. 6.75–7.45 s: He turns to his right, to the two stylists, and asks them.
   - Juk: "ใช่มั้ย"
-- 8. 7.45–8.25 s: When his question ends, the two stylists each give one or two small shakes of the head in answer: no, nobody was sitting there when they came. Juk's face falls.
+- 8. 7.45–8.25 s: When his question ends, the hair stylist gives a small shake of the head in answer: no, nobody was sitting there when they came. The wardrobe assistant glances at her, then shakes her head too. Juk's face falls.
   - Hair stylist, emotion: 摇头否认.
-  - Wardrobe assistant, emotion: 摇头否认.
+  - Wardrobe assistant, emotion: 看了同事一眼，也跟着摇头.
 Camera: MS over Aoy's shoulder, 155 cm high, eye level, 50mm lens, locked-off, framed as @Image4 behind them.
 Composition: the back of Aoy's head and her shoulder at the left edge of the frame, out of focus, over the walnut pillar; Juk right of the middle of the frame, facing Aoy; the two stylists side by side on the right of the frame, to the right of Juk, as close to the camera as him or a little closer.
 
@@ -112,6 +112,7 @@ DIALOGUE, IN THIS ORDER
 | `愣愣地低声嘀咕` | ชะงัก พึมพำเบาๆ งงๆ | user เลือก (แทน 先是低喃 ครึ่งแรก) |
 | `着急地问，还是很可爱` | ถามอย่างร้อนใจ แต่ยังน่ารัก | user *"เอาแบบแรก"* (แทน 随即惊慌大喊) |
 | `心虚发慌，转头求证` | เริ่มหน้าเสียลนลาน หันไปถามยืนยัน | บท 3-6 |
+| `看了同事一眼，也跟着摇头` | มองเพื่อนแวบนึง แล้วส่ายหน้าตาม | user *"2 สาวส่ายหน้าคนนึง อีกคนมองเพื่อนแล้วส่ายหน้าตาม ไม่เอาพร้อมกัน"* |
 | `摇头否认` | ส่ายหน้าปฏิเสธ = ไม่ใช่ | user *"ไม่ใช่ก็ได้ ตอนเข็นหุ่นมาเคาะประตู วินอยู่หรอ?"* |
 | `焦急恳求，真心担心` | ร้อนใจ อ้อนวอน เป็นห่วงจริงๆ | user *"อ้อนวอนให้ช่วยไปตามลุง ท่าทีซีเรียส เป็นห่วงลุงจริงๆ"* (แทน 焦急催促，声色俱厉 ในบท) |
 | `手忙脚乱，指挥众人` | ลนลาน สั่งลูกน้อง | บท 3-6 |
@@ -163,3 +164,4 @@ DIALOGUE, IN THIS ORDER
   - A8 "never makes a wai" = กฎ 13 user สั่ง · "no, nobody was sitting there" = ความหมายส่ายหน้า user สั่ง = ยกเว้น
   - A4 สายตาคัท 1–2 มองโซฟา = บทที่ user ผ่าน = ยกเว้น
   - A20 ตำแหน่งในเฟรม = ตามรูป blocking ของ user และ user สั่ง 2 สาวขวาแจ็ค ใกล้กล้อง = ยกเว้น
+- user *"2 สาวส่ายหน้าคนนึง อีกคนมองเพื่อนแล้วส่ายหน้าตามดีกว่า ไม่เอาพร้อมกัน"* → บีต 8: ช่างทำผมส่ายก่อน ผู้ช่วยมองเพื่อนแล้วส่ายตาม (看了同事一眼，也跟着摇头) · ช่องเสียงมี 0.8 วิ (7.45–8.25)
