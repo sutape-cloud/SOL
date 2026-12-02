@@ -173,3 +173,4 @@ DIALOGUE, IN THIS ORDER
 - user *"never makes a wai แค่ใส่เป็นอธิบายย่อยตอนที่นางไปขอให้ช่วย ไม่ต้องใส่เป็นกฎ ต่อไปมีฉากต้องไหว้ ทำไง?"* → ย้ายออกจาก GLOBAL ไปไว้ในบีต 9 · user งง "no, nobody was sitting there" → เหลือ "in answer to Juk's question: no."
 - user *"ตอนอลิซปิดประตู พร้อมป์ป่าวว่าสวิงปิด ไม่ใช่สไลด์ปิด"* → เดิมเขียนแค่ "shuts the door" · แก้เป็น "from inside, swings the hinged door shut on its hinges"
 - ขอราคา V3c (ไม่ไหว้ย้ายไปบีต 9 · ส่ายหน้า "no" · ประตูสวิงปิด): 177.4 แต้ม · key `sb04-9-v3c-20s-swingdoor` · quote `94d70e28` · check: A8 บีต 9 / A4 / A20 / A16 AOY = ยกเว้นตามเดิม
+- ยิง V3c: run `d3c6e636` · 177.4 แต้ม · 20 วิ
