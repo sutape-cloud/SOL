@@ -89,6 +89,17 @@ if ! grep -qE 'ก๊อปจาก `SB[0-9]+-[0-9A-Za-z]+_prompt\.md`|^base: `
   echo
 fi
 
+## A25 — BEFORE THIS VIDEO / SCENE ห้ามวางคนที่ไม่อยู่ในคัท 1 ไว้ในฉากตอนเริ่ม (SB04-8: "The two stylists ... are in the room too" → SD ลากผู้ช่วยมายืนตรงมาสก์ในคัท 1)
+ROSTER=$(printf '%s\n' "$BODY" | grep -m1 -E '^Shot 1 ' | sed 's/.*·//' | tr 'A-Z' 'a-z')
+BEFORE=$(printf '%s\n' "$BODY" | awk '/^BEFORE THIS VIDEO$/{b=1;next} /^SCENE$/{b=0} b' )
+A25=""
+for who in aoy juk win stylist assistant; do
+  printf '%s' "$ROSTER" | grep -q "$who" && continue
+  l=$(printf '%s\n' "$BEFORE" | grep -n -i "\b$who" | cut -c1-140)
+  [ -n "$l" ] && A25="$A25\n  [$who ไม่อยู่ในคัท 1] $l"
+done
+if [ -n "$A25" ]; then hit=1; echo "── A25 BEFORE THIS VIDEO เอ่ยคนที่ไม่อยู่ในคัท 1 — SD ลากเข้ามาวาดในคัท 1 · ตัดออก ให้เอ่ยครั้งแรกในคัทที่เขาเข้าเฟรม (Shot 1 roster: $ROSTER)"; printf "%b\n\n" "${A25#\\n}"; fi
+
 ## A21 — ต้องมีหมวด BEFORE THIS VIDEO ทุกบ็อก (user สั่ง 2026-10-01)
 if ! printf "%s" "$BODY" | grep -q '^BEFORE THIS VIDEO$'; then
   hit=1
