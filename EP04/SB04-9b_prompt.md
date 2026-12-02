@@ -29,12 +29,12 @@ Picture, in this order:
 - 2. 2.95–3.4 s: The moment he finishes, the two stylists nod to him.
   - Hair stylist, emotion: 点头答应.
   - Wardrobe assistant, emotion: 点头答应.
-- 3. 3.4–5.9 s: They hurry off at once: the wardrobe assistant walks out of the right side of the frame; the hair stylist turns round and walks away from the camera, down the corridor, looking ahead. Juk watches them go, sighs, and grumbles to himself; as he grumbles he turns back toward the camera, and as his words end he is looking toward the left of the frame.
+- 3. 3.4–5.75 s: They hurry off at once: the wardrobe assistant walks out of the right side of the frame; the hair stylist turns round and walks away from the camera, down the corridor, looking ahead. Juk watches them go, sighs, and grumbles to himself; as he grumbles he turns back toward the camera, and as his words end he is looking toward the left of the frame.
   - Juk: "เฮ้อ ตาแก่นี่หายไปได้ไงกัน"
   - Juk, emotion: 叹气，自言自语地抱怨.
   - Hair stylist, emotion: 赶紧分头去找.
   - Wardrobe assistant, emotion: 赶紧分头去找.
-- 4. 5.9–6.0 s: Juk still looking toward the left of the frame.
+- 4. 5.75–6.0 s: Juk still looking toward the left of the frame.
 Camera: MS, eye level, locked-off, framed exactly as @Image1 from start to end.
 
 THE LAST FRAME
@@ -66,3 +66,4 @@ DIALOGUE, IN THIS ORDER
 - ช็อตที่ใช้ยิง: insert ใน SB03-39 (`cf0238e3`)
 - check_prompt: A18 / A21 แก้แล้ว (ก๊อปจาก · BEFORE THIS VIDEO ไม่เอ่ยอลิซ เพราะไม่อยู่ในเฟรม) · ยกเว้น A20 ทางออกเฟรมและสายตาแจ็คตามที่ user สั่ง · A16 บรรทัด @Image1 เป็นเรฟเฟรมแรก ไม่ใช่บรรทัดตัวละคร
 - ขอราคา V1: 53.3 แต้ม · 6 วิ · key `sb04-9b-v1-6s-jack-split` · quote `291cc507`
+- user ส่งเสียงใหม่ `SB04-9b_audio_jack_v2.wav` 5.96 วิ (`b1da6277`) แทน `e247b029`: "พวกเราแยกกันไปตามหานะ" 0.30–1.65 · "ช่วยกันหน่อยเร็วๆ" 2.10–2.90 · "เฮ้อ" 3.40–3.80 · "ตาแก่นี่หายไปได้ไงกัน" 4.35–5.75 · บีต 3 จบ 5.75
