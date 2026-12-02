@@ -9,7 +9,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy has walked Juk and the two stylists out of the dressing room into the hall, pushing Juk along by the back with both hands; the two stylists walk a few steps ahead of him.
 
 SCENE
-In the hall, Aoy lets go of Juk and asks for a moment to calm down. She looks round at the cream sofa behind her, looks back, looks at it again, and murmurs, then turns to Juk and the stylists and asks where her uncle has gone. Juk points and asks the stylists whether someone was sitting there just now; they shake their heads: no. Aoy, serious and truly worried, begs them to go and search at once. Juk sends the stylists off in two directions and follows one of them. Aoy backs away, gives a heartbroken cry, covers her face, goes back into the dressing room, shuts the door, leans against it and smiles.
+In the hall, Aoy lets go of Juk and asks for a moment to calm down. She looks round at the cream sofa behind her, looks back, looks at it again, and murmurs, then turns to Juk and the stylists and asks them. Juk points and asks the stylists whether someone was sitting there just now; they shake their heads: no. Aoy, serious and truly worried, begs them to go and search at once. Juk sends the stylists off in two directions and follows one of them. Aoy backs away, gives a heartbroken cry, covers her face, goes back into the dressing room, shuts the door, leans against it and smiles.
 
 ACTIVE REFERENCES
 @Image1 — THE HALL OUTSIDE THE DRESSING ROOM, WITH THE DRESSING-ROOM DOOR OPEN. THIS REFERENCE IS THE ONLY BACKGROUND FOR SHOT 1.
