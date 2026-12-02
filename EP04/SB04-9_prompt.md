@@ -152,7 +152,7 @@ DIALOGUE, IN THIS ORDER
 - ตำแหน่งคน: รูปของ user `SB04-9_blocking_user_v2.jpg` (`806dda2e`) = ท้ายคัท 1 / ต้นคัท 4 (user *"เอารูปนี้ไปเป็นเรฟ เฟรมสุดท้ายของคัท 1 ได้ด้วย"*) · วงน้ำเงิน = มาสก์
 - เสียง: @Audio1 `7a9ceb4d` ที่ 0.0 · @Audio2 `1160aacd` ที่ 2.4 → "ลุง…" 2.91–3.32 · "ลุงหนูหายไปไหน" 3.92–4.78 · แจ็ค 4.96–6.64 · "ใช่มั้ย" 6.79–7.44 · ส่ายหน้า 7.45–8.25 · อลิซ 8.25–13.23 · แจ็ค 13.39–16.94 · "โธ่ ลุง…" 17.28–18.95
 - เรฟ V3: @Image1 `49e8db8c` (โถง v3 ประตูเปิด) @Image2 `806dda2e` (blocking user) @Image3 `5f728202` (cut2 sofa) @Image4 `544a4126` (cut3 เสา/ทางเดิน) @Image5 `5a8cab84` (ประตูปิด) @Image6 `d7225696` @Image7 `f4cb7681` @Image8 `586a8f75` @Image9 `a34d98fc` @Image10 `6bf2d2ca` @Image11 `7ff7594f` @Image12 `873cb52b` · @Audio1 `7a9ceb4d` @Audio2 `1160aacd`
-- ด่านยกเว้น: A8 "never makes a wai / never pressed together" = user สั่ง (กฎ 13) · "no, nobody was sitting there" = ความหมายส่ายหน้า
+- ด่านยกเว้น: A8 "without a wai" ในบีต 9 = user สั่ง (กฎ 13)
 - user *"คัท 1 4 เอาขนาดภาพตามรูปที่มีคนนะ ภาพ bg มันกว้างไป"* → @Image1 = โถง v3 ครอปให้เฟรมตรงรูป blocking `hall_door_open_v3_crop_blocking.jpg` (369,149,1988,1052) → `2e293418` แทน `49e8db8c` · quote เดิม (177.4) ใช้ไม่ได้ ต้องขอใหม่
 - ขอราคา V3 (เรฟเก่า): 177.4 แต้ม · 20 วิ · idempotency `sb04-9-v3-20s-blocking-user` · quote `0e19f9aa`
 - เปิดดูเรฟแล้ว (กฎ 2): ST01 ชีทมีเข็มขัด+ซองห้อยเอว · ST02 ชีทถือของดำในมือ · @Image5 ประตูปิดเป็นมุมกล้องอื่น (ใช้แค่หน้าตาประตูตอนปิด)
@@ -172,3 +172,4 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา V3b (bg คัท 1/4 ครอป `2e293418` · คัท 2 ครอปเดิม · ไม่บรรยายชุด): 177.4 แต้ม · 20 วิ · key `sb04-9-v3b-20s-refs-only` · quote `36ec9318`
 - user *"never makes a wai แค่ใส่เป็นอธิบายย่อยตอนที่นางไปขอให้ช่วย ไม่ต้องใส่เป็นกฎ ต่อไปมีฉากต้องไหว้ ทำไง?"* → ย้ายออกจาก GLOBAL ไปไว้ในบีต 9 · user งง "no, nobody was sitting there" → เหลือ "in answer to Juk's question: no."
 - user *"ตอนอลิซปิดประตู พร้อมป์ป่าวว่าสวิงปิด ไม่ใช่สไลด์ปิด"* → เดิมเขียนแค่ "shuts the door" · แก้เป็น "from inside, swings the hinged door shut on its hinges"
+- ขอราคา V3c (ไม่ไหว้ย้ายไปบีต 9 · ส่ายหน้า "no" · ประตูสวิงปิด): 177.4 แต้ม · key `sb04-9-v3c-20s-swingdoor` · quote `94d70e28` · check: A8 บีต 9 / A4 / A20 / A16 AOY = ยกเว้นตามเดิม
