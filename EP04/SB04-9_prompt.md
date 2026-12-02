@@ -84,7 +84,7 @@ Picture, in this order:
 - 11. 17.25–18.95 s: Behind Juk's back, Aoy gives her line.
   - Aoy: "โธ่ ลุง…"
   - Aoy, emotion: 可爱地假哭.
-- 12. 18.95–20.0 s: Juk turns back to her; Aoy covers her face with both hands, runs into the dressing room and shuts the door right in his face as he comes after her. The door is shut as in @Image5. Juk jerks back.
+- 12. 18.95–20.0 s: Juk turns back to her; Aoy covers her face with both hands, runs into the dressing room and, from inside, swings the hinged door shut on its hinges right in his face as he comes after her. The door is shut as in @Image5. Juk jerks back.
   - Juk, emotion: 被吓得往后一缩.
 Camera: MLS, 150 cm high, eye level, 35mm lens, locked-off, framed exactly as @Image1 from start to end.
 
@@ -171,3 +171,4 @@ DIALOGUE, IN THIS ORDER
 - user *"ลบ เหมือนใจจะขาด ออกก็พอ แล้วเติม แกล้งร้องไห้แบบน่ารัก"* → บีต 11 แท็ก 可爱地假哭 (แทน 伤心欲绝，假哭) · SCENE "heartbroken cry" → "pretends to cry, cutely"
 - ขอราคา V3b (bg คัท 1/4 ครอป `2e293418` · คัท 2 ครอปเดิม · ไม่บรรยายชุด): 177.4 แต้ม · 20 วิ · key `sb04-9-v3b-20s-refs-only` · quote `36ec9318`
 - user *"never makes a wai แค่ใส่เป็นอธิบายย่อยตอนที่นางไปขอให้ช่วย ไม่ต้องใส่เป็นกฎ ต่อไปมีฉากต้องไหว้ ทำไง?"* → ย้ายออกจาก GLOBAL ไปไว้ในบีต 9 · user งง "no, nobody was sitting there" → เหลือ "in answer to Juk's question: no."
+- user *"ตอนอลิซปิดประตู พร้อมป์ป่าวว่าสวิงปิด ไม่ใช่สไลด์ปิด"* → เดิมเขียนแค่ "shuts the door" · แก้เป็น "from inside, swings the hinged door shut on its hinges"
