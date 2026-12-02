@@ -1,6 +1,6 @@
 GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 20 seconds, at real-time speed.
-All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling. Every face keeps its natural skin tone. Aoy's eyes stay soft and natural. Aoy is a sweet young woman; every reaction is small and real; her face stays soft and pretty. Aoy never makes a wai: her palms are never pressed together. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct. Every shot is locked-off and keeps one fixed focal length.
+All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling. Every face keeps its natural skin tone. Aoy's eyes stay soft and natural. Aoy is a sweet young woman; every reaction is small and real; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct. Every shot is locked-off and keeps one fixed focal length.
 
 LIP SYNC
 Two voice files, each played exactly once. @Audio1 is Aoy's line, in Shot 1, from 0.0 s. @Audio2, from 2.4 s, holds five lines back to back: Aoy, in Shot 2; then Juk, in Shot 3; then Aoy, Juk and Aoy again, all in Shot 4. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the quiet real sound of the hall and of footsteps.
@@ -64,7 +64,7 @@ Picture, in this order:
   - Emotion from the script: 心虚发慌，转头求证.
 - 7. 6.75–7.45 s: He turns to his right, to the two stylists, and asks them.
   - Juk: "ใช่มั้ย"
-- 8. 7.45–8.25 s: When his question ends, the hair stylist gives a small shake of the head in answer: no, nobody was sitting there when they came. The wardrobe assistant, already looking at her, shakes her head too right after her. Both faces stay calm and plain. Juk's face falls.
+- 8. 7.45–8.25 s: When his question ends, the hair stylist gives a small shake of the head in answer to Juk's question: no. The wardrobe assistant, already looking at her, shakes her head too right after her. Both faces stay calm and plain. Juk's face falls.
   - Hair stylist, emotion: 平静地摇头否认.
   - Wardrobe assistant, emotion: 看着同事，立刻跟着摇头，表情平静.
 Camera: MS over Aoy's shoulder, 155 cm high, eye level, 50mm lens, locked-off, framed as @Image4 behind them.
@@ -73,7 +73,7 @@ Composition: the back of Aoy's head and her shoulder at the left edge of the fra
 Shot 4 — 8.25–20.0 s — GO AND LOOK · Aoy, Juk, the two stylists
 THE ONLY BACKGROUND IN SHOT 4 IS @Image1.
 Picture, in this order:
-- 9. 8.25–13.25 s: Everyone stands as in @Image2. Aoy steps closer to Juk and the two stylists and begs them to go and find her uncle, serious and truly worried.
+- 9. 8.25–13.25 s: Everyone stands as in @Image2. Aoy steps closer to Juk and the two stylists and begs them to go and find her uncle, serious and truly worried; she asks with her words and her face, her hands apart, without a wai.
   - Aoy: "รออะไรอยู่คะ รีบช่วยกันตามหาแกเร็ว คนเป็นอัลไซเมอร์หายไปนี่ อันตรายถึงชีวิตนะ"
   - Aoy, emotion: 焦急恳求，真心担心.
 - 10. 13.4–16.95 s: Juk gives the order. The moment he starts, the two stylists hurry off, worried for the uncle: the hair stylist walks fast across the front of the frame, close to the camera, looking ahead, and out of the left side of the frame; the wardrobe assistant walks fast out of the right side of the frame. Both are gone before Juk finishes. Juk turns to watch them go, his back to Aoy.
@@ -170,3 +170,4 @@ DIALOGUE, IN THIS ORDER
 - user *"ให้มองเพื่อนอยู่แล้ว และส่ายหน้าตามทันที สีหน้าเรียบๆนะ อย่าเว่อ"* → แท็ก 平静地摇头否认 / 看着同事，立刻跟着摇头，表情平静 · "Both faces stay calm and plain"
 - user *"ลบ เหมือนใจจะขาด ออกก็พอ แล้วเติม แกล้งร้องไห้แบบน่ารัก"* → บีต 11 แท็ก 可爱地假哭 (แทน 伤心欲绝，假哭) · SCENE "heartbroken cry" → "pretends to cry, cutely"
 - ขอราคา V3b (bg คัท 1/4 ครอป `2e293418` · คัท 2 ครอปเดิม · ไม่บรรยายชุด): 177.4 แต้ม · 20 วิ · key `sb04-9-v3b-20s-refs-only` · quote `36ec9318`
+- user *"never makes a wai แค่ใส่เป็นอธิบายย่อยตอนที่นางไปขอให้ช่วย ไม่ต้องใส่เป็นกฎ ต่อไปมีฉากต้องไหว้ ทำไง?"* → ย้ายออกจาก GLOBAL ไปไว้ในบีต 9 · user งง "no, nobody was sitting there" → เหลือ "in answer to Juk's question: no."
