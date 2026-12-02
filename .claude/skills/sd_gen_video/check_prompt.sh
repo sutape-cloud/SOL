@@ -95,7 +95,7 @@ BEFORE=$(printf '%s\n' "$BODY" | awk '/^BEFORE THIS VIDEO$/{b=1;next} /^SCENE$/{
 A25=""
 for who in aoy juk win stylist assistant; do
   printf '%s' "$ROSTER" | grep -q "$who" && continue
-  l=$(printf '%s\n' "$BEFORE" | grep -n -i "\b$who" | cut -c1-140)
+  l=$(printf '%s\n' "$BEFORE" | grep -n -i -w "$who" | cut -c1-140)
   [ -n "$l" ] && A25="$A25\n  [$who ไม่อยู่ในคัท 1] $l"
 done
 if [ -n "$A25" ]; then hit=1; echo "── A25 BEFORE THIS VIDEO เอ่ยคนที่ไม่อยู่ในคัท 1 — SD ลากเข้ามาวาดในคัท 1 · ตัดออก ให้เอ่ยครั้งแรกในคัทที่เขาเข้าเฟรม (Shot 1 roster: $ROSTER)"; printf "%b\n\n" "${A25#\\n}"; fi

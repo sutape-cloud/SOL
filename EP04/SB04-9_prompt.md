@@ -1,93 +1,99 @@
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 21 seconds, at real-time speed.
-All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling; the dressing room by its warm hidden lights and downlights. Every face keeps its natural skin tone. Aoy's makeup is exactly the soft makeup of @Image4; her face, her high ponytail, the gold hairpin and the red bead earrings are exactly as in @Image4 and @Image5. Aoy's eyes stay soft and natural. Aoy is a sweet young woman; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct. Shots 1 to 3 each keep one fixed focal length.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 22 seconds, at real-time speed.
+All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling; the dressing room by its warm hidden lights and downlights. Every face keeps its natural skin tone. Aoy's makeup is exactly the soft makeup of @Image6; her face, her high ponytail, the gold hairpin and the red bead earrings are exactly as in @Image6 and @Image7. Aoy is a sweet young woman; every reaction is small and real; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct. Shots 1 to 3 each keep one fixed focal length.
 
 LIP SYNC
-Two voice files, each played exactly once. @Audio1 is Aoy's line, in Shot 1, from 0.0 s, right after the moment of @Video1. @Audio2, from 3.0 s, holds five lines back to back: Aoy, in Shot 2; then Juk, in Shot 3; then Aoy, Juk and Aoy again, all in Shot 4. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the quiet real sound of the hall and of footsteps.
+Two voice files, each played exactly once. @Audio1 is Aoy's line, in Shot 1, from 0.0 s. @Audio2, from 3.2 s, holds five lines back to back: Aoy, in Shot 2; then Juk, in Shot 3; then Aoy, Juk and Aoy again, all in Shot 4. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the quiet real sound of the hall and of footsteps.
 
 BEFORE THIS VIDEO
-All of this has already happened before the first frame, as in the reference @Video1: Aoy has pushed Juk and the two stylists out of the dressing-room door into the hall, both her hands on Juk's back.
+All of this has already happened before the first frame. Aoy, both hands on Juk's back, has pushed him and the two stylists out of the dressing-room door into the hall and on toward the windows; the two stylists walk a few steps ahead, Juk just in front of her.
 
 SCENE
-Out in the hall, Aoy lets go of Juk and asks for a moment to calm down. Then she looks at the cream sofa and armchairs beside the door, and acts shocked, calling out for the person who was waiting there. Juk points at the sofa and asks the stylists whether someone was sitting there just now; they shake their heads: no. Aoy, serious and truly worried, begs them to go and search at once. Juk sends the stylists off in two directions and follows one of them. Aoy gives a heartbroken cry, covers her face and runs back into the dressing room, shuts the door, leans against it and smiles.
+Out in the hall, Aoy lets go of Juk and asks for a moment to calm down. She looks round at the empty cream sofa behind her, looks away, looks again, and asks where the one who was sitting there has gone. Juk points at the sofa and asks the stylists whether someone was sitting there just now; they shake their heads: no. Aoy, serious and truly worried, begs them to go and search at once. Juk sends the stylists off in two directions and follows one of them. Aoy gives a heartbroken cry, covers her face and goes back into the dressing room, shuts the door, leans against it and smiles.
 
 ACTIVE REFERENCES
-@Video1 — A REFERENCE FOR THE MOMENT JUST BEFORE THIS NEW VIDEO: AOY PUSHING JUK OUT OF THE DRESSING-ROOM DOOR INTO THE HALL, SEEN FROM INSIDE THE ROOM. IT SHOWS WHO IS WHERE, WHAT THEY WEAR AND HOW THEY MOVE. THIS NEW VIDEO IS FILMED FROM THE HALL.
-@Image1 — THE HALL OUTSIDE THE DRESSING ROOM, FACING THE DRESSING-ROOM DOOR. THIS REFERENCE IS ONLY INFORMATION ABOUT THE PLACE, TO KNOW WHAT IS WHERE. EVERY SHOT HAS ITS OWN NEW, CINEMATIC CAMERA ANGLE.
-@Image2 — THE SAME HALL, LOOKING FROM BESIDE THE DRESSING-ROOM DOOR BACK TOWARD THE LONG CORRIDOR. THIS REFERENCE IS ONLY INFORMATION ABOUT THE PLACE, TO KNOW WHAT IS WHERE. EVERY SHOT HAS ITS OWN NEW, CINEMATIC CAMERA ANGLE.
-@Image3 — INSIDE THE DRESSING ROOM, FACING THE DOOR: THE DOOR OPEN INWARD ON THE RIGHT OF THE DOORWAY, THE HALL SEEN THROUGH THE DOORWAY, THE WARDROBE WITH GOWNS ON THE LEFT, THE CREAM SOFA AND THE BRASS FLOOR LAMP ON THE RIGHT. THIS REFERENCE IS THE BACKGROUND FOR THE END OF SHOT 4, ONCE THE CAMERA IS INSIDE THE ROOM.
-@Image4 — AOY: 26, Thai, pretty, long straight jet-black hair, FROM THREE-QUARTER VIEW. 100% matches the reference, and @Image6 is the authority for what she is wearing today. THIS REFERENCE IS THE AUTHORITY FOR HER MAKEUP.
-@Image5 — HER FACE FROM THE FRONT. 100% matches the reference for the shape of her face. HER MAKEUP COMES ONLY FROM @Image4.
-@Image6 — HER BODY IN THE RED QIPAO AND THE SHEER BLACK STOCKINGS, FROM THE FRONT, THE SIDE AND BEHIND. 100% matches the reference for her dress and her stockings. HER FACE COMES ONLY FROM @Image4.
-@Image7 — JUK: 28, Thai. 100% matches the reference, and @Image8 is the authority for what he is wearing today.
-@Image8 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image7.
-@Image9 — HAIR STYLIST: Thai, a woman in her thirties. 100% matches the reference for her face, her body and her clothes.
-@Image10 — WARDROBE ASSISTANT: 20s, a short straight black bob. 100% matches the reference for her face and her clothes.
+@Image1 — THE HALL OUTSIDE THE DRESSING ROOM, FACING THE DRESSING-ROOM DOOR: THE OLIVE TREE AND THE BENCH ON THE LEFT, THE WALNUT DOOR OPEN INWARD IN ITS WHITE MARBLE SURROUND WITH THE WARM-LIT DRESSING TABLE SEEN THROUGH IT, THE CREAM SOFA AND ARMCHAIRS ON THE RIGHT OF THE DOOR, THE WALNUT PILLAR AND THE WINDOWS FURTHER RIGHT. THIS REFERENCE IS THE ONLY BACKGROUND FOR SHOT 1.
+@Image2 — THE CREAM SOFA AND ARMCHAIRS AND THE BRASS FLOOR LAMP AGAINST THE WALNUT WALL. THIS REFERENCE IS THE ONLY BACKGROUND FOR SHOT 2, SOFT AND BLURRED BEHIND AOY.
+@Image3 — THE WALNUT PILLAR, THE WINDOWS AND THE LONG CORRIDOR. THIS REFERENCE IS THE ONLY BACKGROUND FOR SHOT 3, SOFT BEHIND JUK AND THE TWO STYLISTS.
+@Image4 — THE HALL SEEN FROM BESIDE THE DRESSING-ROOM DOOR: THE GLASS WALL ON THE LEFT, THE WALNUT WALL ON THE RIGHT, THE LONG MARBLE CORRIDOR. THIS REFERENCE IS THE BACKGROUND FOR BEATS 7 AND 8 OF SHOT 4.
+@Image5 — INSIDE THE DRESSING ROOM, FACING THE DOOR: THE DOOR OPEN INWARD ON THE RIGHT OF THE DOORWAY, THE HALL SEEN THROUGH THE DOORWAY, THE WARDROBE WITH GOWNS ON THE LEFT, THE CREAM SOFA AND THE BRASS FLOOR LAMP ON THE RIGHT. THIS REFERENCE IS THE BACKGROUND FOR BEATS 9 AND 10 OF SHOT 4.
+@Image6 — AOY: 26, Thai, pretty, long straight jet-black hair, FROM THREE-QUARTER VIEW. 100% matches the reference, and @Image8 is the authority for what she is wearing today. THIS REFERENCE IS THE AUTHORITY FOR HER MAKEUP.
+@Image7 — HER FACE FROM THE FRONT. 100% matches the reference for the shape of her face. HER MAKEUP COMES ONLY FROM @Image6.
+@Image8 — HER BODY IN THE RED QIPAO AND THE SHEER BLACK STOCKINGS, FROM THE FRONT, THE SIDE AND BEHIND. 100% matches the reference for her dress and her stockings. HER FACE COMES ONLY FROM @Image6.
+@Image9 — JUK: 28, Thai. 100% matches the reference, and @Image10 is the authority for what he is wearing today.
+@Image10 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image9.
+@Image11 — HAIR STYLIST: Thai, a woman in her thirties. 100% matches the reference for her face, her body and her clothes.
+@Image12 — WARDROBE ASSISTANT: 20s, a short straight black bob. 100% matches the reference for her face and her clothes.
 @Audio1 — AOY'S VOICE, HER LINE IN SHOT 1.
 @Audio2 — AOY'S VOICE IN SHOT 2, JUK'S VOICE IN SHOT 3, THEN AOY, JUK AND AOY IN SHOT 4.
 
 WHAT THEY WEAR
-- Aoy: the short deep red jacquard qipao of @Image6 with pink and gold embroidery, gold piping, the mandarin collar with gold frog buttons, puffed three-quarter sleeves; the sheer black stockings of @Image6, barefoot; a high black ponytail with the gold hairpin and its strands of red beads; red bead drop earrings; the soft makeup of @Image4.
+- Aoy: the short deep red jacquard qipao of @Image8 with pink and gold embroidery, gold piping, the mandarin collar with gold frog buttons, puffed three-quarter sleeves; the sheer black stockings of @Image8, barefoot; a high black ponytail with the gold hairpin and its strands of red beads; red bead drop earrings; the soft makeup of @Image6.
 - Juk: a white single-button suit and white trousers; a pale pink shirt open at the collar; white leather sneakers; thin round gold-rimmed glasses; messy black hair with a fringe.
 - The hair stylist: black hair in a smooth low bun; a short-sleeved black mandarin-collar top with gold buttons; black trousers.
 - The wardrobe assistant: a short straight black bob; a short-sleeved black mandarin-collar top with gold buttons; black trousers; a black watch on her left wrist.
 
 WHERE EVERYONE IS
-- The hall outside the dressing room, as in @Image1 and @Image2: a polished white marble floor; walnut wall panels divided by thin brass lines; the olive tree and the bench on one side of the dressing-room door; the cream sofa and armchairs on the other side of it, beside the door; the tall windows.
-- The walnut dressing-room door stands open inward; warm bulb light from the dressing room spills out across the marble.
-- AOY ON THE LEFT, LOOKING RIGHT. JUK IN THE MIDDLE. THE TWO STYLISTS TOGETHER ON JUK'S RIGHT, ON THE SIDE OF THE SOFA.
+- In the hall of @Image1, to the right of the open dressing-room door.
+- AOY IN FRONT OF THE CREAM SOFA, THE SOFA BEHIND HER. JUK ON HER RIGHT. THE TWO STYLISTS SIDE BY SIDE FURTHEST RIGHT, BY THE WALNUT PILLAR.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–3.1 s — CALM DOWN · Aoy, Juk, the two stylists
+Shot 1 — 0.0–2.5 s — CALM DOWN · Aoy, Juk, the two stylists
+THE ONLY BACKGROUND IN SHOT 1 IS @Image1.
 Picture, in this order:
-- 1. 0.0–2.0 s: In the hall, a moment after @Video1: Aoy lets go of Juk's back, takes one more step and stops on the left of the frame, looking right at them, and says her line. Juk and the two stylists turn round to her.
+- 1. 0.0–2.0 s: First frame: Aoy, both hands on Juk's back, pushing him toward the windows, the two stylists a few steps ahead. Aoy lets go, takes one more step and stops in front of the cream sofa, in the middle of the frame, looking right at them, and says her line. Juk and the two stylists turn round to her.
   - Aoy: "ขอหนูสงบสติอารมณ์นิดนึง"
   - Emotion from the script: 态度坚决，礼貌推辞.
   - Juk, emotion: 回头看她.
   - Hair stylist, emotion: 回头看她.
   - Wardrobe assistant, emotion: 回头看她.
-- 2. 2.0–3.1 s: Aoy's gaze moves past them to the cream sofa and armchairs beside the door, and she freezes.
+- 2. 2.0–2.5 s: Aoy turns her head over her shoulder to the empty cream sofa behind her, and stops still.
   - Aoy, emotion: 一愣.
-Camera: MLS, 150 cm high, eye level, 35mm lens, locked-off; in the hall facing the open dressing-room door.
-Composition: Aoy on the left; Juk in the middle; the two stylists together on his right; the open door behind them, the cream sofa and armchairs on the right.
+Camera: MLS, 150 cm high, eye level, 35mm lens, locked-off; framed exactly as @Image1.
+Composition: Aoy in the middle of the frame, in front of the cream sofa; Juk to the right of her; the two stylists side by side on the right of the frame, by the walnut pillar.
 
-Shot 2 — 3.1–5.5 s — WHERE DID HE GO · Aoy
+Shot 2 — 2.5–5.7 s — WHERE IS HE · Aoy
+THE ONLY BACKGROUND IN SHOT 2 IS @Image2, SOFT AND BLURRED.
 Picture, in this order:
-- 3. 3.5–5.4 s: Aoy turns her head to look at the cream sofa behind her on the right and murmurs the first word; she turns back; then she whips round to the sofa again and cries out the rest. A comic double take.
-  - Aoy: "ลุง… ลุงหนูหายไปไหน"
-  - Emotion from the script: 先是低喃，随即惊慌大喊.
-Camera: MCU of Aoy, 155 cm high, eye level, 50mm lens, locked-off; the camera stands on Aoy's left, so the cream sofa and armchairs are soft and blurred behind her on the right.
+- 3. 2.5–3.6 s: Aoy turns her head back to the front, then turns again to look at the empty cream sofa behind her, and stays looking at it.
+- 4. 3.7–4.2 s: Still looking at the sofa, she murmurs the first word.
+  - Aoy: "ลุง…"
+  - Aoy, emotion: 愣愣地低声嘀咕.
+- 5. 4.6–5.6 s: She turns to look just to the right of the lens and asks.
+  - Aoy: "ลุงหนูหายไปไหน"
+  - Aoy, emotion: 着急地问，还是很可爱.
+Camera: MCU of Aoy, 155 cm high, eye level, 50mm lens, locked-off; the cream sofa of @Image2 soft and blurred behind her.
 
-Shot 3 — 5.5–8.8 s — SITTING RIGHT HERE · Juk, the two stylists
+Shot 3 — 5.7–9.05 s — SITTING RIGHT HERE · Juk, the two stylists
+THE ONLY BACKGROUND IN SHOT 3 IS @Image3, SOFT.
 Picture, in this order:
-- 4. 5.55–7.25 s: Juk, looking just to the left of the lens, at Aoy, turns and points at the cream sofa behind him and asks.
+- 6. 5.75–7.45 s: Juk, looking just to the left of the lens, points just to the left of the lens, at the sofa, and asks.
   - Juk: "เมื่อกี้ก็นั่งอยู่ตรงนี้ไม่ใช่หรอ"
   - Emotion from the script: 心虚发慌，转头求证.
-- 5. 7.4–8.05 s: He turns to his right, to the two stylists, and asks them.
+- 7. 7.6–8.25 s: He turns to the right, to the two stylists, and asks them.
   - Juk: "ใช่มั้ย"
-- 6. 8.05–8.8 s: When his question ends, the two stylists shake their heads in answer to it: no, nobody was sitting there when they came. Juk's face falls.
+- 8. 8.25–9.05 s: When his question ends, the two stylists answer it with one small shake of the head, faces still: no, nobody was sitting there when they came. Juk's face falls.
   - Hair stylist, emotion: 摇头否认.
   - Wardrobe assistant, emotion: 摇头否认.
-Camera: MS, 150 cm high, eye level, 50mm lens, locked-off; the camera stands on Aoy's side, facing them.
-Composition: Juk on the left of the frame; the two stylists together on his right.
+Camera: MS, 150 cm high, eye level, 50mm lens, locked-off.
+Composition: Juk on the left of the frame; the two stylists side by side on the right of the frame.
 
-Shot 4 — 8.8–21.0 s — GO AND LOOK · Aoy, Juk, the two stylists
-ONCE THE CAMERA IS INSIDE THE DRESSING ROOM, THE BACKGROUND IS @Image3.
+Shot 4 — 9.05–22.0 s — GO AND LOOK · Aoy, Juk, the two stylists
 Picture, in this order:
-- 7. 8.85–13.85 s: From the dressing-room door, the camera follows Aoy as she walks to Juk and the two stylists, and moves round her so her face is seen: serious and truly worried, she begs them to go and search.
+- 9. 9.05–14.0 s: Aoy, her back to the camera, walks to Juk and the two stylists; the camera follows her and moves round her, so her face is seen: serious and truly worried, she begs them to go and search.
   - Aoy: "รออะไรอยู่คะ รีบช่วยกันตามหาแกเร็ว คนเป็นอัลไซเมอร์หายไปนี่ อันตรายถึงชีวิตนะ"
   - Aoy, emotion: 焦急恳求，真心担心.
-- 8. 14.0–17.55 s: Juk gives the order and sends the stylists off: the hair stylist hurries out of the right side of the frame; the wardrobe assistant walks straight away from the camera, deep down the corridor. Juk follows the wardrobe assistant a few steps, then turns back to look for Aoy.
+- 10. 14.2–17.75 s: Juk gives the order: the hair stylist hurries out of the right side of the frame; the wardrobe assistant walks straight away from the camera, deep down the corridor. Juk follows the wardrobe assistant a few steps, then turns back to look for Aoy. Meanwhile Aoy backs slowly toward the camera, and the camera backs with her.
   - Juk: "โอเคๆ พวกเราแยกกันไปตามหานะ เอ้าช่วยกันหน่อยเร็วๆ"
   - Emotion from the script: 手忙脚乱，指挥众人.
   - Hair stylist, emotion: 赶紧分头去找.
   - Wardrobe assistant, emotion: 赶紧分头去找.
-- 9. 17.9–19.6 s: The moment Juk finishes, Aoy gives her line, covers her face with both hands as if crying, and runs back to the dressing-room door. The camera backs away ahead of her, through the doorway into the dressing room.
+- 11. 18.05–19.8 s: The moment Juk finishes, Aoy gives her line, covers her face with both hands as if crying, and comes in past the camera; the camera backs through the doorway into the dressing room ahead of her.
   - Aoy: "โธ่ ลุง…"
   - Aoy, emotion: 伤心欲绝，假哭.
-- 10. 19.6–21.0 s: Inside, Aoy shuts the door behind her, leans her back against it, lowers her hands from her face and smiles.
+- 12. 19.8–22.0 s: Inside, Aoy shuts the door, leans her back against it, lowers her hands from her face and smiles.
   - Aoy, emotion: 偷偷笑了.
-Camera: handheld, eye level, 35mm lens; it starts at the dressing-room door looking out into the hall, MS on Aoy from behind, follows her and moves round to see her face; in beat 9 it backs in through the doorway ahead of her; it ends in CU on Aoy leaning against the shut door.
+Camera: handheld, eye level, 35mm lens. Beats 9 and 10: the background is @Image4, framed as @Image4. From beat 11, once the camera has backed through the doorway, the background is @Image5. It ends in CU on Aoy leaning against the shut door.
 
 THE LAST FRAME
 CU: Aoy, inside the dressing room, her back against the shut door, her hands down, smiling.
@@ -110,6 +116,8 @@ DIALOGUE, IN THIS ORDER
 | `回头看她` | หันมามองเธอ | user *"แจ็คและ 2สาว หันมามองอลิซ"* |
 | `一愣` | ชะงัก | user *"จบที่อลิซหันไปที่โซฟา"* |
 | `先是低喃，随即惊慌大喊` | พึมพำเบาๆ ก่อน แล้วร้องตกใจ | บท 3-6 |
+| `愣愣地低声嘀咕` | ชะงัก พึมพำเบาๆ งงๆ | user เลือก (แทน 先是低喃 ครึ่งแรก) |
+| `着急地问，还是很可爱` | ถามอย่างร้อนใจ แต่ยังน่ารัก | user *"เอาแบบแรก"* (แทน 随即惊慌大喊) |
 | `心虚发慌，转头求证` | เริ่มหน้าเสียลนลาน หันไปถามยืนยัน | บท 3-6 |
 | `摇头否认` | ส่ายหน้าปฏิเสธ = ไม่ใช่ | user *"ไม่ใช่ก็ได้ ตอนเข็นหุ่นมาเคาะประตู วินอยู่หรอ?"* |
 | `焦急恳求，真心担心` | ร้อนใจ อ้อนวอน เป็นห่วงจริงๆ | user *"อ้อนวอนให้ช่วยไปตามลุง ท่าทีซีเรียส เป็นห่วงลุงจริงๆ"* (แทน 焦急催促，声色俱厉 ในบท) |
@@ -137,3 +145,5 @@ DIALOGUE, IN THIS ORDER
 - ยิง V1: run `ee76c3ee` · 185.7 แต้ม · 21 วิ
 - V1 run `ee76c3ee` ล้ม `video_extend_required` (SD ตีความ @Video1 เป็นการต่อวิดีโอ) · คืนแต้มแล้ว → เขียนบรรทัด @Video1 ใหม่ให้เป็นเรฟอ้างอิง ไม่ใช่ "carries straight on from its last frame" · บอกว่าวิดีโอใหม่ถ่ายจากโถง
 - ยิง V1 ใหม่: run `5e9eef76` · insert `9fdbc340` · 185.7 แต้ม · 21.04 วิ
+- V2 (รื้อตาม V1 เละ): ถอด @Video1 · bg ต่อคัท: คัท 1 `hall_door_open_room.png` (โถง user + ประตูเปิดเห็นโต๊ะแต่งหน้า) · คัท 2 `cut2_bg_sofa_behind_aoy.png` · คัท 3 `cut3_bg_behind_jack.png` · คัท 4 T B → ในห้อง (ผูก bg กับบีต) · ผังตามรูปที่ user วาด: อลิซหน้าโซฟา แจ็คขวา 2 สาวขวาสุดที่เสา · มองก่อนพูด (หันกลับ-หันอีก แล้วค่อย "ลุง…") · แท็กใหม่ 愣愣地低声嘀咕 / 着急地问，还是很可爱 · ส่ายหน้า "one small shake" · 22 วิ · @Audio2 ที่ 3.2
+- ด่านยกเว้น: A8 "no, nobody was sitting there" = ความหมายส่ายหน้าที่ user สั่งให้บอกชัด
