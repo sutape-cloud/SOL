@@ -7,3 +7,14 @@ How it opens: the door opens INTO the dressing room, away from the camera. Its h
 Through the open doorway, in the same perspective as the doorway: the inside of the dressing room, as in image 2 — walnut walls, a herringbone oak floor, and the dressing table with the round mirror ringed with warm bulbs. The room is lit warmer than the hall, and its warm light spills a little onto the marble floor just in front of the doorway.
 
 The hall is empty.
+
+---
+v3 (แก้จากรูปที่ v2 ออกมา · ประตูยังเปิดออกนอก บานพับขวา) — แนบ image 1 = รูปผล v2
+
+Edit image 1. Do not move the camera and keep everything else exactly as it is.
+
+Remove the open walnut door leaf that stands at the right side of the doorway. The doorway stays fully open. The door has swung all the way back into the dressing room, out of sight from the hall.
+
+Where the door leaf was, show what is behind it: the white marble door surround on the right of the doorway, and the marble floor in front of it, exactly matching the rest of the surround and the floor.
+
+The dressing room seen through the doorway, the round mirror ringed with bulbs, and the warm light spilling onto the marble floor stay exactly as they are.
