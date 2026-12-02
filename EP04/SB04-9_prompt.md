@@ -13,8 +13,8 @@ Out in the hall, Aoy lets go of Juk and asks for a moment to calm down. Then she
 
 ACTIVE REFERENCES
 @Video1 — THE END OF THE PREVIOUS SHOT: AOY PUSHING JUK OUT OF THE DRESSING-ROOM DOOR INTO THE HALL. SHOT 1 CARRIES STRAIGHT ON FROM ITS LAST FRAME: THE SAME PEOPLE, THE SAME CLOTHES, THE SAME MOVEMENT.
-@Image1 — THE HALL OUTSIDE THE DRESSING ROOM, FACING THE DRESSING-ROOM DOOR: THE OLIVE TREE AND THE BENCH ON THE LEFT, THE WALNUT DOOR IN A WHITE MARBLE SURROUND, OPEN INWARD, WITH THE WARM-LIT DRESSING TABLE AND ITS ROUND MIRROR RINGED WITH BULBS SEEN THROUGH IT, THE CREAM SOFA AND ARMCHAIRS ON THE RIGHT OF THE DOOR, THE WINDOWS FURTHER RIGHT. THIS REFERENCE IS THE ONLY BACKGROUND FOR SHOTS 1, 2 AND 3.
-@Image2 — THE SAME HALL SEEN FROM THE DRESSING-ROOM DOOR LOOKING OUT: THE GLASS WALL ON THE LEFT, THE WALNUT WALL ON THE RIGHT, THE LONG MARBLE CORRIDOR RUNNING AWAY. THIS REFERENCE IS THE BACKGROUND FOR SHOT 4 WHILE THE CAMERA LOOKS OUT INTO THE HALL.
+@Image1 — THE HALL OUTSIDE THE DRESSING ROOM, FACING THE DRESSING-ROOM DOOR. THIS REFERENCE IS ONLY INFORMATION ABOUT THE PLACE, TO KNOW WHAT IS WHERE. EVERY SHOT HAS ITS OWN NEW, CINEMATIC CAMERA ANGLE.
+@Image2 — THE SAME HALL, LOOKING FROM BESIDE THE DRESSING-ROOM DOOR BACK TOWARD THE LONG CORRIDOR. THIS REFERENCE IS ONLY INFORMATION ABOUT THE PLACE, TO KNOW WHAT IS WHERE. EVERY SHOT HAS ITS OWN NEW, CINEMATIC CAMERA ANGLE.
 @Image3 — INSIDE THE DRESSING ROOM, FACING THE DOOR: THE DOOR OPEN INWARD ON THE RIGHT OF THE DOORWAY, THE HALL SEEN THROUGH THE DOORWAY, THE WARDROBE WITH GOWNS ON THE LEFT, THE CREAM SOFA AND THE BRASS FLOOR LAMP ON THE RIGHT. THIS REFERENCE IS THE BACKGROUND FOR THE END OF SHOT 4, ONCE THE CAMERA IS INSIDE THE ROOM.
 @Image4 — AOY: 26, Thai, pretty, long straight jet-black hair, FROM THREE-QUARTER VIEW. 100% matches the reference, and @Image6 is the authority for what she is wearing today. THIS REFERENCE IS THE AUTHORITY FOR HER MAKEUP.
 @Image5 — HER FACE FROM THE FRONT. 100% matches the reference for the shape of her face. HER MAKEUP COMES ONLY FROM @Image4.
@@ -33,12 +33,12 @@ WHAT THEY WEAR
 - The wardrobe assistant: a short straight black bob; a short-sleeved black mandarin-collar top with gold buttons; black trousers; a black watch on her left wrist.
 
 WHERE EVERYONE IS
-- In the hall of @Image1, in front of the open dressing-room door.
+- The hall outside the dressing room, as in @Image1 and @Image2: a polished white marble floor; walnut wall panels divided by thin brass lines; the olive tree and the bench on one side of the dressing-room door; the cream sofa and armchairs on the other side of it, beside the door; the tall windows.
+- The walnut dressing-room door stands open inward; warm bulb light from the dressing room spills out across the marble.
 - AOY ON THE LEFT, LOOKING RIGHT. JUK IN THE MIDDLE. THE TWO STYLISTS TOGETHER ON JUK'S RIGHT, ON THE SIDE OF THE SOFA.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–3.2 s — CALM DOWN · Aoy, Juk, the two stylists
-THE ONLY BACKGROUND IN SHOT 1 IS @Image1.
 Picture, in this order:
 - 1. 0.0–2.0 s: Straight on from the last frame of @Video1: Aoy lets go of Juk's back, takes one more step and stops on the left of the frame, looking right at them, and says her line. Juk and the two stylists turn round to her.
   - Aoy: "ขอหนูสงบสติอารมณ์นิดนึง"
@@ -48,19 +48,17 @@ Picture, in this order:
   - Wardrobe assistant, emotion: 回头看她.
 - 2. 2.0–3.2 s: Aoy's gaze moves past them to the cream sofa and armchairs beside the door, and she freezes.
   - Aoy, emotion: 一愣.
-Camera: MLS, 150 cm high, eye level, 35mm lens, locked-off; in the hall facing the dressing-room door, framed as @Image1.
+Camera: MLS, 150 cm high, eye level, 35mm lens, locked-off; in the hall facing the open dressing-room door.
 Composition: Aoy on the left; Juk in the middle; the two stylists together on his right; the open door behind them, the cream sofa and armchairs on the right.
 
 Shot 2 — 3.2–5.45 s — WHERE DID HE GO · Aoy
-THE ONLY BACKGROUND IN SHOT 2 IS @Image1, SOFT AND BLURRED.
 Picture, in this order:
 - 3. 3.3–5.4 s: Aoy turns her head to look at the cream sofa behind her on the right and murmurs the first word; she turns back; then she whips round to the sofa again and cries out the rest. A comic double take.
   - Aoy: "ลุง… ลุงหนูหายไปไหน"
   - Emotion from the script: 先是低喃，随即惊慌大喊.
-Camera: MCU of Aoy, 155 cm high, eye level, 50mm lens, locked-off; the camera stands on Aoy's left, so the cream sofa and armchairs of @Image1 are soft and blurred behind her on the right.
+Camera: MCU of Aoy, 155 cm high, eye level, 50mm lens, locked-off; the camera stands on Aoy's left, so the cream sofa and armchairs are soft and blurred behind her on the right.
 
 Shot 3 — 5.45–8.7 s — SITTING RIGHT HERE · Juk, the two stylists
-THE ONLY BACKGROUND IN SHOT 3 IS @Image1, SOFT: THE CREAM SOFA AND ARMCHAIRS BEHIND THEM.
 Picture, in this order:
 - 4. 5.5–7.2 s: Juk, looking just to the left of the lens, at Aoy, turns and points at the cream sofa behind him and asks.
   - Juk: "เมื่อกี้ก็นั่งอยู่ตรงนี้ไม่ใช่หรอ"
@@ -74,7 +72,7 @@ Camera: MS, 150 cm high, eye level, 50mm lens, locked-off; the camera stands on 
 Composition: Juk on the left of the frame; the two stylists together on his right.
 
 Shot 4 — 8.7–22.0 s — GO AND LOOK · Aoy, Juk, the two stylists
-THE BACKGROUND IN SHOT 4 IS @Image2 WHILE THE CAMERA LOOKS OUT INTO THE HALL, THEN @Image3 ONCE THE CAMERA IS INSIDE THE DRESSING ROOM.
+ONCE THE CAMERA IS INSIDE THE DRESSING ROOM, THE BACKGROUND IS @Image3.
 Picture, in this order:
 - 7. 8.7–13.8 s: From the dressing-room door, the camera follows Aoy as she walks to Juk and the two stylists, and moves round her so her face is seen: serious and truly worried, she begs them to go and search.
   - Aoy: "รออะไรอยู่คะ รีบช่วยกันตามหาแกเร็ว คนเป็นอัลไซเมอร์หายไปนี่ อันตรายถึงชีวิตนะ"
@@ -129,7 +127,8 @@ DIALOGUE, IN THIS ORDER
 - แจ็คไม่สั่งยิ้ม (user *"ไม่ต้องสั่งยิ้มได้มั้ย"*) · ไม่มีไลน์ "โธ่ ลุง ลุง ออกมาได้" ในบ็อกนี้
 - เสียง: `SB04-9_audio_calm.wav` 1.98 วิ (อลิซ "ขอหนูสงบสติอารมณ์นิดนึง") เติมเงียบท้ายเป็น 2.2 วิ → `SB04-9_audio_calm_pad.wav` · `SB04-9_audio_main.wav` 17.0 วิ ไม่ตัด: อลิซ 0.24–2.12 · แจ็ค 2.30–4.72 · อลิซ 5.58–10.56 · แจ็ค 11.08–14.63 · อลิซ "โธ่ ลุง…" 14.97–16.64 · วาง @Audio1 ที่ 0.0 · @Audio2 ที่ 3.2
 - เรฟฉาก: `hall_door_closed_user.jpg` (user) → เปิดประตู ใส่ห้อง `ed8d0482` ส่วนโต๊ะแต่งหน้าไฟกลมในช่องประตู (ตามที่เห็นใน SB03-32 V1) → `hall_door_open_room.png` → `9d45e483` · `room_door_open_inside_white.webp` (user) ช่องโปร่งใส ใส่ T B + ลบคนปลายทางเดิน → `room_door_open_inside_hall.png` · อลิซเต็มตัวครอปรองเท้าออก → `ALIZ_C2_FS_stockings_noshoes.png`
-- เรฟ: @Image1 `9d45e483` @Image2 `d02867a0` @Image3 `e1d24570` @Image4 `d7225696` @Image5 `f4cb7681` @Image6 `586a8f75` @Image7 `a34d98fc` @Image8 `6bf2d2ca` @Image9 `7ff7594f` @Image10 `873cb52b` · @Video1 `92844dcf` (SB04-8 V1 13.04–15.04 ไม่มีเสียง) · @Audio1 `7a9ceb4d` · @Audio2 `a409df70`
+- เรฟ: @Image1 `5a8cab84` (รูปโถง user ต้นฉบับ ประตูปิด · แบบ SB03-32 = ข้อมูลสถานที่เท่านั้น) @Image2 `d02867a0` @Image3 `e1d24570` @Image4 `d7225696` @Image5 `f4cb7681` @Image6 `586a8f75` @Image7 `a34d98fc` @Image8 `6bf2d2ca` @Image9 `7ff7594f` @Image10 `873cb52b` · @Video1 `92844dcf` (SB04-8 V1 13.04–15.04 ไม่มีเสียง) · @Audio1 `7a9ceb4d` · @Audio2 `a409df70`
 - ช็อตที่ใช้ยิง: insert ใน SB03-39 (`cf0238e3`)
 - ด่านยกเว้น: A23 sweet = GLOBAL เดิม
 - ด่านยกเว้น: A8 "no, nobody was sitting there" = ความหมายของการส่ายหน้า user สั่ง *"ความหมายของส่ายหน้าคืออะไร ไม่ใช่ หรือ ไม่รู้ บอกให้ชัด"*
+- user *"เอาแบบ sb03-32"* → เรฟโถง @Image1/@Image2 = ข้อมูลสถานที่เท่านั้น ทุกช็อตมุมกล้องใหม่ (บรรทัดเรฟเดียวกับ SB03-32) · ไม่แปะห้องในช่องประตู · ข้างในห้องบอกด้วยแสงไฟอุ่นลอดออกมา · ตัดบรรทัด THE ONLY BACKGROUND ของคัท 1–3 · @Image3 ในห้องคงไว้ (user เลือกเอง)
