@@ -9,7 +9,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy has pushed Juk out of the dressing room into the hall by the back with both hands; the two stylists came out just ahead of them.
 
 SCENE
-In the hall, Aoy lets go of Juk and asks for a moment to calm down, then notices the cream sofa behind her is empty. She looks again to be sure, murmurs, and asks Juk where her uncle has gone. Juk points at the sofa and asks the two stylists whether he was sitting there just now; they shake their heads: no. Aoy, serious and truly worried, begs them to go and look for him at once. Juk sends the stylists off and they hurry away. Behind Juk's back Aoy gives a heartbroken cry, then covers her face, runs into the dressing room and shuts the door in Juk's face.
+In the hall, Aoy lets go of Juk and asks for a moment to calm down, then notices the cream sofa behind her is empty. She looks again to be sure, murmurs, and asks Juk where her uncle has gone. Juk points at the sofa and asks the two stylists whether he was sitting there just now; they shake their heads: no. Aoy, serious and truly worried, begs them to go and look for him at once. Juk sends the stylists off and they hurry away. Behind Juk's back Aoy pretends to cry, cutely, then covers her face, runs into the dressing room and shuts the door in Juk's face.
 
 ACTIVE REFERENCES
 @Image1 — THE HALL OUTSIDE THE DRESSING ROOM, WITH THE DRESSING-ROOM DOOR OPEN. THIS REFERENCE IS THE ONLY BACKGROUND FOR SHOT 1 AND FOR SHOT 4.
@@ -83,7 +83,7 @@ Picture, in this order:
   - Wardrobe assistant, emotion: 担心地赶紧去找.
 - 11. 17.25–18.95 s: Behind Juk's back, Aoy gives her line.
   - Aoy: "โธ่ ลุง…"
-  - Aoy, emotion: 伤心欲绝，假哭.
+  - Aoy, emotion: 可爱地假哭.
 - 12. 18.95–20.0 s: Juk turns back to her; Aoy covers her face with both hands, runs into the dressing room and shuts the door right in his face as he comes after her. The door is shut as in @Image5. Juk jerks back.
   - Juk, emotion: 被吓得往后一缩.
 Camera: MLS, 150 cm high, eye level, 35mm lens, locked-off, framed exactly as @Image1 from start to end.
@@ -118,7 +118,8 @@ DIALOGUE, IN THIS ORDER
 | `焦急恳求，真心担心` | ร้อนใจ อ้อนวอน เป็นห่วงจริงๆ | user *"อ้อนวอนให้ช่วยไปตามลุง ท่าทีซีเรียส เป็นห่วงลุงจริงๆ"* (แทน 焦急催促，声色俱厉 ในบท) |
 | `手忙脚乱，指挥众人` | ลนลาน สั่งลูกน้อง | บท 3-6 |
 | `赶紧分头去找` | รีบแยกกันไปหา | ผมเสนอ |
-| `伤心欲绝，假哭` | เสียใจเหมือนใจจะขาด แกล้งร้องไห้ | user *"โธ่ ลุง... แบบใจจะขาด แล้วเอามือปิดหน้า ทำเป็นร้อง"* · user ok |
+| `可爱地假哭` | แกล้งร้องไห้แบบน่ารัก | user *"ลบ เหมือนใจจะขาด ออกก็พอ แล้วเติม แกล้งร้องไห้แบบน่ารัก"* |
+| ~~`伤心欲绝，假哭`~~ | เสียใจเหมือนใจจะขาด แกล้งร้องไห้ | user *"โธ่ ลุง... แบบใจจะขาด แล้วเอามือปิดหน้า ทำเป็นร้อง"* · user ok |
 | `转过身来看她` | หันมาทั้งตัวมองเธอ | user *"หันมาทั้งตัวนะ ไม่ใช่แค่หน้า"* |
 | `站在一旁等着` | ยืนรออยู่ข้างๆ | user *"2 สาวให้หันมาแล้วเลยก็ได้ยืนรอเลย"* |
 | `担心地赶紧去找` | เป็นห่วง รีบไปหา | user *"2 สาวรีบเดินไปอย่างไว"* |
@@ -167,3 +168,4 @@ DIALOGUE, IN THIS ORDER
   - A20 ตำแหน่งในเฟรม = ตามรูป blocking ของ user และ user สั่ง 2 สาวขวาแจ็ค ใกล้กล้อง = ยกเว้น
 - user *"2 สาวส่ายหน้าคนนึง อีกคนมองเพื่อนแล้วส่ายหน้าตามดีกว่า ไม่เอาพร้อมกัน"* → บีต 8: ช่างทำผมส่ายก่อน ผู้ช่วยมองเพื่อนแล้วส่ายตาม (看了同事一眼，也跟着摇头) · ช่องเสียงมี 0.8 วิ (7.45–8.25)
 - user *"ให้มองเพื่อนอยู่แล้ว และส่ายหน้าตามทันที สีหน้าเรียบๆนะ อย่าเว่อ"* → แท็ก 平静地摇头否认 / 看着同事，立刻跟着摇头，表情平静 · "Both faces stay calm and plain"
+- user *"ลบ เหมือนใจจะขาด ออกก็พอ แล้วเติม แกล้งร้องไห้แบบน่ารัก"* → บีต 11 แท็ก 可爱地假哭 (แทน 伤心欲绝，假哭) · SCENE "heartbroken cry" → "pretends to cry, cutely"
