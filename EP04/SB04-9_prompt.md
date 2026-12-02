@@ -30,8 +30,8 @@ ACTIVE REFERENCES
 WHAT THEY WEAR
 - Aoy: the short deep red jacquard qipao of @Image8 with pink and gold embroidery, gold piping, the mandarin collar with gold frog buttons, puffed three-quarter sleeves; the sheer black stockings of @Image8, barefoot; a high black ponytail with the gold hairpin and its strands of red beads; red bead drop earrings; the soft makeup of @Image6.
 - Juk: a white single-button suit and white trousers; a pale pink shirt open at the collar; white leather sneakers; thin round gold-rimmed glasses; messy black hair with a fringe.
-- The hair stylist: black hair in a smooth low bun; a short-sleeved black mandarin-collar top with gold buttons; black trousers; black flat shoes; nothing hanging at her waist; her hands empty.
-- The wardrobe assistant: a short straight black bob; a short-sleeved black mandarin-collar top with gold buttons; black trousers; black flat shoes; a black watch on her left wrist; her hands empty.
+- The hair stylist: black hair in a smooth low bun; a short-sleeved black mandarin-collar top with gold buttons; black trousers; black flat shoes.
+- The wardrobe assistant: a short straight black bob; a short-sleeved black mandarin-collar top with gold buttons; black trousers; black flat shoes; a black watch on her left wrist.
 
 WHERE EVERYONE IS
 - In the hall of @Image1, from the left of the frame to the right, exactly as in @Image2: Aoy in front of the cream armchairs and sofa; Juk just to the right of her, facing her; the two stylists side by side on the right of the frame, to the right of Juk and a little closer to the camera than him.
@@ -155,7 +155,8 @@ DIALOGUE, IN THIS ORDER
 - ตำแหน่งคน: รูปของ user `SB04-9_blocking_user_v2.jpg` (`806dda2e`) = ท้ายคัท 1 / ต้นคัท 4 (user *"เอารูปนี้ไปเป็นเรฟ เฟรมสุดท้ายของคัท 1 ได้ด้วย"*) · วงน้ำเงิน = มาสก์
 - เสียง: @Audio1 `7a9ceb4d` ที่ 0.0 · @Audio2 `1160aacd` ที่ 2.4 → "ลุง…" 2.91–3.32 · "ลุงหนูหายไปไหน" 3.92–4.78 · แจ็ค 4.96–6.64 · "ใช่มั้ย" 6.79–7.44 · ส่ายหน้า 7.45–8.25 · อลิซ 8.25–13.23 · แจ็ค 13.39–16.94 · "โธ่ ลุง…" 17.28–18.95
 - เรฟ V3: @Image1 `49e8db8c` (โถง v3 ประตูเปิด) @Image2 `806dda2e` (blocking user) @Image3 `5f728202` (cut2 sofa) @Image4 `544a4126` (cut3 เสา/ทางเดิน) @Image5 `5a8cab84` (ประตูปิด) @Image6 `d7225696` @Image7 `f4cb7681` @Image8 `586a8f75` @Image9 `a34d98fc` @Image10 `6bf2d2ca` @Image11 `7ff7594f` @Image12 `873cb52b` · @Audio1 `7a9ceb4d` @Audio2 `1160aacd`
-- ด่านยกเว้น: A8 "never makes a wai / never pressed together" = user สั่ง (กฎ 13) · "no, nobody was sitting there" = ความหมายส่ายหน้า · "nothing hanging at her waist / hands empty" = user มาสก์เข็มขัดช่างทำผมในรูป blocking
+- ด่านยกเว้น: A8 "never makes a wai / never pressed together" = user สั่ง (กฎ 13) · "no, nobody was sitting there" = ความหมายส่ายหน้า
 - user *"คัท 1 4 เอาขนาดภาพตามรูปที่มีคนนะ ภาพ bg มันกว้างไป"* → @Image1 = โถง v3 ครอปให้เฟรมตรงรูป blocking `hall_door_open_v3_crop_blocking.jpg` (369,149,1988,1052) → `2e293418` แทน `49e8db8c` · quote เดิม (177.4) ใช้ไม่ได้ ต้องขอใหม่
 - ขอราคา V3 (เรฟเก่า): 177.4 แต้ม · 20 วิ · idempotency `sb04-9-v3-20s-blocking-user` · quote `0e19f9aa`
 - เปิดดูเรฟแล้ว (กฎ 2): ST01 ชีทมีเข็มขัด+ซองห้อยเอว · ST02 ชีทถือของดำในมือ · @Image5 ประตูปิดเป็นมุมกล้องอื่น (ใช้แค่หน้าตาประตูตอนปิด)
+- user *"nothing hanging at her waist งง ก็เอาตามเรฟไปไม่ได้หรอ"* → ลบ "nothing hanging at her waist" และ "her hands empty" ออก ชุด 2 สาวตามเรฟ
