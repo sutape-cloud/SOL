@@ -95,3 +95,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้นเพิ่ม: A23 บรรทัดเสียง (playful sound effects / sad lonely music) = user สั่งซาวด์ · A24 "steps out of the frame" = ทางออกที่ user สั่ง ไม่ได้เอ่ยของนอกเฟรม
 - ขอราคา V1: 133.1 แต้ม · 15 วิ · key `sb04-10-v1-15s-amelie` · quote `9372d0b7`
 - user *"คัท 4 เขียนบอกมากไป กลัวจะไม่ได้สไตล์ amelie"* → ย่อคัท 4 เหลือ 2 บีต ไม่สั่งทีละท่า ให้กล้องเล่นแบบ Amélie เอง · ตัด "eyes just a little moist" ออกจากบีต (เหลือในแท็ก)
+- ขอราคา V1b (คัท 4 ย่อ): 133.1 แต้ม · key `sb04-10-v1b-15s-amelie-short4` · quote `073e58f7`
