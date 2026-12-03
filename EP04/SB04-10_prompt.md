@@ -96,3 +96,4 @@ DIALOGUE, IN THIS ORDER
 - check_prompt: A19 ชายกี่เพ้าแกว่ง → ลบ · A23 คำอารมณ์อังกฤษ (playful/happy/smiling) → ลบ ให้แท็กจีนคุม · A24 "toward the wardrobe beside this one" (นอกเฟรมคัท 3) → ลบ · A8 "Nobody there" → ลบ
 - ด่านยกเว้น: A8 "No answer" / "nobody inside" = บีตที่ user สั่ง (เงียบ · ตู้ว่าง) · A1 "eyes a little moist" + "as if to herself" = user *"น้ำตาซึม อย่าเยอะ"* / *"เหมือนเพ้อ"* · A20 ตำแหน่งกล้องคัท 2 = user สั่ง · A16 AOY = บรรทัด C2 3/4 ในทะเบียน
 - ด่านยกเว้นเพิ่ม: A23 บรรทัดเสียง (playful sound effects / sad lonely music) = user สั่งซาวด์ · A24 "steps out of the frame" = ทางออกที่ user สั่ง ไม่ได้เอ่ยของนอกเฟรม
+- ขอราคา V1: 133.1 แต้ม · 15 วิ · key `sb04-10-v1-15s-amelie` · quote `9372d0b7`
