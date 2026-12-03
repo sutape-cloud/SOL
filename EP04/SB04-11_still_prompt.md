@@ -8,7 +8,7 @@ A still frame from a live-action Thai drama, 16:9. The hall exactly as in image 
 The four people stand and sit exactly where the coloured figures are drawn in image 2 (blue J = Juk, red A = Aoy, green = the head makeup artist, brown SH = the security chief); the drawn lines and letters are only a sketch and are not in the picture:
 - Aoy, the young woman of image 3, her face exactly as in image 3, in the red qipao and sheer black stockings of image 4, barefoot: sitting on the cream sofa in the middle, after crying: her eyes red and puffy, no tears running any more. In image 4 the blue oval over the face is only a mask; her face comes only from image 3.
 - The head makeup artist, the kathoey of image 7: standing close beside her, just to her right, fanning her with a cream paper Chinese folding fan.
-- Juk, the young man of image 5, in the clothes of image 6, with his thin round gold-rimmed glasses: standing on the left, by the left armchair, looking at Aoy.
+- Juk, the young man of image 5, in the clothes of image 6: standing on the left, by the left armchair, looking at Aoy.
 - The security chief of image 8: standing on the right, by the right armchair, near the walnut pillar, a walkie-talkie in his hand, looking at Aoy.
 
 Natural, real, small expressions. Every person has two arms and two legs.
