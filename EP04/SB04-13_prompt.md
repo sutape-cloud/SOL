@@ -16,27 +16,31 @@ GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 4 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling. Every face keeps its natural skin tone. Every person has two arms, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file, @Audio1, played exactly once from 0.0 s: Juk's voice, in both shots. His lips are synced to it; the head makeup artist's lips stay closed. Otherwise only the quiet real sound of the hall and soft sobbing from below.
+One voice file, @Audio1, played exactly once from 0.0 s: Juk's voice, in both shots. His lips are synced to it; the head makeup artist's lips stay closed. Otherwise only the quiet real sound of the hall and Aoy's soft sobbing.
 
 BEFORE THIS VIDEO
-All of this has already happened before the first frame. Juk has been standing in the hall; just below him, to the right of the lens, someone has been crying for a while.
+All of this has already happened before the first frame. Aoy has been crying on the sofa in the hall; the head makeup artist has been fanning her; Juk has been standing beside them.
 
 SCENE
-Juk is at a loss at the crying just below him. The head makeup artist feels guilty: he never thought there would be crying, so he did not bring the waterproof eyeliner.
+Juk is at a loss at seeing Aoy cry. The head makeup artist feels guilty: he never thought Aoy would cry, so he did not bring the waterproof eyeliner.
 
 ACTIVE REFERENCES
-@Image1 — THE HALL. THIS REFERENCE IS THE AUTHORITY FOR THE HALL. THE BLUE PATCHES ARE ONLY MASKS.
+@Image1 — THE HALL, WITH JUK, AOY, THE HEAD MAKEUP ARTIST AND THE SECURITY CHIEF IN IT. THIS REFERENCE IS THE AUTHORITY FOR THE HALL AND FOR WHERE EVERYONE IS. THE BLUE PATCHES ARE ONLY MASKS: FACES AND CLOTHES COME ONLY FROM THEIR OWN REFERENCES BELOW.
 @Image2 — JUK: 28, Thai. 100% matches the reference, and @Image3 is the authority for what he is wearing today.
 @Image3 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image2.
 @Image4 — HEAD MAKEUP ARTIST: Thai, a fashionable kathoey in his thirties, the head makeup artist of the styling team. 100% matches the reference for his face, his body and his clothes, from the front, the side and behind.
 @Audio1 — JUK'S VOICE.
 
+WHERE EVERYONE IS
+- In the hall, exactly as in @Image1: Juk standing on the left; Aoy sitting on the cream sofa to his right, below his eye level; the head makeup artist standing beside her, fanning her. Only the people named in each shot are in its frame.
+
 SHOT-BY-SHOT
 Shot 1 — 0.0–2.5 s — DON'T CRY · Juk
 In the hall of @Image1, Juk standing upright.
 Picture, in this order:
-- 1. 0.0–1.95 s: Juk, looking down just to the right of the lens: "อย่าร้องไห้สิจ๊ะที่รัก"
-- 2. 1.95–2.5 s: He raises his eyes to eye level, just to the right of the lens, and starts his next line.
+- 1. 0.0–1.95 s:
+  - Juk, to Aoy, looking down at her: "อย่าร้องไห้สิจ๊ะที่รัก"
+- 2. 1.95–2.5 s: He raises his eyes from Aoy to the head makeup artist, at eye level, and starts his next line.
 Camera: MCU of Juk, 160 cm high, eye level, 50mm lens, locked-off; the hall of @Image1 soft and slightly blurred behind him.
 
 Shot 2 — 2.5–4.0 s — WATERPROOF? · Juk, the head makeup artist
@@ -52,7 +56,7 @@ THE LAST FRAME
 MS over Juk's shoulder: the head makeup artist shaking his head, sorry.
 
 DIALOGUE, IN THIS ORDER
-1. Shot 1, @Audio1, JUK, looking down just to the right of the lens: "อย่าร้องไห้สิจ๊ะที่รัก"
+1. Shot 1, @Audio1, JUK, to Aoy: "อย่าร้องไห้สิจ๊ะที่รัก"
 2. Shot 2, @Audio1, JUK, to the head makeup artist: "อายไลเนอร์รุ่นนี้ไม่กันน้ำหรอ"
 ```
 
@@ -68,3 +72,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A1 mouth seen moving = user "เห็นปากขยับพูดจนจบ" · A17 内疚地摇头 = user "ส่ายหน้าแบบขอโทษ/รู้สึกผิด"
 - ด่านยกเว้น: A20 OTS ผ่านไหล่แจ็ค = user สั่ง · A23 guilty/sorry = user "ขอโทษ/รู้สึกผิด" · A8 "no, it is not waterproof" = ความหมายของการส่ายหน้า (กฎ 7)
 - ขอราคา v2: 35.5 แต้ม · key sb04-13-v2-q1-20261203 · quote 662721a8 (หมดอายุ 13:55Z)
+- v3 · user *"แกควรส่งภาพกว้างตำแหน่งทุกคนนะ ไม่ใช่บอกว่าก้มมองขวาเลนส์?"* → @Image1 = ตำแหน่งทุกคน + WHERE EVERYONE IS · บทพูดใส่ชื่อคนฟัง (to Aoy / to the head makeup artist) แทนทิศเลนส์
