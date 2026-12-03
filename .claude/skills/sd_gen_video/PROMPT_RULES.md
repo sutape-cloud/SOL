@@ -116,3 +116,9 @@
 - คัทที่คนฟังอยู่นอกเฟรม: ใส่รูปตำแหน่งทุกคน + WHERE EVERYONE IS แล้วเขียน `Juk, to Aoy, looking down at her: "..."` · ไม่ใช่ "looking down just to the right of the lens"
 - ข้อนี้ทับกฎ 1 เรื่อง "มองคนนอกเฟรมเขียนแค่ทิศเลนส์" เมื่อมีรูปตำแหน่งที่บอกว่าใครอยู่ตรงไหน
 - user 2026-12-03 SB04-13 *"แกควรส่งภาพกว้างตำแหน่งทุกคนนะ ไม่ใช่บอกว่าก้มมองขวาเลนส์?"*
+
+## 22 · อลิซหน้าแต่งหน้า (เรฟ `f4cb7681` / `d7225696` ปากแดง) ใส่ประโยคพูดแบบคนไทยใน GLOBAL ทุกครั้ง
+- `When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed, her lips moving small and soft; she never pushes her lips forward or rounds them.`
+- ที่มา: SB04-10 (หน้าแต่งหน้า) อลิซพูดทำปากจู๋/ห่อปากเยอะ ไม่เหมือนคนไทยพูด · ประโยค "speaks the way Thai people speak" มีใน SB04-3 ถึง 9 แต่หลุดตั้งแต่ SB04-10 ที่เขียน GLOBAL ใหม่
+- user 2026-12-03 *"หลังๆ อลิซ พูดชอบทำปากเยอะเกินคนไทยอะ"* · *"เป็นเฉพาะหน้าเมคอัพ มั้ง"*
+- ท่อน "never pushes…" ตัวเช็คจะขึ้น A8 → ลงด่านยกเว้นอ้างกฎข้อนี้
