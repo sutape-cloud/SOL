@@ -26,7 +26,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy's uncle has gone missing. Aoy has been crying on the sofa in the hall; the head makeup artist has been fanning her; the security chief has just reported to her.
 
 SCENE
-In the hall, Juk, Aoy, the head makeup artist and the security chief talk; then the security chief turns, raises his walkie-talkie and gives an order.
+In the hall, Aoy keeps crying over her missing uncle and, with a straight face, makes up more and more reasons to worry. Juk is at a loss at seeing her cry. The head makeup artist feels guilty that he never thought she would cry. The security chief takes every word she says seriously, so when she mentions the fish tank in the executive office, he acts at once.
 
 ACTIVE REFERENCES
 @Image1 — THE HALL, WITH AOY, JUK, THE HEAD MAKEUP ARTIST AND THE SECURITY CHIEF IN IT. THIS REFERENCE IS THE AUTHORITY FOR THE HALL AND FOR WHERE EVERYONE IS. THE BLUE PATCHES ARE ONLY MASKS: FACES AND CLOTHES COME ONLY FROM THEIR OWN REFERENCES BELOW.
@@ -97,3 +97,4 @@ DIALOGUE, IN THIS ORDER
   - ⚠ ภาพกว้างกว่า MS อลิซเล็กในเฟรม ดูน้ำตา/สีหน้าจากภาพย่อไม่ออก · ยังไม่ได้ฟังลิปซิงก์
 - v3 · user: แจ็คไม่มองอลิซ · *"จะเขียนทำไมว่า tries to comfort her ควรจะเขียนไปว่า พูดว่า "..." ไปเลย ไม่ต้องมาอธิบายความหมายของบทพูด"* → ทุกไลน์เป็น "X, to Y: ..." · ตัดคำอธิบายบท (comfort/answers/speaks to/very seriously) · SCENE ไม่เล่าบทซ้ำ
 - ขอราคา v3: 177.4 แต้ม · key sb04-12-v3-q1-20261203 · quote ddc14e27 (หมดอายุ 13:33Z)
+- v4 · SCENE เล่าเหตุผลจากแท็กบท + โน้ต user (user "น่าจะโอเค") · ยังไม่ขอราคา
