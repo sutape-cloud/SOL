@@ -55,7 +55,7 @@ Picture, in this order:
   - Guard L: "ครับผม"
   - Guard M: "ครับผม"
   - Guard R: "ครับผม"
-- 3. 2.4–3.4 s: The guards hurry off to search, each his own way. Guard L turns to his left and walks fast across the front of the frame, close to the camera, looking ahead, and out of the left side of the frame. Guard M waits a beat, then follows Guard L, close to the camera, looking ahead, out of the left side of the frame. Guard R turns to his right and walks fast close to the camera, looking ahead, out of the right side of the frame. As they go, Aoy is revealed on the cream sofa, as in @Image1: her eyes red and puffy, no tears running any more. Juk is looking at Aoy. The head makeup artist, beside her, is fanning her with a cream paper Chinese folding fan.
+- 3. 2.4–3.4 s: Guard L turns to his left and walks fast across the front of the frame, close to the camera, looking ahead, and out of the left side of the frame. Guard M waits a beat, then follows Guard L, close to the camera, looking ahead, out of the left side of the frame. Guard R turns to his right and walks fast close to the camera, looking ahead, out of the right side of the frame. As they go, Aoy is revealed on the cream sofa, as in @Image1: her eyes red and puffy, no tears running any more. Juk is looking at Aoy. The head makeup artist, beside her, is fanning her with a cream paper Chinese folding fan.
   - Guard L, emotion: 赶紧去找.
   - Guard M, emotion: 赶紧跟上.
   - Guard R, emotion: 赶紧去找.
