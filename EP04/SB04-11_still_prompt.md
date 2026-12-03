@@ -14,3 +14,4 @@ The four people stand and sit exactly where the coloured figures are drawn in im
 Natural, real, small expressions. Every person has two arms and two legs.
 
 - user v2: *"มีเรฟอลิซกี่เพ้าหน้าเดิม ไม่มีเมคอัพอยู่แล้ว"* → หน้า `01704622` + ชุด `b83bc530` (หน้าปิด) แทน f4cb7681/aaf3818a · ไม่เขียน "no makeup" (เรฟถืออยู่แล้ว) · *"หัวหน้ารปภ.มี วอ ในมือ แต่มองไปที่อลิซ แจ็คก็เช่นกัน กะเทยแค่พัดให้อลิซ ไม่ต้องซับน้ำตา"*
+- face ref 01704622 อยู่บัญชีอื่น (asset_not_authorized) → อัปใหม่ ref/18bc46ac (asset 3efba528) · ขอราคา v2b 2.4 · quote 3b2f03d5
