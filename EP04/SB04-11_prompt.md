@@ -100,3 +100,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A8 user สั่ง "อย่าเล่นเว่อ" (nobody overacts) · "ไม่มีน้ำตา" (no tears) · ประตูปิดตลอดที่ user ผ่านในตาราง · lips stay closed = มาตรฐานลิปซิงก์
 - ด่านยกเว้น: A1 ทิศเดินออก turns to his left/right ที่ user ผ่านในตาราง
 - ด่านยกเว้น: A23 crying = เหตุการณ์ก่อนหน้า · hurry = user "รีบ" · sobs/sobbing = user "สะอื้น"
+- ขอราคา v1: 159.7 แต้ม · key sb04-11-v1-q2-20261203 · quote ae0687ca (หมดอายุ 11:31Z)
