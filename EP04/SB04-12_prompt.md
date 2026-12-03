@@ -1,0 +1,88 @@
+# SB04-12 · ซีน 3-7 โถง · OTS ผ่านไหล่หัวหน้า รปภ. · แจ็คปลอบ · ไม่กันน้ำ · ตู้ปลา · หัวหน้าสั่งวอ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 20 วิ
+
+## REFS
+| ref | Mix Stage | อะไร |
+|---|---|---|
+| @Image1 | `51893541` | รูปตำแหน่ง user (โถง + ตำแหน่งทุกคน) |
+| @Image2 | `647d4b67` | อลิซ หน้าตรง ไม่แต่งหน้า |
+| @Image3 | `c87d5782` | อลิซ 3/4 ไม่แต่งหน้า |
+| @Image4 | `1cff7915` | อลิซ กี่เพ้าเต็มตัว หน้าปิด |
+| @Image5 | `a34d98fc` | แจ็ค หน้า |
+| @Image6 | `6bf2d2ca` | แจ็ค ชีท |
+| @Image7 | `f8d0e7d7` | ST-03 กะเทย |
+| @Image8 | `4e5b84cc` | SG-02 หัวหน้า รปภ. |
+| @Audio1 | `b2dda1be` | ไฟล์ user 19.6 วิ: แจ็ค 0.0–3.75 · (ส่ายหน้า) · อลิซ 4.4–9.1 · แจ็ค 9.3–11.0 · อลิซ 11.3–17.7 · หัวหน้า 17.9–19.5 |
+
+## PROMPT
+```
+GLOBAL STYLE
+Live-action microdrama, 16:9. Real people, a real place, natural skin. One shot, 20 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. The security chief is completely serious, and that is the joke. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct.
+
+LIP SYNC AND SOUND
+One voice file, @Audio1, played exactly once from 0.0 s. It holds, in this order: Juk, Aoy, Juk, Aoy, then the security chief. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the quiet real sound of the hall, the soft flutter of the fan, and Aoy's small sobs.
+
+BEFORE THIS VIDEO
+All of this has already happened before the first frame. Aoy's uncle has gone missing. Aoy has been crying on the sofa in the hall; the head makeup artist has been fanning her; the security chief has just reported to her.
+
+SCENE
+In the hall, Juk, at a loss at seeing Aoy cry, tries to comfort her and mutters to the head makeup artist about the eyeliner; the head makeup artist shakes his head. Aoy, sobbing, tells the security chief her uncle cannot swim; Juk answers that the building has no pool. Aoy tells the security chief about the big fish tank in the executive office; the security chief turns, raises his walkie-talkie and gives the order.
+
+ACTIVE REFERENCES
+@Image1 — THE HALL, WITH AOY, JUK, THE HEAD MAKEUP ARTIST AND THE SECURITY CHIEF IN IT. THIS REFERENCE IS THE AUTHORITY FOR THE HALL AND FOR WHERE EVERYONE IS. THE BLUE PATCHES ARE ONLY MASKS: FACES AND CLOTHES COME ONLY FROM THEIR OWN REFERENCES BELOW.
+@Image2 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image4 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
+@Image3 — HER FACE FROM THREE-QUARTER VIEW. 100% matches the reference for her face.
+@Image4 — HER FULL BODY, FROM THE FRONT AND BEHIND. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image2 AND @Image3.
+@Image5 — JUK: 28, Thai. 100% matches the reference, and @Image6 is the authority for what he is wearing today.
+@Image6 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image5.
+@Image7 — HEAD MAKEUP ARTIST: Thai, a fashionable kathoey in his thirties, the head makeup artist of the styling team. 100% matches the reference for his face, his body and his clothes, from the front, the side and behind.
+@Image8 — SECURITY CHIEF: Thai, middle-aged, the head of security of the building. 100% matches the reference for his face and his clothes.
+@Audio1 — JUK'S VOICE, AOY'S VOICE, AND AT THE END THE SECURITY CHIEF'S VOICE.
+
+SHOT-BY-SHOT
+Shot 1 — 0.0–20.0 s — THE FISH TANK · the security chief, Juk, Aoy, the head makeup artist
+In the hall of @Image1, everyone where they are in @Image1: Juk standing on the left, Aoy sitting on the cream sofa, the head makeup artist standing beside her, fanning her with a cream paper Chinese folding fan.
+Picture, in this order:
+- 1. 0.0–3.75 s: Juk stands upright the whole time, at a loss at seeing Aoy cry. He tries to comfort her, then turns to the head makeup artist and mutters to him.
+  - Juk: "อย่าร้องไห้สิจ๊ะที่รัก อายไลเนอร์รุ่นนี้ไม่กันน้ำหรอ"
+  - Emotion from the script: 手足无措，低声埋怨.
+  - Aoy sits sobbing softly, her eyes red and wet; not one tear runs down her cheeks.
+- 2. 3.75–4.4 s: The head makeup artist shakes his head in answer to Juk's question: no, it is not waterproof.
+- 3. 4.4–9.1 s: Aoy speaks mainly to the security chief, now and then turning to the head makeup artist.
+  - Aoy: "ลุงหนูก็ไม่กันน้ำ ตกน้ำก็จมเลย แกว่ายไม่เป็น"
+  - Emotion from the script: 哭腔浓重，一本正经胡说.
+  - Security chief, emotion: 同情地听着.
+  - Head makeup artist, emotion: 同情地听着.
+  - Juk, emotion: 有点无奈.
+- 4. 9.3–11.0 s: Juk answers her.
+  - Juk: "ตึกนี้ไม่มีสระน้ำนะ"
+  - Emotion from the script: 无语解释，试图安抚.
+- 5. 11.3–17.0 s: Aoy speaks to the security chief again. The head makeup artist keeps fanning her.
+  - Aoy: "มีคนบอก ว่าในห้องผู้บริหารน่ะ มีตู้ปลาใหญ่มาก ลุง อย่าเป็นอะไรไปนะ"
+  - Emotion from the script: 言之凿凿，随即嚎啕大哭.
+- 6. 17.0–17.9 s: As Aoy says the last words "อะไรไปนะ", the security chief turns round toward the camera, his face close to the lens and out of focus, and raises his walkie-talkie to his mouth; the focus pulls from the three of them to his face.
+- 7. 17.9–20.0 s: His face sharp, the security chief gives the order into his walkie-talkie, very seriously. Behind him, out of focus, Aoy sobs softly.
+  - Security chief: "เช็คตู้ปลาในห้องผู้บริหารด่วน"
+  - Emotion from the script: 如临大敌，对讲机紧急下令.
+Camera: MS over the security chief's shoulder, 160 cm high, eye level, 50mm lens, locked-off; the back of his head and his shoulder in the foreground, out of focus; Juk, Aoy and the head makeup artist in focus beyond him, in the hall of @Image1; at 17.0 s the focus pulls to the security chief's face.
+
+THE LAST FRAME
+MCU: the security chief, sharp, his walkie-talkie at his mouth, giving the order; behind him, out of focus, Juk, Aoy and the head makeup artist.
+
+DIALOGUE, IN THIS ORDER
+1. @Audio1, JUK: "อย่าร้องไห้สิจ๊ะที่รัก อายไลเนอร์รุ่นนี้ไม่กันน้ำหรอ"
+2. @Audio1, AOY: "ลุงหนูก็ไม่กันน้ำ ตกน้ำก็จมเลย แกว่ายไม่เป็น"
+3. @Audio1, JUK: "ตึกนี้ไม่มีสระน้ำนะ"
+4. @Audio1, AOY: "มีคนบอก ว่าในห้องผู้บริหารน่ะ มีตู้ปลาใหญ่มาก ลุง อย่าเป็นอะไรไปนะ"
+5. @Audio1, SECURITY CHIEF: "เช็คตู้ปลาในห้องผู้บริหารด่วน"
+```
+
+## CHANGE LOG
+- v1 · ก๊อปจาก `SB04-11_prompt.md` แล้วเขียนทับ · คัทเดียว 20 วิ · เสียงไฟล์ user ไฟล์เดียว (ตัด "วอสอง" แล้ว)
+- โน้ต user: OTS ผ่านไหล่หัวหน้า · กะเทยส่ายหน้า · อลิซพูดกับหัวหน้าเป็นหลัก หันกะเทยบ้าง · หัวหน้า+กะเทยเห็นใจ · แจ็คเซ็งนิดๆ ไม่เว่อ · แจ็คยืนตลอด ทำตัวไม่ถูกเพราะเห็นอลิซร้อง · ไม่มีน้ำตาไหล (ไม่ให้ซ้ำคัทที่แล้ว) · หัวหน้าหันตอน "อะไรไปนะ" เบลอแล้วชิฟโฟกัสมาหน้า
+- ด่านยกเว้น: A8 nobody overacts = user "อย่าเว่อ" · "no, it is not waterproof" = ความหมายของการส่ายหน้า (กฎ 7)
+- ด่านยกเว้น: A1 tear/cheeks = user "อย่ามีน้ำตาไหล" · face close to lens / focus to his face = user "เบลอ ชิฟโฟกัสมาที่หน้าเขา" · walkie at mouth = user "ยกวอขึ้นสั่ง"
+- ด่านยกเว้น: A23 crying (BEFORE) = เหตุการณ์ก่อนหน้า · at a loss = user "ทำตัวไม่ถูก" · sobs = บท/user "สะอื้น" · very seriously = user "สั่งงานแบบซีเรียส"
+- ด่านยกเว้น: A20 OTS ผ่านไหล่หัวหน้า = user สั่ง
+- ด่านยกเว้น: A16 บรรทัด AOY = ทะเบียน + ต่อท้าย HER FACE FROM THE FRONT (แบบ SB04-11 ที่ผ่าน)
+- ด่านยกเว้น: A17 แท็ก 6 ตัวจากบท (SCRIPT_EP13_from_gdoc.txt) · 同情地听着 / 有点无奈 = โน้ต user "เห็นใจ" / "เซ็งเล็กน้อย" ผ่านตารางแล้ว
