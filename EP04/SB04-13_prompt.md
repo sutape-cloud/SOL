@@ -81,3 +81,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A25 BEFORE/WHERE EVERYONE IS เอ่ยอลิซ+กะเทยที่ไม่อยู่ในคัท 1 = user สั่งให้ใช้ภาพกว้างตำแหน่งทุกคนแทนทิศเลนส์ (กฎ 1 ข้อยกเว้น) · ใส่ "Only the people named in each shot are in its frame." กันลากเข้าเฟรม
 - v3 · user *"แกควรส่งภาพกว้างตำแหน่งทุกคนนะ ไม่ใช่บอกว่าก้มมองขวาเลนส์?"* → @Image1 = ตำแหน่งทุกคน + WHERE EVERYONE IS · เขียน "to Aoy, looking down at her" · *"คัท 2 ไม่เอาผ่านไหล่ เปลี่ยนเป็นผ่านเอวไป เห็น อลิซ+กะเทย"* → MS past Juk's waist + เรฟอลิซ 3 ใบ
 - ด่านยกเว้น: A8/A1 not one tear = user "ไม่มีน้ำตาไหล" · A20 past Juk's waist = user สั่ง
+- ด่านยกเว้น: A25 BEFORE เอ่ยอลิซ/กะเทย = user ให้ใช้รูปตำแหน่งทุกคน (กฎ 21) · คัท 1 เป็น MCU แจ็คแน่น · A16 บรรทัด AOY แบบ SB04-11 · A17/A23 เหมือน v2
