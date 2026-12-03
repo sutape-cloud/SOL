@@ -26,7 +26,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy's uncle has gone missing. Aoy has been crying on the sofa in the hall; the head makeup artist has been fanning her; the security chief has just reported to her.
 
 SCENE
-In the hall, Juk, Aoy, the head makeup artist and the security chief, then the security chief turns, raises his walkie-talkie and gives an order.
+In the hall, Juk, Aoy, the head makeup artist and the security chief talk; then the security chief turns, raises his walkie-talkie and gives an order.
 
 ACTIVE REFERENCES
 @Image1 — THE HALL, WITH AOY, JUK, THE HEAD MAKEUP ARTIST AND THE SECURITY CHIEF IN IT. THIS REFERENCE IS THE AUTHORITY FOR THE HALL AND FOR WHERE EVERYONE IS. THE BLUE PATCHES ARE ONLY MASKS: FACES AND CLOTHES COME ONLY FROM THEIR OWN REFERENCES BELOW.
