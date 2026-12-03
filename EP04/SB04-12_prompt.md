@@ -47,7 +47,8 @@ Picture, in this order:
   - Juk: "อย่าร้องไห้สิจ๊ะที่รัก อายไลเนอร์รุ่นนี้ไม่กันน้ำหรอ"
   - Emotion from the script: 手足无措，低声埋怨.
   - Aoy sits sobbing softly, her eyes red and wet; not one tear runs down her cheeks.
-- 2. 3.75–4.4 s: The head makeup artist shakes his head in answer to Juk's question: no, it is not waterproof.
+- 2. 3.75–4.4 s: The head makeup artist shakes his head in answer to Juk's question: no, it is not waterproof. He feels guilty: he never thought Aoy would cry, so he did not bring the waterproof one.
+  - Head makeup artist, emotion: 内疚地摇头.
 - 3. 4.4–9.1 s: Aoy speaks mainly to the security chief, now and then turning to the head makeup artist.
   - Aoy: "ลุงหนูก็ไม่กันน้ำ ตกน้ำก็จมเลย แกว่ายไม่เป็น"
   - Emotion from the script: 哭腔浓重，一本正经胡说.
@@ -87,3 +88,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A16 บรรทัด AOY = ทะเบียน + ต่อท้าย HER FACE FROM THE FRONT (แบบ SB04-11 ที่ผ่าน)
 - ด่านยกเว้น: A17 แท็ก 6 ตัวจากบท (SCRIPT_EP13_from_gdoc.txt) · 同情地听着 / 有点无奈 = โน้ต user "เห็นใจ" / "เซ็งเล็กน้อย" ผ่านตารางแล้ว
 - ขอราคา v1: 177.4 แต้ม · key sb04-12-v1-q1-20261203 · quote d2357dfe (หมดอายุ 13:04Z)
+- v2 · user *"กะเทยส่ายหน้าแบบ รู้สึกผิดนะ ที่ไม่คิดว่าอลิซจะร้องไห้ เลยไม่ได้เตรียมของมา … ไม่เอาส่ายหน้าเป็นหุ่นยนต์"* → เติมเหตุผล + แท็ก 内疚地摇头 (ส่ายหน้าอย่างรู้สึกผิด)
