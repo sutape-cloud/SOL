@@ -54,3 +54,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A1 lips synced = มาตรฐานลิปซิงก์ · raises his eyes to eye level = user "เงยขึ้นมาถามกะเทย(ระดับสายตา)"
 - ด่านยกเว้น: A23 sobbing/crying = บท "สะอื้น/ร้องไห้" · at a loss = user "ทำตัวไม่ถูก"
 - ด่านยกเว้น: A17 手足无措，低声埋怨 = แท็กจากบท (SCRIPT_EP13_from_gdoc.txt)
+- ขอราคา v1: 35.5 แต้ม · key sb04-13-v1-q1-20261203 · quote e16498c4 (หมดอายุ 13:49Z)
