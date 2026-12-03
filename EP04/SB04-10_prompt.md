@@ -50,16 +50,12 @@ Camera: MCU, inside the wardrobe, 150 cm high, eye level, 35mm lens, locked-off,
 Shot 4 — 8.8–15.0 s — ALL ALONE · Aoy
 In the dressing room of @Image1 and @Image2.
 Picture, in this order:
-- 7. 8.8–10.0 s: Over Aoy's right shoulder, she opens the double doors of the left-hand wardrobe on the far wall: it is packed full, from top to bottom, with opaque plastic storage boxes in mixed colours, their contents hidden.
+- 7. 8.8–10.0 s: Over her shoulder, she opens the left-hand wardrobe: it is packed full of opaque plastic storage boxes in mixed colours.
   - Aoy, emotion: 慌了.
-- 8. 10.0–11.5 s: She turns round toward the camera and walks slowly to the middle of the room, lost; behind her, the two wardrobes stand open.
-  - Aoy, emotion: 茫然.
-- 9. 11.5–14.0 s: In the middle of the room, a short montage: the camera circles around her, and the film cuts each time her face comes round to the camera. Her face slowly goes from lost to worried that something bad has happened to her uncle, then to fear that he is upset at her for shutting him in the wardrobe.
-  - Aoy, emotion: 担忧→不安.
-- 10. 14.0–15.0 s: The camera stops, close on her face; her eyes just a little moist, she softly calls him, as if to herself.
+- 8. 10.0–15.0 s: She turns and wanders to the middle of the room, lost and more and more worried, the camera circling her in a few quick cuts on her face. It comes to rest close on her face as she softly calls him.
   - Aoy: "ลุง"
-  - Aoy, emotion: 眼眶微湿，失神地轻唤.
-Camera: MS over her right shoulder at the left-hand wardrobe; then she walks toward the camera; then the camera circles her in the middle of the room, with quick cuts on her face; it ends in CU, 150 cm high, eye level, locked-off.
+  - Aoy, emotion: 茫然→担忧→不安，眼眶微湿，失神地轻唤.
+Camera: free and playful, in the spirit of Amélie; it ends in CU on her face.
 
 THE LAST FRAME
 CU: Aoy in the middle of the dressing room, her eyes a little moist, softly calling, the two open wardrobes soft behind her.
@@ -81,6 +77,7 @@ DIALOGUE, IN THIS ORDER
 | `慌了` | เริ่มลน | ผมเสนอ |
 | `茫然` | งง | user *"เดินออกมา อย่างงงๆ"* |
 | `担忧→不安` | กังวล → ใจไม่ดี | user *"กังวลว่าจะเกิดเรื่องร้ายกับวิน … ไม่ชอบที่โดนเธอแกล้งจับใส่ตู้"* |
+| `茫然→担忧→不安，眼眶微湿，失神地轻唤` | งง → กังวล → ใจไม่ดี ตาซึมนิดๆ เรียกเบาๆ เหมือนเพ้อ | รวมแท็ก 3 ตัวด้านบน (user ให้ย่อคัท 4) |
 | `眼眶微湿，失神地轻唤` | ตาซึมนิดๆ เรียกเบาๆ เหมือนเพ้อ | user *"น้ำตาซึม อย่าเยอะนะ มันจะดูเว่อ"* |
 
 ก๊อปจาก `SB04-9_prompt.md`
@@ -97,3 +94,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A8 "No answer" / "nobody inside" = บีตที่ user สั่ง (เงียบ · ตู้ว่าง) · A1 "eyes a little moist" + "as if to herself" = user *"น้ำตาซึม อย่าเยอะ"* / *"เหมือนเพ้อ"* · A20 ตำแหน่งกล้องคัท 2 = user สั่ง · A16 AOY = บรรทัด C2 3/4 ในทะเบียน
 - ด่านยกเว้นเพิ่ม: A23 บรรทัดเสียง (playful sound effects / sad lonely music) = user สั่งซาวด์ · A24 "steps out of the frame" = ทางออกที่ user สั่ง ไม่ได้เอ่ยของนอกเฟรม
 - ขอราคา V1: 133.1 แต้ม · 15 วิ · key `sb04-10-v1-15s-amelie` · quote `9372d0b7`
+- user *"คัท 4 เขียนบอกมากไป กลัวจะไม่ได้สไตล์ amelie"* → ย่อคัท 4 เหลือ 2 บีต ไม่สั่งทีละท่า ให้กล้องเล่นแบบ Amélie เอง · ตัด "eyes just a little moist" ออกจากบีต (เหลือในแท็ก)
