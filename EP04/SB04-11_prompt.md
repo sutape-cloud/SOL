@@ -22,7 +22,7 @@ GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 15 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. The security chief is completely serious, and that is the joke. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-Two voice files, each played exactly once. @Audio1, from 0.0 s, is the security chief's order at the start of Shot 1. @Audio2, from 4.1 s, holds the security chief's report, in Shot 1, then Aoy's line, in Shot 2. Each speaker's lips are synced to their own voice; everyone else's lips stay closed, except for the guards' short answer described in Shot 1, which is not in the file: add it. Otherwise only the quiet real sound of the hall, quick footsteps, and Aoy's small sobs at the end.
+Two voice files, each played exactly once. @Audio1, from 0.0 s, is the security chief's order at the start of Shot 1. @Audio2, from 4.1 s, holds the security chief's report, in Shot 1, then Aoy's line, in Shot 2. Each speaker's lips are synced to their own voice; everyone else's lips stay closed, except for the guards' short answer described in Shot 1, which is in neither voice file: add it. Otherwise only the quiet real sound of the hall, quick footsteps, and Aoy's small sobs at the end.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy's uncle has gone missing. Aoy has been crying on the sofa in the hall; the head makeup artist has been fanning her.
@@ -84,7 +84,7 @@ CU: Aoy on the sofa, sobbing softly, no tears; the head makeup artist beside her
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, SECURITY CHIEF: "พวกเรารีบระดมทีมออกตามหาด่วน"
-2. Shot 1, added (not in @Audio1), GUARD L, GUARD M, GUARD R, at the same moment: "ครับผม"
+2. Shot 1, added (in neither voice file), GUARD L, GUARD M, GUARD R, at the same moment: "ครับผม"
 3. Shot 1, @Audio2, SECURITY CHIEF: his report
 4. Shot 2, @Audio2, AOY: "ลุง ไม่ใช่ 60 นะ ฮือ ฮือ"
 ```
