@@ -73,3 +73,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A20 OTS ผ่านไหล่แจ็ค = user สั่ง · A23 guilty/sorry = user "ขอโทษ/รู้สึกผิด" · A8 "no, it is not waterproof" = ความหมายของการส่ายหน้า (กฎ 7)
 - ขอราคา v2: 35.5 แต้ม · key sb04-13-v2-q1-20261203 · quote 662721a8 (หมดอายุ 13:55Z)
 - v3 · user *"แกควรส่งภาพกว้างตำแหน่งทุกคนนะ ไม่ใช่บอกว่าก้มมองขวาเลนส์?"* → @Image1 = ตำแหน่งทุกคน + WHERE EVERYONE IS · บทพูดใส่ชื่อคนฟัง (to Aoy / to the head makeup artist) แทนทิศเลนส์
+- ด่านยกเว้น: A25 BEFORE/WHERE EVERYONE IS เอ่ยอลิซ+กะเทยที่ไม่อยู่ในคัท 1 = user สั่งให้ใช้ภาพกว้างตำแหน่งทุกคนแทนทิศเลนส์ (กฎ 1 ข้อยกเว้น) · ใส่ "Only the people named in each shot are in its frame." กันลากเข้าเฟรม
