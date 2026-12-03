@@ -26,7 +26,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy's uncle has gone missing. Aoy has been crying on the sofa in the hall; the head makeup artist has been fanning her; the security chief has just reported to her.
 
 SCENE
-In the hall, Juk, at a loss at seeing Aoy cry, tries to comfort her and mutters to the head makeup artist about the eyeliner; the head makeup artist shakes his head. Aoy, sobbing, tells the security chief her uncle cannot swim; Juk answers that the building has no pool. Aoy tells the security chief about the big fish tank in the executive office; the security chief turns, raises his walkie-talkie and gives the order.
+In the hall, Juk, Aoy, the head makeup artist and the security chief, then the security chief turns, raises his walkie-talkie and gives an order.
 
 ACTIVE REFERENCES
 @Image1 — THE HALL, WITH AOY, JUK, THE HEAD MAKEUP ARTIST AND THE SECURITY CHIEF IN IT. THIS REFERENCE IS THE AUTHORITY FOR THE HALL AND FOR WHERE EVERYONE IS. THE BLUE PATCHES ARE ONLY MASKS: FACES AND CLOTHES COME ONLY FROM THEIR OWN REFERENCES BELOW.
@@ -43,27 +43,28 @@ SHOT-BY-SHOT
 Shot 1 — 0.0–20.0 s — THE FISH TANK · the security chief, Juk, Aoy, the head makeup artist
 In the hall of @Image1, everyone where they are in @Image1: Juk standing on the left, Aoy sitting on the cream sofa, the head makeup artist standing beside her, fanning her with a cream paper Chinese folding fan.
 Picture, in this order:
-- 1. 0.0–3.75 s: Juk stands upright the whole time, at a loss at seeing Aoy cry. He tries to comfort her, then turns to the head makeup artist and mutters to him.
-  - Juk: "อย่าร้องไห้สิจ๊ะที่รัก อายไลเนอร์รุ่นนี้ไม่กันน้ำหรอ"
+- 1. 0.0–3.75 s: Juk stands upright the whole time, at a loss at seeing Aoy cry.
+  - Juk, to Aoy: "อย่าร้องไห้สิจ๊ะที่รัก"
+  - Juk, to the head makeup artist: "อายไลเนอร์รุ่นนี้ไม่กันน้ำหรอ"
   - Emotion from the script: 手足无措，低声埋怨.
   - Aoy sits sobbing softly, her eyes red and wet; not one tear runs down her cheeks.
 - 2. 3.75–4.4 s: The head makeup artist shakes his head in answer to Juk's question: no, it is not waterproof. He feels guilty: he never thought Aoy would cry, so he did not bring the waterproof one.
   - Head makeup artist, emotion: 内疚地摇头.
-- 3. 4.4–9.1 s: Aoy speaks mainly to the security chief, now and then turning to the head makeup artist.
-  - Aoy: "ลุงหนูก็ไม่กันน้ำ ตกน้ำก็จมเลย แกว่ายไม่เป็น"
+- 3. 4.4–9.1 s: Now and then Aoy turns to the head makeup artist.
+  - Aoy, to the security chief: "ลุงหนูก็ไม่กันน้ำ ตกน้ำก็จมเลย แกว่ายไม่เป็น"
   - Emotion from the script: 哭腔浓重，一本正经胡说.
   - Security chief, emotion: 同情地听着.
   - Head makeup artist, emotion: 同情地听着.
   - Juk, emotion: 有点无奈.
-- 4. 9.3–11.0 s: Juk answers her.
-  - Juk: "ตึกนี้ไม่มีสระน้ำนะ"
+- 4. 9.3–11.0 s:
+  - Juk, to Aoy: "ตึกนี้ไม่มีสระน้ำนะ"
   - Emotion from the script: 无语解释，试图安抚.
-- 5. 11.3–17.0 s: Aoy speaks to the security chief again. The head makeup artist keeps fanning her.
-  - Aoy: "มีคนบอก ว่าในห้องผู้บริหารน่ะ มีตู้ปลาใหญ่มาก ลุง อย่าเป็นอะไรไปนะ"
+- 5. 11.3–17.0 s: The head makeup artist keeps fanning Aoy.
+  - Aoy, to the security chief: "มีคนบอก ว่าในห้องผู้บริหารน่ะ มีตู้ปลาใหญ่มาก ลุง อย่าเป็นอะไรไปนะ"
   - Emotion from the script: 言之凿凿，随即嚎啕大哭.
 - 6. 17.0–17.9 s: As Aoy says the last words "อะไรไปนะ", the security chief turns round toward the camera, his face close to the lens and out of focus, and raises his walkie-talkie to his mouth; the focus pulls from the three of them to his face.
-- 7. 17.9–20.0 s: His face sharp, the security chief gives the order into his walkie-talkie, very seriously. Behind him, out of focus, Aoy sobs softly.
-  - Security chief: "เช็คตู้ปลาในห้องผู้บริหารด่วน"
+- 7. 17.9–20.0 s: His face sharp. Behind him, out of focus, Aoy sobs softly.
+  - Security chief, into his walkie-talkie: "เช็คตู้ปลาในห้องผู้บริหารด่วน"
   - Emotion from the script: 如临大敌，对讲机紧急下令.
 Camera: MS over the security chief's shoulder, 160 cm high, eye level, 50mm lens, locked-off; the back of his head and his shoulder in the foreground, out of focus; Juk, Aoy and the head makeup artist in focus beyond him, in the hall of @Image1; at 17.0 s the focus pulls to the security chief's face.
 
@@ -71,11 +72,11 @@ THE LAST FRAME
 MCU: the security chief, sharp, his walkie-talkie at his mouth, giving the order; behind him, out of focus, Juk, Aoy and the head makeup artist.
 
 DIALOGUE, IN THIS ORDER
-1. @Audio1, JUK: "อย่าร้องไห้สิจ๊ะที่รัก อายไลเนอร์รุ่นนี้ไม่กันน้ำหรอ"
-2. @Audio1, AOY: "ลุงหนูก็ไม่กันน้ำ ตกน้ำก็จมเลย แกว่ายไม่เป็น"
-3. @Audio1, JUK: "ตึกนี้ไม่มีสระน้ำนะ"
-4. @Audio1, AOY: "มีคนบอก ว่าในห้องผู้บริหารน่ะ มีตู้ปลาใหญ่มาก ลุง อย่าเป็นอะไรไปนะ"
-5. @Audio1, SECURITY CHIEF: "เช็คตู้ปลาในห้องผู้บริหารด่วน"
+1. @Audio1, JUK, to Aoy: "อย่าร้องไห้สิจ๊ะที่รัก" — then to the head makeup artist: "อายไลเนอร์รุ่นนี้ไม่กันน้ำหรอ"
+2. @Audio1, AOY, to the security chief: "ลุงหนูก็ไม่กันน้ำ ตกน้ำก็จมเลย แกว่ายไม่เป็น"
+3. @Audio1, JUK, to Aoy: "ตึกนี้ไม่มีสระน้ำนะ"
+4. @Audio1, AOY, to the security chief: "มีคนบอก ว่าในห้องผู้บริหารน่ะ มีตู้ปลาใหญ่มาก ลุง อย่าเป็นอะไรไปนะ"
+5. @Audio1, SECURITY CHIEF, into his walkie-talkie: "เช็คตู้ปลาในห้องผู้บริหารด่วน"
 ```
 
 ## CHANGE LOG
@@ -94,3 +95,4 @@ DIALOGUE, IN THIS ORDER
 - ผล V1 (insert ab2ca91e · 20.04 วิ · EP04/SB04-12_V1.mp4): คัทเดียวไม่มีตัด
   - ✓ OTS ผ่านไหล่หัวหน้า · แจ็คยืนซ้าย · อลิซบนโซฟา · กะเทยพัด · ~17 วิ หัวหน้าหันมา ยกวอ โฟกัสชิฟมาหน้า สั่งวอ
   - ⚠ ภาพกว้างกว่า MS อลิซเล็กในเฟรม ดูน้ำตา/สีหน้าจากภาพย่อไม่ออก · ยังไม่ได้ฟังลิปซิงก์
+- v3 · user: แจ็คไม่มองอลิซ · *"จะเขียนทำไมว่า tries to comfort her ควรจะเขียนไปว่า พูดว่า "..." ไปเลย ไม่ต้องมาอธิบายความหมายของบทพูด"* → ทุกไลน์เป็น "X, to Y: ..." · ตัดคำอธิบายบท (comfort/answers/speaks to/very seriously) · SCENE ไม่เล่าบทซ้ำ
