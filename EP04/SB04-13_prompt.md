@@ -55,7 +55,7 @@ Picture, in this order:
   - Emotion from the script: 手足无措，低声埋怨.
 - 4. 3.7–4.0 s: The head makeup artist shakes his head in answer to Juk's question: no, it is not waterproof; sorry.
   - Head makeup artist, emotion: 内疚地摇头.
-Camera: MS past Juk's waist, 110 cm high, 35mm lens, locked-off; the side of Juk's white suit at his waist in the foreground, out of focus; Aoy on the sofa and the head makeup artist standing beside her in focus beyond; the hall of @Image1 behind.
+Camera: MS past Juk's waist, 110 cm high, 35mm lens, locked-off; Juk's side at his waist in the foreground, out of focus; Aoy on the sofa and the head makeup artist standing beside her in focus beyond; the hall of @Image1 behind.
 
 THE LAST FRAME
 MS past Juk's waist: Aoy on the sofa, sobbing softly; the head makeup artist beside her, shaking his head, sorry.
