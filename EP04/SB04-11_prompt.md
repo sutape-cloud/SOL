@@ -1,5 +1,5 @@
 # SB04-11 · ซีน 3-7 โถง · หัวหน้า รปภ. สั่งลูกน้อง + รายงาน · CU อลิซสะอื้น
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 18 วิ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 15 วิ
 
 ## REFS
 | ref | Mix Stage | อะไร |
@@ -13,15 +13,16 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image7 | `f8d0e7d7` | ST-03 หัวหน้าช่างแต่งหน้า (กะเทย) |
 | @Image8 | `4e5b84cc` | SG-02 หัวหน้า รปภ. |
 | @Image9 | `8c7c3451` | ลูกน้อง รปภ. คน 1, 2, 6 จากชีท SG-01 (ครอปเรียงซ้าย→ขวา = L, M, R) |
-| @Audio1 | `be905f64` | มิกซ์ 18 วิ: สั่ง 0.0–1.8 · ไลน์หัวหน้า 4.4–12.7 · อลิซ 13.0–16.1 |
+| @Audio1 | `81fc4890` | ไฟล์ user: หัวหน้าสั่ง "พวกเรารีบระดมทีมออกตามหาด่วน" 2.1 วิ · เล่นที่ 0.0 |
+| @Audio2 | `e841f18f` | ไฟล์ user 8.6 วิ: หัวหน้ารายงาน 0.3–5.1 + อลิซ "ลุง ไม่ใช่ 60 นะ ฮือ ฮือ" 5.5–8.5 · เล่นที่ 4.1 → หัวหน้า 4.4–9.2 · อลิซ 9.6–12.6 |
 
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 18 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. The security chief is completely serious, and that is the joke. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 15 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. The security chief is completely serious, and that is the joke. The hall is lit by the soft daylight from the tall windows and the warm hidden lights along the edge of the ceiling. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file, @Audio1, played exactly once from 0.0 s. It holds the security chief's order at the start of Shot 1, then the security chief's report later in Shot 1, then Aoy's line in Shot 2. Each speaker's lips are synced to their own voice; everyone else's lips stay closed, except for the guards' short answer described in Shot 1, which is not in the file: add it. Otherwise only the quiet real sound of the hall, quick footsteps, and Aoy's small sobs at the end.
+Two voice files, each played exactly once. @Audio1, from 0.0 s, is the security chief's order at the start of Shot 1. @Audio2, from 4.1 s, holds the security chief's report, in Shot 1, then Aoy's line, in Shot 2. Each speaker's lips are synced to their own voice; everyone else's lips stay closed, except for the guards' short answer described in Shot 1, which is not in the file: add it. Otherwise only the quiet real sound of the hall, quick footsteps, and Aoy's small sobs at the end.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy's uncle has gone missing. Aoy has been crying on the sofa in the hall; the head makeup artist has been fanning her.
@@ -39,10 +40,11 @@ ACTIVE REFERENCES
 @Image7 — HEAD MAKEUP ARTIST: Thai, a fashionable kathoey in his thirties, the head makeup artist of the styling team. 100% matches the reference for his face, his body and his clothes, from the front, the side and behind.
 @Image8 — SECURITY CHIEF: Thai, middle-aged, the head of security of the building. 100% matches the reference for his face and his clothes.
 @Image9 — SECURITY GUARDS: three Thai security guards of the building, each with his own face; from the left of the picture to the right: GUARD L, GUARD M, GUARD R. 100% matches the reference for their faces and their clothes.
-@Audio1 — THE SECURITY CHIEF'S VOICE, THEN AOY'S VOICE.
+@Audio1 — THE SECURITY CHIEF'S VOICE, HIS ORDER.
+@Audio2 — THE SECURITY CHIEF'S VOICE, THEN AOY'S VOICE.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–12.7 s — SEARCH AT ONCE · the security chief, Guard L, Guard M, Guard R, Aoy, Juk, the head makeup artist
+Shot 1 — 0.0–9.4 s — SEARCH AT ONCE · the security chief, Guard L, Guard M, Guard R, Aoy, Juk, the head makeup artist
 In the hall of @Image1.
 Picture, in this order:
 - 1. 0.0–1.8 s: The security chief stands on the right of the frame and gives his three guards the order. Guard L, Guard M and Guard R stand in a row close to the camera, their backs to the camera, listening; they hide Aoy completely. Juk stands on the left as in @Image1. The head makeup artist is partly hidden behind the guards.
@@ -60,18 +62,18 @@ Picture, in this order:
   - Guard M, emotion: 赶紧跟上.
   - Guard R, emotion: 赶紧去找.
 - 4. 3.4–4.4 s: The security chief, a walkie-talkie in his hand, walks to his place by the walnut pillar, exactly as in @Image1, and turns to Aoy.
-- 5. 4.4–12.7 s: The security chief reports to Aoy. Juk and Aoy listen. The head makeup artist keeps fanning Aoy.
-  - Security chief: his report, from @Audio1.
+- 5. 4.4–9.4 s: The security chief reports to Aoy. Juk and Aoy listen. The head makeup artist keeps fanning Aoy.
+  - Security chief: his report, from @Audio2.
   - Security chief, emotion: 郑重汇报.
 Camera: MS, 150 cm high, eye level, 35mm lens, locked-off; a little wider than @Image1 at the start; by the end of the shot everyone is exactly where they are in @Image1.
 The dressing-room door stays shut for the whole shot; nobody goes in or out of it.
 
-Shot 2 — 12.7–18.0 s — NOT 60 · Aoy, the head makeup artist
+Shot 2 — 9.4–15.0 s — NOT 60 · Aoy, the head makeup artist
 In the hall of @Image1, Aoy on the cream sofa.
 Picture, in this order:
-- 6. 12.7–15.0 s: Aoy answers the security chief.
+- 6. 9.4–11.6 s: Aoy answers the security chief.
   - Aoy: "ลุง ไม่ใช่ 60 นะ"
-- 7. 15.0–18.0 s: She goes on into small sobs, "ฮือ ฮือ", her shoulders shaking, no tears. The moment she starts to sob, the head makeup artist, standing beside her as in @Image1, fans her quickly.
+- 7. 11.6–15.0 s: She goes on into small sobs, "ฮือ ฮือ", her shoulders shaking, no tears. The moment she starts to sob, the head makeup artist, standing beside her as in @Image1, fans her quickly.
   - Aoy: "ฮือ ฮือ"
   - Aoy, emotion: 委屈地小声抽泣，不夸张.
   - Head makeup artist, emotion: 赶紧扇风，自然不夸张.
@@ -83,8 +85,8 @@ CU: Aoy on the sofa, sobbing softly, no tears; the head makeup artist beside her
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, SECURITY CHIEF: "พวกเรารีบระดมทีมออกตามหาด่วน"
 2. Shot 1, added (not in @Audio1), GUARD L, GUARD M, GUARD R, at the same moment: "ครับผม"
-3. Shot 1, @Audio1, SECURITY CHIEF: his report
-4. Shot 2, @Audio1, AOY: "ลุง ไม่ใช่ 60 นะ ฮือ ฮือ"
+3. Shot 1, @Audio2, SECURITY CHIEF: his report
+4. Shot 2, @Audio2, AOY: "ลุง ไม่ใช่ 60 นะ ฮือ ฮือ"
 ```
 
 ## CHANGE LOG
@@ -101,3 +103,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A1 ทิศเดินออก turns to his left/right ที่ user ผ่านในตาราง
 - ด่านยกเว้น: A23 crying = เหตุการณ์ก่อนหน้า · hurry = user "รีบ" · sobs/sobbing = user "สะอื้น"
 - ขอราคา v1: 159.7 แต้ม · key sb04-11-v1-q2-20261203 · quote ae0687ca (หมดอายุ 11:31Z)
+- v2 · user *"แยกเสียงให้ ทำไมไปทำรวมวะ"* *"ใช้ไฟล์ที่กูส่งให้"* → 2 ไฟล์ของ user ตรงๆ ไม่มิกซ์ · ไฟล์ 2 มีไลน์อลิซอยู่แล้ว (มิกซ์เก่าซ้ำไลน์อลิซ) · ถอด be905f64 · 15 วิ
