@@ -17,3 +17,4 @@ Natural, real, small expressions. Every person has two arms and two legs.
 - face ref 01704622 อยู่บัญชีอื่น (asset_not_authorized) → อัปใหม่ ref/18bc46ac (asset 3efba528) · ขอราคา v2b 2.4 · quote 3b2f03d5
 - user *"ไปหาสิว่า SB03-02_V1_SEL ใช้เรฟไหน"* → SB03-2 ใช้ `647d4b67` (Aoy C2 X CU หน้าตรง · asset b7e25740 · ref/5b82f441) + `c87d5782` (C2 X CU 3Q · asset 2d1cb255 · ref/ae6f998a) + `de7e4e99` (ชุด) = กี่เพ้า หน้าไม่แต่ง ✓ · v3: image3 647d4b67 · image4 c87d5782 · image5 ชุด b83bc530 · 6 แจ็คหน้า · 7 แจ็คชีท · 8 ST03 · 9 SG02 · ตัดหน้า 01704622 (เสื้อเทา) ทิ้ง
 - ขอราคา v3: 2.6 แต้ม · key sb04-11-still-seedream-v3 · quote 4795496a
+- ยิง v3: run 7cd50478 · 2.6 · `EP04/refs/SB04-11_still_seedream_v3.png`
