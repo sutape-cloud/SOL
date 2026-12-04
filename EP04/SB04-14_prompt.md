@@ -151,3 +151,4 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v8b (แก้เลขข้อ): 168.6 แต้ม · key sb04-14-v8b-q1-20261204 · quote ac99818d (หมดอายุ 08:56Z) · quote f3f00935 ไม่ใช้
 - ยิง v8b (user "ยิง"): run ab92a400 · 168.6 แต้ม
 - ❌ run ab92a400 ล้มรอบ 6: execution_preparation_deadline (~23 นาที) · คืนแต้ม 168.6 แล้ว · เรฟ 10 + เสียง 2 ก็ยังล้ม · ไม่ยิงซ้ำเอง รอ user
+- ยิงใหม่ v8b (user "ยิงใหม่"): quote eb1adbb7 168.6 · key sb04-14-v8b-retry1-20261204 · run 2993f3d3 · พร้อมป์+เรฟเดิมทุกอย่าง
