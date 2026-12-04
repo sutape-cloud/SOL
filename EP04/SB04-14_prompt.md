@@ -8,9 +8,9 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image2 | `72b74ce5` | ภาพนิ่ง v2 มุมโซฟาแดด + อลิซ กะเทย ST-01 ST-02 นั่ง (user ผ่าน) · bg + ตำแหน่ง คัท 2, 3 |
 | @Image3 | `1b11b860` | ทิน |
 | @Image4 / 5 | `a34d98fc` / `6bf2d2ca` | แจ็ค หน้า / ชีท |
-| @Image6 / 7 / 8 | `647d4b67` / `c87d5782` / `1cff7915` | อลิซ ไม่แต่งหน้า หน้าตรง / 3/4 / ชุด |
-| @Image9 | `f8d0e7d7` | กะเทย ST-03 |
-| @Image10 | `5740043c` | ST-01 HAIR STYLIST (ซ้าย) + ST-02 WARDROBE ASSISTANT (ขวา) รวมภาพเดียว |
+| @Image6 / 7 | `647d4b67` / `1cff7915` | อลิซ ไม่แต่งหน้า หน้าตรง / ชุด |
+| @Image8 | `f8d0e7d7` | กะเทย ST-03 |
+| @Image9 | `5740043c` | ST-01 HAIR STYLIST (ซ้าย) + ST-02 WARDROBE ASSISTANT (ขวา) รวมภาพเดียว |
 | @Audio1 | `25818809` | ไฟล์ 1 · วางที่ 2.5 · ทิน 0.0–2.30 · แจ็ค 2.59–4.45 |
 | @Audio2 | `7ff55a1b` | ไฟล์ 2 · วางที่ 7.4 · อลิซ 0.27–4.10 · "ติดอยู่เป็นวันเลย" 4.34–5.77 · "โธ่" 5.88–6.59 |
 | @Audio3 | `762bfb31` | ไฟล์ 3 · วางที่ 14.0 · ทิน 0.13–3.57 · แจ็ค "ได้ครับเฮีย" 3.91–4.69 |
@@ -35,11 +35,10 @@ ACTIVE REFERENCES
 @Image3 — TIN: Thai, the owner of the project. 100% matches the reference for his face, his body and his clothes, from the front and from behind.
 @Image4 — JUK: 28, Thai. 100% matches the reference, and @Image5 is the authority for what he is wearing today.
 @Image5 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image4.
-@Image6 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image8 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
-@Image7 — HER FACE FROM THREE-QUARTER VIEW. 100% matches the reference for her face.
-@Image8 — HER FULL BODY, FROM THE FRONT AND BEHIND. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image6 AND @Image7.
-@Image9 — HEAD MAKEUP ARTIST: Thai, a fashionable kathoey in his thirties, the head makeup artist of the styling team. 100% matches the reference for his face, his body and his clothes, from the front, the side and behind.
-@Image10 — TWO WOMEN OF THE STYLING TEAM, ONE ON EACH SIDE OF THE PICTURE. On the left — HAIR STYLIST: Thai, a woman in her thirties, the styling team's hairdresser. On the right — WARDROBE ASSISTANT: 20s, the styling team's assistant. 100% matches the reference for each one's face, her body and her clothes, from the front, the side and behind.
+@Image6 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image7 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
+@Image7 — HER FULL BODY, FROM THE FRONT AND BEHIND. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image6.
+@Image8 — HEAD MAKEUP ARTIST: Thai, a fashionable kathoey in his thirties, the head makeup artist of the styling team. 100% matches the reference for his face, his body and his clothes, from the front, the side and behind.
+@Image9 — TWO WOMEN OF THE STYLING TEAM, ONE ON EACH SIDE OF THE PICTURE. On the left — HAIR STYLIST: Thai, a woman in her thirties, the styling team's hairdresser. On the right — WARDROBE ASSISTANT: 20s, the styling team's assistant. 100% matches the reference for each one's face, her body and her clothes, from the front, the side and behind.
 @Audio1 — TIN'S VOICE, THEN JUK'S VOICE.
 @Audio2 — AOY'S VOICE.
 @Audio3 — TIN'S VOICE, THEN JUK'S VOICE.
@@ -141,3 +140,5 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v6: 168.6 แต้ม · key sb04-14-v6-q1-20261204 · quote 609bd493 (หมดอายุ 07:49Z) · เรฟภาพ 10 + เสียง 3 · roles ตั้งแล้ว
 - ยิง v6 (user "ยิง"): run 6a2b287c · 168.6 แต้ม
 - ❌ run 6a2b287c ล้มรอบ 4: execution_preparation_deadline (~23 นาที) · คืนแต้ม 168.6 แล้ว · เรฟ 10 + เสียง 3 ก็ยังล้ม · ไม่ยิงซ้ำเอง รอ user
+- v7 · user *"ถอดเรฟ หน้าอลิซ 3/4 ออกได้มั้ง"* → ตัด `c87d5782` · เรฟภาพ 10 → 9 · ไล่เลข @Image ใหม่ (กะเทย @Image8 · ST รวม @Image9)
+- ขอราคา v7: 168.6 แต้ม · key sb04-14-v7-q1-20261204 · quote 20b28ae5 (หมดอายุ 08:19Z) · เรฟภาพ 9 + เสียง 3 · roles ตั้งแล้ว
