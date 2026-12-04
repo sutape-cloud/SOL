@@ -10,7 +10,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image4 / 5 | `a34d98fc` / `6bf2d2ca` | แจ็ค หน้า / ชีท |
 | @Image6 / 7 / 8 | `647d4b67` / `c87d5782` / `1cff7915` | อลิซ ไม่แต่งหน้า หน้าตรง / 3/4 / ชุด |
 | @Image9 | `f8d0e7d7` | กะเทย ST-03 |
-| @Image10 | `5740043c` | ST-01 HAIR STYLIST (ซ้าย) + ST-02 WARDROBE ASSISTANT (ขวา) รวมภาพเดียว |
+| @Image10 | `73e53ff2` | ST-01 HAIR STYLIST (บน) + ST-02 WARDROBE ASSISTANT (ล่าง) รวมภาพเดียว · 2048×2332 |
 | @Audio1 | `25818809` | ไฟล์ 1 · วางที่ 2.5 · ทิน 0.0–2.30 · แจ็ค 2.59–4.45 |
 | @Audio2 | `4b89cab5` | ไฟล์ 2+3 user รวม (11.55 วิ) · วางที่ 7.4 · อลิซ 0.11–3.94 · "ติดอยู่เป็นวันเลย" 4.18–5.61 · "โธ่" 5.72–6.43 · ทิน 6.72–10.16 · แจ็ค "ได้ครับเฮีย" 10.50–11.28 |
 
@@ -38,7 +38,7 @@ ACTIVE REFERENCES
 @Image7 — HER FACE FROM THREE-QUARTER VIEW. 100% matches the reference for her face.
 @Image8 — HER FULL BODY, FROM THE FRONT AND BEHIND. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image6 AND @Image7.
 @Image9 — HEAD MAKEUP ARTIST: Thai, a fashionable kathoey in his thirties, the head makeup artist of the styling team. 100% matches the reference for his face, his body and his clothes, from the front, the side and behind.
-@Image10 — TWO WOMEN OF THE STYLING TEAM, ONE ON EACH SIDE OF THE PICTURE. On the left — HAIR STYLIST: Thai, a woman in her thirties, the styling team's hairdresser. On the right — WARDROBE ASSISTANT: 20s, the styling team's assistant. 100% matches the reference for each one's face, her body and her clothes, from the front, the side and behind.
+@Image10 — TWO WOMEN OF THE STYLING TEAM, ONE ABOVE THE OTHER IN THE PICTURE. On top — HAIR STYLIST: Thai, a woman in her thirties, the styling team's hairdresser. Below — WARDROBE ASSISTANT: 20s, the styling team's assistant. 100% matches the reference for each one's face, her body and her clothes, from the front, the side and behind.
 @Audio1 — TIN'S VOICE, THEN JUK'S VOICE.
 @Audio2 — AOY'S VOICE, THEN TIN'S VOICE, THEN JUK'S VOICE.
 
@@ -154,3 +154,7 @@ DIALOGUE, IN THIS ORDER
 - ยิงใหม่ v8b (user "ยิงใหม่"): quote eb1adbb7 168.6 · key sb04-14-v8b-retry1-20261204 · run 2993f3d3 · พร้อมป์+เรฟเดิมทุกอย่าง
 - ❌ run 2993f3d3 ล้มรอบ 7: execution_preparation_deadline (~21 นาที) · คืนแต้ม 168.6 แล้ว · พร้อมป์+เรฟเดิมแบบ v8b · ไม่ยิงซ้ำเอง รอ user
 - ยิงใหม่ (user "ยิงใหม่" หลัง 7 รอบล้ม): ขอราคา 2 ครั้ง (key retry2, retry3) โดน generation_quote_unavailable / quote_request_rejected ทั้งคู่ ไม่เสียแต้ม · request เดียวกับที่เคยได้ราคา 168.6 · list_models seedance-2-5 ปกติ (live, ไม่ stale) · ยังไม่ได้ยิง
+- admin แจ้ง MCP ปรับใหม่เมื่อเช้า · ขอราคาแยกทีละเรฟ (4 วิ quote_only ไม่เสียแต้ม): text ผ่าน · แจ็คเดี่ยวผ่าน · เรฟเก่า 7 ตัวผ่าน · ทางเดิน `150d5ade` ผ่าน · ภาพนิ่ง `72b74ce5` ผ่าน · ST รวม `5740043c` (3596×1000 สัดส่วน 3.60) **ถูกปฏิเสธ** · เรฟอื่นสัดส่วน 0.83–1.79
+- v9 · ทำ ST รวมใหม่แบบซ้อนบน/ล่าง `SB04-14_ST01_ST02_TB.jpg` 2048×2332 (0.88) → Mix Stage `73e53ff2` แทน `5740043c` · พร้อมป์ @Image10 เปลี่ยน left/right → on top/below
+- ⚠️ ยังไม่รู้ว่า 7 รอบที่ล้ม timeout เกิดจากรูปนี้หรือเปล่า: v5 (11 เรฟ ไม่มีรูปนี้) ก็ล้ม
+- ขอราคา v9: 168.6 แต้ม · key sb04-14-v9-q1-20261204 · quote 0ab2eedd (หมดอายุ 15:44Z) · เรฟภาพ 10 + เสียง 2 · roles ตั้งแล้ว
