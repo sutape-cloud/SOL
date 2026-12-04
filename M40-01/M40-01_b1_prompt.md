@@ -74,3 +74,5 @@ DIALOGUE, IN THIS ORDER
 - Fortal: chapter `87b47570` · shot `f9dc6f90-ac6e-403e-9a4a-c3d93132954e` · reference_ids @Image1 `98c14298` CU · @Image2 `bbbcebb0` 3Q · @Image3 `8decf81b` ชุด · @Image4 `212a12f4` ตึก · @Audio1 `0d517fda` · valid: true
 - check_prompt: ผ่าน ไม่มีด่านขึ้น
 - v1b · user *"เรื่องสไตล์ ผกก. +DP ใส่ในพรอมป์ป่าว?"* → เพิ่มบรรทัดสไตล์ Iñárritu + Lubezki ใน GLOBAL (สไตล์ที่เราเสนอ user *"ตามแกแนะนำ"*) · ไม่เอ่ยชื่อหนัง Birdman เพราะเราเปิด generate_audio อาจได้กลองแจ๊สของหนังเรื่องนั้นมาด้วย · ไม่สั่งเลนส์
+- ขอราคา v1b: 177.4 แต้ม · 20 วิ · 9:16 · 720p · key `m40-01-b1-take-a-20261204` · quote `fa31bc89` (หมดอายุ 13:12Z) · พรอมต์บันทึกลงช็อตแล้ว
+- hook `precheck_generate.sh` เดิมหาไฟล์พรอมต์แค่ใน `EP*/` → เพิ่ม `M40-*/` ให้ตรวจไฟล์รายการนี้ได้ (ตรวจเหมือนเดิมทุกด่าน)
