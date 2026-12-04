@@ -8,12 +8,11 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image2 | `72b74ce5` | ภาพนิ่ง v2 มุมโซฟาแดด + อลิซ กะเทย ST-01 ST-02 นั่ง (user ผ่าน) · bg + ตำแหน่ง คัท 2, 3 |
 | @Image3 | `1b11b860` | ทิน |
 | @Image4 / 5 | `a34d98fc` / `6bf2d2ca` | แจ็ค หน้า / ชีท |
-| @Image6 / 7 | `647d4b67` / `1cff7915` | อลิซ ไม่แต่งหน้า หน้าตรง / ชุด |
-| @Image8 | `f8d0e7d7` | กะเทย ST-03 |
-| @Image9 | `5740043c` | ST-01 HAIR STYLIST (ซ้าย) + ST-02 WARDROBE ASSISTANT (ขวา) รวมภาพเดียว |
+| @Image6 / 7 / 8 | `647d4b67` / `c87d5782` / `1cff7915` | อลิซ ไม่แต่งหน้า หน้าตรง / 3/4 / ชุด |
+| @Image9 | `f8d0e7d7` | กะเทย ST-03 |
+| @Image10 | `5740043c` | ST-01 HAIR STYLIST (ซ้าย) + ST-02 WARDROBE ASSISTANT (ขวา) รวมภาพเดียว |
 | @Audio1 | `25818809` | ไฟล์ 1 · วางที่ 2.5 · ทิน 0.0–2.30 · แจ็ค 2.59–4.45 |
-| @Audio2 | `7ff55a1b` | ไฟล์ 2 · วางที่ 7.4 · อลิซ 0.27–4.10 · "ติดอยู่เป็นวันเลย" 4.34–5.77 · "โธ่" 5.88–6.59 |
-| @Audio3 | `762bfb31` | ไฟล์ 3 · วางที่ 14.0 · ทิน 0.13–3.57 · แจ็ค "ได้ครับเฮีย" 3.91–4.69 |
+| @Audio2 | `4b89cab5` | ไฟล์ 2+3 user รวม (11.55 วิ) · วางที่ 7.4 · อลิซ 0.11–3.94 · "ติดอยู่เป็นวันเลย" 4.18–5.61 · "โธ่" 5.72–6.43 · ทิน 6.72–10.16 · แจ็ค "ได้ครับเฮีย" 10.50–11.28 |
 
 ## PROMPT
 ```
@@ -21,7 +20,7 @@ GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 19 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Late morning, about ten o'clock: bright, warm sunshine comes in through the tall windows at a 45-degree angle, exactly as in @Image1 and @Image2. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-Three voice files, each played exactly once. @Audio1, from 2.5 s: Tin, then Juk, in Shot 1. @Audio2, from 7.4 s: Aoy, in Shot 2 and Shot 3. @Audio3, from 14.0 s: Tin, then Juk, in Shot 4. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the real sound of the hall: footsteps on the marble, the flutter of the fan, and Aoy's hard sobbing, which starts at the end of Shot 3 and carries on, off-screen, under Shot 4.
+Two voice files, each played exactly once. @Audio1, from 2.5 s: Tin, then Juk, in Shot 1. @Audio2, from 7.4 s: Aoy, in Shot 2 and Shot 3, then Tin, then Juk, in Shot 4. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the real sound of the hall: footsteps on the marble, the flutter of the fan, and Aoy's hard sobbing, which starts at the end of Shot 3 and carries on, off-screen, under Shot 4.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Tin, the owner, is on his way down the corridor to see the new dress.
@@ -35,13 +34,13 @@ ACTIVE REFERENCES
 @Image3 — TIN: Thai, the owner of the project. 100% matches the reference for his face, his body and his clothes, from the front and from behind.
 @Image4 — JUK: 28, Thai. 100% matches the reference, and @Image5 is the authority for what he is wearing today.
 @Image5 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image4.
-@Image6 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image7 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
-@Image7 — HER FULL BODY, FROM THE FRONT AND BEHIND. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image6.
-@Image8 — HEAD MAKEUP ARTIST: Thai, a fashionable kathoey in his thirties, the head makeup artist of the styling team. 100% matches the reference for his face, his body and his clothes, from the front, the side and behind.
-@Image9 — TWO WOMEN OF THE STYLING TEAM, ONE ON EACH SIDE OF THE PICTURE. On the left — HAIR STYLIST: Thai, a woman in her thirties, the styling team's hairdresser. On the right — WARDROBE ASSISTANT: 20s, the styling team's assistant. 100% matches the reference for each one's face, her body and her clothes, from the front, the side and behind.
+@Image6 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image8 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
+@Image7 — HER FACE FROM THREE-QUARTER VIEW. 100% matches the reference for her face.
+@Image8 — HER FULL BODY, FROM THE FRONT AND BEHIND. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image6 AND @Image7.
+@Image9 — HEAD MAKEUP ARTIST: Thai, a fashionable kathoey in his thirties, the head makeup artist of the styling team. 100% matches the reference for his face, his body and his clothes, from the front, the side and behind.
+@Image10 — TWO WOMEN OF THE STYLING TEAM, ONE ON EACH SIDE OF THE PICTURE. On the left — HAIR STYLIST: Thai, a woman in her thirties, the styling team's hairdresser. On the right — WARDROBE ASSISTANT: 20s, the styling team's assistant. 100% matches the reference for each one's face, her body and her clothes, from the front, the side and behind.
 @Audio1 — TIN'S VOICE, THEN JUK'S VOICE.
-@Audio2 — AOY'S VOICE.
-@Audio3 — TIN'S VOICE, THEN JUK'S VOICE.
+@Audio2 — AOY'S VOICE, THEN TIN'S VOICE, THEN JUK'S VOICE.
 
 WHERE EVERYONE IS
 In the sofa corner, exactly as in @Image2: Aoy sitting on the right half of the cream sofa; the head makeup artist sitting on its left half, beside her, holding the fan; the hair stylist sitting in the cream armchair on the left; the wardrobe assistant sitting in the cream armchair on the right.
@@ -60,10 +59,10 @@ Picture, in this order:
 - 4. 7.0–7.4 s: When Juk's line ends, Tin and Juk both stop still and look straight past the camera, toward the sofa corner behind it.
 Camera: FS, 150 cm high, eye level, 35mm lens, locked-off, framed exactly as @Image1.
 
-Shot 2 — 7.4–11.7 s — THE BATHROOM · Tin, Juk, Aoy, the head makeup artist, the hair stylist, the wardrobe assistant
+Shot 2 — 7.4–11.5 s — THE BATHROOM · Tin, Juk, Aoy, the head makeup artist, the hair stylist, the wardrobe assistant
 THE BACKGROUND IN SHOT 2 IS @Image2.
 Picture, in this order:
-- 5. 7.4–11.7 s: Over the shoulders of Tin, on the right, and Juk, on the left: beyond them, the sofa corner of @Image2, everyone sitting where they are in @Image2. The head makeup artist fans Aoy with the cream paper Chinese folding fan. Aoy cries as she talks; no tears.
+- 5. 7.4–11.5 s: Over the shoulders of Tin, on the right, and Juk, on the left: beyond them, the sofa corner of @Image2, everyone sitting where they are in @Image2. The head makeup artist fans Aoy with the cream paper Chinese folding fan. Aoy cries as she talks; no tears.
   - Aoy, to the head makeup artist: "ลุงแกเคยเข้าห้องน้ำแล้วไม่รู้ว่าจะออกมายังไง"
   - Aoy, emotion: 哭腔浓重，一本正经胡说.
   - Head makeup artist, emotion: 心疼地看着她.
@@ -71,10 +70,10 @@ Picture, in this order:
   - Wardrobe assistant, emotion: 满脸同情.
 Camera: MS over Tin's and Juk's shoulders, 160 cm high, eye level, 50mm lens, locked-off; their backs and shoulders in the foreground, out of focus.
 
-Shot 3 — 11.7–14.0 s — STUCK FOR A DAY · Aoy, the head makeup artist
+Shot 3 — 11.5–14.0 s — STUCK FOR A DAY · Aoy, the head makeup artist
 THE BACKGROUND IN SHOT 3 IS @Image2, SOFT AND SLIGHTLY BLURRED.
 Picture, in this order:
-- 6. 11.7–14.0 s: On her last word, "โธ่", Aoy covers her face with both hands and breaks into hard sobs, her shoulders shaking; no tears. The moment she starts to sob, the head makeup artist, sitting beside her, fans her quickly with the same fan.
+- 6. 11.5–14.0 s: On her last word, "โธ่", Aoy covers her face with both hands and breaks into hard sobs, her shoulders shaking; no tears. The moment she starts to sob, the head makeup artist, sitting beside her, fans her quickly with the same fan.
   - Aoy, to the head makeup artist: "ติดอยู่เป็นวันเลย โธ่"
   - Aoy, emotion: 捂脸抽泣.
   - Head makeup artist, emotion: 赶紧扇风.
@@ -99,8 +98,8 @@ DIALOGUE, IN THIS ORDER
 2. Shot 1, @Audio1, JUK, to Tin: "ลุงของน้องเค้าหายตัวไปครับเฮีย"
 3. Shot 2, @Audio2, AOY, to the head makeup artist: "ลุงแกเคยเข้าห้องน้ำแล้วไม่รู้ว่าจะออกมายังไง"
 4. Shot 3, @Audio2, AOY, to the head makeup artist: "ติดอยู่เป็นวันเลย โธ่"
-5. Shot 4, @Audio3, TIN, to Juk: "มีแต่เรื่องปวดหัว รีบๆ หาให้เจอ จะได้มาลองชุด"
-6. Shot 4, @Audio3, JUK, to Tin: "ได้ครับเฮีย"
+5. Shot 4, @Audio2, TIN, to Juk: "มีแต่เรื่องปวดหัว รีบๆ หาให้เจอ จะได้มาลองชุด"
+6. Shot 4, @Audio2, JUK, to Tin: "ได้ครับเฮีย"
 ```
 
 ## CHANGE LOG
@@ -144,3 +143,7 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v7: 168.6 แต้ม · key sb04-14-v7-q1-20261204 · quote 20b28ae5 (หมดอายุ 08:19Z) · เรฟภาพ 9 + เสียง 3 · roles ตั้งแล้ว
 - ยิง v7 (user "ยิง"): run 1c2f23a2 · 168.6 แต้ม
 - ❌ run 1c2f23a2 ล้มรอบ 5: execution_preparation_deadline (~22 นาที) · คืนแต้ม 168.6 แล้ว · เรฟ 9 + เสียง 3 ก็ยังล้ม · ไม่ยิงซ้ำเอง รอ user
+- v8 · user ส่งไฟล์ 2+3 รวม (`SB04-14_audio_2plus3_user.wav` 11.55 วิ · Mix Stage `4b89cab5`) *"เอาหน้า 3/4 กลับมา แล้วลดเสียงเหลือ 2 แทน"* → เรฟภาพ 10 + เสียง 2
+- วัดเวลา (silencedetect −30 dB + เทียบคลื่นกับไฟล์ 3 เดิม ตรงกันที่ 6.59 วิ, corr 0.99): ช่วงอลิซ = ไฟล์ 2 เดิมเลื่อนเร็วขึ้น 0.16 วิ · วางที่ 7.4 → อลิซ 7.51–11.34 · "ติดอยู่" 11.58 · "โธ่" 13.12–13.83 · ทิน 14.12–17.56 · แจ็ค 17.90–18.68
+- รอยต่อคัท 2/3 เลื่อนจาก 11.7 → 11.5 (ก่อน "ติดอยู่" 11.58) · คัท 4 เวลาเดิม
+- ขอราคา v8: 168.6 แต้ม · key sb04-14-v8-q1-20261204 · quote f3f00935 (หมดอายุ 08:49Z) · เรฟภาพ 10 + เสียง 2 · roles ตั้งแล้ว
