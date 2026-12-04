@@ -125,3 +125,4 @@ DIALOGUE, IN THIS ORDER
 - ยิงใหม่ (user "ยิง"): quote 5ff5b358 168.6 · key sb04-14-v5-retry1-20261204 · run d5e7ce78
 - ❌ run d5e7ce78 ล้มอีก: execution_preparation_deadline (timeout ขั้นเตรียมงาน ~21 นาที) · คืนแต้ม 168.6 แล้ว · ล้มแบบเดียวกัน 2 ครั้งติด · ไม่ยิงซ้ำเอง รอ user
 - ยิงใหม่รอบ 3 (user "ยิงใหม่"): quote 56b0433c 168.6 · key sb04-14-v5-retry2-20261204 · run 2f8bed02
+- ❌ run 2f8bed02 ล้มรอบ 3: execution_preparation_deadline (~18 นาที) · คืนแต้มแล้ว · ล้มเหมือนเดิม 3 ครั้งติด → ต้องเปลี่ยนวิธี (ลดเรฟ/แบ่งบ็อก) ไม่ยิงซ้ำแบบเดิม
