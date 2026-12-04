@@ -65,7 +65,7 @@ THE BACKGROUND IN SHOT 2 IS @Image2.
 Picture, in this order:
 - 5. 8.8–13.1 s: Over the shoulders of Tin, on the right, and Juk, on the left: beyond them, Aoy on the cream sofa, the head makeup artist standing beside her, fanning her with the cream paper Chinese folding fan of @Image3, and the security chief standing with his walkie-talkie, all where they are in @Image3. Aoy cries as she talks; no tears.
   - Aoy, to the security chief: "ลุงแกเคยเข้าห้องน้ำแล้วไม่รู้ว่าจะออกมายังไง"
-  - Aoy, emotion: 哭诉，越编越离谱.
+  - Aoy, emotion: 哭腔浓重，一本正经胡说.
   - Head makeup artist, emotion: 心疼地看着她.
   - Security chief, emotion: 满脸同情.
 Camera: MS over Tin's and Juk's shoulders, 160 cm high, eye level, 50mm lens, locked-off; their backs and shoulders in the foreground, out of focus.
@@ -115,3 +115,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A16 บรรทัด AOY แบบ SB04-11 (ทะเบียน + HER FACE FROM THE FRONT)
 - ด่านยกเว้น: A17 แท็กทิน/แจ็ค 4 ตัวจากบท (SCRIPT_EP13_from_gdoc.txt) · 哭诉，越编越离谱 = แท็กบทตัด 泪 ออกตาม user · 心疼地看着她/满脸同情/捂脸抽泣/赶紧扇风 = โน้ต user
 - ขอราคา v1: 212.9 แต้ม · key sb04-14-v1-q1-20261204 · quote 9034932f (หมดอายุ 04:15Z)
+- v2 · user *"อย่าให้อลิซโอเว่อแอคนะ ใช้แท็คเดิมตอนที่เล่าว่าว่ายน้ำไม่เป็น"* → แท็กอลิซคัท 2 = `哭腔浓重，一本正经胡说` (แท็กเดียวกับ SB04-12)
