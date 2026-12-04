@@ -1,5 +1,5 @@
 # SB04-14 · ซีน 3-7 โถง · ทินเดินมา แจ็ครีบไปหา · เห็นอลิซร้องเรื่องลุงในห้องน้ำ · ทินเดินกลับ
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 24 วิ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 22 วิ
 
 ## REFS
 | ref | Mix Stage | อะไร |
@@ -14,15 +14,15 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image11 | `4e5b84cc` | หัวหน้า รปภ. SG-02 |
 | @Audio1 | `9f1338eb` | ไฟล์ 1 · วางที่ 3.0 · ทิน 0.26–2.85 · แจ็ค 3.35–5.1 |
 | @Audio2 | `7ff55a1b` | ไฟล์ 2 · วางที่ 8.8 · อลิซ 0.27–4.10 · "ติดอยู่เป็นวันเลย" 4.34–5.77 · "โธ่" 5.88–6.59 |
-| @Audio3 | `762bfb31` | ไฟล์ 3 · วางที่ 17.4 · ทิน 0.13–3.57 · แจ็ค "ได้ครับเฮีย" 3.91–4.69 |
+| @Audio3 | `762bfb31` | ไฟล์ 3 · วางที่ 17.3 · ทิน 0.13–3.57 · แจ็ค "ได้ครับเฮีย" 3.91–4.69 |
 
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 24 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Late morning, about ten o'clock: bright, warm sunshine comes in through the tall windows at a 45-degree angle, exactly as in @Image1 and @Image2. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 22 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Late morning, about ten o'clock: bright, warm sunshine comes in through the tall windows at a 45-degree angle, exactly as in @Image1 and @Image2. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-Three voice files, each played exactly once. @Audio1, from 3.0 s: Tin, then Juk, in Shot 1. @Audio2, from 8.8 s: Aoy, in Shot 2 and Shot 3. @Audio3, from 17.4 s: Tin, then Juk, in Shot 4. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the real sound of the hall: footsteps on the marble, the flutter of the fan, Aoy's sobs.
+Three voice files, each played exactly once. @Audio1, from 3.0 s: Tin, then Juk, in Shot 1. @Audio2, from 8.8 s: Aoy, in Shot 2 and Shot 3. @Audio3, from 17.3 s: Tin, then Juk, in Shot 4. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the real sound of the hall: footsteps on the marble, the flutter of the fan, Aoy's sobs.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Tin, the owner, is on his way down the corridor to see the new dress.
@@ -70,26 +70,25 @@ Picture, in this order:
   - Security chief, emotion: 满脸同情.
 Camera: MS over Tin's and Juk's shoulders, 160 cm high, eye level, 50mm lens, locked-off; their backs and shoulders in the foreground, out of focus.
 
-Shot 3 — 13.1–17.4 s — STUCK FOR A DAY · Aoy, the head makeup artist
+Shot 3 — 13.1–17.3 s — STUCK FOR A DAY · Aoy, the head makeup artist
 THE BACKGROUND IN SHOT 3 IS @Image2, SOFT AND SLIGHTLY BLURRED.
 Picture, in this order:
 - 6. 13.1–15.4 s:
   - Aoy, to the security chief: "ติดอยู่เป็นวันเลย โธ่"
-- 7. 15.4–17.4 s: Aoy covers her face with both hands and sobs hard, her shoulders shaking; no tears. The moment she starts to sob, the head makeup artist, beside her, fans her quickly with the same fan.
+- 7. 15.4–17.3 s: Aoy covers her face with both hands and sobs hard, her shoulders shaking; no tears. The moment she starts to sob, the head makeup artist, beside her, fans her quickly with the same fan.
   - Aoy, emotion: 捂脸抽泣.
   - Head makeup artist, emotion: 赶紧扇风.
 Camera: MCU of Aoy, a jump in closer from Shot 2, 120 cm high, at her eye level as she sits, 50mm lens, locked-off.
 
-Shot 4 — 17.4–24.0 s — ONE MORE HEADACHE · Tin, Juk
+Shot 4 — 17.3–22.0 s — ONE MORE HEADACHE · Tin, Juk
 THE BACKGROUND IN SHOT 4 IS @Image1, SOFT AND SLIGHTLY BLURRED BEHIND THEM.
 Picture, in this order:
-- 8. 17.4–21.0 s:
+- 8. 17.3–20.9 s:
   - Tin, to Juk: "มีแต่เรื่องปวดหัว รีบๆ หาให้เจอ จะได้มาลองชุด"
   - Emotion from the script: 烦躁不堪，扶额催促.
-- 9. 21.3–22.1 s:
+- 9. 21.2–22.0 s: The moment Juk starts his answer, Tin turns his back and walks away down the corridor, the way he came. Juk, answering, watches him go.
   - Juk, to Tin: "ได้ครับเฮีย"
   - Emotion from the script: 连忙应声，唯命是从.
-- 10. 22.1–24.0 s: Tin turns his back and walks away down the corridor, the way he came. Juk watches him go.
 Camera: MS of Tin and Juk, 160 cm high, eye level, 50mm lens, locked-off.
 
 THE LAST FRAME
@@ -117,3 +116,4 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v1: 212.9 แต้ม · key sb04-14-v1-q1-20261204 · quote 9034932f (หมดอายุ 04:15Z)
 - v2 · user *"อย่าให้อลิซโอเว่อแอคนะ ใช้แท็คเดิมตอนที่เล่าว่าว่ายน้ำไม่เป็น"* → แท็กอลิซคัท 2 = `哭腔浓重，一本正经胡说` (แท็กเดียวกับ SB04-12)
 - ขอราคา v2: 212.9 แต้ม · key sb04-14-v2-q1-20261204 · quote 187ec984 (หมดอายุ 04:17Z)
+- v3 · user ถามราคา "ทำไมแพงจังวะ กี่วิ" → *"เดินกลับไปต้องมี เดินกลับตอนแจ็คเริ่มพูด พูดจบ เดินไปแค่ไหนก็แค่นั้น"* → 22 วิ · ไฟล์ 3 วางที่ 17.3 · ทินหันเดินกลับตอนแจ็คเริ่ม "ได้ครับเฮีย" (21.2) · จบตอนแจ็คพูดจบ (22.0)
