@@ -82,10 +82,10 @@ Camera: MCU of Aoy, a jump in closer from Shot 2, 120 cm high, at her eye level 
 Shot 4 — 14.0–19.0 s — ONE MORE HEADACHE · Tin, Juk
 THE BACKGROUND IN SHOT 4 IS @Image1, SOFT AND SLIGHTLY BLURRED BEHIND THEM.
 Picture, in this order:
-- 8. 14.0–17.6 s: Aoy's sobbing is still heard, off-screen.
+- 7. 14.0–17.6 s: Aoy's sobbing is still heard, off-screen.
   - Tin, to Juk: "มีแต่เรื่องปวดหัว รีบๆ หาให้เจอ จะได้มาลองชุด"
   - Emotion from the script: 烦躁不堪，扶额催促.
-- 9. 17.9–19.0 s: The moment Juk starts his answer, Tin turns his back and walks away down the corridor, the way he came. Juk, answering, watches him go.
+- 8. 17.9–19.0 s: The moment Juk starts his answer, Tin turns his back and walks away down the corridor, the way he came. Juk, answering, watches him go.
   - Juk, to Tin: "ได้ครับเฮีย"
   - Emotion from the script: 连忙应声，唯命是从.
 Camera: MS of Tin and Juk, 160 cm high, eye level, 50mm lens, locked-off.
@@ -147,3 +147,5 @@ DIALOGUE, IN THIS ORDER
 - วัดเวลา (silencedetect −30 dB + เทียบคลื่นกับไฟล์ 3 เดิม ตรงกันที่ 6.59 วิ, corr 0.99): ช่วงอลิซ = ไฟล์ 2 เดิมเลื่อนเร็วขึ้น 0.16 วิ · วางที่ 7.4 → อลิซ 7.51–11.34 · "ติดอยู่" 11.58 · "โธ่" 13.12–13.83 · ทิน 14.12–17.56 · แจ็ค 17.90–18.68
 - รอยต่อคัท 2/3 เลื่อนจาก 11.7 → 11.5 (ก่อน "ติดอยู่" 11.58) · คัท 4 เวลาเดิม
 - ขอราคา v8: 168.6 แต้ม · key sb04-14-v8-q1-20261204 · quote f3f00935 (หมดอายุ 08:49Z) · เรฟภาพ 10 + เสียง 2 · roles ตั้งแล้ว
+- ตรวจทั้งพร้อมป์หลังเปลี่ยนหลายรอบ (user *"เปลี่ยนไปเปลี่ยนมา พร้อมป์แกจะเละแบบก่อนๆมั้ย"*): @ ที่เอ่ย = @ ที่ประกาศ ครบ 10 ภาพ + 2 เสียง · ตาราง = ลำดับ roles · ไม่เหลือ หน.รปภ./@Audio3/ST-0x · เวลาเสียงตรงทุกช่วง · เจอเลขข้อข้าม 6→8 (ค้างจาก v5 ตอนตัดช่วงสะอื้น) → แก้เป็น 7, 8 · ต้องขอราคาใหม่
+- ขอราคา v8b (แก้เลขข้อ): 168.6 แต้ม · key sb04-14-v8b-q1-20261204 · quote ac99818d (หมดอายุ 08:56Z) · quote f3f00935 ไม่ใช้
