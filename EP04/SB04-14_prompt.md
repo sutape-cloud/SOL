@@ -153,3 +153,4 @@ DIALOGUE, IN THIS ORDER
 - ❌ run ab92a400 ล้มรอบ 6: execution_preparation_deadline (~23 นาที) · คืนแต้ม 168.6 แล้ว · เรฟ 10 + เสียง 2 ก็ยังล้ม · ไม่ยิงซ้ำเอง รอ user
 - ยิงใหม่ v8b (user "ยิงใหม่"): quote eb1adbb7 168.6 · key sb04-14-v8b-retry1-20261204 · run 2993f3d3 · พร้อมป์+เรฟเดิมทุกอย่าง
 - ❌ run 2993f3d3 ล้มรอบ 7: execution_preparation_deadline (~21 นาที) · คืนแต้ม 168.6 แล้ว · พร้อมป์+เรฟเดิมแบบ v8b · ไม่ยิงซ้ำเอง รอ user
+- ยิงใหม่ (user "ยิงใหม่" หลัง 7 รอบล้ม): ขอราคา 2 ครั้ง (key retry2, retry3) โดน generation_quote_unavailable / quote_request_rejected ทั้งคู่ ไม่เสียแต้ม · request เดียวกับที่เคยได้ราคา 168.6 · list_models seedance-2-5 ปกติ (live, ไม่ stale) · ยังไม่ได้ยิง
