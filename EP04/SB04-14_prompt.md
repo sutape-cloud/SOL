@@ -1,5 +1,5 @@
 # SB04-14 · ซีน 3-7 โถง · ทินเดินมา แจ็ครีบไปหา · เห็นอลิซร้องเรื่องลุงในห้องน้ำ · ทินเดินกลับ
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 22 วิ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 21 วิ
 
 ## REFS
 | ref | Mix Stage | อะไร |
@@ -19,10 +19,10 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 22 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Late morning, about ten o'clock: bright, warm sunshine comes in through the tall windows at a 45-degree angle, exactly as in @Image1 and @Image2. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 21 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Late morning, about ten o'clock: bright, warm sunshine comes in through the tall windows at a 45-degree angle, exactly as in @Image1 and @Image2. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty. Aoy is barefoot in her sheer black stockings. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-Three voice files, each played exactly once. @Audio1, from 3.0 s: Tin, then Juk, in Shot 1. @Audio2, from 8.8 s: Aoy, in Shot 2 and Shot 3. @Audio3, from 17.3 s: Tin, then Juk, in Shot 4. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the real sound of the hall: footsteps on the marble, the flutter of the fan, Aoy's sobs.
+Three voice files, each played exactly once. @Audio1, from 2.7 s: Tin, then Juk, in Shot 1. @Audio2, from 7.8 s: Aoy, in Shot 2 and Shot 3. @Audio3, from 16.3 s: Tin, then Juk, in Shot 4. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the real sound of the hall: footsteps on the marble, the flutter of the fan, Aoy's sobs.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Tin, the owner, is on his way down the corridor to see the new dress.
@@ -47,46 +47,46 @@ ACTIVE REFERENCES
 @Audio3 — TIN'S VOICE, THEN JUK'S VOICE.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–8.8 s — HERE HE COMES · Tin, Juk
+Shot 1 — 0.0–7.8 s — HERE HE COMES · Tin, Juk
 THE ONLY BACKGROUND IN SHOT 1 IS @Image1.
 Picture, in this order:
-- 1. 0.0–3.0 s: Tin walks toward the camera from the far end of the corridor, through the stripes of sunlight. Juk runs into the frame past the right side of the camera, close to the lens, looking ahead, and hurries down the corridor to meet him.
-- 2. 3.0–5.9 s: As Juk reaches him, they stop face to face.
+- 1. 0.0–2.7 s: Tin walks toward the camera from the far end of the corridor, through the stripes of sunlight. Juk runs into the frame past the right side of the camera, close to the lens, looking ahead, and hurries down the corridor to meet him.
+- 2. 2.7–5.0 s: As Juk reaches him, they stop face to face.
   - Tin, to Juk: "ไหน ชุดใหม่ ใส่แล้วเป็นไง ไอขอดู"
   - Emotion from the script: 满怀期待，兴冲冲走来.
-- 3. 6.3–8.1 s:
+- 3. 5.3–7.2 s:
   - Juk, to Tin: "ลุงของน้องเค้าหายตัวไปครับเฮีย"
   - Emotion from the script: 苦着脸，小心翼翼汇报.
-- 4. 8.1–8.8 s: When Juk's line ends, Tin and Juk both stop still and look straight past the camera, toward the sofa corner behind it.
+- 4. 7.2–7.8 s: When Juk's line ends, Tin and Juk both stop still and look straight past the camera, toward the sofa corner behind it.
 Camera: FS, 150 cm high, eye level, 35mm lens, locked-off, framed exactly as @Image1.
 
-Shot 2 — 8.8–13.1 s — THE BATHROOM · Tin, Juk, Aoy, the head makeup artist, the security chief
+Shot 2 — 7.8–12.1 s — THE BATHROOM · Tin, Juk, Aoy, the head makeup artist, the security chief
 THE BACKGROUND IN SHOT 2 IS @Image2.
 Picture, in this order:
-- 5. 8.8–13.1 s: Over the shoulders of Tin, on the right, and Juk, on the left: beyond them, Aoy on the cream sofa, the head makeup artist standing beside her, fanning her with the cream paper Chinese folding fan of @Image3, and the security chief standing with his walkie-talkie, all where they are in @Image3. Aoy cries as she talks; no tears.
+- 5. 7.8–12.1 s: Over the shoulders of Tin, on the right, and Juk, on the left: beyond them, Aoy on the cream sofa, the head makeup artist standing beside her, fanning her with the cream paper Chinese folding fan of @Image3, and the security chief standing with his walkie-talkie, all where they are in @Image3. Aoy cries as she talks; no tears.
   - Aoy, to the security chief: "ลุงแกเคยเข้าห้องน้ำแล้วไม่รู้ว่าจะออกมายังไง"
   - Aoy, emotion: 哭腔浓重，一本正经胡说.
   - Head makeup artist, emotion: 心疼地看着她.
   - Security chief, emotion: 满脸同情.
 Camera: MS over Tin's and Juk's shoulders, 160 cm high, eye level, 50mm lens, locked-off; their backs and shoulders in the foreground, out of focus.
 
-Shot 3 — 13.1–17.3 s — STUCK FOR A DAY · Aoy, the head makeup artist
+Shot 3 — 12.1–16.3 s — STUCK FOR A DAY · Aoy, the head makeup artist
 THE BACKGROUND IN SHOT 3 IS @Image2, SOFT AND SLIGHTLY BLURRED.
 Picture, in this order:
-- 6. 13.1–15.4 s:
+- 6. 12.1–14.4 s:
   - Aoy, to the security chief: "ติดอยู่เป็นวันเลย โธ่"
-- 7. 15.4–17.3 s: Aoy covers her face with both hands and sobs hard, her shoulders shaking; no tears. The moment she starts to sob, the head makeup artist, beside her, fans her quickly with the same fan.
+- 7. 14.4–16.3 s: Aoy covers her face with both hands and sobs hard, her shoulders shaking; no tears. The moment she starts to sob, the head makeup artist, beside her, fans her quickly with the same fan.
   - Aoy, emotion: 捂脸抽泣.
   - Head makeup artist, emotion: 赶紧扇风.
 Camera: MCU of Aoy, a jump in closer from Shot 2, 120 cm high, at her eye level as she sits, 50mm lens, locked-off.
 
-Shot 4 — 17.3–22.0 s — ONE MORE HEADACHE · Tin, Juk
+Shot 4 — 16.3–21.0 s — ONE MORE HEADACHE · Tin, Juk
 THE BACKGROUND IN SHOT 4 IS @Image1, SOFT AND SLIGHTLY BLURRED BEHIND THEM.
 Picture, in this order:
-- 8. 17.3–20.9 s:
+- 8. 16.3–19.9 s:
   - Tin, to Juk: "มีแต่เรื่องปวดหัว รีบๆ หาให้เจอ จะได้มาลองชุด"
   - Emotion from the script: 烦躁不堪，扶额催促.
-- 9. 21.2–22.0 s: The moment Juk starts his answer, Tin turns his back and walks away down the corridor, the way he came. Juk, answering, watches him go.
+- 9. 20.2–21.0 s: The moment Juk starts his answer, Tin turns his back and walks away down the corridor, the way he came. Juk, answering, watches him go.
   - Juk, to Tin: "ได้ครับเฮีย"
   - Emotion from the script: 连忙应声，唯命是从.
 Camera: MS of Tin and Juk, 160 cm high, eye level, 50mm lens, locked-off.
@@ -118,3 +118,4 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v2: 212.9 แต้ม · key sb04-14-v2-q1-20261204 · quote 187ec984 (หมดอายุ 04:17Z)
 - v3 · user ถามราคา "ทำไมแพงจังวะ กี่วิ" → *"เดินกลับไปต้องมี เดินกลับตอนแจ็คเริ่มพูด พูดจบ เดินไปแค่ไหนก็แค่นั้น"* → 22 วิ · ไฟล์ 3 วางที่ 17.3 · ทินหันเดินกลับตอนแจ็คเริ่ม "ได้ครับเฮีย" (21.2) · จบตอนแจ็คพูดจบ (22.0)
 - ขอราคา v3: 195.2 แต้ม · key sb04-14-v3-q1-20261204 · quote 9d721c70 (หมดอายุ 04:22Z)
+- v4 · user ส่งไฟล์ 1 ใหม่สั้นลง (4.45 วิ · ทิน 0.0–2.30 · แจ็ค 2.59–4.45) → Mix Stage `25818809` แทน `9f1338eb` · ทินเดินมา 2.7 วิ · ไฟล์ 1/2/3 วางที่ 2.7/7.8/16.3 · ช่วงสะอื้นยัง 1.9 วิ · 21 วิ
