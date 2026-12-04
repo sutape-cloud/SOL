@@ -78,6 +78,12 @@ WARDROBE ASSISTANT: 20s, the styling team's assistant. 100% matches the referenc
 ```
 user เคาะ 2026-10-23 (สั่ง "ยิง" SB02-46 หลังเสนอบรรทัดนี้) · Mix Stage `ST 02 · ผู้ช่วยแต่งตัว` `873cb52b` · ใบเดียวมีทั้งหน้าและชุด
 
+### SECRETARY (เลขาทิน)
+```
+SECRETARY: Thai, a woman in her late thirties, Tin's secretary. 100% matches the reference for her face, her body and her clothes, from the front, the side and behind.
+```
+user 2026-12-04 *"บรรทัดเลขาโอเค"* (SB04-15) · Mix Stage `TIN SECRETARY sheet sd55 v3` `73d21440` · ชีทหน้า ข้าง หลัง + CU 2
+
 ### TIN
 ```
 TIN: Thai, the owner of the project. 100% matches the reference for his face, his body and his clothes, from the front and from behind.
