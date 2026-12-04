@@ -123,3 +123,4 @@ DIALOGUE, IN THIS ORDER
 - ยิง v5: run a9a0eb2d · 168.6 แต้ม
 - ❌ run a9a0eb2d ล้ม: execution_preparation_deadline (timeout ฝั่งระบบ) · คืนแต้ม 168.6 แล้ว · retry_now:false · ต้องขอราคาใหม่ key ใหม่ถ้าจะยิงอีก
 - ยิงใหม่ (user "ยิง"): quote 5ff5b358 168.6 · key sb04-14-v5-retry1-20261204 · run d5e7ce78
+- ❌ run d5e7ce78 ล้มอีก: execution_preparation_deadline (timeout ขั้นเตรียมงาน ~21 นาที) · คืนแต้ม 168.6 แล้ว · ล้มแบบเดียวกัน 2 ครั้งติด · ไม่ยิงซ้ำเอง รอ user
