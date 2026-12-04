@@ -73,9 +73,8 @@ Camera: MS over Tin's and Juk's shoulders, 160 cm high, eye level, 50mm lens, lo
 Shot 3 — 11.7–14.0 s — STUCK FOR A DAY · Aoy, the head makeup artist
 THE BACKGROUND IN SHOT 3 IS @Image2, SOFT AND SLIGHTLY BLURRED.
 Picture, in this order:
-- 6. 11.7–13.9 s:
+- 6. 11.7–14.0 s: On her last word, "โธ่", Aoy covers her face with both hands and breaks into hard sobs, her shoulders shaking; no tears. The moment she starts to sob, the head makeup artist, beside her, fans her quickly with the same fan.
   - Aoy, to the security chief: "ติดอยู่เป็นวันเลย โธ่"
-- 7. 13.9–14.0 s: The moment her line ends, Aoy covers her face with both hands and sobs hard, her shoulders shaking; no tears. The head makeup artist, beside her, fans her quickly with the same fan.
   - Aoy, emotion: 捂脸抽泣.
   - Head makeup artist, emotion: 赶紧扇风.
 Camera: MCU of Aoy, a jump in closer from Shot 2, 120 cm high, at her eye level as she sits, 50mm lens, locked-off.
