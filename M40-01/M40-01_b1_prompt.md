@@ -1,5 +1,6 @@
 GLOBAL STYLE
 Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 20 seconds, at real-time speed.
+The picture is in the style of director Alejandro G. Iñárritu and cinematographer Emmanuel Lubezki: one long, fluid, unbroken take that moves with the person, lit only by natural sunlight.
 All the acting is natural and real, at the size of real life: small and natural. Aoy talks straight to the camera, to the men in their forties who are watching. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. Whenever Aoy smiles, it is a closed-lip smile. It is eight o'clock on a weekday morning: the sun is still low, behind the office tower, so Aoy and the office workers are backlit by warm morning sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
 
 LIP SYNC
@@ -72,3 +73,4 @@ DIALOGUE, IN THIS ORDER
 - บรรทัด AOY ตามทะเบียน REF_LINES · หน้าไม่แต่ง `ALIZ_nomakeup_CU/3Q` · ชุด `ALIZ_navywrap_FS` (หน้าปิดแดง)
 - Fortal: chapter `87b47570` · shot `f9dc6f90-ac6e-403e-9a4a-c3d93132954e` · reference_ids @Image1 `98c14298` CU · @Image2 `bbbcebb0` 3Q · @Image3 `8decf81b` ชุด · @Image4 `212a12f4` ตึก · @Audio1 `0d517fda` · valid: true
 - check_prompt: ผ่าน ไม่มีด่านขึ้น
+- v1b · user *"เรื่องสไตล์ ผกก. +DP ใส่ในพรอมป์ป่าว?"* → เพิ่มบรรทัดสไตล์ Iñárritu + Lubezki ใน GLOBAL (สไตล์ที่เราเสนอ user *"ตามแกแนะนำ"*) · ไม่เอ่ยชื่อหนัง Birdman เพราะเราเปิด generate_audio อาจได้กลองแจ๊สของหนังเรื่องนั้นมาด้วย · ไม่สั่งเลนส์
