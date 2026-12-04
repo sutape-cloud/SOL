@@ -29,3 +29,5 @@ A still frame from a live-action Thai drama, 16:9. Exactly the place of image 1:
 - ST-02 (image 7): sitting in the cream armchair on the right, looking at Aoy with sympathy.
 Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 - ขอราคา: 2.2 แต้ม (ปกติ 3.6, ลด 40%) · key sb04-14-sofa-st-still-v2a · quote 0e69b44a (หมดอายุ 07:30Z) · ใส่ studio_project_id ไม่ได้ (Seedream ไม่รับแท็กโปรเจกต์) → เข้าโฟลเดอร์ Default
+- quote 0e69b44a หมดอายุก่อนยิง (refused ไม่เสียแต้ม) → ขอใหม่ key sb04-14-sofa-st-still-v2b · quote dde7f023 2.2 แต้ม → ยิง run e25f66dd · asset f170c9ee · `EP04/refs/SB04-14_sofa_ST_still_v2.png` (2816×1584)
+- ตรวจ: ครบ 4 คน ไม่มีแจ็ค/หน.รปภ. · อลิซครึ่งขวาโซฟา ถุงน่องดำ เท้าเปล่า ไม่มีน้ำตา · กะเทยนั่งซ้ายบนโซฟา ถือพัดพัดให้ (ปากเปิดเหมือนพูด) · ST-01 อาร์มแชร์ซ้าย · ST-02 อาร์มแชร์ขวา · แถบแดดบนพื้นจางกว่ารูป 1 เห็นชัดแค่มุมขวาล่าง · อลิซมีปิ่นปักผม (มาจากเรฟตัว b83bc530)
