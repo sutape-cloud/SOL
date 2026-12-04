@@ -1,0 +1,80 @@
+GLOBAL STYLE
+Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 20 seconds, at real-time speed.
+The picture is in the style of director Alejandro G. Iñárritu and cinematographer Emmanuel Lubezki: one long, fluid, unbroken take that moves with the person, lit only by natural sunlight.
+All the acting is natural and real, at the size of real life: small and natural. Aoy talks straight to the camera, to the men in their forties who are watching. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. Whenever Aoy smiles, it is a closed-lip smile. It is eight o'clock on a weekday morning: the sun is still low, behind the office tower, so Aoy and the office workers are backlit by warm morning sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
+
+LIP SYNC
+One voice file, @Audio1, played exactly once from 0.0 s: Aoy's voice only. Aoy's lips are synced to it; every office worker's lips stay closed. Otherwise only the real sound of a city morning: footsteps on the stone plaza, the traffic on the street, the turning revolving door.
+
+BEFORE THIS VIDEO
+All of this has already happened before the first frame. This is the first video. It is a weekday morning, and the office workers are arriving at the tower to start work at eight. Aoy is already walking across the plaza, away from the entrance and toward the camera.
+
+SCENE
+Every morning these office workers walk into the tower to start a long working day. Aoy walks the other way, against them, toward the camera, because she has a warning for the men in their forties who are watching: working such long days puts their lives at risk. She tells them straight, and she stops walking to make her last point land.
+
+ACTIVE REFERENCES
+@Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today.
+@Image2 — HER FACE FROM THREE-QUARTER VIEW. 100% matches the reference for her face.
+@Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE RED PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image1 AND @Image2.
+@Image4 — THE OFFICE TOWER, ITS ENTRANCE WITH THE REVOLVING DOOR, AND THE STONE PLAZA IN FRONT OF IT. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE AND IS THE BACKGROUND FOR THE WHOLE VIDEO. IT IS A WIDE PICTURE; THE VIDEO IS VERTICAL, FACING THE SAME ENTRANCE FROM THE PLAZA, WITH THE TOWER RISING BEHIND AOY.
+@Audio1 — AOY'S VOICE.
+
+WHERE EVERYONE IS
+Aoy walks across the plaza of @Image4 toward the camera, in the middle of the frame, with the entrance and the tower behind her. The office workers walk the other way, toward the revolving door: they come in from behind the camera on both sides, pass close by it, looking ahead at the door, and walk away from the camera, so the camera sees their backs. They carry their bags and their morning coffee, on their way in to start work. The camera moves backward ahead of Aoy, at her eye level.
+
+SHOT-BY-SHOT
+Shot 1 — 0.0–20.0 s — DON'T TRADE YOUR HEALTH FOR WORK · Aoy, the office workers
+THE BACKGROUND IN SHOT 1 IS @Image4.
+Picture, in this order:
+- 1. 0.0–0.36 s: Aoy is already walking toward the camera, facing the lens. MS: Aoy from the waist up in the lower half of the frame; the entrance and the tower fill the upper half. The office workers stream past the camera on both sides and walk away from it, toward the revolving door.
+  - Aoy, emotion: 关切.
+- 2. 0.36–4.77 s: Aoy walks on toward the camera and says her first line to the lens. The camera moves back at her walking pace, so she stays the same size.
+  - Aoy, to the camera: "ผู้ชายสี่สิบกว่า ถ้ายังทำแบบนี้อยู่ รีบแก้ก่อนจะเสียใจนะคะ"
+  - Aoy, emotion: 关切提醒.
+- 3. 5.01–12.68 s: Aoy keeps walking and says her second line. The camera moves back more slowly, so she comes closer to the lens: by the end of the line, MCU, from the chest up.
+  - Aoy, to the camera: "นั่นคือเข้างานแปดโมง กลับสองทุ่มทุกวัน เสี่ยงเส้นเลือดในสมองแตก มากกว่าคนเลิกงานตรงเวลาสามสิบห้าเปอร์เซ็นต์ค่ะ"
+  - Aoy, emotion: 认真.
+- 4. 13.08–19.87 s: Aoy slows down and stops on the plaza, and says her third line to the lens. The camera stops with her, MCU. Behind her the office workers keep walking past her into the tower.
+  - Aoy, to the camera: "ตัวเลขขององการอนามัยโลก จากข้อมูลคนกว่าแปดแสนคน และเจ็ดสิบสองเปอร์เซ็นต์ของคนที่ตาย เป็นผู้ชายค่ะ"
+  - Aoy, emotion: 郑重.
+- 5. 19.87–20.0 s: Aoy stands still, facing the lens; the office workers keep walking into the tower behind her.
+Camera: one continuous shot, eye level. Starts MS and moves backward ahead of Aoy as she walks; from 5.0 s it moves back more slowly so she comes closer; at 13.1 s it stops with her, MCU, and holds until the end.
+
+THE LAST FRAME
+MCU: Aoy standing still on the plaza, facing the lens, backlit by the morning sun; behind her, office workers walking into the tower of @Image4.
+
+DIALOGUE, IN THIS ORDER
+1. Shot 1, @Audio1, AOY, to the camera: "ผู้ชายสี่สิบกว่า ถ้ายังทำแบบนี้อยู่ รีบแก้ก่อนจะเสียใจนะคะ"
+2. Shot 1, @Audio1, AOY, to the camera: "นั่นคือเข้างานแปดโมง กลับสองทุ่มทุกวัน เสี่ยงเส้นเลือดในสมองแตก มากกว่าคนเลิกงานตรงเวลาสามสิบห้าเปอร์เซ็นต์ค่ะ"
+3. Shot 1, @Audio1, AOY, to the camera: "ตัวเลขขององการอนามัยโลก จากข้อมูลคนกว่าแปดแสนคน และเจ็ดสิบสองเปอร์เซ็นต์ของคนที่ตาย เป็นผู้ชายค่ะ"
+
+---
+
+## แท็กจีน — แปลไทย — ที่มา
+
+| แท็ก | แปลไทย | ที่มา |
+|---|---|---|
+| `关切` | เป็นห่วง | ตารางบีตที่เราเขียน · user 2026-12-04 *"เสียงตามแท็กที่แกเขียนเลย"* |
+| `关切提醒` | เตือนด้วยความเป็นห่วง | ตารางบีตที่เราเขียน · user 2026-12-04 *"เสียงตามแท็กที่แกเขียนเลย"* |
+| `认真` | จริงจัง | ตารางบีตที่เราเขียน · user 2026-12-04 *"เสียงตามแท็กที่แกเขียนเลย"* |
+| `郑重` | หนักแน่น | ตารางบีตที่เราเขียน · user 2026-12-04 *"เสียงตามแท็กที่แกเขียนเลย"* |
+
+ก๊อปจาก `SB04-9b_prompt.md`
+
+## CHANGE LOG
+- v1 · รายการ "ผู้ชาย 40+ อย่านะ หนูขอ" คลิป 1 บล็อก 1 · ก๊อปจาก `SB04-9b_prompt.md` (บ็อกช็อตเดียว เสียงไฟล์เดียว ล่าสุด) แล้วเขียนทับ · โปรเจกต์ 9:16 `9650be26`
+- บรีฟ user: *"บ็อก 1: 3 ประโยค อลิซอยู่หน้าตึกออฟฟิศใหญ่โต ช่วงเช้า 8โมง แสงแดด backlite สวย มีพนักงานเดินเข้าทำงานมากมาย สไตล์ภาพเคลื่อนไหวแบบไม่น่าเบื่อ ชวนให้คนดูสนใจที่จะติดตาม"* · เทคเดียวยาว กล้องถอยนำหน้าอลิซ (เราเสนอ user *"ตามแกแนะนำ"*)
+- ⭐ ต่อยอด: อลิซเดินสวนกระแสพนักงานที่เดินเข้าตึก (บรีฟบอกแค่มีพนักงานเดินเข้าทำงาน) · ตัดออกได้บรรทัดเดียวใน WHERE EVERYONE IS
+- ฉาก @Image4 = รูปตึกของ user `BLDG_entrance_user.png` (asset `2a3029e1`) ใช้ตรงๆ ไม่เจนใหม่ · user *"ใช้ตึกนี้แต่เปลี่ยนเวลาเป็น 8 โมงในพร้อมป์"* + *"เจนทำไม ก็ส่งรูปให้แล้ว อย่ายิงอะไรเองนะ"* → เวลา 8 โมงอยู่ใน GLOBAL
+- ทิศแดด (หลังตึก ย้อนแสง) = user สั่ง *"แสงแดด backlite"* ไม่ใช่เราเติม
+- เสียง `DRV_M40-01_b1` 19.87 วิ · ไทม์โค้ดจาก silencedetect + นับพยางค์ต่อช่วงเทียบบท: ประโยค 1 0.36–4.77 · ประโยค 2 5.01–12.68 · ประโยค 3 13.08–19.87 · user ยืนยัน *"เลขผิดจริง ประโยค 3 12.9 ตามแก"*
+- บทพูดตามข้อความที่ส่ง TTS จริง (user ส่งตาราง): ประโยค 2 ขึ้นต้น "นั่นคือ" (บทไม่มี) · ประโยค 3 "องการ" (บท "องค์การ") สะกดแบบที่ส่ง TTS
+- เว้นครึ่งบนของเฟรม 10 วิแรกให้ตัวหนังสือหัวข้อ (โจทย์รายการ: หัวข้อขึ้นจอชัดใน 10 วิแรก)
+- บรรทัด AOY ตามทะเบียน REF_LINES · หน้าไม่แต่ง `ALIZ_nomakeup_CU/3Q` · ชุด `ALIZ_navywrap_FS` (หน้าปิดแดง)
+- Fortal: chapter `87b47570` · shot `f9dc6f90-ac6e-403e-9a4a-c3d93132954e` · reference_ids @Image1 `98c14298` CU · @Image2 `bbbcebb0` 3Q · @Image3 `8decf81b` ชุด · @Image4 `212a12f4` ตึก · @Audio1 `0d517fda` · valid: true
+- check_prompt: ผ่าน ไม่มีด่านขึ้น
+- v1b · user *"เรื่องสไตล์ ผกก. +DP ใส่ในพรอมป์ป่าว?"* → เพิ่มบรรทัดสไตล์ Iñárritu + Lubezki ใน GLOBAL (สไตล์ที่เราเสนอ user *"ตามแกแนะนำ"*) · ไม่เอ่ยชื่อหนัง Birdman เพราะเราเปิด generate_audio อาจได้กลองแจ๊สของหนังเรื่องนั้นมาด้วย · ไม่สั่งเลนส์
+- ขอราคา v1b: 177.4 แต้ม · 20 วิ · 9:16 · 720p · key `m40-01-b1-take-a-20261204` · quote `fa31bc89` (หมดอายุ 13:12Z) · พรอมต์บันทึกลงช็อตแล้ว
+- hook `precheck_generate.sh` เดิมหาไฟล์พรอมต์แค่ใน `EP*/` → เพิ่ม `M40-*/` ให้ตรวจไฟล์รายการนี้ได้ (ตรวจเหมือนเดิมทุกด่าน)
+- ยิง v1b (user "ยิง"): run `d8eab09d-1634-4111-af25-a1ba0c8c3e3d` · 177.4 แต้ม · take ใหม่ในช็อต `f9dc6f90`
+- ❌ run `d8eab09d` ล้ม: execution_preparation_deadline (timeout ขั้นเตรียมงาน ~20 นาที) · คืนแต้ม 177.4 แล้ว · retry_now:false · ไม่ยิงซ้ำเอง รอ user · ล้มแบบเดียวกับ SB04-14 ทั้ง 7 รอบเช้านี้ (คนละโปรเจกต์ · บล็อกนี้เรฟแค่ 4 ภาพ + เสียง 1)
