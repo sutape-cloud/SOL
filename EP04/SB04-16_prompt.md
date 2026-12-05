@@ -1,5 +1,5 @@
 # SB04-16 · ซีน 3-8 ห้องทิน · ทินเปิดประตูเจอนุช · "จำได้มั้ย" · ทินตาลาย · ถามถึงคุณวิญญู · นุชถอยเผยวิน
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 23 วิ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 21 วิ
 
 ## REFS
 | ref | Mix Stage | อะไร |
@@ -11,16 +11,16 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image5 / 6 | `e1776aa2` / `e08d25d1` | นุช CU / FS หน้า+หลัง สูทกรมท่า |
 | @Image7 / 8 | `2aec936c` / `18d9da02` | วินหน้า / วินแจ็คเก็ตส้มเต็มตัว (user) |
 | @Image9 | `15ac3d39` | หมวกปานามา (user · ครอปโลโก้มุมออก) |
-| @Audio1 | `0b913b5e` | ไฟล์ 1 "สวัสดีคุณทิน" 3.98 วิ · วางที่ 1.2 · นุชพูด 0.12–3.98 |
-| @Audio2 | `e6366116` | ไฟล์ 2 "มีอะไร" 14.25 วิ · วางที่ 7.4 · ช่วงพูด (silencedetect −32 dB): 0.15–1.53 · 1.96–4.99 · 5.32–6.71 · 6.93–9.33 · 9.48–12.02 · 12.64–14.25 |
+| @Audio1 | `0b913b5e` | ไฟล์ 1 "สวัสดีคุณทิน" 3.98 วิ · วางที่ 0.5 · นุชพูด 0.12–3.98 |
+| @Audio2 | `e6366116` | ไฟล์ 2 "มีอะไร" 14.25 วิ · วางที่ 5.7 · ช่วงพูด (silencedetect −32 dB): 0.15–1.53 · 1.96–4.99 · 5.32–6.71 · 6.93–9.33 · 9.48–12.02 · 12.64–14.25 |
 
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Seven shots, 23 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Inside the office, no sunlight: it is lit by the warm hidden lights along the edge of the ceiling and soft, even daylight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Seven shots, 21 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Inside the office, no sunlight: it is lit by the warm hidden lights along the edge of the ceiling and soft, even daylight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-Two voice files, each played exactly once. @Audio1, from 1.2 s, in Shot 1: Nuch. @Audio2, from 7.4 s, in Shots 3 to 7: Nuch, then Tin, then Nuch, then Tin, then Nuch. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the real sound of the office: the door, footsteps.
+Two voice files, each played exactly once. @Audio1, from 0.5 s, in Shot 1: Nuch. @Audio2, from 5.7 s, in Shots 3 to 7: Nuch, then Tin, then Nuch, then Tin, then Nuch. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the real sound of the office: the door, footsteps.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Tin's secretary has just told him a guest is waiting in his office.
@@ -45,49 +45,49 @@ WHERE EVERYONE IS
 Inside the office: Nuch stands just inside the door, waiting, facing it. Further in, in the middle of the room, Win stands at the aquarium of @Image2 with his back to the door, looking at the fish.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–5.3 s — THE GUEST · Tin, Nuch
+Shot 1 — 0.0–4.6 s — THE GUEST · Tin, Nuch
 Picture, in this order:
-- 1. 0.0–1.2 s: Over Tin's right shoulder, outside his office door of @Image1: Tin pushes open the right-hand door and it swings in. Right inside, Nuch is standing waiting, close to him.
-- 2. 1.2–5.3 s:
+- 1. 0.0–0.6 s: Over Tin's right shoulder, outside his office door of @Image1: Tin pushes open the right-hand door and it swings in. Right inside, Nuch is standing waiting, close to him.
+- 2. 0.6–4.6 s:
   - Nuch, to Tin, looking at him: "สวัสดีค่ะคุณทิน นุชจาก W-Group นะคะ จำได้มั้ย"
   - Nuch, emotion from the script: 端庄大方，职业微笑.
 Camera: MCU over Tin's right shoulder, 160 cm high, eye level, 50mm lens, locked-off; Tin on the right of the frame, his back and shoulder in the foreground, out of focus; Nuch on the left of the frame, looking right at Tin; the office of @Image2 soft and blurred behind her.
 
-Shot 2 — 5.3–7.4 s — WHO IS SHE? · Tin, Nuch
+Shot 2 — 4.6–5.7 s — WHO IS SHE? · Tin, Nuch
 Picture, in this order:
-- 3. 5.3–7.4 s: Tin steps in; behind him the door is swinging shut, almost closed; nothing outside the office can be seen. Tin stops and looks at Nuch: he narrows his eyes and tilts his head to the left, then to the right, as if trying to bring her into focus.
+- 3. 4.6–5.7 s: Tin steps in; behind him the door is swinging shut, almost closed; nothing outside the office can be seen. Tin stops and looks at Nuch: he narrows his eyes and tilts his head to the left, then to the right, as if trying to bring her into focus.
 Camera: MCU over Nuch's shoulder, 160 cm high, eye level, 50mm lens, locked-off; Nuch's shoulder in the foreground, out of focus; Tin in focus; the door wall of @Image3 soft and blurred behind him.
 
-Shot 3 — 7.4–9.0 s — SOMETHING WRONG? · Nuch
-- 4. 7.4–9.0 s:
+Shot 3 — 5.7–7.45 s — SOMETHING WRONG? · Nuch
+- 4. 5.7–7.45 s:
   - Nuch, to Tin: "มีอะไรเหรอคะ"
   - Nuch, emotion from the script: 温和探问，面不改色.
 Camera: MCU of Nuch, 160 cm high, eye level, 50mm lens, locked-off; she looks right, at Tin; the office of @Image2 soft and blurred behind her.
 
-Shot 4 — 9.0–12.6 s — SEEING THINGS · Tin
-- 5. 9.0–12.6 s:
+Shot 4 — 7.45–10.85 s — SEEING THINGS · Tin
+- 5. 7.45–10.85 s:
   - Tin, to Nuch: "อ๋อ ไม่มีครับ ผมเพิ่งเจอใครไม่รู้ แล้วดันตาลาย คิดว่าหน้าคล้ายคุณนุช"
   - Tin, emotion from the script: 先是一愣，随即哈哈一笑掩饰尴尬.
 Camera: MCU of Tin, 160 cm high, eye level, 50mm lens, locked-off; he looks left, at Nuch; the door wall of @Image3 soft and blurred behind him.
 
-Shot 5 — 12.6–14.3 s — MISSED ME? · Nuch
-- 6. 12.6–14.3 s:
+Shot 5 — 10.85–12.5 s — MISSED ME? · Nuch
+- 6. 10.85–12.5 s:
   - Nuch, to Tin: "แหม คิดถึงดิฉันขนาดนั้นเลยเหรอ"
   - Nuch, emotion from the script: 风趣打趣，优雅接话.
 Camera: as Shot 3.
 
-Shot 6 — 14.3–19.6 s — AND WIN? · Tin
-- 7. 14.3–19.6 s:
+Shot 6 — 12.5–18.0 s — AND WIN? · Tin
+- 7. 12.5–18.0 s:
   - Tin, to Nuch: "ฮ่าๆๆ แล้วคุณวิญญูเป็นยังไงบ้างครับ"
   - Tin, emotion from the script: 爽朗大笑，热情寒暄.
 Camera: as Shot 4.
 
-Shot 7 — 19.6–23.0 s — ASK HIM YOURSELF · Nuch, Win
+Shot 7 — 18.0–21.0 s — ASK HIM YOURSELF · Nuch, Win
 Picture, in this order:
-- 8. 19.6–21.7 s:
+- 8. 18.0–20.0 s:
   - Nuch, to Tin: "ถามเจ้าตัวเองดีกว่าค่ะ"
   - Nuch, emotion from the script: 含笑退让，点到为止.
-- 9. 21.7–23.0 s: Nuch smiles and slides one step to the left, out of the frame. Behind where she stood, in the middle of the room, Win stands at the aquarium with his back to the camera, looking at the fish, wearing his hat of @Image9.
+- 9. 20.0–21.0 s: Nuch smiles and slides one step to the left, out of the frame. Behind where she stood, in the middle of the room, Win stands at the aquarium with his back to the camera, looking at the fish, wearing his hat of @Image9.
 Camera: as Shot 3; Win soft in the background.
 
 THE LAST FRAME
@@ -116,3 +116,5 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A16 NUCH/WIN บรรทัดทะเบียนเดิม + ต่อท้าย "HER FACE"/"HIS FACE" บอกว่าใบนี้เป็นหน้า (แบบ AOY)
 - ด่านยกเว้น: A17 แท็ก 6 ตัว = บท SCRIPT_EP13 บรรทัด 419–430
 - ขอราคา v1: 204.0 แต้ม · key sb04-16-v1-q1-20261205 · quote 879d63f7 (หมดอายุ 16:50Z) · roles ตั้งแล้ว (เรฟ 9 + เสียง 2) · รอ user ยืนยันการแบ่งเสียง + มุม 1 v5
+- v2 · user *"คัท2 นานไป อย่าทำให้คนดูง่วง ไปทำมาใหม่ คัทอื่นด้วย"* → ช็อต 1 ประตูเปิด 1.2 → 0.6 วิ (@Audio1 วางที่ 0.5) · ช็อต 2 ทินเข้ามาหรี่ตา 2.1 → 1.1 วิ · @Audio2 วางที่ 5.7 · รอยต่อช็อต 3–7 ตัดตรงช่วงเงียบในไฟล์ (5.7/7.45/10.85/12.5/18.0) ไม่เว้นช่องว่าง · นุชสไลด์ออกเห็นวิน 1.0 วิ · 23 → 21 วิ · ไม่ได้ตัดเสียง user (ช่องว่างในไฟล์ 2 คงเดิม)
+- ขอราคา v2: 186.3 แต้ม · key sb04-16-v2-q1-20261205 · quote 4f9683c8 (หมดอายุ 17:10Z)
