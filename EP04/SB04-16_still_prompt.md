@@ -21,3 +21,4 @@ A still frame from a live-action Thai drama, 16:9. Exactly the place of image 1:
 ```
 A still frame from a live-action Thai drama, 16:9. Exactly the place of image 1: the same camera position, the same framing, the same double walnut doors, armchairs, round black marble table and cream sofa. Only two things change. First, the blank white area on the left becomes part of the room: the same walnut wall panels with thin brass lines and white marble as the rest of the room continue there, and the same white marble floor; no desk and no windows. Second, no sunlight anywhere: the office is lit only by the warm hidden lights along the edge of the ceiling and soft, even daylight; no patches of sun on the walls or the floor. Natural, real light.
 ```
+- user *"EP03/TIN_office_cam2_doorwall_crop_v2.png เอาตามแกละกัน"* → ใช้ครอป v2 (ยังเหลือแดดซ้ายนิดหน่อย) · อัป jpg `ref/ec71be4b` (asset `c422a47e`) → Mix Stage `TIN office cam2 doorwall crop v2` `d0995dff`
