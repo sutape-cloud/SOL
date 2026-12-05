@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>โมชัน ประโยค 2–3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a warning, said straight — heavy type, no decoration.
+   IDEA: a broadcast lower-third that hits on each spoken phrase, keyed over the walk.
+   PICTURE: the 9:16 stage itself, timed to the voice file.
+   COLOUR and TYPE: white type with a black edge, warning yellow #ffd400, alarm red #ff3b30; Kanit 900/700.
+   LAYOUT: stage left, a calm control column right; stacked on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#f2f2f0,#141414);--ink:light-dark(#141414,#f2f2f0);--line:light-dark(#d6d6d2,#2c2c2c);--panel:light-dark(#fff,#1d1d1d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Kanit,system-ui,sans-serif;overflow-x:clip}
+.wrap{display:grid;grid-template-columns:auto minmax(260px,340px);gap:28px;padding:20px max(3vw,16px);align-items:start;justify-content:center;min-height:100vh}
+.holder{position:relative;width:calc(1080px*var(--k,.4));height:calc(1920px*var(--k,.4))}
+#stage{position:absolute;left:var(--ox,0px);top:var(--oy,0px);width:1080px;height:1920px;transform:scale(var(--k,.4));transform-origin:0 0;overflow:hidden;background:#00b140}
+#stage.bg-black{background:#000}#stage.bg-video{background:#000}
+#vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+#stage.bg-video #vid{display:block}
+.g{position:absolute;left:0;right:0;opacity:0;will-change:transform,opacity;text-align:center;font-family:Kanit,sans-serif;line-height:1.05;color:#fff;
+  -webkit-text-stroke:18px #111;paint-order:stroke fill;text-shadow:0 10px 0 rgba(0,0,0,.28)}
+.y{color:#ffd400}.r{color:#ff3b30}
+.w9{font-weight:900}.w7{font-weight:700}
+.chip{display:inline-block;-webkit-text-stroke:0;text-shadow:none;background:#111;color:#fff;border-radius:18px;padding:6px 34px 14px}
+.chip.y{background:#ffd400;color:#111}.chip.r{background:#ff3b30;color:#fff}
+.ic{-webkit-text-stroke:0;text-shadow:none;color:#fff;line-height:0}.ic svg{display:block;margin:0 auto;filter:drop-shadow(0 10px 0 rgba(0,0,0,.28))}.ic.on{color:#ffd400}.ic.dim{color:#9a9a9a}
+.bar{position:absolute;left:170px;right:170px;height:26px;border-radius:13px;background:rgba(17,17,17,.85);opacity:0}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:13px;background:#ffd400}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:16px;position:sticky;top:20px}
+aside h1{font-size:22px;line-height:1.15;margin:0;font-weight:700}
+.note{font-size:14px;opacity:.75;margin:0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,select{font:inherit;font-size:16px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.main{background:#ffd400;color:#111;border-color:#e0bb00;font-weight:700}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ff3b30;outline-offset:2px}
+input[type=range]{width:100%;accent-color:#ff3b30;height:44px}
+.time{font-variant-numeric:tabular-nums;font-size:15px;white-space:nowrap}
+label{font-size:14px;display:flex;gap:8px;align-items:center;min-height:44px}
+table{border-collapse:collapse;font-size:13px;width:100%}td{padding:3px 6px;border-top:1px solid var(--line);vertical-align:top}td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+#holder:fullscreen{background:#000}
+body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
+@media(max-width:760px){.wrap{grid-template-columns:1fr;justify-items:center}aside{position:static;width:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="holder" id="holder">
+    <div id="stage">
+      <video id="vid" src="preview_full.mp4" muted playsinline preload="auto"></video>
+      <!-- ประโยค 2: เวลา -->
+      <div class="g w7" data-in="4.64" data-out="7.45" data-fx="up" style="top:780px;font-size:80px">นั่นคือ เข้างาน</div>
+      <div class="g w9 y" data-in="5.30" data-out="7.45" data-fx="pop" style="top:860px;font-size:220px">08:00</div>
+      <div class="bar" data-in="6.18" data-out="7.45" data-fx="bar" data-len="0.9" style="top:1120px"><i></i></div>
+      <div class="g w7" data-in="6.18" data-out="7.45" data-fx="up" style="top:1160px;font-size:80px">กลับ</div>
+      <div class="g w9 y" data-in="6.40" data-out="7.45" data-fx="pop" style="top:1240px;font-size:220px">20:00</div>
+      <div class="g w9" data-in="6.95" data-out="7.45" data-fx="slam" style="top:1500px;font-size:100px;transform-origin:50% 50%"><span class="chip r" style="transform:rotate(-6deg);display:inline-block">ทุกวัน</span></div>
+      <!-- ร่างกาย / ตาย -->
+      <div class="g w7" data-in="7.51" data-out="8.95" data-fx="jit" style="top:1150px;font-size:130px">ร่างกายเครียด</div>
+      <div class="g w7" data-in="8.15" data-out="8.95" data-fx="up" style="top:1310px;font-size:130px">ไม่ได้<span class="y">พัก</span></div>
+      <div class="g w9 r" data-in="9.00" data-out="10.00" data-fx="slam" style="top:1170px;font-size:168px;white-space:nowrap">ถึงตายได้ค่ะ</div>
+      <!-- โรค -->
+      <div class="g w7" data-in="10.10" data-out="12.39" data-fx="up" style="top:1060px;font-size:80px">ไม่</div>
+      <div class="g w9" data-in="10.25" data-out="12.39" data-fx="wipe" style="top:1150px;font-size:104px;white-space:nowrap"><span class="chip">เส้นเลือดสมองแตก</span></div>
+      <div class="g w7" data-in="11.43" data-out="12.39" data-fx="up" style="top:1350px;font-size:80px">ก็</div>
+      <div class="g w9" data-in="11.55" data-out="12.39" data-fx="slam" style="top:1440px;font-size:150px"><span class="chip r">หัวใจวาย</span></div>
+      <!-- ประโยค 3: อันดับหนึ่ง -->
+      <div class="g w7" data-in="12.72" data-out="15.55" data-fx="up" style="top:800px;font-size:100px">โรคที่ฆ่าคนไทย</div>
+      <div class="g w9 y" data-in="13.90" data-out="15.55" data-fx="pop" style="top:930px;font-size:230px">อันดับ 1</div>
+      <div class="g w9" data-in="14.65" data-out="15.55" data-fx="wipe" style="top:1240px;font-size:110px;white-space:nowrap"><span class="chip r">เส้นเลือดสมอง</span></div>
+      <!-- ทำงานหนัก เสี่ยงขึ้น -->
+      <div class="g w9" data-in="15.78" data-out="18.95" data-fx="up" style="top:760px;font-size:130px">ทำงานหนัก</div>
+      <div class="g w7" data-in="16.98" data-out="18.95" data-fx="up" style="top:930px;font-size:90px">เสี่ยง</div>
+      <div class="g w9" data-in="17.23" data-out="18.95" data-fx="wipe" style="top:1060px;font-size:100px;white-space:nowrap"><span class="chip">เส้นเลือดสมอง</span></div>
+      <div class="g w9" data-in="17.85" data-out="18.95" data-fx="wipe" style="top:1250px;font-size:100px;white-space:nowrap"><span class="chip">หัวใจ</span></div>
+      <div class="g w9 y" data-in="18.45" data-out="18.95" data-fx="slam" style="top:1440px;font-size:140px;white-space:nowrap">มากขึ้น ▲</div>
+      <!-- คนที่ตาย -->
+      <div class="g w9" data-in="19.05" data-out="21.00" data-fx="up" style="top:980px;font-size:170px;white-space:nowrap">คนที่<span class="r">ตาย</span></div>
+      <div class="g w9" data-in="19.98" data-out="21.00" data-fx="wipe" style="top:1200px;font-size:110px;white-space:nowrap"><span class="chip y">เพราะทำงานหนัก</span></div>
+      <!-- เกือบสามในสี่ เป็นผู้ชาย -->
+      <div class="g w7" data-in="21.22" data-out="23.50" data-fx="up" style="top:670px;font-size:90px">เกือบ</div>
+      <div class="g w9 y" data-in="21.48" data-out="23.50" data-fx="pop" style="top:790px;font-size:220px;white-space:nowrap">3 ใน 4</div>
+      <div class="g ic" data-in="21.55" data-out="23.50" data-fx="pop" data-hl="21.99" style="top:1110px;left:100px;right:auto;width:220px"><svg viewBox="0 0 100 160" width="150" height="240" aria-hidden="true"><circle cx="50" cy="32" r="25" fill="currentColor" stroke="#111" stroke-width="8"/><path d="M12 152V100a38 38 0 0 1 76 0v52z" fill="currentColor" stroke="#111" stroke-width="8" stroke-linejoin="round"/></svg></div>
+      <div class="g ic" data-in="21.65" data-out="23.50" data-fx="pop" data-hl="21.99" style="top:1110px;left:320px;right:auto;width:220px"><svg viewBox="0 0 100 160" width="150" height="240" aria-hidden="true"><circle cx="50" cy="32" r="25" fill="currentColor" stroke="#111" stroke-width="8"/><path d="M12 152V100a38 38 0 0 1 76 0v52z" fill="currentColor" stroke="#111" stroke-width="8" stroke-linejoin="round"/></svg></div>
+      <div class="g ic" data-in="21.75" data-out="23.50" data-fx="pop" data-hl="21.99" style="top:1110px;left:540px;right:auto;width:220px"><svg viewBox="0 0 100 160" width="150" height="240" aria-hidden="true"><circle cx="50" cy="32" r="25" fill="currentColor" stroke="#111" stroke-width="8"/><path d="M12 152V100a38 38 0 0 1 76 0v52z" fill="currentColor" stroke="#111" stroke-width="8" stroke-linejoin="round"/></svg></div>
+      <div class="g ic dim" data-in="21.85" data-out="23.50" data-fx="pop" style="top:1110px;left:760px;right:auto;width:220px"><svg viewBox="0 0 100 160" width="150" height="240" aria-hidden="true"><circle cx="50" cy="32" r="25" fill="currentColor" stroke="#111" stroke-width="8"/><path d="M12 152V100a38 38 0 0 1 76 0v52z" fill="currentColor" stroke="#111" stroke-width="8" stroke-linejoin="round"/></svg></div>
+      <div class="g w9" data-in="22.15" data-out="23.50" data-fx="slam" style="top:1430px;font-size:150px;white-space:nowrap"><span class="chip r">เป็นผู้ชาย</span></div>
+    </div>
+  </div>
+
+  <aside>
+    <h1>โมชันกราฟิก ประโยค 2–3 · คลิป 1 บล็อก 1</h1>
+    <p class="note">จังหวะตามไฟล์เสียง DRV_M40-01_b1_v2 · เวลาเป็นเวลาจริงของคลิป เริ่มที่ 4.40 วิ จบ 23.10 วิ · วางไฟล์ที่แคปตรง 4.40 วิของคลิป · กด เต็มจอ แล้วแคปเฉพาะเฟรม 9:16</p>
+    <div class="row">
+      <button class="main" id="play">▶ เล่น</button>
+      <button id="restart">เริ่มใหม่</button>
+      <span class="time" id="tm">4.40 / 23.10</span>
+    </div>
+    <input type="range" id="scrub" min="4.4" max="23.1" step="0.01" value="4.4" aria-label="ตำแหน่งเวลา">
+    <div class="row">
+      <select id="bg" aria-label="พื้นหลัง">
+        <option value="green">พื้นเขียว (คีย์ออก)</option>
+        <option value="black">พื้นดำ</option>
+        <option value="video">ดูบนวิดีโอ V2</option>
+      </select>
+      <label><input type="checkbox" id="snd" checked> เสียงพูด</label>
+      <label><input type="checkbox" id="loop"> วนซ้ำ</label>
+    </div>
+    <div class="row">
+      <button id="full">เต็มจอ (เฉพาะเฟรม)</button>
+      <button id="clean">ซ่อนแผงนี้</button>
+    </div>
+    <p class="note">ปุ่มลัด: Space เล่น/หยุด · R เริ่มใหม่ · H ซ่อน/โชว์แผง</p>
+    <table>
+      <tbody id="cues"></tbody>
+    </table>
+  </aside>
+</div>
+<audio id="aud" src="voice_full.mp3" preload="auto"></audio>
+<script>
+{
+const START=4.4,END=23.1;
+const stage=document.getElementById('stage'),holder=document.getElementById('holder');
+const aud=document.getElementById('aud'),vid=document.getElementById('vid');
+const els=[...stage.querySelectorAll('[data-in]')].map(el=>({el,a:+el.dataset.in,b:+el.dataset.out,fx:el.dataset.fx,len:+(el.dataset.len||0),hl:el.dataset.hl?+el.dataset.hl:null,bar:el.querySelector('i')}));
+const cues=[['4.64','นั่นคือเข้างานแปดโมง'],['6.18','กลับสองทุ่มทุกวัน'],['7.51','ร่างกายเครียดไม่ได้พัก'],['9.00','ถึงตายได้ค่ะ'],['10.10','ไม่เส้นเลือดสมองแตก'],['11.43','ก็หัวใจวาย'],['12.72','โรคที่ฆ่าคนไทยอันดับหนึ่งคือเส้นเลือดสมอง'],['15.78','การทำงานหนักทำให้เสี่ยงโรคนี้และโรคหัวใจมากขึ้น'],['19.05','และคนที่ตายเพราะทำงานหนัก'],['21.22','เกือบสามในสี่'],['22.15','เป็นผู้ชาย']];
+document.getElementById('cues').innerHTML=cues.map(c=>`<tr><td>${c[0]}</td><td>${c[1]}</td></tr>`).join('');
+const cl=x=>Math.max(0,Math.min(1,x));
+const eo=x=>1-Math.pow(1-x,3);
+const back=x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function render(t){
+  let shake=0;
+  for(const o of els){
+    const s=o.el.style;
+    if(t<o.a||t>o.b+0.22){s.opacity=0;continue}
+    const p=cl((t-o.a)/0.32),e=eo(p),q=cl((t-o.b)/0.22);
+    let op=e*(1-q),tf='',clip='none';
+    if(o.fx==='up')tf=`translateY(${(1-e)*50-q*30}px)`;
+    else if(o.fx==='pop')tf=`scale(${0.55+0.45*back(p)})`;
+    else if(o.fx==='slam'){tf=`scale(${1.7-0.7*eo(cl((t-o.a)/0.18))})`;op=cl((t-o.a)/0.08)*(1-q);if(t-o.a<0.25)shake=Math.max(shake,1-(t-o.a)/0.25)}
+    else if(o.fx==='wipe'){clip=`inset(-40px ${(1-e)*100}% -40px -40px)`;op=(p>0?1:0)*(1-q)}
+    else if(o.fx==='jit'){const k=(1-q)*6;tf=`translateY(${(1-e)*50}px) translate(${Math.sin(t*61)*k}px,${Math.cos(t*47)*k}px)`}
+    else if(o.fx==='bar'){op=(1-q);o.bar.style.width=(eo(cl((t-o.a)/o.len))*100)+'%'}
+    if(o.hl!==null){const on=t>=o.hl;o.el.classList.toggle('on',on);if(on&&t-o.hl<0.3)tf+=` scale(${1+0.25*(1-(t-o.hl)/0.3)})`}
+    s.opacity=op;s.transform=tf;s.clipPath=clip;
+  }
+  stage.style.translate=shake?`${Math.sin(t*90)*14*shake}px ${Math.cos(t*80)*10*shake}px`:'';
+}
+let t=0,playing=false,t0=0,c0=0;
+const tm=document.getElementById('tm'),scrub=document.getElementById('scrub'),playB=document.getElementById('play');
+const snd=document.getElementById('snd'),loop=document.getElementById('loop');
+function show(){render(t);tm.textContent=t.toFixed(2)+' / '+END.toFixed(2);scrub.value=t}
+function seek(x){t=Math.max(START,Math.min(END,x));try{aud.currentTime=t}catch(e){}try{vid.currentTime=t}catch(e){}c0=t;t0=performance.now();show()}
+function play(){
+  if(t>=END)seek(START);
+  playing=true;playB.textContent='❚❚ หยุด';c0=t;t0=performance.now();
+  if(snd.checked){aud.currentTime=t;aud.play().catch(()=>{})}
+  if(stage.classList.contains('bg-video')){vid.currentTime=t;vid.play().catch(()=>{})}
+  requestAnimationFrame(tick);
+}
+function pause(){playing=false;playB.textContent='▶ เล่น';aud.pause();vid.pause()}
+function tick(){
+  if(!playing)return;
+  t=(snd.checked&&!aud.paused)?aud.currentTime:c0+(performance.now()-t0)/1000;
+  if(t>=END){if(loop.checked){seek(START);play();return}t=END;show();pause();return}
+  show();requestAnimationFrame(tick);
+}
+playB.addEventListener('click',()=>playing?pause():play());
+document.getElementById('restart').addEventListener('click',()=>{pause();seek(START);play()});
+scrub.addEventListener('input',()=>{pause();seek(+scrub.value)});
+document.getElementById('bg').addEventListener('change',e=>{stage.className='bg-'+e.target.value;vid.currentTime=t;if(playing&&e.target.value==='video')vid.play().catch(()=>{});show()});
+snd.addEventListener('change',()=>{if(!snd.checked)aud.pause();else if(playing){aud.currentTime=t;aud.play().catch(()=>{})}});
+function fit(){
+  const clean=document.body.classList.contains('clean')||innerWidth<=760;
+  const aw=clean?innerWidth-32:innerWidth-420,ah=innerHeight-40;
+  const k=Math.max(0.12,Math.min(aw/1080,ah/1920));
+  document.documentElement.style.setProperty('--k',k);
+}
+const toggleClean=()=>{document.body.classList.toggle('clean');fit()};
+document.getElementById('clean').addEventListener('click',toggleClean);
+document.getElementById('full').addEventListener('click',()=>{
+  const r=holder.requestFullscreen?holder.requestFullscreen():null;
+  if(r&&r.catch)r.catch(()=>{document.body.classList.add('clean');fit()});else if(!r){document.body.classList.add('clean');fit()}
+});
+document.addEventListener('fullscreenchange',()=>{
+  const R=document.documentElement.style;if(document.fullscreenElement){const W=innerWidth,H=innerHeight,k=Math.min(W/1080,H/1920);R.setProperty('--k',k);R.setProperty('--ox',(W-1080*k)/2+'px');R.setProperty('--oy',(H-1920*k)/2+'px')}else{R.setProperty('--ox','0px');R.setProperty('--oy','0px');fit()}
+});
+addEventListener('keydown',e=>{
+  if(e.target.tagName==='SELECT'||e.target.tagName==='INPUT'&&e.target.type!=='range')return;
+  if(e.code==='Space'){e.preventDefault();playing?pause():play()}
+  else if(e.key==='r'||e.key==='R'){pause();seek(START);play()}
+  else if(e.key==='h'||e.key==='H')toggleClean();
+});
+const ro=new ResizeObserver(fit);ro.observe(document.body);
+fit();seek(START);
+}
+</script>
+</body>
+</html>
