@@ -156,3 +156,4 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v6b (user "ตรวจราคามา 480") · พรอมต์ v6b บันทึกลงช็อตแล้ว (duration 23) · reference_ids เท่า v5d · valid: true
   - 480p: 90.8 แต้ม · key `m40-01-b1-v6b-480-20261205` · quote `8561f4e3` (หมดอายุ 08:26Z)
 - ยิง v6b 480p (user "ยิง 480"): run `f5da32db-b9e9-4d50-be48-0a3eb303fcc3` · 90.8 แต้ม · take ใหม่ในช็อต `f9dc6f90`
+- ✅ run `f5da32db` เสร็จ (~5 นาที) · 23.07 วิ 480p · asset `06cfdbc0` · `M40-01/M40-01_b1_V2_480.mp4` · รอ user ดู
