@@ -108,3 +108,5 @@ DIALOGUE, IN THIS ORDER
   - "เรฟเดิม" = เรฟหมวก @Image7 `e9cef54a` (เราตีความ เพราะเป็นเรฟเดียวที่ถอดออก) · ใส่บรรทัด @Image7 กลับ · WHERE กลับเป็นหมวกจาก @Image7 + ขนาดตาม @Image7 · คง "which leaves her whole face open" ของ v4b ไว้ · เสียงใช้ `e9b9d008` (EP01_ทางออก.wav เนื้อเดียวกับไฟล์แรก)
   - บีต 5: พูด "หนูขอ" จบ อลิซหันไปยิ้มให้วิน กอดเอว วินบิดคันเร่ง · บีต 6: รถออกขวาเฟรม อลิซยังยิ้มให้วิน · แท็ก `温柔` → `温柔微笑`
 - ด่านยกเว้น: A4 "she turns to Win and smiles at him" / "keeps smiling at him" = การหันมองคือตัวแอ็กชัน user สั่ง *"หันไปยิ้มให้วิน"*
+- เรฟ v5: ผูก `e9cef54a` กลับ · reference_ids @Image1–6 + @Image7 `e9cef54a` + @Audio1 `e9b9d008` · valid: true · พรอมต์ v5 บันทึกลงช็อตแล้ว (duration 12)
+- ขอราคา v5 480p: 47.4 แต้ม · key `m40-01-solution-v5-480-20261205` · quote `9e9aaa4b` (หมดอายุ 11:25Z)
