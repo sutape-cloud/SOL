@@ -1,5 +1,5 @@
 GLOBAL STYLE
-Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 20 seconds, at real-time speed.
+Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 23 seconds, at real-time speed.
 The picture is in the style of director Alejandro G. Iñárritu and cinematographer Emmanuel Lubezki: one long, fluid, unbroken take that moves with the person, lit only by natural sunlight.
 All the acting is natural and real, at the size of real life: small and natural. Aoy talks straight to the camera, to the men in their forties who are watching. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. Whenever Aoy smiles, it is a closed-lip smile. It is eight o'clock on a weekday morning: the sun is still low, behind the office tower, so Aoy and the office workers are backlit by warm morning sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
 
@@ -23,22 +23,22 @@ WHERE EVERYONE IS
 Aoy walks across the plaza of @Image4 toward the camera, in the middle of the frame, with the entrance and the tower behind her. The office workers walk the other way, toward the revolving door: they come in from behind the camera on both sides, pass close by it, looking ahead at the door, and walk away from the camera, so the camera sees their backs. They carry their bags and their morning coffee, on their way in to start work. The camera moves backward ahead of Aoy, at her eye level.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–20.0 s — DON'T TRADE YOUR HEALTH FOR WORK · Aoy, the office workers
+Shot 1 — 0.0–23.0 s — DON'T TRADE YOUR HEALTH FOR WORK · Aoy, the office workers
 THE BACKGROUND IN SHOT 1 IS @Image4.
 Picture, in this order:
-- 1. 0.0–0.36 s: Aoy is already walking toward the camera, facing the lens. MS: Aoy from the waist up in the lower half of the frame; the entrance and the tower fill the upper half. The office workers stream past the camera on both sides and walk away from it, toward the revolving door.
+- 1. 0.0–0.17 s: Aoy is already walking toward the camera, facing the lens. MS: Aoy from the waist up in the lower half of the frame; the entrance and the tower fill the upper half. The office workers stream past the camera on both sides and walk away from it, toward the revolving door.
   - Aoy, emotion: 关切.
-- 2. 0.36–4.77 s: Aoy walks on toward the camera and says her first line to the lens. The camera moves back at her walking pace, so she stays the same size.
+- 2. 0.17–4.43 s: Aoy walks on toward the camera and says her first line to the lens. The camera moves back at her walking pace, so she stays the same size.
   - Aoy, to the camera: "ผู้ชายสี่สิบกว่า ถ้ายังทำแบบนี้อยู่ รีบแก้ก่อนจะเสียใจนะคะ"
   - Aoy, emotion: 关切提醒.
-- 3. 5.01–12.68 s: Aoy keeps walking and says her second line. The camera moves back more slowly, so she comes closer to the lens: by the end of the line, MCU, from the chest up.
+- 3. 4.61–12.37 s: Aoy keeps walking and says her second line. The camera moves back more slowly, so she comes closer to the lens: by the end of the line, MCU, from the chest up.
   - Aoy, to the camera: "นั่นคือเข้างานแปดโมง กลับสองทุ่มทุกวัน เสี่ยงเส้นเลือดในสมองแตก มากกว่าคนเลิกงานตรงเวลาสามสิบห้าเปอร์เซ็นต์ค่ะ"
   - Aoy, emotion: 认真.
-- 4. 13.08–19.87 s: Aoy slows down and stops on the plaza, and says her third line to the lens. The camera stops with her, MCU. Behind her the office workers keep walking past her into the tower.
+- 4. 12.69–22.91 s: Aoy slows down and stops on the plaza, and says her third line to the lens. The camera stops with her, MCU. Behind her the office workers keep walking past her into the tower.
   - Aoy, to the camera: "ตัวเลขขององการอนามัยโลก จากข้อมูลคนกว่าแปดแสนคน และเจ็ดสิบสองเปอร์เซ็นต์ของคนที่ตาย เป็นผู้ชายค่ะ"
   - Aoy, emotion: 郑重.
-- 5. 19.87–20.0 s: Aoy stands still, facing the lens; the office workers keep walking into the tower behind her.
-Camera: one continuous shot, eye level. Starts MS and moves backward ahead of Aoy as she walks; from 5.0 s it moves back more slowly so she comes closer; at 13.1 s it stops with her, MCU, and holds until the end.
+- 5. 22.91–23.0 s: Aoy stands still, facing the lens; the office workers keep walking into the tower behind her.
+Camera: one continuous shot, eye level. Starts MS and moves backward ahead of Aoy as she walks; from 4.6 s it moves back more slowly so she comes closer; at 12.7 s it stops with her, MCU, and holds until the end.
 
 THE LAST FRAME
 MCU: Aoy standing still on the plaza, facing the lens, backlit by the morning sun; behind her, office workers walking into the tower of @Image4.
@@ -78,3 +78,6 @@ DIALOGUE, IN THIS ORDER
 - hook `precheck_generate.sh` เดิมหาไฟล์พรอมต์แค่ใน `EP*/` → เพิ่ม `M40-*/` ให้ตรวจไฟล์รายการนี้ได้ (ตรวจเหมือนเดิมทุกด่าน)
 - ยิง v1b (user "ยิง"): run `d8eab09d-1634-4111-af25-a1ba0c8c3e3d` · 177.4 แต้ม · take ใหม่ในช็อต `f9dc6f90`
 - ❌ run `d8eab09d` ล้ม: execution_preparation_deadline (timeout ขั้นเตรียมงาน ~20 นาที) · คืนแต้ม 177.4 แล้ว · retry_now:false · ไม่ยิงซ้ำเอง รอ user · ล้มแบบเดียวกับ SB04-14 ทั้ง 7 รอบเช้านี้ (คนละโปรเจกต์ · บล็อกนี้เรฟแค่ 4 ภาพ + เสียง 1)
+- v2 · user 2026-12-05 ส่งเสียงชุดใหม่ 3 ไฟล์ *"เสียงอันใหม่นะ"* (`หนูขอ_EP01_1/2/3.wav`) · ไฟล์ 1 = บล็อก 1 → `refs/DRV_M40-01_b1_v2.wav` 23.00 วิ (wav 48k สเตริโอ ไม่ตัดไม่แปลง)
+- ไทม์โค้ดใหม่ จาก silencedetect + นับพยางค์ (รวม 82 = บท A1–A3 พอดี) + เทียบจังหวะกับเสียงชุดเก่าด้วย DTW: ประโยค 1 0.17–4.43 · ประโยค 2 4.61–12.37 · ประโยค 3 12.69–22.91 · ประโยค 3 ช้าลงจากชุดเก่า (6.8 → 10.2 วิ) มีเว้นก่อน "จากข้อมูล" และก่อน "เป็นผู้ชายค่ะ"
+- คลิป 20 → 23 วิ · จังหวะกล้องเลื่อนตามไทม์โค้ดใหม่ (ช้าลงที่ 4.6 วิ หยุดที่ 12.7 วิ) · ยังไม่อัปเสียงใหม่เข้า Fortal · ยังไม่ขอราคา
