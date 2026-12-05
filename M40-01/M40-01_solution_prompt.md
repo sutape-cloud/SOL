@@ -20,10 +20,11 @@ ACTIVE REFERENCES
 @Image5 — HIS FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for his face.
 @Image6 — HIS FULL BODY. 100% matches the reference for his clothes.
 @Image4 and @Image5 carry his face only, and his clothes come from @Image6.
+@Image7 — THE TWO HELMETS. THE CREAM OPEN-FACE HELMET IS AOY'S, THE BLACK OPEN-FACE HELMET WITH THE CLEAR VISOR IS WIN'S. 100% MATCHES THE REFERENCE FOR THE HELMETS: THEIR SHAPE, THEIR SIZE AND HOW SNUGLY THEY SIT ON THE HEAD. THE RED PATCHES OVER THE FACES ARE ONLY MASKS: AOY'S FACE COMES ONLY FROM @Image1 AND @Image2, WIN'S FACE ONLY FROM @Image4 AND @Image5.
 @Audio1 — AOY'S VOICE.
 
 WHERE EVERYONE IS
-A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in a black open-face helmet with a clear visor. Aoy sits behind him, on the left of the frame, side-saddle as Thai women in a skirt sit on a motorbike, in a cream open-face helmet; her face is close beside his shoulder. The camera stands still beside the motorbike, a little in front of it, at their eye level.
+A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in his helmet from @Image7. Aoy sits behind him, on the left of the frame, in her helmet from @Image7; her face is close beside his shoulder. Both helmets are exactly the size they are in @Image7, snug on the head. The camera stands still beside the motorbike, a little in front of it, at their eye level.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–12.0 s — ONE DAY A WEEK · Aoy, Win
@@ -78,3 +79,8 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A1 "her lips moving small and soft; she seldom pushes her lips forward or rounds them" = PROMPT_RULES ข้อ 22 + user *"คนไทยพูดปากไม่ทำปากจู๋"*
 - ด่านยกเว้น: A20 วินขวาเฟรม อลิซซ้ายเฟรม CU = ตามรูปตัวอย่างของ user + ตำแหน่งเดียวกับท้ายบล็อก 1 (user *"วินอยู่ขวาเฟรม อลิซเข้าไปยืนทางซ้ายของเฟรม"*)
 - ยังไม่เปิดช็อตใน Fortal · ยังไม่อัปเสียง · รอ user ผ่านตาราง
+- v2 · user *"เรฟให้ดูหมวกกันน็อค ระวังอย่าวาดให้ใหญ่กว่านี้ อลิซพูดกับกล้องถูกแล้ว ภาพใกล้ นั่งคร่อมไปเหอะ ไม่เห็น"*
+  - รูปตัวอย่างใช้เป็นเรฟหมวก @Image7 `refs/HELMET_ref_masked.png`: ครอปเหลือแค่หมวก (y 50–645 ของรูป 952×1350) ตัดแจ็คเก็ตเขียว/เสื้อแดงออก กันชุดหลุด · ปิดหน้าทั้งสองคนด้วยวงรีแดง แบบเดียวกับ @Image3 กันหน้าหลุด · บรรทัด @Image7 บอกว่าหมวกไหนของใคร และขนาด/ความแนบหัวตามรูป
+  - WHERE: หมวกมาจาก @Image7 ไม่บรรยายเอง · "Both helmets are exactly the size they are in @Image7, snug on the head" (user "อย่าวาดให้ใหญ่กว่านี้")
+  - ตัด "side-saddle" ออก (user "นั่งคร่อมไปเหอะ ไม่เห็น") · ไม่เขียนท่านั่ง เพราะภาพใกล้ไม่เห็น
+- ด่านยกเว้น: A20 "Both helmets are exactly the size they are in @Image7" = user สั่ง *"ระวังอย่าวาดให้ใหญ่กว่านี้"* · บรรทัด @Image7 ใช้จุดแทนโคลอน เพราะ A16 อ่าน "THE TWO HELMETS:" เป็นชื่อตัวละคร (เป็นของประกอบฉาก ไม่ใช่คน)
