@@ -41,14 +41,14 @@ Picture, in this order:
 - 4. 12.69–22.91 s: Aoy keeps walking at the same pace and says her third line to the lens. The camera keeps moving back at her pace.
   - Aoy, to the camera: "โรคที่ฆ่าคนไทยอันดับหนึ่งคือเส้นเลือดสมอง การทำงานหนักทำให้เสี่ยงโรคนี้และโรคหัวใจมากขึ้น และคนที่ตายเพราะทำงานหนัก เกือบสามในสี่เป็นผู้ชาย"
   - Aoy, emotion: 郑重.
-  - From 21.2 s: Aoy slows down, and the camera slows down with her and comes to a stop just behind Win. Win stands still on the plaza, facing the tower and Aoy; his shoulder and back come into the frame, and the camera sees him three-quarters from behind. The office workers walk past him into the tower.
+  - From 21.2 s: Aoy slows down. The camera, still moving back, passes close beside Win, who stands still on the plaza facing the tower and Aoy: his shoulder and back come into the frame right beside the lens, and the camera sees him three-quarters from behind. The camera slows down with Aoy and comes to a stop just behind Win. The office workers walk past him into the tower.
   - Win, emotion: 疲惫.
-  - The moment Aoy says the words "เป็นผู้ชาย" (22.15 s): Aoy stops right in front of Win. The picture is now over Win's shoulder, onto Aoy. Aoy keeps looking straight at the lens.
+  - The moment Aoy says the words "เป็นผู้ชาย" (22.15 s): Aoy stops right in front of Win, a little further from the camera than him. The picture is now over Win's shoulder, onto Aoy: Win in MCU, Aoy in MCU to MS. Aoy keeps looking straight at the lens.
 - 5. 22.91–23.0 s: Aoy stands still in front of Win, facing the lens; Win stands still, seen three-quarters from behind; the office workers walk past them into the tower.
-Camera: one continuous shot, eye level. Starts MS and moves backward ahead of Aoy at her walking pace, so she stays the same size; from 21.2 s it slows down with her and stops just behind Win; from 22.15 s it holds over Win's shoulder at Aoy until the end.
+Camera: one continuous shot, eye level. Starts MS and moves backward ahead of Aoy at her walking pace, so she stays the same size; from 21.2 s it passes close beside Win, slows down with Aoy and stops just behind Win; from 22.15 s it holds over Win's shoulder until the end: Win in MCU, Aoy in MCU to MS.
 
 THE LAST FRAME
-Over Win's shoulder: Win seen three-quarters from behind; Aoy in MS, standing still in front of him, facing the lens, backlit by the morning sun; behind her, men in suits and in light-coloured shirts walking into the tower of @Image4.
+Over Win's shoulder: Win in MCU, seen three-quarters from behind; Aoy in MCU to MS, standing still in front of him, a little further from the camera, facing the lens, backlit by the morning sun; behind her, men in suits and in light-coloured shirts walking into the tower of @Image4.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, AOY, to the camera: "ผู้ชายสี่สิบกว่า ถ้ายังทำแบบนี้อยู่ รีบแก้ก่อนจะเสียใจนะคะ"
@@ -110,3 +110,8 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v4b ใหม่ (พรอมต์บันทึกลงช็อตแล้ว)
   - 720p: 204.0 แต้ม · key `m40-01-b1-v4b-720-20261205` · quote `ede16271` (หมดอายุ 07:25Z)
   - 480p: 90.8 แต้ม · key `m40-01-b1-v4b-480-20261205` · quote `dd5d2373` (หมดอายุ 07:25Z)
+- v4c · ข้อความเต็มของ user รอบเดียวกัน *"…กล้องต้องเฉียดวินเข้าเฟรมเลย แล้วชะลอหยุด เห็นวิน MCU อลิซห่างกล้องกว่า MCU-MS ถูกมั้ย"* → กล้องถอยเฉียดข้างวิน ไหล่+หลังเข้าเฟรมชิดเลนส์ แล้วชะลอหยุดหลังวิน · ท้าย: วิน MCU · อลิซ MCU–MS ห่างกล้องกว่า · quote v4b ใช้ไม่ได้แล้ว
+- ด่านยกเว้น: A20 ขนาดภาพวิน MCU / อลิซ MCU–MS และกล้องเฉียดวิน = user สั่ง
+- ขอราคา v4c (พรอมต์บันทึกลงช็อตแล้ว)
+  - 720p: 204.0 แต้ม · key `m40-01-b1-v4c-720-20261205` · quote `2c942fa5` (หมดอายุ 07:28Z)
+  - 480p: 90.8 แต้ม · key `m40-01-b1-v4c-480-20261205` · quote `480795bc` (หมดอายุ 07:28Z)
