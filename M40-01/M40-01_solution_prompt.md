@@ -101,3 +101,4 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v4 480p: 47.4 แต้ม · key `m40-01-solution-v4-480-20261205` · quote `ab7858cd` (หมดอายุ 10:42Z)
 - v4b · user *"วาดหมวกกันน็อคของอลิซแบบไม่มีกระจกกั้นรึป่าว"* → *"เติม แล้วตรวจราคามา 480"* · WHERE: หมวกอลิซ "a cream open-face helmet that leaves her whole face open" (บอกแบบไม่ใช้ประโยคปฏิเสธ) · quote `ab7858cd` ใช้ไม่ได้แล้ว
 - พรอมต์ v4b บันทึกลงช็อตแล้ว · ขอราคา v4b 480p: 47.4 แต้ม · key `m40-01-solution-v4b-480-20261205` · quote `8dd357aa` (หมดอายุ 10:45Z)
+- ยิง v4b 480p (user "ยิง"): run `3393b647-eff6-4c00-90cc-c37ed2d32fec` · 47.4 แต้ม · take ใหม่ในช็อต `c0187e84`
