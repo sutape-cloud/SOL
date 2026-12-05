@@ -84,7 +84,7 @@ if [ -n "$A19" ]; then
 fi
 
 ## A18 — ไฟล์ต้องระบุว่าก๊อปมาจากบ็อกไหน (ห้ามเขียนจากศูนย์)
-if ! grep -qE 'ก๊อปจาก `SB[0-9]+-[0-9A-Za-z]+_prompt\.md`|^base: `SB|^base: grandfathered' "$F"; then
+if ! grep -qE 'ก๊อปจาก `(SB|M)[0-9]+-[0-9A-Za-z_]+_prompt\.md`|^base: `SB|^base: grandfathered' "$F"; then
   hit=1
   echo "── A18 ไม่ได้ระบุว่าก๊อปจากไฟล์ไหน — บ็อกใหม่ต้อง cp จากบ็อกล่าสุดที่ผ่านแล้วแก้ทับ แล้วเขียนใน CHANGE LOG ว่า ก๊อปจาก \`SBxx-x_prompt.md\`"
   echo

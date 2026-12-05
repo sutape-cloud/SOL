@@ -1,0 +1,80 @@
+GLOBAL STYLE
+Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 12 seconds, at real-time speed.
+The picture is in the style of director Alejandro G. Iñárritu and cinematographer Emmanuel Lubezki, lit only by natural sunlight.
+All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and natural, her lips moving small and soft; she seldom pushes her lips forward or rounds them. Whenever Aoy smiles, it is a closed-lip smile. It is late afternoon on a weekday, still bright: the sun is low behind them, so Aoy and Win are backlit by warm golden sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
+
+LIP SYNC
+One voice file, @Audio1, played exactly once from 0.0 s: Aoy's voice only. Aoy's lips are synced to it; Win's lips stay closed. Otherwise only the real sound of a city street in the late afternoon: the motorbike engine idling, then pulling away, and the traffic further off.
+
+BEFORE THIS VIDEO
+All of this has already happened before the first frame. Today Win has left work on time, while it is still light. Win sits on his motorbike at the side of the street, ready to ride home, with Aoy sitting behind him; both of them already have their helmets on.
+
+SCENE
+Aoy gives the men in their forties who are watching one small thing they can do this week: pick one day a week, leave work on time and go home to rest. Win is the man who is doing it today, so she says it sitting behind him on his motorbike, and when she has finished, he rides them home.
+
+ACTIVE REFERENCES
+@Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today.
+@Image2 — HER FACE FROM THREE-QUARTER VIEW. 100% matches the reference for her face.
+@Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE RED PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image1 AND @Image2.
+@Image4 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image6 is the authority for what he is wearing today.
+@Image5 — HIS FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for his face.
+@Image6 — HIS FULL BODY. 100% matches the reference for his clothes.
+@Image4 and @Image5 carry his face only, and his clothes come from @Image6.
+@Audio1 — AOY'S VOICE.
+
+WHERE EVERYONE IS
+A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in a black open-face helmet with a clear visor. Aoy sits behind him, on the left of the frame, side-saddle as Thai women in a skirt sit on a motorbike, in a cream open-face helmet; her face is close beside his shoulder. The camera stands still beside the motorbike, a little in front of it, at their eye level.
+
+SHOT-BY-SHOT
+Shot 1 — 0.0–12.0 s — ONE DAY A WEEK · Aoy, Win
+Picture, in this order:
+- 1. 0.0–0.16 s: CU of the two of them on the motorbike: Win on the right of the frame, Aoy on the left, just behind his shoulder, facing the lens. Win looks ahead along the street.
+  - Aoy, emotion: 温柔劝慰.
+  - Win, emotion: 平静.
+- 2. 0.16–4.74 s: Aoy says the first part of her line to the lens. Win sits still, waiting to ride off, looking ahead along the street.
+  - Aoy, to the camera: "เริ่มจากอาทิตย์ละวันก่อน เลือกมาหนึ่งวัน ที่จะออกจากที่ทำงานตรงเวลา"
+  - Aoy, emotion: 温柔劝慰.
+- 3. 4.96–6.74 s: Aoy goes on to the lens. When she says "กลับบ้าน", Win smiles, because going home early is what he is doing today.
+  - Aoy, to the camera: "กลับบ้านไปพักผ่อนให้เต็มที่"
+  - Aoy, emotion: 温柔劝慰.
+  - Win, emotion: 微笑.
+- 4. 7.01–9.61 s: Aoy says the last part of her line to the lens.
+  - Aoy, to the camera: "อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ"
+  - Aoy, emotion: 真诚恳求，充满关切.
+- 5. 9.61–10.3 s: Once Aoy has said "หนูขอ", she puts her arms round Win's waist to hold on, and Win twists the throttle.
+  - Aoy, emotion: 温柔.
+- 6. 10.3–11.3 s: The motorbike pulls away and rides out of the right side of the frame, with Aoy holding on behind Win.
+- 7. 11.3–12.0 s: The camera stays where it is, on the empty street in the golden afternoon light.
+Camera: one continuous shot, standing still beside the motorbike, a little in front of it, at their eye level. CU of the two of them, Win on the right of the frame and Aoy on the left, from 0.0 s until the motorbike rides out of the right side of the frame; then it holds on the empty street until the end.
+
+THE LAST FRAME
+The empty city street in warm golden late-afternoon light, where the motorbike stood a moment ago.
+
+DIALOGUE, IN THIS ORDER
+1. Shot 1, @Audio1, AOY, to the camera: "เริ่มจากอาทิตย์ละวันก่อน เลือกมาหนึ่งวัน ที่จะออกจากที่ทำงานตรงเวลา กลับบ้านไปพักผ่อนให้เต็มที่ อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ"
+
+---
+
+## แท็กจีน — แปลไทย — ที่มา
+
+| แท็ก | แปลไทย | ที่มา |
+|---|---|---|
+| `温柔劝慰` | เกลี้ยกล่อมอย่างอ่อนโยน | user 2026-12-05 แท็กเสียงไฟล์ `หนูขอ_ทางออก.wav` *"温柔劝慰，真诚恳求，充满关切"* |
+| `真诚恳求，充满关切` | ขอร้องจากใจจริง เต็มไปด้วยความห่วงใย | user 2026-12-05 แท็กเสียงเดียวกัน |
+| `温柔` | อ่อนโยน (อลิซตอนกอดเอววิน) | ย่อจาก `温柔劝慰` ของ user · ท่ากอดเอวไม่ใช่การพูด เลยตัดคำว่า เกลี้ยกล่อม ออก |
+| `平静` | สงบ นิ่ง (วิน) | เราเสนอ รอ user เคาะ |
+| `微笑` | ยิ้ม (วิน) | เราเสนอ รอ user เคาะ |
+
+ก๊อปจาก `M40-01_b1_prompt.md`
+
+## CHANGE LOG
+- v1 · คัทสรุปทางออก · ก๊อปโครงจาก `M40-01_b1_prompt.md` (GLOBAL ประโยคพูดแบบคนไทย/ยิ้มปิดปาก/สไตล์ Iñárritu+Lubezki · บรรทัดเรฟ AOY/WIN ตามทะเบียน) แล้วเขียนเนื้อใหม่
+- บรีฟ user 2026-12-05: *"อีกคัทสรุปทางออก … อลิซ: เริ่มจากอาทิตย์ละวันก่อน เลือกมา 1 วัน ที่จะออกจากที่ทำงานตรงเวลา กลับบ้านไปพักผ่อนให้เต็มที่ อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ (温柔劝慰，真诚恳求，充满关切) … CU ให้ทั้งคู่ใส่หมวกกันน็อคนั่งอยู่บนมอไซค์แล้ว ดูตัวอย่าง พูดจบ วินออกรถไป จบ"* + รูปตัวอย่าง (หญิงซ้อนท้ายหมวกครีม ชายขับหมวกดำมีชิลด์ใส ทั้งคู่หันขวาเฟรม แดดย้อนทอง CU ชิดกัน)
+- เสียง `refs/DRV_M40-01_solution_user.wav` 9.65 วิ (wav 48k สเตริโอ ไม่ตัด) · ช่องเงียบ silencedetect -35dB: 1.53–1.80 · 2.74–2.94 · 4.74–4.96 · 6.74–7.01 · 8.47–8.78 · เสียงพูดจบ 9.61 · 6 ช่วงตรงกับ 6 ท่อนของบท (นับพยางค์ยืนยัน)
+- บทพูด "เลือกมา 1 วัน" เขียนเป็น "หนึ่งวัน" (generate_audio อ่านจากตัวหนังสือ เลขอารบิกอาจอ่านเพี้ยน)
+- ความยาว 12 วิ = เสียง 9.61 + กอดเอว/บิดคันเร่ง 0.7 + รถออกเฟรม 1.0 + ถนนว่าง 0.7
+- รูปตัวอย่างไม่แนบเป็นเรฟ (คนในรูปไม่ใช่อลิซกับวิน หน้าจะหลุดเข้ามา) · เขียนเป็นคำแทน: หมวกครีม/หมวกดำชิลด์ใส · CU ชิดกัน · แดดย้อนทอง · รถหันขวาเฟรม
+- ⭐ ต่อยอด: เวลาเย็นแต่ฟ้ายังสว่าง (บทแถว 49–62 *"เดินออกตอนฟ้ายังสว่าง"* = กลับตรงเวลา) · อลิซนั่งซ้อนข้างแบบผู้หญิงไทยใส่กระโปรง (ชุดกระโปรงสั้นจาก @Image3) · วินยิ้มตอนได้ยิน "กลับบ้าน" · อลิซกอดเอววินตอนรถจะออก (เหตุ: ต้องจับก่อนรถวิ่ง)
+- ด่านยกเว้น: A1 "her lips moving small and soft; she seldom pushes her lips forward or rounds them" = PROMPT_RULES ข้อ 22 + user *"คนไทยพูดปากไม่ทำปากจู๋"*
+- ด่านยกเว้น: A20 วินขวาเฟรม อลิซซ้ายเฟรม CU = ตามรูปตัวอย่างของ user + ตำแหน่งเดียวกับท้ายบล็อก 1 (user *"วินอยู่ขวาเฟรม อลิซเข้าไปยืนทางซ้ายของเฟรม"*)
+- ยังไม่เปิดช็อตใน Fortal · ยังไม่อัปเสียง · รอ user ผ่านตาราง
