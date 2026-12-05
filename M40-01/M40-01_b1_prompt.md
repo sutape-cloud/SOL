@@ -10,7 +10,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. This is the first video. It is a weekday morning, and the office workers are arriving at the tower to start work at eight. Aoy is already walking across the plaza, away from the entrance and toward the camera.
 
 SCENE
-Every morning these office workers walk into the tower to start a long working day. Aoy walks the other way, against them, toward the camera, because she has a warning for the men in their forties who are watching: working such long days puts their lives at risk. She tells them straight, and she stops walking to make her last point land. Win is one of the men walking in to work; the moment he hears her say the words "เป็นผู้ชาย", he stops right in front of her.
+Every morning these men walk into the tower to start a long working day. Aoy walks the other way, against them, toward the camera, because she has a warning for the men in their forties who are watching: working such long days puts their lives at risk. She tells them straight all the way across the plaza, and at the end she slows down and stops right in front of Win, who stands still on the plaza while the other men walk past him into the tower.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today.
@@ -24,30 +24,31 @@ ACTIVE REFERENCES
 @Audio1 — AOY'S VOICE.
 
 WHERE EVERYONE IS
-Aoy walks across the plaza of @Image4 toward the camera, in the middle of the frame, with the entrance and the tower behind her. The office workers walk the other way, toward the revolving door: they come in from behind the camera on both sides, pass close by it, looking ahead at the door, and walk away from the camera, so the camera sees their backs. They carry their bags and their morning coffee, on their way in to start work. The camera moves backward ahead of Aoy, at her eye level.
+Aoy walks across the plaza of @Image4 toward the camera, in the middle of the frame, with the entrance and the tower behind her. The office workers walk the other way, toward the revolving door: close to the camera they come in from behind it, one or two at a time, pass close by it, looking ahead at the door, and walk away from it, so the camera sees their backs; further away, many more of them cross the plaza and go in through the revolving door. Every office worker is a man in his forties, in a suit or in a white or light-coloured shirt, carrying his bag and his morning coffee on his way in to start work. The camera moves backward ahead of Aoy, at her eye level.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–23.0 s — STOP TRADING YOUR LIFE FOR WORK · Aoy, the office workers, Win
 THE BACKGROUND IN SHOT 1 IS @Image4.
 Picture, in this order:
-- 1. 0.0–0.17 s: Aoy is already walking toward the camera, facing the lens. MS: Aoy from the waist up in the lower half of the frame; the entrance and the tower fill the upper half. The office workers stream past the camera on both sides and walk away from it, toward the revolving door.
+- 1. 0.0–0.17 s: Aoy is already walking toward the camera, facing the lens. MS: Aoy from the waist up in the lower half of the frame; the entrance and the tower fill the upper half. The office workers pass the camera one or two at a time and walk away from it, toward the revolving door.
   - Aoy, emotion: 关切.
 - 2. 0.17–4.43 s: Aoy walks on toward the camera and says her first line to the lens. The camera moves back at her walking pace, so she stays the same size.
   - Aoy, to the camera: "ผู้ชายสี่สิบกว่า ถ้ายังทำแบบนี้อยู่ รีบแก้ก่อนจะเสียใจนะคะ"
   - Aoy, emotion: 关切提醒.
-- 3. 4.61–12.37 s: Aoy keeps walking and says her second line. The camera moves back more slowly, so she comes closer to the lens: by the end of the line, MCU, from the chest up.
+- 3. 4.61–12.37 s: Aoy keeps walking at the same pace and says her second line to the lens. The camera keeps moving back at her pace, so she stays the same size.
   - Aoy, to the camera: "นั่นคือเข้างานแปดโมง กลับสองทุ่มทุกวัน ร่างกายเครียดไม่ได้พัก ถึงตายได้ค่ะ ไม่เส้นเลือดสมองแตก ก็หัวใจวาย"
   - Aoy, emotion: 认真.
-- 4. 12.69–22.91 s: Aoy slows down and stops on the plaza, and says her third line to the lens. The camera stops with her, MCU. Behind her the office workers keep walking past her into the tower.
-  - From 21.2 s: Win walks into the frame from behind the camera on the left, close to the lens, looking ahead at the tower, on his way in to work like the office workers; the camera sees his back.
-  - The moment Aoy says the words "เป็นผู้ชาย" (22.15 s): Win stops right in front of her and turns his head toward her just enough for his face to show from the side. He keeps his back to the camera. The picture is now over Win's shoulder, onto Aoy. Aoy keeps looking straight at the lens.
+- 4. 12.69–22.91 s: Aoy keeps walking at the same pace and says her third line to the lens. The camera keeps moving back at her pace.
   - Aoy, to the camera: "โรคที่ฆ่าคนไทยอันดับหนึ่งคือเส้นเลือดสมอง การทำงานหนักทำให้เสี่ยงโรคนี้และโรคหัวใจมากขึ้น และคนที่ตายเพราะทำงานหนัก เกือบสามในสี่เป็นผู้ชาย"
   - Aoy, emotion: 郑重.
-- 5. 22.91–23.0 s: Aoy stands still, facing the lens; Win stands in front of her, his back to the camera, his face seen from the side; the office workers keep walking into the tower behind her.
-Camera: one continuous shot, eye level. Starts MS and moves backward ahead of Aoy as she walks; from 4.6 s it moves back more slowly so she comes closer; at 12.7 s it stops with her, MCU, and holds until the end; from 22.15 s it looks over Win's shoulder at Aoy.
+  - From 21.2 s: Aoy slows down, and the camera slows down with her and comes to a stop just behind Win. Win stands still on the plaza, facing the tower and Aoy, his back to the camera; his shoulder and back come into the frame, and his face shows from the side. The office workers walk past him into the tower.
+  - Win, emotion: 疲惫.
+  - The moment Aoy says the words "เป็นผู้ชาย" (22.15 s): Aoy stops right in front of Win. The picture is now over Win's shoulder, onto Aoy. Aoy keeps looking straight at the lens.
+- 5. 22.91–23.0 s: Aoy stands still in front of Win, facing the lens; Win stands still, his back to the camera, his face seen from the side; the office workers walk past them into the tower.
+Camera: one continuous shot, eye level. Starts MS and moves backward ahead of Aoy at her walking pace, so she stays the same size; from 21.2 s it slows down with her and stops just behind Win; from 22.15 s it holds over Win's shoulder at Aoy until the end.
 
 THE LAST FRAME
-Over Win's shoulder: Win's back to the camera, his face seen from the side, turned toward Aoy; Aoy in MCU, standing still on the plaza, facing the lens, backlit by the morning sun; behind her, office workers walking into the tower of @Image4.
+Over Win's shoulder: Win's back to the camera, his face seen from the side; Aoy in MS, standing still in front of him, facing the lens, backlit by the morning sun; behind her, men in suits and in light-coloured shirts walking into the tower of @Image4.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, AOY, to the camera: "ผู้ชายสี่สิบกว่า ถ้ายังทำแบบนี้อยู่ รีบแก้ก่อนจะเสียใจนะคะ"
@@ -64,6 +65,7 @@ DIALOGUE, IN THIS ORDER
 | `关切提醒` | เตือนด้วยความเป็นห่วง | ตารางบีตที่เราเขียน · user 2026-12-04 *"เสียงตามแท็กที่แกเขียนเลย"* |
 | `认真` | จริงจัง | ตารางบีตที่เราเขียน · user 2026-12-04 *"เสียงตามแท็กที่แกเขียนเลย"* |
 | `郑重` | หนักแน่น | ตารางบีตที่เราเขียน · user 2026-12-04 *"เสียงตามแท็กที่แกเขียนเลย"* |
+| `疲惫` | เหนื่อยล้า อิดโรย (วิน) | user 2026-12-05 *"ท่าทางอิดโรย"* |
 
 ก๊อปจาก `SB04-9b_prompt.md`
 
@@ -95,3 +97,8 @@ DIALOGUE, IN THIS ORDER
 - ความยาว 23 วิเท่าเดิม รอ user เคาะว่าจะขยายเป็น 25 วิไหม
 - check_prompt A20 (สั่งคอมโพส) ขึ้น 3 บรรทัด → ลบซ้าย/ขวาในเฟรมที่เราเติมเองออกแล้ว · เหลือ "over Win's shoulder" ตาม user สั่ง *"เป็นผ่านไหล่"*
 - ด่านยกเว้น: A20 มุมผ่านไหล่วิน user สั่งเอง *"คนหยุดเห็น เป็นผ่านไหล่"*
+- v4 · user *"เปลี่ยนเป็น อลิซเดินมาแล้วเท่าเดิมตลอด จนท้ายชะลอความเร็วแล้วมาหยุดหน้าวิน (ผ่านไหล่) เขายืนอยู่เฉยๆ ไม่ได้เดินเหมือนคนอื่น ท่าทางอิดโรย"* + *"คนอื่นที่เดินสวนอลิซให้เป็นผู้ชายให้หมด มีทั้งใส่สูท หรือ เชิ้ตขาว/โทนอ่อน"* + *"ตามแกแนะนำ มองกล้อง 23 วิ"*
+- กล้องถอยความเร็วเดียวตลอด อลิซขนาดเท่าเดิม (MS) · 21.2 วิ ("เกือบสามในสี่") ชะลอ กล้องหยุดหลังวิน · 22.15 วิ ("เป็นผู้ชาย") อลิซหยุดหน้าวิน มุมผ่านไหล่ · อลิซมองกล้องตลอด · 23 วิ
+- วินยืนนิ่งหันหน้าไปทางตึก/อลิซ หลังให้กล้อง เห็นหน้าด้านข้าง · แท็ก `疲惫` = เหนื่อยล้า อิดโรย (user "ท่าทางอิดโรย")
+- พนักงาน: ผู้ชายอายุสี่สิบกว่าทั้งหมด (อายุ = เราแนะนำ user "ตามแกแนะนำ") สูท หรือเชิ้ตขาว/โทนอ่อน · ใกล้กล้องทีละ 1–2 คน ไกลแถวประตูหมุนหลายคน (เราแนะนำ ลดเสี่ยงตัวซ้อน)
+- ด่านยกเว้น: A20 มุมผ่านไหล่วิน user สั่ง *"หยุดหน้าวิน (ผ่านไหล่)"* · ครึ่งบน/ครึ่งล่างของเฟรมในบีต 1 เว้นที่ให้หัวข้อ (โจทย์รายการ)
