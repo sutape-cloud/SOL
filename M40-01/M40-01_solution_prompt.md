@@ -89,3 +89,4 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v2 (user "ตรวจราคามา 480") · Seedance 2.5 · references · 12 วิ · 9:16 · 480p · full · generate_audio true · manual
   - 480p: 47.4 แต้ม · key `m40-01-solution-v2-480-20261205` · quote `9335eeea` (หมดอายุ 10:18Z)
 
+- ยิง v2 480p (user "ยิง"): run `035e5fe8-0ac2-44bc-a54c-9b0471502f07` · 47.4 แต้ม · take ใหม่ในช็อต `c0187e84`
