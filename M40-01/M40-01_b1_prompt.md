@@ -10,7 +10,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. This is the first video. It is a weekday morning, and the office workers are arriving at the tower to start work at eight. Aoy is already walking across the plaza, away from the entrance and toward the camera.
 
 SCENE
-Every morning these men walk into the tower to start a long working day. Aoy walks the other way, against them, toward the camera, because she has a warning for the men in their forties who are watching: working such long days puts their lives at risk. She tells them straight all the way across the plaza, and at the end she slows down and stops right in front of Win, who stands still on the plaza while the other men walk past him into the tower.
+Every morning these men walk into the tower to start a long working day. Aoy walks the other way, against them, toward the camera, because she has a warning for the men in their forties who are watching: working such long days puts their lives at risk. She tells them straight all the way across the plaza, and near the end she slows down and stops beside Win, who stands still on the plaza with his back to the tower while the other men walk past him into it, and she holds his arm because she is worried about him.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today.
@@ -38,17 +38,24 @@ Picture, in this order:
 - 3. 4.61–12.37 s: Aoy keeps walking at the same pace and says her second line to the lens. The camera keeps moving back a little faster than she walks, and by the end of this line (12.37 s) she is in MS, from the waist up.
   - Aoy, to the camera: "นั่นคือเข้างานแปดโมง กลับสองทุ่มทุกวัน ร่างกายเครียดไม่ได้พัก ถึงตายได้ค่ะ ไม่เส้นเลือดสมองแตก ก็หัวใจวาย"
   - Aoy, emotion: 认真.
-- 4. 12.69–22.91 s: Aoy keeps walking at the same pace and says her third line to the lens. The camera now moves back at her walking pace, so she stays in MS.
-  - Aoy, to the camera: "โรคที่ฆ่าคนไทยอันดับหนึ่งคือเส้นเลือดสมอง การทำงานหนักทำให้เสี่ยงโรคนี้และโรคหัวใจมากขึ้น และคนที่ตายเพราะทำงานหนัก เกือบสามในสี่เป็นผู้ชาย"
+- 4. 12.69–18.89 s: Aoy keeps walking at the same pace and says the first part of her third line to the lens. The camera now moves back at her walking pace, so she stays in MS.
+  - Aoy, to the camera: "โรคที่ฆ่าคนไทยอันดับหนึ่งคือเส้นเลือดสมอง การทำงานหนักทำให้เสี่ยงโรคนี้และโรคหัวใจมากขึ้น"
   - Aoy, emotion: 郑重.
-  - From 21.2 s: Aoy slows down. The camera, still moving back, passes close beside Win, who stands still on the plaza facing the tower and Aoy: his shoulder and back come into the frame right beside the lens, and the camera sees him three-quarters from behind. The camera slows down with Aoy and comes to a stop just behind Win. The office workers walk past him into the tower.
+- 5. 18.89–20.91 s: The camera, still moving back, passes close beside Win, who stands still on the plaza facing the camera, with his back to the tower, while the office workers walk past him into it: he comes into the right of the frame right beside the lens. The camera slows down and stops, with Win on the right of the frame. Aoy slows down, walks up to Win and stops beside him, on the left of the frame, still saying her line to the lens.
+  - Aoy, to the camera: "และคนที่ตายเพราะทำงานหนัก"
+  - Aoy, emotion: 郑重.
   - Win, emotion: 疲惫.
-  - The moment Aoy says the words "เป็นผู้ชาย" (22.15 s): Aoy stops right in front of Win, a little further from the camera than him. The picture is now over Win's shoulder, onto Aoy: Win in MCU, Aoy in MCU to MS. Aoy keeps looking straight at the lens.
-- 5. 22.91–23.0 s: Aoy stands still in front of Win, facing the lens; Win stands still, seen three-quarters from behind; the office workers walk past them into the tower.
-Camera: one continuous shot, eye level. Starts MCU and moves backward ahead of Aoy, a little faster than she walks, so she widens slowly from MCU to MS by 12.37 s; then it moves back at her walking pace, so she stays in MS; from 21.2 s it passes close beside Win, slows down with Aoy and stops just behind Win; from 22.15 s it holds over Win's shoulder until the end: Win in MCU, Aoy in MCU to MS.
+- 6. 20.91–21.22 s: Aoy is worried about him: she takes hold of Win's right arm, the arm nearest her, with her left hand. 2-shot MS: Aoy on the left of the frame, Win on the right, both from the waist up.
+  - Aoy, emotion: 关切.
+- 7. 21.22–22.91 s: Win feels her hand on his arm, turns to look at Aoy and smiles at her. Aoy keeps holding his arm and says the end of her line to the lens.
+  - Aoy, to the camera: "เกือบสามในสี่เป็นผู้ชาย"
+  - Aoy, emotion: 郑重.
+  - Win, emotion: 微笑，略带疲惫.
+- 8. 22.91–23.0 s: Aoy, on the left of the frame, holds Win's arm, facing the lens; Win, on the right, smiles at her; the office workers walk past them into the tower.
+Camera: one continuous shot, eye level. Starts MCU and moves backward ahead of Aoy, a little faster than she walks, so she widens slowly from MCU to MS by 12.37 s; then it moves back at her walking pace, so she stays in MS; from 18.89 s it passes close beside Win, who comes into the right of the frame, slows down and stops by 20.91 s; from 20.91 s until the end it holds a 2-shot MS: Aoy on the left, Win on the right, both from the waist up.
 
 THE LAST FRAME
-Over Win's shoulder: Win in MCU, seen three-quarters from behind; Aoy in MCU to MS, standing still in front of him, a little further from the camera, facing the lens, backlit by the morning sun; behind her, men in suits and in light-coloured shirts walking into the tower of @Image4.
+2-shot MS: Aoy on the left of the frame, holding Win's right arm with her left hand, facing the lens, backlit by the morning sun; Win on the right of the frame, turned toward her, smiling at her; behind them, men in suits and in light-coloured shirts walking into the tower of @Image4.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, AOY, to the camera: "ผู้ชายสี่สิบกว่า ถ้ายังทำแบบนี้อยู่ รีบแก้ก่อนจะเสียใจนะคะ"
@@ -66,6 +73,7 @@ DIALOGUE, IN THIS ORDER
 | `认真` | จริงจัง | ตารางบีตที่เราเขียน · user 2026-12-04 *"เสียงตามแท็กที่แกเขียนเลย"* |
 | `郑重` | หนักแน่น | ตารางบีตที่เราเขียน · user 2026-12-04 *"เสียงตามแท็กที่แกเขียนเลย"* |
 | `疲惫` | เหนื่อยล้า อิดโรย (วิน) | user 2026-12-05 *"ท่าทางอิดโรย"* |
+| `微笑，略带疲惫` | ยิ้ม แต่ยังเหนื่อยนิดๆ (วิน) | user 2026-12-05 *"วินหันมองยิ้มให้ ท่าทางเหนื่อยนิดหน่อย แต่ไม่เว่อ"* |
 
 ก๊อปจาก `SB04-9b_prompt.md`
 
@@ -136,4 +144,10 @@ DIALOGUE, IN THIS ORDER
 - เรฟ v5: ฉากใหม่อัปเข้า Fortal asset `4aae9c4a` → Mix Stage `BLDG_plaza2` `91713783-092c-4eb7-9447-888b54e0dd50` · reference_ids @Image4 เปลี่ยนจาก `212a12f4` เป็น `91713783` (ลำดับอื่นเท่าเดิม) · valid: true · พรอมต์ v5d บันทึกลงช็อตแล้ว (duration 23)
 - ขอราคา v5d (user "ตรวจราคามา 480") · Seedance 2.5 · references · 23 วิ · 9:16 · 480p · full · generate_audio true · manual
   - 480p: 90.8 แต้ม · key `m40-01-b1-v5d-480-20261205` · quote `577233e3` (หมดอายุ 08:03Z)
-
+- v6 · user 2026-12-05 *"แก้จากเฟรมสุดท้ายผ่านไหล่วิน เป็น อลิซเดินเข้าไปยืนข้าง เป็น 2 shot แบบเป็นห่วง มือซ้ายเกาะแขนวิน วินหันมองยิ้มให้ ท่าทางเหนื่อยนิดหน่อย แต่ไม่เว่อ"* + *"วินอยู่ขวาเฟรม อลิซเข้าไปยืนทางซ้ายของเฟรม เกาะแขนที่ใกล้ตัวเธอ 23วิ แต่ให้อลิซเจอวินไวขึ้น"*
+  - ช่องเงียบในประโยค 3 (silencedetect -35dB): 15.45–15.78 · 18.89–19.05 · 20.91–21.22 → แบ่งประโยค 3 เป็น 3 ท่อน ตามช่องเงียบ
+  - 18.89 กล้องเฉียดวินเข้าขวาเฟรม ชะลอ · "และคนที่ตายเพราะทำงานหนัก" อลิซเดินไปหยุดข้างวินซ้ายเฟรม (เดิมเจอวิน 21.2 → ตอนนี้ 18.89 ตาม "เจอวินไวขึ้น") · 20.91 ช่องเงียบ อลิซมือซ้ายเกาะแขนขวาวิน · 21.22 วินรู้สึกมือ หันมองยิ้ม ("เกือบสามในสี่เป็นผู้ชาย") · อลิซพูดเข้ากล้องจนจบ (คำสั่งเดิม "มองกล้อง" ยังอยู่)
+  - วินหันหน้าเข้ากล้อง หลังให้ตึก (เพื่อเป็นภาพสองคน) → คนดูเห็นหน้าวิน ต่างจากคำสั่งเดิม "ยังไม่หันมาให้คนดูเห็นเต็มๆ" · user ไม่ได้ตอบข้อนี้ แจ้งในตาราง
+  - ตัดมุมผ่านไหล่ / วิน MCU / อลิซ MCU–MS ออกทั้งหมด → 2-shot MS ทั้งคู่ตั้งแต่เอวขึ้นไป · แท็กวินเพิ่ม `微笑，略带疲惫` · แท็กอลิซบีตเกาะแขน `关切` (user "แบบเป็นห่วง") · บทพูดใต้ประโยค 3 ยังเป็น `郑重` ตามเสียง
+- ด่านยกเว้น: A20 วินขวาเฟรม อลิซซ้ายเฟรม 2-shot MS = user สั่ง *"วินอยู่ขวาเฟรม อลิซเข้าไปยืนทางซ้ายของเฟรม"*
+- ด่านยกเว้น: A4 "turns to look at Aoy" = การมองคือตัวแอ็กชัน user สั่ง *"วินหันมองยิ้มให้"*
