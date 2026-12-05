@@ -123,3 +123,4 @@ DIALOGUE, IN THIS ORDER
   - ตัดการแตะตัวที่เราเติมเอง: "puts her arms round his waist to hold on" · "her face is close beside his shoulder" · "just behind his shoulder" → "sitting behind him" · "holding on behind Win" → "sitting behind Win"
   - แท็กใต้ท่อนสุดท้าย `真诚恳求，充满关切` → `真诚，充满关切` (ตัด 恳求 อ้อนวอน) · บทพูดคงคำต่อคำ · หันยิ้มให้วินคงไว้ (user สั่ง)
 - พรอมต์ v6 บันทึกลงช็อตแล้ว (duration 11) · เรฟเดิม (@Image1–7 + เสียง `cf9573e4`) · ขอราคา v6 480p 11 วิ: 43.4 แต้ม · key `m40-01-solution-v6-480-11s-20261205` · quote `de481aef` (หมดอายุ 13:09Z)
+- ยิง v6 (user "ยิง"): run `87b3a300-225d-4cc6-8465-df095bb9e7f0` · 43.4 แต้ม
