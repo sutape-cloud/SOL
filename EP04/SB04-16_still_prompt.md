@@ -7,3 +7,11 @@ user: *"มุม2 ต้องไม่มีแดด และตำแหน
 ```
 A still frame from a live-action Thai drama, 16:9. Exactly the place of image 1: the same camera position, the same framing, everything in it the same. Only the light changes: no sunlight anywhere. The office is lit only by the warm hidden lights along the edge of the ceiling and soft, even daylight; no patches of sun on the walls or the floor. Natural, real light.
 ```
+
+## v2 · user ส่งภาพมุม 2 ที่ทำเอง (ประตูอยู่กลาง) ขีดแดงทับฝั่งซ้าย (โต๊ะ/หน้าต่าง) · *"อันนี้"*
+- `EP04/refs/SB04-16_office_cam2_user_mark.webp` (2000×1245)
+- image 1 = ภาพนี้
+
+```
+A still frame from a live-action Thai drama, 16:9. Exactly the place of image 1: the same camera position, the same framing, the same double walnut doors, armchairs, round black marble table and cream sofa. Only two things change. First, the area scribbled over in red becomes part of the room: the same walnut wall panels with thin brass lines and white marble as the rest of the room continue there, with no desk and no windows, and no trace of red is left. Second, no sunlight anywhere: the office is lit only by the warm hidden lights along the edge of the ceiling and soft, even daylight; no patches of sun on the walls or the floor. Natural, real light.
+```
