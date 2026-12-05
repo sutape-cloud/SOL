@@ -102,3 +102,4 @@ DIALOGUE, IN THIS ORDER
 - v4b · user *"วาดหมวกกันน็อคของอลิซแบบไม่มีกระจกกั้นรึป่าว"* → *"เติม แล้วตรวจราคามา 480"* · WHERE: หมวกอลิซ "a cream open-face helmet that leaves her whole face open" (บอกแบบไม่ใช้ประโยคปฏิเสธ) · quote `ab7858cd` ใช้ไม่ได้แล้ว
 - พรอมต์ v4b บันทึกลงช็อตแล้ว · ขอราคา v4b 480p: 47.4 แต้ม · key `m40-01-solution-v4b-480-20261205` · quote `8dd357aa` (หมดอายุ 10:45Z)
 - ยิง v4b 480p (user "ยิง"): run `3393b647-eff6-4c00-90cc-c37ed2d32fec` · 47.4 แต้ม · take ใหม่ในช็อต `c0187e84`
+- ❌ run `3393b647` (v4b เสียง export ใหม่ + หมวกอลิซเปิดหน้า) ล้มรอบ 3: reference_content_rejected · คืนแต้ม 47.4 · check_reference_asset_access บอกแค่ว่าอ่านไฟล์ได้ทุกตัว ไม่ได้ตรวจเนื้อหา · เปิดช็อตทดสอบเสียงอย่างเดียว `15a5ef93` (ดู `M40-01_solution_test_prompt.md`)
