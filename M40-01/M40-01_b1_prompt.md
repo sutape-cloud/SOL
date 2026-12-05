@@ -24,7 +24,7 @@ ACTIVE REFERENCES
 @Audio1 — AOY'S VOICE.
 
 WHERE EVERYONE IS
-Aoy walks across the plaza of @Image4 toward the camera, in the middle of the frame, with the entrance and the tower behind her. Her black chain-strap bag from @Image3 hangs from her right shoulder, as in @Image3. The office workers walk the other way, toward the revolving door: close to the camera they come in from behind it, one or two at a time, pass close by it, looking ahead at the door, and walk away from it, so the camera sees their backs; further away, many more of them cross the plaza and go in through the revolving door. Every office worker is a man in his forties, in a suit or in a white or light-coloured shirt, carrying his bag and his morning coffee on his way in to start work. The camera moves backward ahead of Aoy, at her eye level.
+Aoy walks across the plaza of @Image4 toward the camera, in the middle of the frame, with the entrance and the tower behind her. Her black chain-strap bag from @Image3 hangs from her shoulder on the left of the frame, as in @Image3. The office workers walk the other way, toward the revolving door: close to the camera they come in from behind it, one or two at a time, pass close by it, looking ahead at the door, and walk away from it, so the camera sees their backs; further away, many more of them cross the plaza and go in through the revolving door. Every office worker is a man in his forties, in a suit or in a white or light-coloured shirt, carrying his bag and his morning coffee on his way in to start work. The camera moves backward ahead of Aoy, at her eye level.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–23.0 s — STOP TRADING YOUR LIFE FOR WORK · Aoy, the office workers, Win
@@ -45,7 +45,7 @@ Picture, in this order:
   - Aoy, to the camera: "และคนที่ตายเพราะทำงานหนัก"
   - Aoy, emotion: 郑重.
   - Win, emotion: 疲惫.
-- 6. 20.91–21.22 s: Aoy is worried about him: she takes hold of Win's right arm, the arm nearest her, with her left hand. 2-shot MS: Aoy on the left of the frame, Win on the right, both from the waist up.
+- 6. 20.91–21.22 s: Aoy is worried about him: with her hand on the right of the frame, she takes hold of Win's arm on the left of the frame, the arm nearest her. 2-shot MS: Aoy on the left of the frame, Win on the right, both from the waist up.
   - Aoy, emotion: 关切.
 - 7. 21.22–22.91 s: Win feels her hand on his arm, turns to look at Aoy and smiles at her. Aoy keeps holding his arm and says the end of her line to the lens.
   - Aoy, to the camera: "เกือบสามในสี่เป็นผู้ชาย"
@@ -55,7 +55,7 @@ Picture, in this order:
 Camera: one continuous shot, eye level. Starts MCU and moves backward ahead of Aoy, a little faster than she walks, so she widens slowly from MCU to MS by 12.37 s; then it moves back at her walking pace, so she stays in MS; from 18.89 s it passes close beside Win, who comes into the right of the frame, slows down and stops by 20.91 s; from 20.91 s until the end it holds a 2-shot MS: Aoy on the left, Win on the right, both from the waist up.
 
 THE LAST FRAME
-2-shot MS: Aoy on the left of the frame, holding Win's right arm with her left hand, facing the lens, backlit by the morning sun; Win on the right of the frame, turned toward her, smiling at her; behind them, men in suits and in light-coloured shirts walking into the tower of @Image4.
+2-shot MS: Aoy on the left of the frame, holding Win's arm nearest her with her hand on the right of the frame, facing the lens, backlit by the morning sun; Win on the right of the frame, turned toward her, smiling at her; behind them, men in suits and in light-coloured shirts walking into the tower of @Image4.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, AOY, to the camera: "ผู้ชายสี่สิบกว่า ถ้ายังทำแบบนี้อยู่ รีบแก้ก่อนจะเสียใจนะคะ"
@@ -151,3 +151,5 @@ DIALOGUE, IN THIS ORDER
   - ตัดมุมผ่านไหล่ / วิน MCU / อลิซ MCU–MS ออกทั้งหมด → 2-shot MS ทั้งคู่ตั้งแต่เอวขึ้นไป · แท็กวินเพิ่ม `微笑，略带疲惫` · แท็กอลิซบีตเกาะแขน `关切` (user "แบบเป็นห่วง") · บทพูดใต้ประโยค 3 ยังเป็น `郑重` ตามเสียง
 - ด่านยกเว้น: A20 วินขวาเฟรม อลิซซ้ายเฟรม 2-shot MS = user สั่ง *"วินอยู่ขวาเฟรม อลิซเข้าไปยืนทางซ้ายของเฟรม"*
 - ด่านยกเว้น: A4 "turns to look at Aoy" = การมองคือตัวแอ็กชัน user สั่ง *"วินหันมองยิ้มให้"*
+- v6b · user *"ระวังเขียนมือซ้ายมือขวา sd จะงง ให้เขียนเอาข้างไหนของเฟรมเป็นหลักดีกว่า"* → บีต 6 + เฟรมสุดท้าย: "her left hand / Win's right arm" → "her hand on the right of the frame / Win's arm on the left of the frame, the arm nearest her"
+  - กระเป๋าใน WHERE EVERYONE IS ก็แก้ด้วย: "her right shoulder" → "her shoulder on the left of the frame" (อลิซหันเข้ากล้อง ไหล่ขวา = ซ้ายเฟรม ตรงกับ @Image3) · ตอนจบอลิซยืนซ้ายเฟรม กระเป๋าอยู่ฝั่งนอก ไม่ชนกับมือที่เกาะแขนวิน
