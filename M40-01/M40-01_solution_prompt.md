@@ -24,12 +24,12 @@ ACTIVE REFERENCES
 @Audio1 — AOY'S VOICE.
 
 WHERE EVERYONE IS
-A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in his helmet from @Image7. Aoy sits behind him, on the left of the frame, in her helmet from @Image7, which leaves her whole face open; her face is close beside his shoulder. Both helmets are exactly the size they are in @Image7, snug on the head. The camera stands still beside the motorbike, a little in front of it, at their eye level.
+A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in his helmet from @Image7. Aoy sits behind him, on the left of the frame, in her helmet from @Image7, which leaves her whole face open. Both helmets are exactly the size they are in @Image7, snug on the head. The camera stands still beside the motorbike, a little in front of it, at their eye level.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–11.0 s — ONE DAY A WEEK · Aoy, Win
 Picture, in this order:
-- 1. 0.0–0.16 s: CU of the two of them on the motorbike: Win on the right of the frame, Aoy on the left, just behind his shoulder, facing the lens. Win looks ahead along the street.
+- 1. 0.0–0.16 s: CU of the two of them on the motorbike: Win on the right of the frame, Aoy on the left, sitting behind him, facing the lens. Win looks ahead along the street.
   - Aoy, emotion: 温柔劝慰.
   - Win, emotion: 平静.
 - 2. 0.16–4.74 s: Aoy says the first part of her line to the lens. Win sits still, waiting to ride off, looking ahead along the street.
@@ -41,10 +41,10 @@ Picture, in this order:
   - Win, emotion: 微笑.
 - 4. 7.01–9.61 s: Aoy says the last part of her line to the lens.
   - Aoy, to the camera: "อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ"
-  - Aoy, emotion: 真诚恳求，充满关切.
-- 5. 9.61–10.1 s: Once Aoy has said "หนูขอ", she turns to Win and smiles at him, and puts her arms round his waist to hold on; Win twists the throttle.
+  - Aoy, emotion: 真诚，充满关切.
+- 5. 9.61–10.1 s: Once Aoy has said "หนูขอ", she turns to Win and smiles at him; Win twists the throttle.
   - Aoy, emotion: 温柔微笑.
-- 6. 10.1–10.8 s: The motorbike pulls away and rides out of the right side of the frame; Aoy, holding on behind Win, keeps smiling at him as they go.
+- 6. 10.1–10.8 s: The motorbike pulls away and rides out of the right side of the frame; Aoy, sitting behind Win, keeps smiling at him as they go.
 - 7. 10.8–11.0 s: The camera stays where it is, on the empty street in the golden afternoon light.
 Camera: one continuous shot, standing still beside the motorbike, a little in front of it, at their eye level. CU of the two of them, Win on the right of the frame and Aoy on the left, from 0.0 s until the motorbike rides out of the right side of the frame; then it holds on the empty street until the end.
 
@@ -61,7 +61,7 @@ DIALOGUE, IN THIS ORDER
 | แท็ก | แปลไทย | ที่มา |
 |---|---|---|
 | `温柔劝慰` | เกลี้ยกล่อมอย่างอ่อนโยน | user 2026-12-05 แท็กเสียงไฟล์ `หนูขอ_ทางออก.wav` *"温柔劝慰，真诚恳求，充满关切"* |
-| `真诚恳求，充满关切` | ขอร้องจากใจจริง เต็มไปด้วยความห่วงใย | user 2026-12-05 แท็กเสียงเดียวกัน |
+| `真诚，充满关切` | จริงใจ เต็มไปด้วยความห่วงใย | user 2026-12-05 แท็กเสียง `真诚恳求，充满关切` ตัด 恳求 (อ้อนวอน) ออก · user *"แก้เป็น v6"* |
 | `温柔微笑` | ยิ้มอย่างอ่อนโยน (อลิซหันไปยิ้มให้วินตอนรถออก) | user 2026-12-05 *"ให้อลิซพูดจบแล้วหันไปยิ้มให้วินตอนรถวิ่งไป"* · อ่อนโยน ย่อจาก `温柔劝慰` ของ user |
 | `平静` | สงบ นิ่ง (วิน) | เราเสนอ รอ user เคาะ |
 | `微笑` | ยิ้ม (วิน) | เราเสนอ รอ user เคาะ |
@@ -119,3 +119,7 @@ DIALOGUE, IN THIS ORDER
 - พรอมต์ v5d บันทึกลงช็อตแล้ว (duration 11) · ราคา 11 วิ 480p 43.4 แต้ม quote `df3c97c2`
 - ยิง v5d (user "ยิง 11 วิ"): run `f0032a39-0fb8-4ca8-a3fb-d1bb84d16906` · 43.4 แต้ม · key `m40-01-solution-v5d-480-11s-20261205`
 - ❌ run `f0032a39` (v5d 11 วิ · เสียง ทางออก.wav) ล้มรอบ 5: reference_content_rejected · คืนแต้ม 43.4 · ไม่ยิงซ้ำเอง
+- v6 · user *"แอดมินบอกว่า น่าจะเป็นที่พร้อมป์ มีข้อความอะไรผิด"* → เทียบกับพรอมต์ b1 V2 (ผ่าน) เหลือข้อความที่มีแค่ใน solution · user *"แก้เป็น v6 แล้วตรวจราคามา 480"*
+  - ตัดการแตะตัวที่เราเติมเอง: "puts her arms round his waist to hold on" · "her face is close beside his shoulder" · "just behind his shoulder" → "sitting behind him" · "holding on behind Win" → "sitting behind Win"
+  - แท็กใต้ท่อนสุดท้าย `真诚恳求，充满关切` → `真诚，充满关切` (ตัด 恳求 อ้อนวอน) · บทพูดคงคำต่อคำ · หันยิ้มให้วินคงไว้ (user สั่ง)
+- พรอมต์ v6 บันทึกลงช็อตแล้ว (duration 11) · เรฟเดิม (@Image1–7 + เสียง `cf9573e4`) · ขอราคา v6 480p 11 วิ: 43.4 แต้ม · key `m40-01-solution-v6-480-11s-20261205` · quote `de481aef` (หมดอายุ 13:09Z)
