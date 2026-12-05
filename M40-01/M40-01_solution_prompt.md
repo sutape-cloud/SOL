@@ -23,7 +23,7 @@ ACTIVE REFERENCES
 @Audio1 — AOY'S VOICE.
 
 WHERE EVERYONE IS
-A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in a black open-face helmet with a clear visor. Aoy sits behind him, on the left of the frame, in a cream open-face helmet; her face is close beside his shoulder. Both helmets are small, light open-face helmets that sit snug on the head, only a little bigger than the head itself. The camera stands still beside the motorbike, a little in front of it, at their eye level.
+A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in a black open-face helmet with a clear visor. Aoy sits behind him, on the left of the frame, in a cream open-face helmet that leaves her whole face open; her face is close beside his shoulder. Both helmets are small, light open-face helmets that sit snug on the head, only a little bigger than the head itself. The camera stands still beside the motorbike, a little in front of it, at their eye level.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–12.0 s — ONE DAY A WEEK · Aoy, Win
@@ -99,3 +99,5 @@ DIALOGUE, IN THIS ORDER
 - v4 · user ส่งเสียงใหม่ *"อะ"* (`EP01_ทางออก.wav`) → `refs/DRV_M40-01_solution_v2.wav` · เนื้อเสียงเดิม ช่องเงียบเดิมทุกจุด (silencedetect ตรงกันถึงหลักร้อย) ต่างแค่ 44.1k · ไทม์โค้ดในพรอมต์ใช้ได้เดิม · พรอมต์ไม่แก้
 - เสียงใหม่ asset `4536ce6f` → Mix Stage `DRV_M40-01_solution_v2` `e9b9d008-3e29-4e38-b433-9b6e2f051449` · ถอดเสียงเดิม `75ff40df` ออกจากช็อต · reference_ids @Image1–6 + @Audio1 `e9b9d008` · valid: true
 - ขอราคา v4 480p: 47.4 แต้ม · key `m40-01-solution-v4-480-20261205` · quote `ab7858cd` (หมดอายุ 10:42Z)
+- v4b · user *"วาดหมวกกันน็อคของอลิซแบบไม่มีกระจกกั้นรึป่าว"* → *"เติม แล้วตรวจราคามา 480"* · WHERE: หมวกอลิซ "a cream open-face helmet that leaves her whole face open" (บอกแบบไม่ใช้ประโยคปฏิเสธ) · quote `ab7858cd` ใช้ไม่ได้แล้ว
+- พรอมต์ v4b บันทึกลงช็อตแล้ว · ขอราคา v4b 480p: 47.4 แต้ม · key `m40-01-solution-v4b-480-20261205` · quote `8dd357aa` (หมดอายุ 10:45Z)
