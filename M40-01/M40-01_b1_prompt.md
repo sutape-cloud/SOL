@@ -153,3 +153,6 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A4 "turns to look at Aoy" = การมองคือตัวแอ็กชัน user สั่ง *"วินหันมองยิ้มให้"*
 - v6b · user *"ระวังเขียนมือซ้ายมือขวา sd จะงง ให้เขียนเอาข้างไหนของเฟรมเป็นหลักดีกว่า"* → บีต 6 + เฟรมสุดท้าย: "her left hand / Win's right arm" → "her hand on the right of the frame / Win's arm on the left of the frame, the arm nearest her"
   - กระเป๋าใน WHERE EVERYONE IS ก็แก้ด้วย: "her right shoulder" → "her shoulder on the left of the frame" (อลิซหันเข้ากล้อง ไหล่ขวา = ซ้ายเฟรม ตรงกับ @Image3) · ตอนจบอลิซยืนซ้ายเฟรม กระเป๋าอยู่ฝั่งนอก ไม่ชนกับมือที่เกาะแขนวิน
+- ขอราคา v6b (user "ตรวจราคามา 480") · พรอมต์ v6b บันทึกลงช็อตแล้ว (duration 23) · reference_ids เท่า v5d · valid: true
+  - 480p: 90.8 แต้ม · key `m40-01-b1-v6b-480-20261205` · quote `8561f4e3` (หมดอายุ 08:26Z)
+
