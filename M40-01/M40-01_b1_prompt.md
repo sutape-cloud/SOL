@@ -133,3 +133,7 @@ DIALOGUE, IN THIS ORDER
 - v5c · user *"\"never pushes her lips forward or rounds them.\" เว่อไป ไม่ถึง never แต่ไม่ค่อยสิ"* → never เปลี่ยนเป็น seldom
 - ด่านยกเว้น: A8 A1 "her lips moving small and soft; she seldom pushes her lips forward or rounds them" = กฎข้อ 22 + user สั่ง *"คนไทยพูดปากไม่ทำปากจู๋"* · *"ไม่ถึง never แต่ไม่ค่อยสิ"*
 - v5d · user *"เว่อไป ไม่ถึง never แต่ไม่ค่อยสิ และ relax ก็จะทำให้พูดเรื่องจริงจังไม่ได้สิ"* → relaxed เปลี่ยนเป็น natural (never → seldom ทำไปแล้วใน v5c)
+- เรฟ v5: ฉากใหม่อัปเข้า Fortal asset `4aae9c4a` → Mix Stage `BLDG_plaza2` `91713783-092c-4eb7-9447-888b54e0dd50` · reference_ids @Image4 เปลี่ยนจาก `212a12f4` เป็น `91713783` (ลำดับอื่นเท่าเดิม) · valid: true · พรอมต์ v5d บันทึกลงช็อตแล้ว (duration 23)
+- ขอราคา v5d (user "ตรวจราคามา 480") · Seedance 2.5 · references · 23 วิ · 9:16 · 480p · full · generate_audio true · manual
+  - 480p: 90.8 แต้ม · key `m40-01-b1-v5d-480-20261205` · quote `577233e3` (หมดอายุ 08:03Z)
+
