@@ -84,3 +84,8 @@ DIALOGUE, IN THIS ORDER
   - WHERE: หมวกมาจาก @Image7 ไม่บรรยายเอง · "Both helmets are exactly the size they are in @Image7, snug on the head" (user "อย่าวาดให้ใหญ่กว่านี้")
   - ตัด "side-saddle" ออก (user "นั่งคร่อมไปเหอะ ไม่เห็น") · ไม่เขียนท่านั่ง เพราะภาพใกล้ไม่เห็น
 - ด่านยกเว้น: A20 "Both helmets are exactly the size they are in @Image7" = user สั่ง *"ระวังอย่าวาดให้ใหญ่กว่านี้"* · บรรทัด @Image7 ใช้จุดแทนโคลอน เพราะ A16 อ่าน "THE TWO HELMETS:" เป็นชื่อตัวละคร (เป็นของประกอบฉาก ไม่ใช่คน)
+- Fortal: chapter `87b47570` · shot `c0187e84-1426-4f0f-9790-f423d94b93e9` · เสียงอัปเอง asset `d11227a4` → Mix Stage `DRV_M40-01_solution` `75ff40df-be9d-42c3-9169-8692118cc998` · หมวก asset `8ee0e611` → `HELMET_ref_masked` `e9cef54a-21fd-41d2-81cb-54ec51732cd1`
+- reference_ids: @Image1 `98c14298` · @Image2 `bbbcebb0` · @Image3 `8decf81b` · @Image4 `e98adf0f` · @Image5 `21d2907a` · @Image6 `0efee61e` · @Image7 `e9cef54a` · @Audio1 `75ff40df` · valid: true · พรอมต์ v2 บันทึกลงช็อตแล้ว (duration 12)
+- ขอราคา v2 (user "ตรวจราคามา 480") · Seedance 2.5 · references · 12 วิ · 9:16 · 480p · full · generate_audio true · manual
+  - 480p: 47.4 แต้ม · key `m40-01-solution-v2-480-20261205` · quote `9335eeea` (หมดอายุ 10:18Z)
+
