@@ -118,7 +118,17 @@
 - user 2026-12-03 SB04-13 *"แกควรส่งภาพกว้างตำแหน่งทุกคนนะ ไม่ใช่บอกว่าก้มมองขวาเลนส์?"*
 
 ## 22 · อลิซหน้าแต่งหน้า (เรฟ `f4cb7681` / `d7225696` ปากแดง) ใส่ประโยคพูดแบบคนไทยใน GLOBAL ทุกครั้ง
-- `When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed, her lips moving small and soft; she never pushes her lips forward or rounds them.`
+- `When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and natural, her lips moving small and soft; she seldom pushes her lips forward or rounds them.`
+- user 2026-12-05 *"เว่อไป ไม่ถึง never แต่ไม่ค่อยสิ และ relax ก็จะทำให้พูดเรื่องจริงจังไม่ได้สิ"* → relaxed ทำให้เล่นเรื่องจริงจังไม่ได้ ใช้ natural แทน
+- user 2026-12-05 *"never … เว่อไป ไม่ถึง never แต่ไม่ค่อยสิ"* → ใช้ seldom ไม่ใช้ never
 - ที่มา: SB04-10 (หน้าแต่งหน้า) อลิซพูดทำปากจู๋/ห่อปากเยอะ ไม่เหมือนคนไทยพูด · ประโยค "speaks the way Thai people speak" มีใน SB04-3 ถึง 9 แต่หลุดตั้งแต่ SB04-10 ที่เขียน GLOBAL ใหม่
 - user 2026-12-03 *"หลังๆ อลิซ พูดชอบทำปากเยอะเกินคนไทยอะ"* · *"เป็นเฉพาะหน้าเมคอัพ มั้ง"*
-- ท่อน "never pushes…" ตัวเช็คจะขึ้น A8 → ลงด่านยกเว้นอ้างกฎข้อนี้
+- ท่อนนี้ตัวเช็คอาจขึ้น A8/A1 → ลงด่านยกเว้นอ้างกฎข้อนี้
+
+## 23 · มือ/แขน/ข้างของตัวละคร เขียนเป็นข้างของเฟรม ไม่ใช่ซ้าย-ขวาของตัวละคร
+- ✅ `with her hand on the right of the frame, she takes hold of Win's arm on the left of the frame, the arm nearest her`
+- ❌ `her left hand` · `Win's right arm` — คนหันหน้าเข้ากล้อง ซ้ายของเขาคือขวาของเฟรม SD สับสน
+- เติม "the one nearest …" ได้ เพื่อบอกว่าข้างไหนเป็นข้างที่ติดอีกคน
+- user สั่งเป็นมือซ้าย/ขวาของตัวละคร → แปลงเป็นข้างของเฟรมตอนเขียนพรอมต์ แล้วบอก user ในตาราง
+- user 2026-12-05 *"ระวังเขียนมือซ้ายมือขวา sd จะงง ให้เขียนเอาข้างไหนของเฟรมเป็นหลักดีกว่า"* (M40-01 b1 v6)
+
