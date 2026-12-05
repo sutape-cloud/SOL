@@ -20,10 +20,11 @@ ACTIVE REFERENCES
 @Image5 — HIS FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for his face.
 @Image6 — HIS FULL BODY. 100% matches the reference for his clothes.
 @Image4 and @Image5 carry his face only, and his clothes come from @Image6.
+@Image7 — THE TWO HELMETS. THE CREAM OPEN-FACE HELMET IS AOY'S, THE BLACK OPEN-FACE HELMET WITH THE CLEAR VISOR IS WIN'S. 100% MATCHES THE REFERENCE FOR THE HELMETS: THEIR SHAPE, THEIR SIZE AND HOW SNUGLY THEY SIT ON THE HEAD. THE RED PATCHES OVER THE FACES ARE ONLY MASKS: AOY'S FACE COMES ONLY FROM @Image1 AND @Image2, WIN'S FACE ONLY FROM @Image4 AND @Image5.
 @Audio1 — AOY'S VOICE.
 
 WHERE EVERYONE IS
-A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in a black open-face helmet with a clear visor. Aoy sits behind him, on the left of the frame, in a cream open-face helmet that leaves her whole face open; her face is close beside his shoulder. Both helmets are small, light open-face helmets that sit snug on the head, only a little bigger than the head itself. The camera stands still beside the motorbike, a little in front of it, at their eye level.
+A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in his helmet from @Image7. Aoy sits behind him, on the left of the frame, in her helmet from @Image7, which leaves her whole face open; her face is close beside his shoulder. Both helmets are exactly the size they are in @Image7, snug on the head. The camera stands still beside the motorbike, a little in front of it, at their eye level.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–12.0 s — ONE DAY A WEEK · Aoy, Win
@@ -41,9 +42,9 @@ Picture, in this order:
 - 4. 7.01–9.61 s: Aoy says the last part of her line to the lens.
   - Aoy, to the camera: "อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ"
   - Aoy, emotion: 真诚恳求，充满关切.
-- 5. 9.61–10.3 s: Once Aoy has said "หนูขอ", she puts her arms round Win's waist to hold on, and Win twists the throttle.
-  - Aoy, emotion: 温柔.
-- 6. 10.3–11.3 s: The motorbike pulls away and rides out of the right side of the frame, with Aoy holding on behind Win.
+- 5. 9.61–10.3 s: Once Aoy has said "หนูขอ", she turns to Win and smiles at him, and puts her arms round his waist to hold on; Win twists the throttle.
+  - Aoy, emotion: 温柔微笑.
+- 6. 10.3–11.3 s: The motorbike pulls away and rides out of the right side of the frame; Aoy, holding on behind Win, keeps smiling at him as they go.
 - 7. 11.3–12.0 s: The camera stays where it is, on the empty street in the golden afternoon light.
 Camera: one continuous shot, standing still beside the motorbike, a little in front of it, at their eye level. CU of the two of them, Win on the right of the frame and Aoy on the left, from 0.0 s until the motorbike rides out of the right side of the frame; then it holds on the empty street until the end.
 
@@ -61,7 +62,7 @@ DIALOGUE, IN THIS ORDER
 |---|---|---|
 | `温柔劝慰` | เกลี้ยกล่อมอย่างอ่อนโยน | user 2026-12-05 แท็กเสียงไฟล์ `หนูขอ_ทางออก.wav` *"温柔劝慰，真诚恳求，充满关切"* |
 | `真诚恳求，充满关切` | ขอร้องจากใจจริง เต็มไปด้วยความห่วงใย | user 2026-12-05 แท็กเสียงเดียวกัน |
-| `温柔` | อ่อนโยน (อลิซตอนกอดเอววิน) | ย่อจาก `温柔劝慰` ของ user · ท่ากอดเอวไม่ใช่การพูด เลยตัดคำว่า เกลี้ยกล่อม ออก |
+| `温柔微笑` | ยิ้มอย่างอ่อนโยน (อลิซหันไปยิ้มให้วินตอนรถออก) | user 2026-12-05 *"ให้อลิซพูดจบแล้วหันไปยิ้มให้วินตอนรถวิ่งไป"* · อ่อนโยน ย่อจาก `温柔劝慰` ของ user |
 | `平静` | สงบ นิ่ง (วิน) | เราเสนอ รอ user เคาะ |
 | `微笑` | ยิ้ม (วิน) | เราเสนอ รอ user เคาะ |
 
@@ -103,3 +104,7 @@ DIALOGUE, IN THIS ORDER
 - พรอมต์ v4b บันทึกลงช็อตแล้ว · ขอราคา v4b 480p: 47.4 แต้ม · key `m40-01-solution-v4b-480-20261205` · quote `8dd357aa` (หมดอายุ 10:45Z)
 - ยิง v4b 480p (user "ยิง"): run `3393b647-eff6-4c00-90cc-c37ed2d32fec` · 47.4 แต้ม · take ใหม่ในช็อต `c0187e84`
 - ❌ run `3393b647` (v4b เสียง export ใหม่ + หมวกอลิซเปิดหน้า) ล้มรอบ 3: reference_content_rejected · คืนแต้ม 47.4 · check_reference_asset_access บอกแค่ว่าอ่านไฟล์ได้ทุกตัว ไม่ได้ตรวจเนื้อหา · เปิดช็อตทดสอบเสียงอย่างเดียว `15a5ef93` (ดู `M40-01_solution_test_prompt.md`)
+- v5 · user *"กลับไปใช้เรฟเดิมนะ ให้อลิซพูดจบแล้วหันไปยิ้มให้วินตอนรถวิ่งไป"*
+  - "เรฟเดิม" = เรฟหมวก @Image7 `e9cef54a` (เราตีความ เพราะเป็นเรฟเดียวที่ถอดออก) · ใส่บรรทัด @Image7 กลับ · WHERE กลับเป็นหมวกจาก @Image7 + ขนาดตาม @Image7 · คง "which leaves her whole face open" ของ v4b ไว้ · เสียงใช้ `e9b9d008` (EP01_ทางออก.wav เนื้อเดียวกับไฟล์แรก)
+  - บีต 5: พูด "หนูขอ" จบ อลิซหันไปยิ้มให้วิน กอดเอว วินบิดคันเร่ง · บีต 6: รถออกขวาเฟรม อลิซยังยิ้มให้วิน · แท็ก `温柔` → `温柔微笑`
+- ด่านยกเว้น: A4 "she turns to Win and smiles at him" / "keeps smiling at him" = การหันมองคือตัวแอ็กชัน user สั่ง *"หันไปยิ้มให้วิน"*
