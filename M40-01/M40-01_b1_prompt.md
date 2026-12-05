@@ -1,7 +1,7 @@
 GLOBAL STYLE
 Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 23 seconds, at real-time speed.
 The picture is in the style of director Alejandro G. Iñárritu and cinematographer Emmanuel Lubezki: one long, fluid, unbroken take that moves with the person, lit only by natural sunlight.
-All the acting is natural and real, at the size of real life: small and natural. Aoy talks straight to the camera, to the men in their forties who are watching. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. Whenever Aoy smiles, it is a closed-lip smile. It is eight o'clock on a weekday morning, in the light of @Image4: the sun is still low, behind the tall buildings, so Aoy and the office workers are backlit by warm golden morning sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
+All the acting is natural and real, at the size of real life: small and natural. Aoy talks straight to the camera, to the men in their forties who are watching. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed, her lips moving small and soft; she never pushes her lips forward or rounds them. Whenever Aoy smiles, it is a closed-lip smile. It is eight o'clock on a weekday morning, in the light of @Image4: the sun is still low, behind the tall buildings, so Aoy and the office workers are backlit by warm golden morning sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
 
 LIP SYNC
 One voice file, @Audio1, played exactly once from 0.0 s: Aoy's voice only. Aoy's lips are synced to it; Win's lips and every office worker's lips stay closed. Otherwise only the real sound of a city morning: footsteps on the stone plaza, the traffic on the street, the turning revolving door.
@@ -129,3 +129,5 @@ DIALOGUE, IN THIS ORDER
   - กระเป๋า: เรฟ @Image3 มีกระเป๋าสายโซ่ดำสะพายไหล่ขวา แต่ V1 อลิซไม่มีกระเป๋า → เขียนใน WHERE EVERYONE IS ว่ามีกระเป๋าจาก @Image3 ที่ไหล่ขวา (ของในเรฟที่ SD ทำหลุด กฎ 15 ข้อยกเว้น)
   - ขนาดภาพ: เริ่ม MCU (อกขึ้นไป) กล้องถอยเร็วกว่าอลิซเดินนิดหน่อย ห่างจนเป็น MS ที่ 12.37 วิ (จบประโยค 2 · เราเลือกจุดนี้เอง user บอกแค่ "ค่อยๆ") แล้วถอยเท่าความเร็วอลิซ MS คงที่ถึงวิน · ตัดบรรทัด "ครึ่งล่าง/ครึ่งบนของเฟรม" เว้นที่หัวข้อในบีต 1 ออก เพราะชนกับ MCU
   - ด่านยกเว้น: A20 ขนาดภาพ MCU→MS = user สั่ง *"เริ่มที่ MCU แล้วค่อยๆห่างเป็น MS"*
+- v5b · user 2026-12-05 *"อลิซขยับปากแปลกๆ คนไทยพูดปากไม่ทำปากจู๋แบบภาษาจีนอะ"* (V1 ห่อปาก/อ้ากว้างที่ 4.5, 7, 22.2 วิ) → GLOBAL ใช้ประโยคเต็มตาม PROMPT_RULES ข้อ 22 (เดิมมีแค่ครึ่งแรก "plain and relaxed")
+- ด่านยกเว้น: A8 A1 "her lips moving small and soft; she never pushes her lips forward or rounds them" = ประโยคตามกฎข้อ 22 + user สั่ง *"คนไทยพูดปากไม่ทำปากจู๋"*
