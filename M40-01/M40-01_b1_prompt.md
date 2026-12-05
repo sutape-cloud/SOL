@@ -155,4 +155,4 @@ DIALOGUE, IN THIS ORDER
   - กระเป๋าใน WHERE EVERYONE IS ก็แก้ด้วย: "her right shoulder" → "her shoulder on the left of the frame" (อลิซหันเข้ากล้อง ไหล่ขวา = ซ้ายเฟรม ตรงกับ @Image3) · ตอนจบอลิซยืนซ้ายเฟรม กระเป๋าอยู่ฝั่งนอก ไม่ชนกับมือที่เกาะแขนวิน
 - ขอราคา v6b (user "ตรวจราคามา 480") · พรอมต์ v6b บันทึกลงช็อตแล้ว (duration 23) · reference_ids เท่า v5d · valid: true
   - 480p: 90.8 แต้ม · key `m40-01-b1-v6b-480-20261205` · quote `8561f4e3` (หมดอายุ 08:26Z)
-
+- ยิง v6b 480p (user "ยิง 480"): run `f5da32db-b9e9-4d50-be48-0a3eb303fcc3` · 90.8 แต้ม · take ใหม่ในช็อต `f9dc6f90`
