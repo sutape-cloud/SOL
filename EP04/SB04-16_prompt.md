@@ -1,5 +1,5 @@
 # SB04-16 · ซีน 3-8 ห้องทิน · ทินเปิดประตูเจอนุช · "จำได้มั้ย" · ทินตาลาย · ถามถึงคุณวิญญู · นุชถอยเผยวิน
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 21 วิ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 24 วิ
 
 ## REFS
 | ref | Mix Stage | อะไร |
@@ -11,13 +11,14 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image5 / 6 | `e1776aa2` / `e08d25d1` | นุช CU / FS หน้า+หลัง สูทกรมท่า |
 | @Image7 / 8 | `2aec936c` / `18d9da02` | วินหน้า / วินแจ็คเก็ตส้มเต็มตัว (user) |
 | @Image9 | `15ac3d39` | หมวกปานามา (user · ครอปโลโก้มุมออก) |
+| @Image10 | `9c7a9939` | หน้าวิน รอยลิปสติกเช็ดไม่หมดแก้มซ้าย (user v4 ครอปขอบขาว) · ช็อต 8 |
 | @Audio1 | `0b913b5e` | ไฟล์ 1 "สวัสดีคุณทิน" 3.98 วิ · วางที่ 0.5 · นุชพูด 0.12–3.98 |
 | @Audio2 | `e6366116` | ไฟล์ 2 "มีอะไร" 14.25 วิ · วางที่ 5.7 · ช่วงพูด (silencedetect −32 dB): 0.15–1.53 · 1.96–4.99 · 5.32–6.71 · 6.93–9.33 · 9.48–12.02 · 12.64–14.25 |
 
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Seven shots, 21 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Inside the office, no sunlight: it is lit by the warm hidden lights along the edge of the ceiling and soft, even daylight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Eight shots, 24 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Inside the office, no sunlight: it is lit by the warm hidden lights along the edge of the ceiling and soft, even daylight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
 Two voice files, each played exactly once. @Audio1, from 0.5 s, in Shot 1: Nuch. @Audio2, from 5.7 s, in Shots 3 to 7: Nuch, then Tin, then Nuch, then Tin, then Nuch. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the real sound of the office: the door, footsteps.
@@ -26,7 +27,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Tin's secretary has just told him a guest is waiting in his office.
 
 SCENE
-Tin opens his office door and finds Nuch, from W-Group, waiting for him. A moment ago he saw an old woman who looked just like her, so he squints and tilts his head, trying to place her. Nuch keeps a perfectly straight, polite face. Tin laughs it off and asks after Win, her boss; Nuch smiles and steps aside to let Win answer for himself.
+Tin opens his office door and finds Nuch, from W-Group, waiting for him. A moment ago he saw an old woman who looked just like her, so he squints and tilts his head, trying to place her. Nuch keeps a perfectly straight, polite face. Tin laughs it off and asks after Win, her boss; Nuch smiles and steps aside to let Win answer for himself, and Win turns to face them: a deadly serious, over-the-top hero reveal in the style of a Stephen Chow comedy, with a faint smear of lipstick still on his cheek.
 
 ACTIVE REFERENCES
 @Image1 — THE OUTSIDE OF TIN'S OFFICE DOOR: TALL DOUBLE WALNUT DOORS. THIS REFERENCE IS THE BACKGROUND FOR SHOT 1 BEFORE THE DOOR OPENS.
@@ -38,6 +39,7 @@ ACTIVE REFERENCES
 @Image7 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image8 is the authority for what he is wearing today. HIS FACE.
 @Image8 — HIS FULL BODY. 100% matches the reference for his clothes.
 @Image9 — WIN'S HAT, ON HIS HEAD: 100% matches the reference.
+@Image10 — WIN'S FACE IN SHOT 8: 100% matches the reference for his face and for the faint, wiped-off lipstick smudge on his left cheek.
 @Audio1 — NUCH'S VOICE.
 @Audio2 — NUCH'S VOICE AND TIN'S VOICE, TAKING TURNS.
 
@@ -87,11 +89,17 @@ Picture, in this order:
 - 8. 18.0–20.0 s:
   - Nuch, to Tin: "ถามเจ้าตัวเองดีกว่าค่ะ"
   - Nuch, emotion from the script: 含笑退让，点到为止.
-- 9. 20.0–21.0 s: Nuch smiles, steps aside to the left, out of the frame, and opens her hand toward Win, presenting him. Behind where she stood, in the middle of the room, Win stands at the aquarium with his back to the camera, wearing his hat of @Image9; he starts to turn around toward them.
-Camera: as Shot 3; Win soft in the background.
+- 9. 20.0–21.0 s: Nuch smiles, steps aside to the left, out of the frame, and opens her hand toward Win, presenting him. Behind where she stood, in the middle of the room, Win stands full-length at the aquarium with his back to the camera, wearing his hat of @Image9; he slowly starts to turn around.
+Camera: as Shot 3; as Nuch steps aside, the focus pulls to Win, seen full-length.
+
+Shot 8 — 21.0–24.0 s — THE CHAIRMAN · Win
+Picture, in this order:
+- 10. 21.0–24.0 s: Continuing the same movement: Win keeps turning, slowly, until he faces the camera, and gives one very cool, confident smile. On his left cheek, the faint lipstick smudge of @Image10.
+  - Win, emotion from the script: 沉稳大气，总裁风范.
+Camera: a slow dolly in, from MS to CU of Win, 160 cm high, eye level, 50mm lens; the aquarium of @Image2 soft and blurred behind him.
 
 THE LAST FRAME
-The office of @Image2: Win at the aquarium, wearing his hat, starting to turn around toward the camera.
+CU: Win, facing the camera, wearing his hat, his very cool smile; the faint lipstick smudge on his left cheek.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, NUCH, to Tin: "สวัสดีค่ะคุณทิน นุชจาก W-Group นะคะ จำได้มั้ย"
@@ -120,3 +128,6 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v2: 186.3 แต้ม · key sb04-16-v2-q1-20261205 · quote 4f9683c8 (หมดอายุ 17:10Z)
 - v3 · user *"นุชสไลด์ออก? น่าจะใช้คำอะไร +ผายมือไป ทางวิน ให้วินเริ่มหันมาเลยมั้ย?"* → "slides" เปลี่ยนเป็น "steps aside to the left" (บท "นุชถอยหลบหนึ่งก้าว") + ผายมือไปทางวิน "opens her hand toward Win, presenting him" · วิน "starts to turn around toward them" (บท "วิญญูหันมา") · LAST FRAME ตาม · เวลาเดิม 21 วิ
 - ขอราคา v3: 186.3 แต้ม · key sb04-16-v3-q1-20261205 · quote 412032c1 (หมดอายุ 17:14Z)
+- v4 · user *"FS หันช้าๆ ตัดไปอีกคัท ต่อเนื่อง วินหันมาช้าๆ dolly MS เข้าไปเป็น CU ยิ้มให้แบบเท่มาก ... น่าจะจบตอนนี้ที่คัทนี้"* + *"โจวซิงฉือ ใส่รอยแดงด้วย"* → ช็อต 7 ท้าย: โฟกัสดึงไปวิน FS เริ่มหันช้าๆ · ช็อต 8 ใหม่ 21.0–24.0 วินหันต่อเนื่องช้าๆ dolly MS→CU ยิ้มเท่ จบ · SCENE เติม "hero reveal in the style of a Stephen Chow comedy" · แท็กวิน 沉稳大气，总裁风范 (บท บรรทัด 435) · รอยลิปสติก @Image10 `9c7a9939` (user v4 ครอปขอบขาวบน/ล่าง) · 21 → 24 วิ
+- ด่านยกเว้น: A17 沉稳大气，总裁风范 = บท SCRIPT_EP13 บรรทัด 435 (วิน "คุณทินสบายดีนะครับ")
+- ขอราคา v4: 212.9 แต้ม · key sb04-16-v4-q1-20261205 · quote 141a298e (หมดอายุ 17:35Z) · เรฟ 10 + เสียง 2
