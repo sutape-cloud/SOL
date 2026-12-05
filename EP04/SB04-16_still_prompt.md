@@ -15,3 +15,9 @@ A still frame from a live-action Thai drama, 16:9. Exactly the place of image 1:
 ```
 A still frame from a live-action Thai drama, 16:9. Exactly the place of image 1: the same camera position, the same framing, the same double walnut doors, armchairs, round black marble table and cream sofa. Only two things change. First, the area scribbled over in red becomes part of the room: the same walnut wall panels with thin brass lines and white marble as the rest of the room continue there, with no desk and no windows, and no trace of red is left. Second, no sunlight anywhere: the office is lit only by the warm hidden lights along the edge of the ceiling and soft, even daylight; no patches of sun on the walls or the floor. Natural, real light.
 ```
+
+## v3 · user ลบฝั่งซ้ายเป็นพื้นขาว *"แบบนี้?"* → `EP04/refs/SB04-16_office_cam2_user_white.webp` · ใช้เป็น image 1 ให้ Seedream เติม (ยังใช้เป็นเรฟวิดีโอตรงๆ ไม่ได้)
+
+```
+A still frame from a live-action Thai drama, 16:9. Exactly the place of image 1: the same camera position, the same framing, the same double walnut doors, armchairs, round black marble table and cream sofa. Only two things change. First, the blank white area on the left becomes part of the room: the same walnut wall panels with thin brass lines and white marble as the rest of the room continue there, and the same white marble floor; no desk and no windows. Second, no sunlight anywhere: the office is lit only by the warm hidden lights along the edge of the ceiling and soft, even daylight; no patches of sun on the walls or the floor. Natural, real light.
+```
