@@ -4,26 +4,30 @@ The picture is in the style of director Alejandro G. Iñárritu and cinematograp
 All the acting is natural and real, at the size of real life: small and natural. Aoy talks straight to the camera, to the men in their forties who are watching. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. Whenever Aoy smiles, it is a closed-lip smile. It is eight o'clock on a weekday morning: the sun is still low, behind the office tower, so Aoy and the office workers are backlit by warm morning sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
 
 LIP SYNC
-One voice file, @Audio1, played exactly once from 0.0 s: Aoy's voice only. Aoy's lips are synced to it; every office worker's lips stay closed. Otherwise only the real sound of a city morning: footsteps on the stone plaza, the traffic on the street, the turning revolving door.
+One voice file, @Audio1, played exactly once from 0.0 s: Aoy's voice only. Aoy's lips are synced to it; Win's lips and every office worker's lips stay closed. Otherwise only the real sound of a city morning: footsteps on the stone plaza, the traffic on the street, the turning revolving door.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. This is the first video. It is a weekday morning, and the office workers are arriving at the tower to start work at eight. Aoy is already walking across the plaza, away from the entrance and toward the camera.
 
 SCENE
-Every morning these office workers walk into the tower to start a long working day. Aoy walks the other way, against them, toward the camera, because she has a warning for the men in their forties who are watching: working such long days puts their lives at risk. She tells them straight, and she stops walking to make her last point land.
+Every morning these office workers walk into the tower to start a long working day. Aoy walks the other way, against them, toward the camera, because she has a warning for the men in their forties who are watching: working such long days puts their lives at risk. She tells them straight, and she stops walking to make her last point land. Win is one of the men walking in to work; the moment he hears her say the words "เป็นผู้ชาย", he stops right in front of her.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today.
 @Image2 — HER FACE FROM THREE-QUARTER VIEW. 100% matches the reference for her face.
 @Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE RED PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image1 AND @Image2.
 @Image4 — THE OFFICE TOWER, ITS ENTRANCE WITH THE REVOLVING DOOR, AND THE STONE PLAZA IN FRONT OF IT. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE AND IS THE BACKGROUND FOR THE WHOLE VIDEO. IT IS A WIDE PICTURE; THE VIDEO IS VERTICAL, FACING THE SAME ENTRANCE FROM THE PLAZA, WITH THE TOWER RISING BEHIND AOY.
+@Image5 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image7 is the authority for what he is wearing today.
+@Image6 — HIS FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for his face.
+@Image7 — HIS FULL BODY. 100% matches the reference for his clothes.
+@Image5 and @Image6 carry his face only, and his clothes come from @Image7.
 @Audio1 — AOY'S VOICE.
 
 WHERE EVERYONE IS
 Aoy walks across the plaza of @Image4 toward the camera, in the middle of the frame, with the entrance and the tower behind her. The office workers walk the other way, toward the revolving door: they come in from behind the camera on both sides, pass close by it, looking ahead at the door, and walk away from the camera, so the camera sees their backs. They carry their bags and their morning coffee, on their way in to start work. The camera moves backward ahead of Aoy, at her eye level.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–23.0 s — STOP TRADING YOUR LIFE FOR WORK · Aoy, the office workers
+Shot 1 — 0.0–23.0 s — STOP TRADING YOUR LIFE FOR WORK · Aoy, the office workers, Win
 THE BACKGROUND IN SHOT 1 IS @Image4.
 Picture, in this order:
 - 1. 0.0–0.17 s: Aoy is already walking toward the camera, facing the lens. MS: Aoy from the waist up in the lower half of the frame; the entrance and the tower fill the upper half. The office workers stream past the camera on both sides and walk away from it, toward the revolving door.
@@ -35,13 +39,15 @@ Picture, in this order:
   - Aoy, to the camera: "นั่นคือเข้างานแปดโมง กลับสองทุ่มทุกวัน ร่างกายเครียดไม่ได้พัก ถึงตายได้ค่ะ ไม่เส้นเลือดสมองแตก ก็หัวใจวาย"
   - Aoy, emotion: 认真.
 - 4. 12.69–22.91 s: Aoy slows down and stops on the plaza, and says her third line to the lens. The camera stops with her, MCU. Behind her the office workers keep walking past her into the tower.
+  - From 21.2 s: Win walks into the frame from behind the camera on the left, close to the lens, looking ahead at the tower, on his way in to work like the office workers; the camera sees his back.
+  - The moment Aoy says the words "เป็นผู้ชาย" (22.15 s): Win stops right in front of her and turns his head toward her just enough for his face to show from the side. He keeps his back to the camera. The picture is now over Win's shoulder, onto Aoy. Aoy keeps looking straight at the lens.
   - Aoy, to the camera: "โรคที่ฆ่าคนไทยอันดับหนึ่งคือเส้นเลือดสมอง การทำงานหนักทำให้เสี่ยงโรคนี้และโรคหัวใจมากขึ้น และคนที่ตายเพราะทำงานหนัก เกือบสามในสี่เป็นผู้ชาย"
   - Aoy, emotion: 郑重.
-- 5. 22.91–23.0 s: Aoy stands still, facing the lens; the office workers keep walking into the tower behind her.
-Camera: one continuous shot, eye level. Starts MS and moves backward ahead of Aoy as she walks; from 4.6 s it moves back more slowly so she comes closer; at 12.7 s it stops with her, MCU, and holds until the end.
+- 5. 22.91–23.0 s: Aoy stands still, facing the lens; Win stands in front of her, his back to the camera, his face seen from the side; the office workers keep walking into the tower behind her.
+Camera: one continuous shot, eye level. Starts MS and moves backward ahead of Aoy as she walks; from 4.6 s it moves back more slowly so she comes closer; at 12.7 s it stops with her, MCU, and holds until the end; from 22.15 s it looks over Win's shoulder at Aoy.
 
 THE LAST FRAME
-MCU: Aoy standing still on the plaza, facing the lens, backlit by the morning sun; behind her, office workers walking into the tower of @Image4.
+Over Win's shoulder: Win's back to the camera, his face seen from the side, turned toward Aoy; Aoy in MCU, standing still on the plaza, facing the lens, backlit by the morning sun; behind her, office workers walking into the tower of @Image4.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, AOY, to the camera: "ผู้ชายสี่สิบกว่า ถ้ายังทำแบบนี้อยู่ รีบแก้ก่อนจะเสียใจนะคะ"
@@ -82,3 +88,10 @@ DIALOGUE, IN THIS ORDER
 - บทใหม่จาก Claude Doc "บทและแผนรายการ" (rev 244) สคริปต์คลิป 1/12 "เลิกเอาชีวิตไปแลกงาน" แถว 0–4 · 4–10 · 10–16 → ประโยค 2 กับ 3 เปลี่ยนตามบทใหม่ · ประโยค 3 ตัด "!" ท้ายบทออก คำพูดคงเดิม · user *"ดูบทใหม่รึยัง"*
 - ไทม์โค้ดจาก silencedetect + นับพยางค์แต่ละช่วงเทียบบทใหม่: ประโยค 1 0.17–4.43 · ประโยค 2 4.61–12.37 · ประโยค 3 12.69–22.91 · (รอบก่อนเราเทียบกับเสียงเก่าเองโดยไม่ได้สั่ง user *"ไม่ได้สั่งให้เทียบ"* — ไม่ใช้วิธีนั้นแล้ว)
 - คลิป 20 → 23 วิ · จังหวะกล้องเลื่อนตามไทม์โค้ดใหม่ (ช้าลงที่ 4.6 วิ หยุดที่ 12.7 วิ) · ยังไม่อัปเสียงใหม่เข้า Fortal · ยังไม่ขอราคา
+- v3 · user 2026-12-05 *"บ้อก 1 ถ้าจบที่ตอนท้าย มีคนนึงเดินมาแต่มาหยุดหน้าอลิซ พอดีที่อลิซพูด "เป็นผู้ชาย" แต่อลิซยังคงมองกล้องตลอด คนหยุดเห็น เป็นผ่านไหล่ พอเห็นหน้าข้างๆ ว่าคือ วิน ในชุดแจ็คเก็ตส้ม ยังไม่หันมาให้คนดูเห็นเต็มๆ บ็อก2ค่อยเอาวินไปใช้ต่อ"*
+- "เป็นผู้ชาย" = 22.15–22.91 วิ (ยอดพยางค์ เป็น 22.21 · ผู้ 22.38 · ชาย 22.56) · วินเข้าเฟรมตอน "เกือบสามในสี่" 21.2 วิ · เข้าจากหลังกล้องซ้าย (เราเลือกทิศเอง user ไม่ได้ระบุ) · ไม่ใส่แท็กอารมณ์วิน (user ไม่ได้บอก)
+- เรฟวิน user ส่งในแชต "อันนี้" 4 รูป: @Image5 หน้าตรง `WIN_CU_user` `e98adf0f` · @Image6 สามในสี่ `WIN_3Q_user` `21d2907a` · @Image7 แจ็คเก็ตส้ม `WIN_orangejkt_FS_user` `0efee61e` · รูปแจ็คเก็ตเขียว `refs/WIN_greenjkt_FS_user.jpg` ไม่ใส่ (user สั่งชุดส้ม) · บรรทัด WIN ตามทะเบียน REF_LINES
+- @Audio1 เปลี่ยนเป็น `DRV_M40-01_b1_v2` `970e95ba` (เสียงใหม่ 23.00 วิ) · ช็อตยังมีเสียงเก่า `0d517fda` แนบอยู่แต่ไม่อยู่ใน reference_ids · ลำดับ reference_ids 8 ตัวตรง @Image1–7 + @Audio1
+- ความยาว 23 วิเท่าเดิม รอ user เคาะว่าจะขยายเป็น 25 วิไหม
+- check_prompt A20 (สั่งคอมโพส) ขึ้น 3 บรรทัด → ลบซ้าย/ขวาในเฟรมที่เราเติมเองออกแล้ว · เหลือ "over Win's shoulder" ตาม user สั่ง *"เป็นผ่านไหล่"*
+- ด่านยกเว้น: A20 มุมผ่านไหล่วิน user สั่งเอง *"คนหยุดเห็น เป็นผ่านไหล่"*
