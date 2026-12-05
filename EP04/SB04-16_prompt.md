@@ -87,11 +87,11 @@ Picture, in this order:
 - 8. 18.0–20.0 s:
   - Nuch, to Tin: "ถามเจ้าตัวเองดีกว่าค่ะ"
   - Nuch, emotion from the script: 含笑退让，点到为止.
-- 9. 20.0–21.0 s: Nuch smiles and slides one step to the left, out of the frame. Behind where she stood, in the middle of the room, Win stands at the aquarium with his back to the camera, looking at the fish, wearing his hat of @Image9.
+- 9. 20.0–21.0 s: Nuch smiles, steps aside to the left, out of the frame, and opens her hand toward Win, presenting him. Behind where she stood, in the middle of the room, Win stands at the aquarium with his back to the camera, wearing his hat of @Image9; he starts to turn around toward them.
 Camera: as Shot 3; Win soft in the background.
 
 THE LAST FRAME
-The office of @Image2: Win, from behind, at the aquarium, wearing his hat.
+The office of @Image2: Win at the aquarium, wearing his hat, starting to turn around toward the camera.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, NUCH, to Tin: "สวัสดีค่ะคุณทิน นุชจาก W-Group นะคะ จำได้มั้ย"
@@ -118,3 +118,5 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v1: 204.0 แต้ม · key sb04-16-v1-q1-20261205 · quote 879d63f7 (หมดอายุ 16:50Z) · roles ตั้งแล้ว (เรฟ 9 + เสียง 2) · รอ user ยืนยันการแบ่งเสียง + มุม 1 v5
 - v2 · user *"คัท2 นานไป อย่าทำให้คนดูง่วง ไปทำมาใหม่ คัทอื่นด้วย"* → ช็อต 1 ประตูเปิด 1.2 → 0.6 วิ (@Audio1 วางที่ 0.5) · ช็อต 2 ทินเข้ามาหรี่ตา 2.1 → 1.1 วิ · @Audio2 วางที่ 5.7 · รอยต่อช็อต 3–7 ตัดตรงช่วงเงียบในไฟล์ (5.7/7.45/10.85/12.5/18.0) ไม่เว้นช่องว่าง · นุชสไลด์ออกเห็นวิน 1.0 วิ · 23 → 21 วิ · ไม่ได้ตัดเสียง user (ช่องว่างในไฟล์ 2 คงเดิม)
 - ขอราคา v2: 186.3 แต้ม · key sb04-16-v2-q1-20261205 · quote 4f9683c8 (หมดอายุ 17:10Z)
+- v3 · user *"นุชสไลด์ออก? น่าจะใช้คำอะไร +ผายมือไป ทางวิน ให้วินเริ่มหันมาเลยมั้ย?"* → "slides" เปลี่ยนเป็น "steps aside to the left" (บท "นุชถอยหลบหนึ่งก้าว") + ผายมือไปทางวิน "opens her hand toward Win, presenting him" · วิน "starts to turn around toward them" (บท "วิญญูหันมา") · LAST FRAME ตาม · เวลาเดิม 21 วิ
+- ขอราคา v3: 186.3 แต้ม · key sb04-16-v3-q1-20261205 · quote 412032c1 (หมดอายุ 17:14Z)
