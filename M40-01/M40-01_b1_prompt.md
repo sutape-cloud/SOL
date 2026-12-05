@@ -23,7 +23,7 @@ WHERE EVERYONE IS
 Aoy walks across the plaza of @Image4 toward the camera, in the middle of the frame, with the entrance and the tower behind her. The office workers walk the other way, toward the revolving door: they come in from behind the camera on both sides, pass close by it, looking ahead at the door, and walk away from the camera, so the camera sees their backs. They carry their bags and their morning coffee, on their way in to start work. The camera moves backward ahead of Aoy, at her eye level.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–23.0 s — DON'T TRADE YOUR HEALTH FOR WORK · Aoy, the office workers
+Shot 1 — 0.0–23.0 s — STOP TRADING YOUR LIFE FOR WORK · Aoy, the office workers
 THE BACKGROUND IN SHOT 1 IS @Image4.
 Picture, in this order:
 - 1. 0.0–0.17 s: Aoy is already walking toward the camera, facing the lens. MS: Aoy from the waist up in the lower half of the frame; the entrance and the tower fill the upper half. The office workers stream past the camera on both sides and walk away from it, toward the revolving door.
@@ -32,10 +32,10 @@ Picture, in this order:
   - Aoy, to the camera: "ผู้ชายสี่สิบกว่า ถ้ายังทำแบบนี้อยู่ รีบแก้ก่อนจะเสียใจนะคะ"
   - Aoy, emotion: 关切提醒.
 - 3. 4.61–12.37 s: Aoy keeps walking and says her second line. The camera moves back more slowly, so she comes closer to the lens: by the end of the line, MCU, from the chest up.
-  - Aoy, to the camera: "นั่นคือเข้างานแปดโมง กลับสองทุ่มทุกวัน เสี่ยงเส้นเลือดในสมองแตก มากกว่าคนเลิกงานตรงเวลาสามสิบห้าเปอร์เซ็นต์ค่ะ"
+  - Aoy, to the camera: "นั่นคือเข้างานแปดโมง กลับสองทุ่มทุกวัน ร่างกายเครียดไม่ได้พัก ถึงตายได้ค่ะ ไม่เส้นเลือดสมองแตก ก็หัวใจวาย"
   - Aoy, emotion: 认真.
 - 4. 12.69–22.91 s: Aoy slows down and stops on the plaza, and says her third line to the lens. The camera stops with her, MCU. Behind her the office workers keep walking past her into the tower.
-  - Aoy, to the camera: "ตัวเลขขององการอนามัยโลก จากข้อมูลคนกว่าแปดแสนคน และเจ็ดสิบสองเปอร์เซ็นต์ของคนที่ตาย เป็นผู้ชายค่ะ"
+  - Aoy, to the camera: "โรคที่ฆ่าคนไทยอันดับหนึ่งคือเส้นเลือดสมอง การทำงานหนักทำให้เสี่ยงโรคนี้และโรคหัวใจมากขึ้น และคนที่ตายเพราะทำงานหนัก เกือบสามในสี่เป็นผู้ชาย"
   - Aoy, emotion: 郑重.
 - 5. 22.91–23.0 s: Aoy stands still, facing the lens; the office workers keep walking into the tower behind her.
 Camera: one continuous shot, eye level. Starts MS and moves backward ahead of Aoy as she walks; from 4.6 s it moves back more slowly so she comes closer; at 12.7 s it stops with her, MCU, and holds until the end.
@@ -45,8 +45,8 @@ MCU: Aoy standing still on the plaza, facing the lens, backlit by the morning su
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, AOY, to the camera: "ผู้ชายสี่สิบกว่า ถ้ายังทำแบบนี้อยู่ รีบแก้ก่อนจะเสียใจนะคะ"
-2. Shot 1, @Audio1, AOY, to the camera: "นั่นคือเข้างานแปดโมง กลับสองทุ่มทุกวัน เสี่ยงเส้นเลือดในสมองแตก มากกว่าคนเลิกงานตรงเวลาสามสิบห้าเปอร์เซ็นต์ค่ะ"
-3. Shot 1, @Audio1, AOY, to the camera: "ตัวเลขขององการอนามัยโลก จากข้อมูลคนกว่าแปดแสนคน และเจ็ดสิบสองเปอร์เซ็นต์ของคนที่ตาย เป็นผู้ชายค่ะ"
+2. Shot 1, @Audio1, AOY, to the camera: "นั่นคือเข้างานแปดโมง กลับสองทุ่มทุกวัน ร่างกายเครียดไม่ได้พัก ถึงตายได้ค่ะ ไม่เส้นเลือดสมองแตก ก็หัวใจวาย"
+3. Shot 1, @Audio1, AOY, to the camera: "โรคที่ฆ่าคนไทยอันดับหนึ่งคือเส้นเลือดสมอง การทำงานหนักทำให้เสี่ยงโรคนี้และโรคหัวใจมากขึ้น และคนที่ตายเพราะทำงานหนัก เกือบสามในสี่เป็นผู้ชาย"
 
 ---
 
@@ -79,5 +79,6 @@ DIALOGUE, IN THIS ORDER
 - ยิง v1b (user "ยิง"): run `d8eab09d-1634-4111-af25-a1ba0c8c3e3d` · 177.4 แต้ม · take ใหม่ในช็อต `f9dc6f90`
 - ❌ run `d8eab09d` ล้ม: execution_preparation_deadline (timeout ขั้นเตรียมงาน ~20 นาที) · คืนแต้ม 177.4 แล้ว · retry_now:false · ไม่ยิงซ้ำเอง รอ user · ล้มแบบเดียวกับ SB04-14 ทั้ง 7 รอบเช้านี้ (คนละโปรเจกต์ · บล็อกนี้เรฟแค่ 4 ภาพ + เสียง 1)
 - v2 · user 2026-12-05 ส่งเสียงชุดใหม่ 3 ไฟล์ *"เสียงอันใหม่นะ"* (`หนูขอ_EP01_1/2/3.wav`) · ไฟล์ 1 = บล็อก 1 → `refs/DRV_M40-01_b1_v2.wav` 23.00 วิ (wav 48k สเตริโอ ไม่ตัดไม่แปลง)
-- ไทม์โค้ดใหม่ จาก silencedetect + นับพยางค์ (รวม 82 = บท A1–A3 พอดี) + เทียบจังหวะกับเสียงชุดเก่าด้วย DTW: ประโยค 1 0.17–4.43 · ประโยค 2 4.61–12.37 · ประโยค 3 12.69–22.91 · ประโยค 3 ช้าลงจากชุดเก่า (6.8 → 10.2 วิ) มีเว้นก่อน "จากข้อมูล" และก่อน "เป็นผู้ชายค่ะ"
+- บทใหม่จาก Claude Doc "บทและแผนรายการ" (rev 244) สคริปต์คลิป 1/12 "เลิกเอาชีวิตไปแลกงาน" แถว 0–4 · 4–10 · 10–16 → ประโยค 2 กับ 3 เปลี่ยนตามบทใหม่ · ประโยค 3 ตัด "!" ท้ายบทออก คำพูดคงเดิม · user *"ดูบทใหม่รึยัง"*
+- ไทม์โค้ดจาก silencedetect + นับพยางค์แต่ละช่วงเทียบบทใหม่: ประโยค 1 0.17–4.43 · ประโยค 2 4.61–12.37 · ประโยค 3 12.69–22.91 · (รอบก่อนเราเทียบกับเสียงเก่าเองโดยไม่ได้สั่ง user *"ไม่ได้สั่งให้เทียบ"* — ไม่ใช้วิธีนั้นแล้ว)
 - คลิป 20 → 23 วิ · จังหวะกล้องเลื่อนตามไทม์โค้ดใหม่ (ช้าลงที่ 4.6 วิ หยุดที่ 12.7 วิ) · ยังไม่อัปเสียงใหม่เข้า Fortal · ยังไม่ขอราคา
