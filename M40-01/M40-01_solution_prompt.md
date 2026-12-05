@@ -1,5 +1,5 @@
 GLOBAL STYLE
-Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 12 seconds, at real-time speed.
+Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 11 seconds, at real-time speed.
 The picture is in the style of director Alejandro G. Iñárritu and cinematographer Emmanuel Lubezki, lit only by natural sunlight.
 All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and natural, her lips moving small and soft; she seldom pushes her lips forward or rounds them. Whenever Aoy smiles, it is a closed-lip smile. It is late afternoon on a weekday, still bright: the sun is low behind them, so Aoy and Win are backlit by warm golden sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
 
@@ -27,7 +27,7 @@ WHERE EVERYONE IS
 A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in his helmet from @Image7. Aoy sits behind him, on the left of the frame, in her helmet from @Image7, which leaves her whole face open; her face is close beside his shoulder. Both helmets are exactly the size they are in @Image7, snug on the head. The camera stands still beside the motorbike, a little in front of it, at their eye level.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–12.0 s — ONE DAY A WEEK · Aoy, Win
+Shot 1 — 0.0–11.0 s — ONE DAY A WEEK · Aoy, Win
 Picture, in this order:
 - 1. 0.0–0.16 s: CU of the two of them on the motorbike: Win on the right of the frame, Aoy on the left, just behind his shoulder, facing the lens. Win looks ahead along the street.
   - Aoy, emotion: 温柔劝慰.
@@ -42,10 +42,10 @@ Picture, in this order:
 - 4. 7.01–9.61 s: Aoy says the last part of her line to the lens.
   - Aoy, to the camera: "อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ"
   - Aoy, emotion: 真诚恳求，充满关切.
-- 5. 9.61–10.3 s: Once Aoy has said "หนูขอ", she turns to Win and smiles at him, and puts her arms round his waist to hold on; Win twists the throttle.
+- 5. 9.61–10.1 s: Once Aoy has said "หนูขอ", she turns to Win and smiles at him, and puts her arms round his waist to hold on; Win twists the throttle.
   - Aoy, emotion: 温柔微笑.
-- 6. 10.3–11.3 s: The motorbike pulls away and rides out of the right side of the frame; Aoy, holding on behind Win, keeps smiling at him as they go.
-- 7. 11.3–12.0 s: The camera stays where it is, on the empty street in the golden afternoon light.
+- 6. 10.1–10.8 s: The motorbike pulls away and rides out of the right side of the frame; Aoy, holding on behind Win, keeps smiling at him as they go.
+- 7. 10.8–11.0 s: The camera stays where it is, on the empty street in the golden afternoon light.
 Camera: one continuous shot, standing still beside the motorbike, a little in front of it, at their eye level. CU of the two of them, Win on the right of the frame and Aoy on the left, from 0.0 s until the motorbike rides out of the right side of the frame; then it holds on the empty street until the end.
 
 THE LAST FRAME
@@ -115,3 +115,6 @@ DIALOGUE, IN THIS ORDER
 - v5c · user ส่งเสียงใหม่ *"ลองเสียงนี้"* (`ทางออก.wav`) → `refs/DRV_M40-01_solution_v3.wav` · วัดแล้วเป็นเทคเดิม เบาลง 2.0 dB (corr 0.9999999 กับไฟล์แรก) · ช่องเงียบต่างไม่เกิน 0.02 วิ · พรอมต์ไม่แก้
 - asset `721b30d1` → Mix Stage `DRV_M40-01_solution_v3` `cf9573e4-e9c8-4d69-94c4-f3f97d23fda8` · ถอด `e9b9d008` · reference_ids @Image1–7 + @Audio1 `cf9573e4` · valid: true
 - ขอราคา v5c 480p: 47.4 แต้ม · key `m40-01-solution-v5c-480-20261205` · quote `83704c7c` (หมดอายุ 12:23Z) · ยังไม่ยิง ("ลอง" ไม่ใช่คำว่า ยิง)
+- v5d · user *"ยิง 11 วิ"* · คลิป 12 → 11 วิ · บีต 5 9.61–10.1 (หันยิ้ม กอดเอว บิดคันเร่ง) · บีต 6 10.1–10.8 (รถออกขวาเฟรม) · บีต 7 10.8–11.0 (ถนนว่าง) · บีต 1–4 เดิม
+- พรอมต์ v5d บันทึกลงช็อตแล้ว (duration 11) · ราคา 11 วิ 480p 43.4 แต้ม quote `df3c97c2`
+- ยิง v5d (user "ยิง 11 วิ"): run `f0032a39-0fb8-4ca8-a3fb-d1bb84d16906` · 43.4 แต้ม · key `m40-01-solution-v5d-480-11s-20261205`
