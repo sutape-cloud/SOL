@@ -20,11 +20,10 @@ ACTIVE REFERENCES
 @Image5 — HIS FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for his face.
 @Image6 — HIS FULL BODY. 100% matches the reference for his clothes.
 @Image4 and @Image5 carry his face only, and his clothes come from @Image6.
-@Image7 — THE TWO HELMETS. THE CREAM OPEN-FACE HELMET IS AOY'S, THE BLACK OPEN-FACE HELMET WITH THE CLEAR VISOR IS WIN'S. 100% MATCHES THE REFERENCE FOR THE HELMETS: THEIR SHAPE, THEIR SIZE AND HOW SNUGLY THEY SIT ON THE HEAD. THE RED PATCHES OVER THE FACES ARE ONLY MASKS: AOY'S FACE COMES ONLY FROM @Image1 AND @Image2, WIN'S FACE ONLY FROM @Image4 AND @Image5.
 @Audio1 — AOY'S VOICE.
 
 WHERE EVERYONE IS
-A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in his helmet from @Image7. Aoy sits behind him, on the left of the frame, in her helmet from @Image7; her face is close beside his shoulder. Both helmets are exactly the size they are in @Image7, snug on the head. The camera stands still beside the motorbike, a little in front of it, at their eye level.
+A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in a black open-face helmet with a clear visor. Aoy sits behind him, on the left of the frame, in a cream open-face helmet; her face is close beside his shoulder. Both helmets are small, light open-face helmets that sit snug on the head, only a little bigger than the head itself. The camera stands still beside the motorbike, a little in front of it, at their eye level.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–12.0 s — ONE DAY A WEEK · Aoy, Win
@@ -91,3 +90,7 @@ DIALOGUE, IN THIS ORDER
 
 - ยิง v2 480p (user "ยิง"): run `035e5fe8-0ac2-44bc-a54c-9b0471502f07` · 47.4 แต้ม · take ใหม่ในช็อต `c0187e84`
 - ❌ run `035e5fe8` ล้ม: reference_content_rejected (เรฟไม่ผ่านการตรวจเนื้อหา) · คืนแต้ม 47.4 แล้ว · retry_now:false · ไม่ยิงซ้ำเอง · ตัวที่ใหม่ในชุดนี้มีแค่ @Image7 หมวก (ครอปจากภาพคนจริงในหนัง/โฆษณา) กับ @Audio1 เสียงใหม่ · เรฟอลิซ/วิน 6 ใบเดิมผ่านมาแล้วใน b1
+- v3 · user *"ข้อ 1 แล้วตรวจราคามา 480"* (ข้อ 1 = เอาเรฟหมวกออก เขียนหมวกเป็นคำ) · ลบบรรทัด @Image7 · WHERE: หมวกครีมเปิดหน้า (อลิซ) / หมวกดำเปิดหน้าชิลด์ใส (วิน) · ขนาด "small, light open-face helmets that sit snug on the head, only a little bigger than the head itself" (user *"ระวังอย่าวาดให้ใหญ่กว่านี้"*) · reference_ids เอา `e9cef54a` ออก เหลือ 7 ตัว (@Image1–6 + @Audio1)
+- ด่านยกเว้น: A20 ขนาดหมวกในคำ = user สั่ง *"ระวังอย่าวาดให้ใหญ่กว่านี้"*
+- เรฟ v3: reference_ids 7 ตัว (ไม่มีหมวก) · valid: true · พรอมต์ v3 บันทึกลงช็อตแล้ว · `e9cef54a` ยังผูกกับช็อตแต่ไม่อยู่ใน reference_ids
+- ขอราคา v3 480p: 47.4 แต้ม · key `m40-01-solution-v3-480-20261205` · quote `86d466db` (หมดอายุ 10:27Z)
