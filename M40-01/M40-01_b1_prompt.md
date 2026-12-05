@@ -1,7 +1,7 @@
 GLOBAL STYLE
 Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 23 seconds, at real-time speed.
 The picture is in the style of director Alejandro G. Iñárritu and cinematographer Emmanuel Lubezki: one long, fluid, unbroken take that moves with the person, lit only by natural sunlight.
-All the acting is natural and real, at the size of real life: small and natural. Aoy talks straight to the camera, to the men in their forties who are watching. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. Whenever Aoy smiles, it is a closed-lip smile. It is eight o'clock on a weekday morning: the sun is still low, behind the office tower, so Aoy and the office workers are backlit by warm morning sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
+All the acting is natural and real, at the size of real life: small and natural. Aoy talks straight to the camera, to the men in their forties who are watching. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and relaxed. Whenever Aoy smiles, it is a closed-lip smile. It is eight o'clock on a weekday morning, in the light of @Image4: the sun is still low, behind the tall buildings, so Aoy and the office workers are backlit by warm golden morning sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
 
 LIP SYNC
 One voice file, @Audio1, played exactly once from 0.0 s: Aoy's voice only. Aoy's lips are synced to it; Win's lips and every office worker's lips stay closed. Otherwise only the real sound of a city morning: footsteps on the stone plaza, the traffic on the street, the turning revolving door.
@@ -16,7 +16,7 @@ ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today.
 @Image2 — HER FACE FROM THREE-QUARTER VIEW. 100% matches the reference for her face.
 @Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE RED PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image1 AND @Image2.
-@Image4 — THE OFFICE TOWER, ITS ENTRANCE WITH THE REVOLVING DOOR, AND THE STONE PLAZA IN FRONT OF IT. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE AND IS THE BACKGROUND FOR THE WHOLE VIDEO. IT IS A WIDE PICTURE; THE VIDEO IS VERTICAL, FACING THE SAME ENTRANCE FROM THE PLAZA, WITH THE TOWER RISING BEHIND AOY.
+@Image4 — THE OFFICE TOWER WITH THE BIG SCREEN, ITS ENTRANCE WITH THE REVOLVING DOORS, AND THE STONE WALKWAY AND PLAZA IN FRONT OF IT. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE AND FOR THE MORNING LIGHT, AND IS THE BACKGROUND FOR THE WHOLE VIDEO. IT IS A WIDE PICTURE; THE VIDEO IS VERTICAL, FACING THE SAME ENTRANCE FROM THE PLAZA, WITH THE TOWER RISING BEHIND AOY.
 @Image5 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image7 is the authority for what he is wearing today.
 @Image6 — HIS FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for his face.
 @Image7 — HIS FULL BODY. 100% matches the reference for his clothes.
@@ -24,28 +24,28 @@ ACTIVE REFERENCES
 @Audio1 — AOY'S VOICE.
 
 WHERE EVERYONE IS
-Aoy walks across the plaza of @Image4 toward the camera, in the middle of the frame, with the entrance and the tower behind her. The office workers walk the other way, toward the revolving door: close to the camera they come in from behind it, one or two at a time, pass close by it, looking ahead at the door, and walk away from it, so the camera sees their backs; further away, many more of them cross the plaza and go in through the revolving door. Every office worker is a man in his forties, in a suit or in a white or light-coloured shirt, carrying his bag and his morning coffee on his way in to start work. The camera moves backward ahead of Aoy, at her eye level.
+Aoy walks across the plaza of @Image4 toward the camera, in the middle of the frame, with the entrance and the tower behind her. Her black chain-strap bag from @Image3 hangs from her right shoulder, as in @Image3. The office workers walk the other way, toward the revolving door: close to the camera they come in from behind it, one or two at a time, pass close by it, looking ahead at the door, and walk away from it, so the camera sees their backs; further away, many more of them cross the plaza and go in through the revolving door. Every office worker is a man in his forties, in a suit or in a white or light-coloured shirt, carrying his bag and his morning coffee on his way in to start work. The camera moves backward ahead of Aoy, at her eye level.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–23.0 s — STOP TRADING YOUR LIFE FOR WORK · Aoy, the office workers, Win
 THE BACKGROUND IN SHOT 1 IS @Image4.
 Picture, in this order:
-- 1. 0.0–0.17 s: Aoy is already walking toward the camera, facing the lens. MS: Aoy from the waist up in the lower half of the frame; the entrance and the tower fill the upper half. The office workers pass the camera one or two at a time and walk away from it, toward the revolving door.
+- 1. 0.0–0.17 s: Aoy is already walking toward the camera, facing the lens. MCU: Aoy from the chest up, with the entrance and the tower behind her. The office workers pass the camera one or two at a time and walk away from it, toward the revolving door.
   - Aoy, emotion: 关切.
-- 2. 0.17–4.43 s: Aoy walks on toward the camera and says her first line to the lens. The camera moves back at her walking pace, so she stays the same size.
+- 2. 0.17–4.43 s: Aoy walks on toward the camera and says her first line to the lens. The camera moves back a little faster than she walks, so she slowly grows smaller in the frame, from MCU toward MS.
   - Aoy, to the camera: "ผู้ชายสี่สิบกว่า ถ้ายังทำแบบนี้อยู่ รีบแก้ก่อนจะเสียใจนะคะ"
   - Aoy, emotion: 关切提醒.
-- 3. 4.61–12.37 s: Aoy keeps walking at the same pace and says her second line to the lens. The camera keeps moving back at her pace, so she stays the same size.
+- 3. 4.61–12.37 s: Aoy keeps walking at the same pace and says her second line to the lens. The camera keeps moving back a little faster than she walks, and by the end of this line (12.37 s) she is in MS, from the waist up.
   - Aoy, to the camera: "นั่นคือเข้างานแปดโมง กลับสองทุ่มทุกวัน ร่างกายเครียดไม่ได้พัก ถึงตายได้ค่ะ ไม่เส้นเลือดสมองแตก ก็หัวใจวาย"
   - Aoy, emotion: 认真.
-- 4. 12.69–22.91 s: Aoy keeps walking at the same pace and says her third line to the lens. The camera keeps moving back at her pace.
+- 4. 12.69–22.91 s: Aoy keeps walking at the same pace and says her third line to the lens. The camera now moves back at her walking pace, so she stays in MS.
   - Aoy, to the camera: "โรคที่ฆ่าคนไทยอันดับหนึ่งคือเส้นเลือดสมอง การทำงานหนักทำให้เสี่ยงโรคนี้และโรคหัวใจมากขึ้น และคนที่ตายเพราะทำงานหนัก เกือบสามในสี่เป็นผู้ชาย"
   - Aoy, emotion: 郑重.
   - From 21.2 s: Aoy slows down. The camera, still moving back, passes close beside Win, who stands still on the plaza facing the tower and Aoy: his shoulder and back come into the frame right beside the lens, and the camera sees him three-quarters from behind. The camera slows down with Aoy and comes to a stop just behind Win. The office workers walk past him into the tower.
   - Win, emotion: 疲惫.
   - The moment Aoy says the words "เป็นผู้ชาย" (22.15 s): Aoy stops right in front of Win, a little further from the camera than him. The picture is now over Win's shoulder, onto Aoy: Win in MCU, Aoy in MCU to MS. Aoy keeps looking straight at the lens.
 - 5. 22.91–23.0 s: Aoy stands still in front of Win, facing the lens; Win stands still, seen three-quarters from behind; the office workers walk past them into the tower.
-Camera: one continuous shot, eye level. Starts MS and moves backward ahead of Aoy at her walking pace, so she stays the same size; from 21.2 s it passes close beside Win, slows down with Aoy and stops just behind Win; from 22.15 s it holds over Win's shoulder until the end: Win in MCU, Aoy in MCU to MS.
+Camera: one continuous shot, eye level. Starts MCU and moves backward ahead of Aoy, a little faster than she walks, so she widens slowly from MCU to MS by 12.37 s; then it moves back at her walking pace, so she stays in MS; from 21.2 s it passes close beside Win, slows down with Aoy and stops just behind Win; from 22.15 s it holds over Win's shoulder until the end: Win in MCU, Aoy in MCU to MS.
 
 THE LAST FRAME
 Over Win's shoulder: Win in MCU, seen three-quarters from behind; Aoy in MCU to MS, standing still in front of him, a little further from the camera, facing the lens, backlit by the morning sun; behind her, men in suits and in light-coloured shirts walking into the tower of @Image4.
@@ -123,3 +123,9 @@ DIALOGUE, IN THIS ORDER
   - ✗ เสียงในคลิปช้ากว่าไฟล์ user 0.4–0.6 วิ ช่วง ~5–21 วิ (วัดจากความดังช่วงเสียงพูด ไม่ได้ฟัง) · ต้นกับท้ายตรง
   - △ หัววินโดนขอบบนตัด · อลิซอ้าปาก/ห่อปากกว้างบางช่วง (4.5, 7, 22.2 วิ) · ต้นคลิปอลิซกว้างถึงเข่า แล้วค่อยใหญ่ขึ้น
   - ✓ วินเฉียดเข้าเฟรม 21.0 วิ หยุด ~21.6 · สามในสี่จากหลัง · แจ็คเก็ตตรงเรฟ · อลิซมองกล้อง · ผู้ชายสูท/เชิ้ตขาว · ตึกตรงรูป
+- v5 · user 2026-12-05 *"เปลี่ยนเป็นฉากนี้แทน อลิซไม่มีกระเป๋าสะพายตามเรฟ? ตอนต้นอยากเริ่มที่ MCU แล้วค่อยๆห่างเป็น MS"*
+  - ฉากใหม่ `refs/BLDG_plaza2_user.png` (รูปที่ user ส่งในแชต 1448×1086) แทน `BLDG_entrance` `212a12f4` ที่ @Image4 · ยังไม่อัปเข้า Fortal ยังไม่ตั้งเรฟ (รอ user ผ่านตาราง)
+  - แสงใน GLOBAL เปลี่ยนตามรูปใหม่: แดดต่ำหลังตึกสูง (ในรูปแดดอยู่หลังตึกฝั่งขวา ไม่ใช่หลังตึกออฟฟิศ) · ยังคง backlit ตาม user *"แสงแดด backlite"* · บรรทัด @Image4 ให้รูปคุมแสงด้วย
+  - กระเป๋า: เรฟ @Image3 มีกระเป๋าสายโซ่ดำสะพายไหล่ขวา แต่ V1 อลิซไม่มีกระเป๋า → เขียนใน WHERE EVERYONE IS ว่ามีกระเป๋าจาก @Image3 ที่ไหล่ขวา (ของในเรฟที่ SD ทำหลุด กฎ 15 ข้อยกเว้น)
+  - ขนาดภาพ: เริ่ม MCU (อกขึ้นไป) กล้องถอยเร็วกว่าอลิซเดินนิดหน่อย ห่างจนเป็น MS ที่ 12.37 วิ (จบประโยค 2 · เราเลือกจุดนี้เอง user บอกแค่ "ค่อยๆ") แล้วถอยเท่าความเร็วอลิซ MS คงที่ถึงวิน · ตัดบรรทัด "ครึ่งล่าง/ครึ่งบนของเฟรม" เว้นที่หัวข้อในบีต 1 ออก เพราะชนกับ MCU
+  - ด่านยกเว้น: A20 ขนาดภาพ MCU→MS = user สั่ง *"เริ่มที่ MCU แล้วค่อยๆห่างเป็น MS"*
