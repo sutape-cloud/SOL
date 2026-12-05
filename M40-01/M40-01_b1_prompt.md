@@ -41,14 +41,14 @@ Picture, in this order:
 - 4. 12.69–22.91 s: Aoy keeps walking at the same pace and says her third line to the lens. The camera keeps moving back at her pace.
   - Aoy, to the camera: "โรคที่ฆ่าคนไทยอันดับหนึ่งคือเส้นเลือดสมอง การทำงานหนักทำให้เสี่ยงโรคนี้และโรคหัวใจมากขึ้น และคนที่ตายเพราะทำงานหนัก เกือบสามในสี่เป็นผู้ชาย"
   - Aoy, emotion: 郑重.
-  - From 21.2 s: Aoy slows down, and the camera slows down with her and comes to a stop just behind Win. Win stands still on the plaza, facing the tower and Aoy, his back to the camera; his shoulder and back come into the frame, and his face shows from the side. The office workers walk past him into the tower.
+  - From 21.2 s: Aoy slows down, and the camera slows down with her and comes to a stop just behind Win. Win stands still on the plaza, facing the tower and Aoy; his shoulder and back come into the frame, and the camera sees him three-quarters from behind. The office workers walk past him into the tower.
   - Win, emotion: 疲惫.
   - The moment Aoy says the words "เป็นผู้ชาย" (22.15 s): Aoy stops right in front of Win. The picture is now over Win's shoulder, onto Aoy. Aoy keeps looking straight at the lens.
-- 5. 22.91–23.0 s: Aoy stands still in front of Win, facing the lens; Win stands still, his back to the camera, his face seen from the side; the office workers walk past them into the tower.
+- 5. 22.91–23.0 s: Aoy stands still in front of Win, facing the lens; Win stands still, seen three-quarters from behind; the office workers walk past them into the tower.
 Camera: one continuous shot, eye level. Starts MS and moves backward ahead of Aoy at her walking pace, so she stays the same size; from 21.2 s it slows down with her and stops just behind Win; from 22.15 s it holds over Win's shoulder at Aoy until the end.
 
 THE LAST FRAME
-Over Win's shoulder: Win's back to the camera, his face seen from the side; Aoy in MS, standing still in front of him, facing the lens, backlit by the morning sun; behind her, men in suits and in light-coloured shirts walking into the tower of @Image4.
+Over Win's shoulder: Win seen three-quarters from behind; Aoy in MS, standing still in front of him, facing the lens, backlit by the morning sun; behind her, men in suits and in light-coloured shirts walking into the tower of @Image4.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, AOY, to the camera: "ผู้ชายสี่สิบกว่า ถ้ายังทำแบบนี้อยู่ รีบแก้ก่อนจะเสียใจนะคะ"
@@ -105,3 +105,8 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v4 (user "ตรวจราคามา 720 กะ 480") · Seedance 2.5 · references · 23 วิ · 9:16 · full · generate_audio true · manual · พรอมต์บันทึกลงช็อตแล้ว (duration 23)
   - 720p: 204.0 แต้ม · key `m40-01-b1-v4-720-20261205` · quote `92366141` (หมดอายุ 07:21Z)
   - 480p: 90.8 แต้ม · key `m40-01-b1-v4-480-20261205` · quote `ddf3108d` (หมดอายุ 07:21Z)
+- v4b · user *""เห็นหน้าด้านข้าง" จริงๆคือเห็น 3/4 จากด้านหลังนะ"* → วินเห็นสามในสี่จากด้านหลัง (ท้ายทอย หู ขอบแก้มกับกราม) แทน "หน้าด้านข้าง" 3 จุด (บีต 4 · บีต 5 · เฟรมสุดท้าย) · ราคา 92366141 / ddf3108d ใช้ไม่ได้แล้ว ขอใหม่
+- check_prompt A1 (สั่งอวัยวะ: ท้ายทอย หู แก้ม กราม) → ตัดออก เหลือแค่ "three-quarters from behind"
+- ขอราคา v4b ใหม่ (พรอมต์บันทึกลงช็อตแล้ว)
+  - 720p: 204.0 แต้ม · key `m40-01-b1-v4b-720-20261205` · quote `ede16271` (หมดอายุ 07:25Z)
+  - 480p: 90.8 แต้ม · key `m40-01-b1-v4b-480-20261205` · quote `dd5d2373` (หมดอายุ 07:25Z)
