@@ -111,3 +111,4 @@ DIALOGUE, IN THIS ORDER
 - เรฟ v5: ผูก `e9cef54a` กลับ · reference_ids @Image1–6 + @Image7 `e9cef54a` + @Audio1 `e9b9d008` · valid: true · พรอมต์ v5 บันทึกลงช็อตแล้ว (duration 12)
 - ขอราคา v5 480p: 47.4 แต้ม · key `m40-01-solution-v5-480-20261205` · quote `9e9aaa4b` (หมดอายุ 11:25Z)
 - ยิง v5 (user "ยิง"): quote `9e9aaa4b` หมดอายุก่อนสั่ง (สั่ง 11:56Z) → ไม่ถูกรับ ไม่เสียแต้ม · ขอราคาใหม่ได้ request_digest เดิม `d08ac8e1…` ราคาเดิม 47.4 · key `m40-01-solution-v5b-480-20261205` · run `15114d37-b1e1-427f-9f5c-3086d639a7cd` · 47.4 แต้ม
+- ❌ run `15114d37` (v5) ล้มรอบ 4: reference_content_rejected · คืนแต้ม 47.4 · ไม่ยิงซ้ำเอง
