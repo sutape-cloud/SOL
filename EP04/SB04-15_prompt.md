@@ -1,5 +1,5 @@
 # SB04-15 · ซีน 3-7→3-8 · ทินออกจากลิฟต์ ได้ยินประกาศตามหาลุง · หน้าห้องทิน เลขาประกาศย้ำ แล้วรายงาน
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 18 วิ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 17 วิ
 
 ## REFS
 | ref | Mix Stage | อะไร |
@@ -16,7 +16,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 18 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 17 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
 Three voice files, each played exactly once. @Audio1, from 1.0 s, in Shot 1: the secretary's announcement over the building's speakers, heard everywhere in the building; nobody on screen speaks it. @Audio2, from 7.6 s, in Shot 2: the secretary, into her desk microphone. @Audio3, from 13.0 s, in Shot 2: the secretary, to Tin. The secretary's lips are synced to @Audio2 and @Audio3; everyone else's lips stay closed. Otherwise only the real sound of the building: the elevator chime and doors, footsteps on the marble.
@@ -48,7 +48,7 @@ Picture, in this order:
 - 3. 3.0–7.6 s: Tin walks on to the right, turns into the corridor on the right and walks away down it. When the announcement ends, at 6.9 s, Tin is still in the frame, small, far down the corridor.
 Camera: wide shot, 150 cm high, eye level, 35mm lens, locked-off, framed exactly as @Image1.
 
-Shot 2 — 7.6–18.0 s — A GUEST IS WAITING · the secretary, Tin
+Shot 2 — 7.6–17.0 s — A GUEST IS WAITING · the secretary, Tin
 THE ONLY BACKGROUND IN SHOT 2 IS @Image2.
 Picture, in this order:
 - 4. 7.6–11.8 s: The secretary stands behind her desk, leaning to the gooseneck microphone on the desk, making the announcement again.
@@ -59,7 +59,7 @@ Picture, in this order:
 - 7. 13.0–15.9 s:
   - Secretary, to Tin: "คุณทินคะ มีแขกมารอค่ะ ดิฉันเลยให้รอในห้อง"
   - Secretary, from the script: 恭敬利落，标准汇报.
-- 8. 15.9–18.0 s: Tin nods, then walks to his office door and stops in front of it. The door stays closed.
+- 8. 15.9–17.0 s: Tin nods, then walks to his office door and stops in front of it. The door stays closed.
 Camera: wide shot, 150 cm high, eye level, 35mm lens, locked-off, framed exactly as @Image2.
 
 THE LAST FRAME
@@ -84,3 +84,5 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v1: 168.6 แต้ม · key sb04-15-v1-q1-20261204 · quote 3314db5e (หมดอายุ 17:18Z) · roles ตั้งแล้ว (เรฟ 5 + เสียง 3) · รอ "ยิง"
 - v2 · user *"11.6-14 วิ นานไป?"* → เลขาปิดไมค์+รีบเดินมาหาเหลือ 11.8–13.0 (1.2 วิ) · @Audio3 วางที่ 13.0 (เดิม 14.0) · ทินพยักหน้า 15.9 · เดินไปหน้าประตู 15.9–18.0 · ความยาว 19 → 18 วิ
 - ขอราคา v2: 159.7 แต้ม · key sb04-15-v2-q1-20261205 · quote c6949340 (หมดอายุ 2026-12-05 15:32Z) · ส่งพร้อมป์ไม่มีบรรทัดว่างท้าย (ยิงต้องส่งแบบเดียวกัน)
+- v3 · user *"ทินเดินไปประตูก็นานไป เอาแค่ 17 พอ"* → ข้อ 8 ทินพยักหน้า+เดินไปหน้าประตู 15.9–17.0 · ความยาว 18 → 17 วิ
+- ขอราคา v3: 150.8 แต้ม · key sb04-15-v3-q1-20261205 · quote 9ac740f6 (หมดอายุ 2026-12-05 15:34Z) · รอ "ยิง"
