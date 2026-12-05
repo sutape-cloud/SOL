@@ -1,5 +1,5 @@
 # SB04-15 · ซีน 3-7→3-8 · ทินออกจากลิฟต์ ได้ยินประกาศตามหาลุง · หน้าห้องทิน เลขาประกาศย้ำ แล้วรายงาน
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 19 วิ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 18 วิ
 
 ## REFS
 | ref | Mix Stage | อะไร |
@@ -11,15 +11,15 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image5 | `73d21440` | เลขาทิน v3 |
 | @Audio1 | `fe151860` | ไฟล์ 1 ทำเอฟเฟกต์ประกาศตึก (highpass 250 · lowpass 4000 · echo) 6.46 วิ · วางที่ 1.0 · พูด 0.20–5.92 |
 | @Audio2 | `3e1ec33a` | ไฟล์ 2 "ย้ำอีกครั้ง…" 4.18 วิ · วางที่ 7.6 · พูด 0.22–2.63, 2.90–4.18 |
-| @Audio3 | `3ebfa300` | ไฟล์ 3 "คุณทินคะ มีแขกมารอค่ะ ดิฉันเลยให้รอในห้อง" 3.08 วิ · วางที่ 14.0 · พูด 0.00–1.41, 1.68–2.82 |
+| @Audio3 | `3ebfa300` | ไฟล์ 3 "คุณทินคะ มีแขกมารอค่ะ ดิฉันเลยให้รอในห้อง" 3.08 วิ · วางที่ 13.0 · พูด 0.00–1.41, 1.68–2.82 |
 
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 19 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 18 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-Three voice files, each played exactly once. @Audio1, from 1.0 s, in Shot 1: the secretary's announcement over the building's speakers, heard everywhere in the building; nobody on screen speaks it. @Audio2, from 7.6 s, in Shot 2: the secretary, into her desk microphone. @Audio3, from 14.0 s, in Shot 2: the secretary, to Tin. The secretary's lips are synced to @Audio2 and @Audio3; everyone else's lips stay closed. Otherwise only the real sound of the building: the elevator chime and doors, footsteps on the marble.
+Three voice files, each played exactly once. @Audio1, from 1.0 s, in Shot 1: the secretary's announcement over the building's speakers, heard everywhere in the building; nobody on screen speaks it. @Audio2, from 7.6 s, in Shot 2: the secretary, into her desk microphone. @Audio3, from 13.0 s, in Shot 2: the secretary, to Tin. The secretary's lips are synced to @Audio2 and @Audio3; everyone else's lips stay closed. Otherwise only the real sound of the building: the elevator chime and doors, footsteps on the marble.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Tin, the owner, has left the hall and is on his way back to his office.
@@ -48,18 +48,18 @@ Picture, in this order:
 - 3. 3.0–7.6 s: Tin walks on to the right, turns into the corridor on the right and walks away down it. When the announcement ends, at 6.9 s, Tin is still in the frame, small, far down the corridor.
 Camera: wide shot, 150 cm high, eye level, 35mm lens, locked-off, framed exactly as @Image1.
 
-Shot 2 — 7.6–19.0 s — A GUEST IS WAITING · the secretary, Tin
+Shot 2 — 7.6–18.0 s — A GUEST IS WAITING · the secretary, Tin
 THE ONLY BACKGROUND IN SHOT 2 IS @Image2.
 Picture, in this order:
 - 4. 7.6–11.8 s: The secretary stands behind her desk, leaning to the gooseneck microphone on the desk, making the announcement again.
   - Secretary, into the microphone: "ย้ำอีกครั้ง ชายชราอายุประมาณเจ็ดสิบปี"
   - Secretary, from the script: 播音腔，字正腔圆，标准通知口吻.
-- 5. 11.6–12.2 s: As her announcement ends, Tin walks into the frame from the right, close to the camera, heading for his office door.
-- 6. 12.2–14.0 s: The secretary sees Tin, switches off the microphone and hurries out from behind her desk to Tin at his office door on the right.
-- 7. 14.0–16.9 s:
+- 5. 11.6–12.0 s: As her announcement ends, Tin walks into the frame from the right, close to the camera, heading for his office door.
+- 6. 11.8–13.0 s: The secretary sees Tin, quickly switches off the microphone and hurries out from behind her desk to Tin at his office door on the right.
+- 7. 13.0–15.9 s:
   - Secretary, to Tin: "คุณทินคะ มีแขกมารอค่ะ ดิฉันเลยให้รอในห้อง"
   - Secretary, from the script: 恭敬利落，标准汇报.
-- 8. 16.9–19.0 s: Tin nods, then walks to his office door and stops in front of it. The door stays closed.
+- 8. 15.9–18.0 s: Tin nods, then walks to his office door and stops in front of it. The door stays closed.
 Camera: wide shot, 150 cm high, eye level, 35mm lens, locked-off, framed exactly as @Image2.
 
 THE LAST FRAME
@@ -82,3 +82,5 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A16 SECURITY GUARD = บรรทัดทะเบียน SG-01 คนขวาสุด ตัด "on the far right of the reference sheet" เพราะเรฟครอปเหลือคนเดียว
 - ด่านยกเว้น: A17 广播腔，字正腔圆 / 播音腔，字正腔圆，标准通知口吻 / 恭敬利落，标准汇报 = บท SCRIPT_EP13 บรรทัด 408, 412, 415
 - ขอราคา v1: 168.6 แต้ม · key sb04-15-v1-q1-20261204 · quote 3314db5e (หมดอายุ 17:18Z) · roles ตั้งแล้ว (เรฟ 5 + เสียง 3) · รอ "ยิง"
+- v2 · user *"11.6-14 วิ นานไป?"* → เลขาปิดไมค์+รีบเดินมาหาเหลือ 11.8–13.0 (1.2 วิ) · @Audio3 วางที่ 13.0 (เดิม 14.0) · ทินพยักหน้า 15.9 · เดินไปหน้าประตู 15.9–18.0 · ความยาว 19 → 18 วิ
+- ขอราคา v2: 159.7 แต้ม · key sb04-15-v2-q1-20261205 · quote c6949340 (หมดอายุ 2026-12-05 15:32Z) · ส่งพร้อมป์ไม่มีบรรทัดว่างท้าย (ยิงต้องส่งแบบเดียวกัน)
