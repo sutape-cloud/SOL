@@ -54,7 +54,13 @@ body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
 .ico.on .fill{fill:#ff3b30}
 .ico.dim .fill{fill:#a9a9a9}
 #gfx{position:absolute;left:0;width:1080px;height:600px;top:360px;transition:top .2s}
-#stage.pos-bottom #gfx{top:1120px;transform:scale(.7);transform-origin:50% 0}
+#txt{position:absolute;left:0;width:1080px;height:140px;top:1390px}
+#stage.pos-top #txt{top:980px}
+.tx{top:0;font-size:84px;white-space:nowrap;-webkit-text-stroke:16px #111}
+.tx .chip{font-size:.92em;padding:0 26px 10px;border-radius:16px;margin:0 6px}
+.g2{color:#34c759}
+#stage.pos-bottom #gfx{top:960px;transform:scale(.7);transform-origin:50% 0}
+
 .clock{position:absolute;inset:0;border-radius:50%;border:20px solid #111;box-sizing:border-box;
   background:conic-gradient(from 240deg,#ff3b30 0 var(--a,0deg),#fff var(--a,0deg) 360deg);box-shadow:0 12px 0 rgba(0,0,0,.28)}
 .tick{position:absolute;left:50%;top:50%;width:14px;height:40px;margin:-20px 0 0 -7px;background:#111;border-radius:7px}
@@ -123,11 +129,37 @@ body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
   </div>
 </div>
       </div>
+      <div id="txt">
+        <div class="g w9 tx" data-in="0.34" data-out="1.45" data-fx="up">ผู้ชาย <span class="y">40+</span></div>
+        <div class="g w9 tx" data-in="1.48" data-out="2.85" data-fx="up">ถ้ายังทำแบบนี้อยู่</div>
+        <div class="g w9 tx" data-in="2.90" data-out="4.30" data-fx="up"><span class="chip y">รีบแก้</span> ก่อนจะเสียใจ</div>
+        <div class="g w9 tx" data-in="4.82" data-out="6.32" data-fx="up">เข้างาน <span class="y">8 โมง</span></div>
+        <div class="g w9 tx" data-in="6.37" data-out="7.55" data-fx="up">กลับ <span class="y">2 ทุ่ม</span> <span class="chip r">ทุกวัน</span></div>
+        <div class="g w9 tx" data-in="7.60" data-out="8.95" data-fx="up">ร่างกายเครียด ไม่ได้พัก</div>
+        <div class="g w9 tx" data-in="9.00" data-out="10.05" data-fx="up"><span class="r">ถึงตายได้ค่ะ</span></div>
+        <div class="g w9 tx" data-in="10.16" data-out="11.25" data-fx="up">ไม่<span class="chip r">เส้นเลือดสมองแตก</span></div>
+        <div class="g w9 tx" data-in="11.29" data-out="12.30" data-fx="up">ก็<span class="chip r">หัวใจวาย</span></div>
+        <div class="g w9 tx" data-in="12.46" data-out="14.38" data-fx="up">โรคที่ฆ่าคนไทย <span class="y">อันดับ 1</span></div>
+        <div class="g w9 tx" data-in="14.40" data-out="15.15" data-fx="up">คือ <span class="chip r">เส้นเลือดสมอง</span></div>
+        <div class="g w9 tx" data-in="15.30" data-out="16.15" data-fx="up">การทำงานหนัก</div>
+        <div class="g w9 tx" data-in="16.22" data-out="17.40" data-fx="up">ทำให้<span class="r">เสี่ยง</span>โรคนี้</div>
+        <div class="g w9 tx" data-in="17.44" data-out="18.95" data-fx="up">และโรคหัวใจ <span class="chip r">มากขึ้น</span></div>
+        <div class="g w9 tx" data-in="19.10" data-out="20.95" data-fx="up">คนที่ตายเพราะทำงานหนัก</div>
+        <div class="g w9 tx" data-in="21.10" data-out="23.10" data-fx="up">เกือบ <span class="y">3 ใน 4</span> เป็นผู้ชาย</div>
+        <div class="g w9 tx" data-in="23.29" data-out="24.40" data-fx="up"><span class="chip y">ไม่ต้องลาออก</span>ค่ะ</div>
+        <div class="g w9 tx" data-in="24.47" data-out="25.80" data-fx="up">เริ่มจาก<span class="y">อาทิตย์ละวัน</span></div>
+        <div class="g w9 tx" data-in="26.01" data-out="26.95" data-fx="up">เลือกมา <span class="y">1 วัน</span></div>
+        <div class="g w9 tx" data-in="27.12" data-out="28.90" data-fx="up">ออกจากที่ทำงาน<span class="g2">ตรงเวลา</span></div>
+        <div class="g w9 tx" data-in="28.96" data-out="30.75" data-fx="up">กลับบ้าน พักผ่อนให้เต็มที่</div>
+        <div class="g w9 tx" data-in="30.88" data-out="32.10" data-fx="up">ผู้ชาย <span class="y">40 กว่า</span></div>
+        <div class="g w9 tx" data-in="32.15" data-out="33.65" data-fx="up">อย่าเอา<span class="r">ชีวิต</span>ไปแลกงานนะคะ</div>
+        <div class="g w9 tx" data-in="33.71" data-out="34.90" data-fx="up"><span class="chip y">หนูขอ</span></div>
+      </div>
     </div>
   </div>
   <aside>
     <h1>โมชันกราฟิกทั้งเรื่อง · คลิป 1 (ใช้แทนซับ)</h1>
-    <p class="note">จังหวะตามไฟล์เสียง หนูขอ.WAV ของพี่ (0–36.9 วิ) · ไม่มีตัวหนังสือบทพูด ไม่มีแถบที่มา · กด เต็มจอ แล้วแคปเฉพาะเฟรม 9:16</p>
+    <p class="note">จังหวะตามไฟล์เสียง หนูขอ.WAV ของพี่ (0–36.9 วิ) · ไอคอน + คำสำคัญแทนซับ · ไม่มีแถบที่มา · กด เต็มจอ แล้วแคปเฉพาะเฟรม 9:16</p>
     <div class="row">
       <button class="main" id="play">▶ เล่น</button>
       <button id="restart">เริ่มใหม่</button>
@@ -182,6 +214,7 @@ function render(t){
     const p=cl((t-o.a)/0.3),q=cl((t-o.b)/0.22);
     let op=eo(p)*(1-q),tf='';
     if(o.fx==='pop')tf=`scale(${0.55+0.45*back(p)})`;
+    else if(o.fx==='up')tf=`translateY(${(1-eo(p))*40-q*24}px)`;
     else if(o.fx==='slam'){tf=`scale(${1.7-0.7*eo(cl((t-o.a)/0.18))})`;op=cl((t-o.a)/0.08)*(1-q)}
     else if(o.fx==='none')op=(1-q);
     if(o.hl!==null){const on=t>=o.hl;o.el.classList.toggle('on',on);if(on)tf+=` scale(${beat(t,o.hl)})`}
