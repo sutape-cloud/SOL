@@ -8,11 +8,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
-/* VOICE: a warning backed by research, said with care — pictures in place of subtitles, almost no words.
-   IDEA: one icon set (clock, week, battery, heartbeat, brain, heart, people, house, scale) that plays each spoken phrase.
+/* VOICE: a warning said straight — loud kinetic type that pops, slams and shakes on each spoken phrase.
+   IDEA: a broadcast lower-third that replaces subtitles; a few words become icons (brain, heart, house, check).
    PICTURE: the 9:16 stage, timed to the user's full voice file, keyable on green.
-   COLOUR and TYPE: white shapes with a black edge, alarm red #ff3b30, warning yellow #ffd400, calm green #34c759; Kanit 900.
-   LAYOUT: stage left, controls right; graphics band top or bottom, switchable. */
+   COLOUR and TYPE: white type with a black edge, warning yellow #ffd400, alarm red #ff3b30, green #34c759; Kanit 900/700.
+   LAYOUT: stage left, controls right; text band in the lower half like subtitles. */
 :root{color-scheme:light dark;--bg:light-dark(#f2f2f0,#141414);--ink:light-dark(#141414,#f2f2f0);--line:light-dark(#d6d6d2,#2c2c2c);--panel:light-dark(#fff,#1d1d1d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -47,38 +47,19 @@ body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
 @media(max-width:760px){.wrap{grid-template-columns:1fr;justify-items:center}aside{position:static;width:100%}}
 
 
-.ico{position:absolute;opacity:0;will-change:transform,opacity}
-.ico svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 10px 0 rgba(0,0,0,.28))}
-.ico .fill{fill:#fff;stroke:#111;stroke-width:9;stroke-linejoin:round}
-.ico .fold{fill:none;stroke:#111;stroke-width:7;stroke-linecap:round}
-.ico.on .fill{fill:#ff3b30}
-.ico.dim .fill{fill:#a9a9a9}
-#gfx{position:absolute;left:0;width:1080px;height:600px;top:360px;transition:top .2s}
-#txt{position:absolute;left:0;width:1080px;height:140px;top:1390px}
-#stage.pos-top #txt{top:980px}
-.tx{top:0;font-size:84px;white-space:nowrap;-webkit-text-stroke:16px #111}
-.tx .chip{font-size:.92em;padding:0 26px 10px;border-radius:16px;margin:0 6px}
-.g2{color:#34c759}
-#stage.pos-bottom #gfx{top:960px;transform:scale(.7);transform-origin:50% 0}
 
-.clock{position:absolute;inset:0;border-radius:50%;border:20px solid #111;box-sizing:border-box;
-  background:conic-gradient(from 240deg,#ff3b30 0 var(--a,0deg),#fff var(--a,0deg) 360deg);box-shadow:0 12px 0 rgba(0,0,0,.28)}
-.tick{position:absolute;left:50%;top:50%;width:14px;height:40px;margin:-20px 0 0 -7px;background:#111;border-radius:7px}
-.hand{position:absolute;left:50%;bottom:50%;background:#111;border-radius:12px;transform-origin:50% 100%}
-.hand.h{width:24px;height:110px;margin-left:-12px}.hand.m{width:16px;height:160px;margin-left:-8px}
-.hub{position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#111}
-.badge{display:inline-block;-webkit-text-stroke:0;text-shadow:none;background:#ffd400;color:#111;border:9px solid #111;border-radius:22px;padding:2px 30px 12px;font:900 104px/1.05 Kanit,sans-serif;white-space:nowrap;box-shadow:0 10px 0 rgba(0,0,0,.28)}
-.week{display:flex;gap:20px}
-.week .sq{flex:0 0 90px;height:90px;border-radius:18px;background:#fff;border:9px solid #111;box-sizing:border-box;box-shadow:0 8px 0 rgba(0,0,0,.28)}
-.week .sq.red{background:#ff3b30}.week .sq.yel{background:#ffd400}
-.arrow{font:900 120px/1 Kanit,sans-serif;color:#ff3b30;-webkit-text-stroke:12px #111;paint-order:stroke fill;text-align:center}
-.sc-pole{position:absolute;left:340px;top:90px;width:20px;height:380px;background:#111;border-radius:10px}
-.sc-base{position:absolute;left:230px;top:460px;width:240px;height:36px;background:#111;border-radius:18px}
-.sc-beam{position:absolute;left:40px;top:70px;width:620px;height:300px;transform-origin:310px 30px}
-.sc-bar{position:absolute;left:0;top:18px;width:620px;height:24px;background:#111;border-radius:12px}
-.sc-pan{position:absolute;top:44px;width:190px;display:flex;justify-content:center}
-.sc-pan::before{content:"";position:absolute;top:-6px;left:50%;width:8px;height:40px;margin-left:-4px;background:#111}
-.sc-pan>*{margin-top:34px}
+.ico{position:absolute;opacity:0;will-change:transform,opacity}
+.ico svg{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 0 rgba(0,0,0,.28))}
+.fill{fill:#fff;stroke:#111;stroke-width:9;stroke-linejoin:round}
+.fold{fill:none;stroke:#111;stroke-width:7;stroke-linecap:round}
+.on .fill{fill:#ff3b30}
+.ico.dim .fill{fill:#a9a9a9}
+.ii{display:inline-block;height:1.1em;vertical-align:-0.18em;margin:0 .06em;-webkit-text-stroke:0}
+.ii svg{height:100%;width:auto;display:block;overflow:visible;filter:drop-shadow(0 8px 0 rgba(0,0,0,.28))}
+.g2{color:#34c759}
+.week{display:flex;gap:16px}
+.week .sq{flex:0 0 80px;height:80px;border-radius:16px;background:#fff;border:9px solid #111;box-sizing:border-box;box-shadow:0 8px 0 rgba(0,0,0,.28)}
+.week .sq.yel{background:#ffd400}
 </style>
 </head>
 <body>
@@ -86,80 +67,59 @@ body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
   <div class="holder" id="holder">
     <div id="stage">
       <video id="vid" src="preview_story.mp4" muted playsinline preload="auto"></video>
-      <div id="gfx">
-<!-- ประโยค 1: ผู้ชาย 40+ → ทำงานแบบนี้ → รีบแก้ -->
-<div class="ico " id="man1" data-in="0.34" data-out="1.45" data-fx="pop" style="left:300px;top:100px;width:230px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M10 126V96a40 40 0 0 1 80 0v30z"/></svg></div>
-<div class="g" data-in="0.73" data-out="1.45" data-fx="pop" style="top:170px;left:520px;right:auto"><span class="badge">40+</span></div>
-<div class="ico " id="laptop1" data-in="1.48" data-out="2.85" data-fx="pop" style="left:330px;top:140px;width:420px"><svg viewBox="0 0 240 160"><rect class="fill" x="40" y="10" width="160" height="110" rx="10"/><rect x="58" y="28" width="124" height="74" rx="4" fill="#9fb4c8"/><path class="fill" d="M10 128H230L216 152H24Z"/></svg></div>
-<div class="ico " id="warn1" data-in="2.9" data-out="4.3" data-fx="slam" style="left:360px;top:110px;width:360px"><svg viewBox="0 0 200 180"><path d="M100 12L190 168H10Z" fill="#ffd400" stroke="#111" stroke-width="9" stroke-linejoin="round"/><rect x="90" y="62" width="20" height="62" rx="8" fill="#111"/><circle cx="100" cy="146" r="11" fill="#111"/></svg></div>
-<!-- ประโยค 2: นาฬิกา 8→20 · ทุกวัน · แบตหมด · ECG · สมอง/หัวใจ -->
-<div class="ico" id="clockBox" data-in="4.80" data-out="7.50" data-fx="pop" style="left:320px;top:40px;width:440px;height:440px"><div class="clock" id="clock"><i class="tick" style="transform:rotate(0deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(30deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(60deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(90deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(120deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(150deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(180deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(210deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(240deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(270deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(300deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(330deg) translateY(-176px)"></i><i class="hand h" id="hh"></i><i class="hand m" id="mh"></i><i class="hub"></i></div></div>
-<div class="ico week" id="week1" data-in="6.95" data-out="7.55" data-fx="pop" data-f0="6.99" data-f1="7.4" data-one="-1" style="left:165px;top:500px;width:750px"><i class="sq" data-k="0"></i><i class="sq" data-k="1"></i><i class="sq" data-k="2"></i><i class="sq" data-k="3"></i><i class="sq" data-k="4"></i><i class="sq" data-k="5"></i><i class="sq" data-k="6"></i></div>
-<div class="ico " id="bat" data-in="7.6" data-out="8.95" data-fx="pop" style="left:390px;top:190px;width:300px"><svg viewBox="0 0 300 150"><rect x="8" y="10" width="260" height="130" rx="20" fill="#fff" stroke="#111" stroke-width="9" stroke-linejoin="round"/><rect x="270" y="50" width="22" height="50" rx="6" fill="#111"/><rect id="batLvl" x="26" y="28" width="224" height="94" rx="10" fill="#34c759"/></svg></div>
-<div class="ico " id="ecg" data-in="9.0" data-out="10.05" data-fx="none" style="left:90px;top:170px;width:900px"><svg viewBox="0 0 900 220" style="overflow:visible"><path id="ecgP" d="M0 120H170L205 40L245 200L280 120H420L455 50L495 190L530 120H900" fill="none" stroke="#ff3b30" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 0 #111) drop-shadow(0 6px 0 rgba(0,0,0,.35))"/></svg></div>
-<div class="ico " id="brain2" data-in="10.16" data-out="12.3" data-fx="pop" data-hl="10.59" style="left:150px;top:130px;width:360px"><svg viewBox="0 0 200 170"><path class="fill" d="M100 20C80 0 40 5 35 35C10 40 5 75 20 90C5 110 20 145 50 145C60 165 95 165 100 150C105 165 140 165 150 145C180 145 195 110 180 90C195 75 190 40 165 35C160 5 120 0 100 20Z"/><path class="fold" d="M100 22V150M38 68C58 58 70 80 86 70M30 110C50 100 66 122 86 110M162 68C142 58 130 80 114 70M170 110C150 100 134 122 114 110"/></svg></div>
-<div class="ico " id="heart2" data-in="10.3" data-out="12.3" data-fx="pop" data-hl="11.39" style="left:570px;top:130px;width:360px"><svg viewBox="0 0 200 170"><path class="fill" d="M100 160C40 115 10 85 10 55C10 25 35 10 60 10C80 10 95 22 100 35C105 22 120 10 140 10C165 10 190 25 190 55C190 85 160 115 100 160Z"/></svg></div>
-<!-- ประโยค 3: สมอง อันดับ 1 · ทำงานหนัก · เสี่ยงขึ้น · ชาย 3 หญิง 1 -->
-<div class="ico " id="brain3" data-in="12.46" data-out="15.2" data-fx="pop" data-hl="12.46" style="left:350px;top:40px;width:380px"><svg viewBox="0 0 200 170"><path class="fill" d="M100 20C80 0 40 5 35 35C10 40 5 75 20 90C5 110 20 145 50 145C60 165 95 165 100 150C105 165 140 165 150 145C180 145 195 110 180 90C195 75 190 40 165 35C160 5 120 0 100 20Z"/><path class="fold" d="M100 22V150M38 68C58 58 70 80 86 70M30 110C50 100 66 122 86 110M162 68C142 58 130 80 114 70M170 110C150 100 134 122 114 110"/></svg></div>
-<div class="g" data-in="13.55" data-out="15.20" data-fx="pop" style="top:400px"><span class="badge">อันดับ 1</span></div>
-<div class="ico " id="case3" data-in="15.3" data-out="16.15" data-fx="pop" style="left:400px;top:140px;width:280px"><svg viewBox="0 0 220 170"><path d="M80 40V22a10 10 0 0 1 10-10h40a10 10 0 0 1 10 10v18" fill="none" stroke="#111" stroke-width="12"/><rect class="fill" x="10" y="40" width="200" height="120" rx="16"/><path d="M10 92H210" stroke="#111" stroke-width="9"/></svg></div>
-<div class="ico " id="brainR" data-in="16.22" data-out="18.95" data-fx="pop" data-hl="16.59" style="left:130px;top:130px;width:300px"><svg viewBox="0 0 200 170"><path class="fill" d="M100 20C80 0 40 5 35 35C10 40 5 75 20 90C5 110 20 145 50 145C60 165 95 165 100 150C105 165 140 165 150 145C180 145 195 110 180 90C195 75 190 40 165 35C160 5 120 0 100 20Z"/><path class="fold" d="M100 22V150M38 68C58 58 70 80 86 70M30 110C50 100 66 122 86 110M162 68C142 58 130 80 114 70M170 110C150 100 134 122 114 110"/></svg></div>
-<div class="ico arrow" id="arB" data-in="16.59" data-out="18.95" data-fx="pop" data-grow="18.24" style="left:440px;top:120px;width:90px">▲</div>
-<div class="ico " id="heartR" data-in="17.44" data-out="18.95" data-fx="pop" data-hl="17.87" style="left:560px;top:130px;width:300px"><svg viewBox="0 0 200 170"><path class="fill" d="M100 160C40 115 10 85 10 55C10 25 35 10 60 10C80 10 95 22 100 35C105 22 120 10 140 10C165 10 190 25 190 55C190 85 160 115 100 160Z"/></svg></div>
-<div class="ico arrow" id="arH" data-in="18.04" data-out="18.95" data-fx="pop" data-grow="18.24" style="left:870px;top:120px;width:90px">▲</div>
-<div class="ico " id="p0" data-in="19.15" data-out="23.1" data-fx="pop" data-hl="21.42" style="left:105px;top:150px;width:210px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M10 126V96a40 40 0 0 1 80 0v30z"/></svg></div>
-<div class="ico " id="p1" data-in="19.3" data-out="23.1" data-fx="pop" data-hl="21.69" style="left:325px;top:150px;width:210px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M10 126V96a40 40 0 0 1 80 0v30z"/></svg></div>
-<div class="ico " id="p2" data-in="19.45" data-out="23.1" data-fx="pop" data-hl="21.87" style="left:545px;top:150px;width:210px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M10 126V96a40 40 0 0 1 80 0v30z"/></svg></div>
-<div class="ico dim" id="p3" data-in="19.6" data-out="23.1" data-fx="pop" style="left:765px;top:150px;width:210px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M50 58C30 58 22 70 18 90L8 126H92L82 90C78 70 70 58 50 58Z"/></svg></div>
-<!-- ทางออก: ไม่ต้องลาออก · อาทิตย์ละวัน · เลิกตรงเวลา · กลับบ้าน · พักผ่อน · ชาย 40+ · ตาชั่งชีวิต/งาน -->
-<div class="ico " id="env" data-in="23.29" data-out="24.4" data-fx="pop" style="left:350px;top:120px;width:380px"><svg viewBox="0 0 240 170"><rect class="fill" x="10" y="20" width="220" height="140" rx="12"/><path d="M14 26L120 100L226 26" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="round"/><text x="120" y="142" text-anchor="middle" font-family="Kanit" font-weight="700" font-size="34" fill="#111">ลาออก</text></svg></div>
-<div class="ico " id="no" data-in="23.55" data-out="24.4" data-fx="slam" style="left:370px;top:70px;width:340px"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="82" fill="none" stroke="#ff3b30" stroke-width="22"/><path d="M42 42L158 158" stroke="#ff3b30" stroke-width="22" stroke-linecap="round"/></svg></div>
-<div class="ico week" id="week2" data-in="24.47" data-out="26.95" data-fx="pop" data-f0="-1" data-f1="-1" data-one="4" style="left:165px;top:230px;width:750px"><i class="sq" data-k="0"></i><i class="sq" data-k="1"></i><i class="sq" data-k="2"></i><i class="sq" data-k="3"></i><i class="sq" data-k="4"></i><i class="sq" data-k="5"></i><i class="sq" data-k="6"></i></div>
-<div class="ico" id="clock17Box" data-in="27.12" data-out="28.90" data-fx="pop" style="left:320px;top:40px;width:440px;height:440px"><div class="clock" style="--a:0deg"><i class="tick" style="transform:rotate(0deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(30deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(60deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(90deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(120deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(150deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(180deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(210deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(240deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(270deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(300deg) translateY(-176px)"></i><i class="tick" style="transform:rotate(330deg) translateY(-176px)"></i><i class="hand h" style="transform:rotate(150deg)"></i><i class="hand m" style="transform:rotate(0deg)"></i><i class="hub"></i></div></div>
-<div class="ico " id="chk" data-in="28.25" data-out="28.9" data-fx="slam" style="left:640px;top:300px;width:170px"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="#34c759" stroke="#111" stroke-width="9" stroke-linejoin="round"/><path d="M55 104L88 136L148 72" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<div class="ico " id="house" data-in="28.96" data-out="29.5" data-fx="pop" style="left:400px;top:120px;width:280px"><svg viewBox="0 0 220 200"><path class="fill" d="M110 12L208 96H180V188H40V96H12Z"/><rect x="92" y="122" width="36" height="66" rx="4" fill="#ffd400" stroke="#111" stroke-width="8"/></svg></div>
-<div class="ico " id="bed" data-in="29.54" data-out="30.75" data-fx="pop" style="left:380px;top:150px;width:320px"><svg viewBox="0 0 280 200"><rect class="fill" x="14" y="110" width="252" height="50" rx="10"/><rect class="fill" x="14" y="60" width="30" height="130" rx="8"/><rect x="54" y="84" width="70" height="30" rx="12" fill="#fff" stroke="#111" stroke-width="9" stroke-linejoin="round"/><text x="190" y="70" font-family="Kanit" font-weight="900" font-size="58" fill="#fff" stroke="#111" stroke-width="10" paint-order="stroke">z</text><text x="230" y="36" font-family="Kanit" font-weight="900" font-size="42" fill="#fff" stroke="#111" stroke-width="9" paint-order="stroke">z</text></svg></div>
-<div class="ico " id="man2" data-in="30.88" data-out="32.1" data-fx="pop" style="left:300px;top:100px;width:230px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M10 126V96a40 40 0 0 1 80 0v30z"/></svg></div>
-<div class="g" data-in="31.37" data-out="32.10" data-fx="pop" style="top:170px;left:520px;right:auto"><span class="badge">40+</span></div>
-<div class="ico" id="scale" data-in="32.15" data-out="34.90" data-fx="pop" style="left:190px;top:40px;width:700px;height:520px">
-  <i class="sc-pole"></i><i class="sc-base"></i>
-  <div class="sc-beam" id="beam"><i class="sc-bar"></i>
-    <div class="sc-pan" style="left:-10px"><div class="ico on" id="scHeart" data-hl="33.71" style="position:relative;opacity:1;width:170px"><svg viewBox="0 0 200 170"><path class="fill" d="M100 160C40 115 10 85 10 55C10 25 35 10 60 10C80 10 95 22 100 35C105 22 120 10 140 10C165 10 190 25 190 55C190 85 160 115 100 160Z"/></svg></div></div>
-    <div class="sc-pan" style="right:-10px"><div style="width:170px"><svg viewBox="0 0 220 170"><path d="M80 40V22a10 10 0 0 1 10-10h40a10 10 0 0 1 10 10v18" fill="none" stroke="#111" stroke-width="12"/><rect class="fill" fill="#fff" x="10" y="40" width="200" height="120" rx="16"/><path d="M10 92H210" stroke="#111" stroke-width="9"/></svg></div></div>
-  </div>
-</div>
-      </div>
-      <div id="txt">
-        <div class="g w9 tx" data-in="0.34" data-out="1.45" data-fx="up">ผู้ชาย <span class="y">40+</span></div>
-        <div class="g w9 tx" data-in="1.48" data-out="2.85" data-fx="up">ถ้ายังทำแบบนี้อยู่</div>
-        <div class="g w9 tx" data-in="2.90" data-out="4.30" data-fx="up"><span class="chip y">รีบแก้</span> ก่อนจะเสียใจ</div>
-        <div class="g w9 tx" data-in="4.82" data-out="6.32" data-fx="up">เข้างาน <span class="y">8 โมง</span></div>
-        <div class="g w9 tx" data-in="6.37" data-out="7.55" data-fx="up">กลับ <span class="y">2 ทุ่ม</span> <span class="chip r">ทุกวัน</span></div>
-        <div class="g w9 tx" data-in="7.60" data-out="8.95" data-fx="up">ร่างกายเครียด ไม่ได้พัก</div>
-        <div class="g w9 tx" data-in="9.00" data-out="10.05" data-fx="up"><span class="r">ถึงตายได้ค่ะ</span></div>
-        <div class="g w9 tx" data-in="10.16" data-out="11.25" data-fx="up">ไม่<span class="chip r">เส้นเลือดสมองแตก</span></div>
-        <div class="g w9 tx" data-in="11.29" data-out="12.30" data-fx="up">ก็<span class="chip r">หัวใจวาย</span></div>
-        <div class="g w9 tx" data-in="12.46" data-out="14.38" data-fx="up">โรคที่ฆ่าคนไทย <span class="y">อันดับ 1</span></div>
-        <div class="g w9 tx" data-in="14.40" data-out="15.15" data-fx="up">คือ <span class="chip r">เส้นเลือดสมอง</span></div>
-        <div class="g w9 tx" data-in="15.30" data-out="16.15" data-fx="up">การทำงานหนัก</div>
-        <div class="g w9 tx" data-in="16.22" data-out="17.40" data-fx="up">ทำให้<span class="r">เสี่ยง</span>โรคนี้</div>
-        <div class="g w9 tx" data-in="17.44" data-out="18.95" data-fx="up">และโรคหัวใจ <span class="chip r">มากขึ้น</span></div>
-        <div class="g w9 tx" data-in="19.10" data-out="20.95" data-fx="up">คนที่ตายเพราะทำงานหนัก</div>
-        <div class="g w9 tx" data-in="21.10" data-out="23.10" data-fx="up">เกือบ <span class="y">3 ใน 4</span> เป็นผู้ชาย</div>
-        <div class="g w9 tx" data-in="23.29" data-out="24.40" data-fx="up"><span class="chip y">ไม่ต้องลาออก</span>ค่ะ</div>
-        <div class="g w9 tx" data-in="24.47" data-out="25.80" data-fx="up">เริ่มจาก<span class="y">อาทิตย์ละวัน</span></div>
-        <div class="g w9 tx" data-in="26.01" data-out="26.95" data-fx="up">เลือกมา <span class="y">1 วัน</span></div>
-        <div class="g w9 tx" data-in="27.12" data-out="28.90" data-fx="up">ออกจากที่ทำงาน<span class="g2">ตรงเวลา</span></div>
-        <div class="g w9 tx" data-in="28.96" data-out="30.75" data-fx="up">กลับบ้าน พักผ่อนให้เต็มที่</div>
-        <div class="g w9 tx" data-in="30.88" data-out="32.10" data-fx="up">ผู้ชาย <span class="y">40 กว่า</span></div>
-        <div class="g w9 tx" data-in="32.15" data-out="33.65" data-fx="up">อย่าเอา<span class="r">ชีวิต</span>ไปแลกงานนะคะ</div>
-        <div class="g w9 tx" data-in="33.71" data-out="34.90" data-fx="up"><span class="chip y">หนูขอ</span></div>
-      </div>
+      <!-- ประโยค 1 -->
+      <div class="g w7" data-in="0.34" data-out="1.45" data-fx="up" style="top:1200px;font-size:110px">ผู้ชาย</div>
+      <div class="g w9 y" data-in="0.73" data-out="1.45" data-fx="pop" style="top:1310px;font-size:240px">40+</div>
+      <div class="g w7" data-in="1.48" data-out="2.85" data-fx="wipe" style="top:1320px;font-size:112px;white-space:nowrap">ถ้ายังทำแบบนี้อยู่</div>
+      <div class="g w9" data-in="2.90" data-out="4.30" data-fx="slam" style="top:1240px;font-size:150px"><span class="chip y">รีบแก้</span></div>
+      <div class="g w7" data-in="3.30" data-out="4.30" data-fx="up" style="top:1440px;font-size:100px">ก่อนจะเสียใจนะคะ</div>
+      <!-- ประโยค 2 -->
+      <div class="g w7" data-in="4.82" data-out="7.45" data-fx="up" style="top:1090px;font-size:80px">นั่นคือ เข้างาน</div>
+      <div class="g w9 y" data-in="5.60" data-out="6.95" data-fx="pop" style="top:1160px;font-size:175px">08:00</div>
+            <div class="g w9 y" data-in="6.37" data-out="7.45" data-fx="pop" style="top:1370px;font-size:150px;white-space:nowrap"><span class="w7" style="font-size:.6em">กลับ </span>20:00</div>
+      <div class="g w9" data-in="6.99" data-out="7.45" data-fx="slam" style="top:1175px;font-size:130px;transform-origin:50% 50%"><span class="chip r" style="transform:rotate(-6deg);display:inline-block">ทุกวัน</span></div>
+      <div class="g w9" data-in="7.60" data-out="8.95" data-fx="jit" style="top:1250px;font-size:135px">ร่างกายเครียด</div>
+      <div class="g w7" data-in="8.15" data-out="8.95" data-fx="up" style="top:1410px;font-size:120px">ไม่ได้<span class="y">พัก</span></div>
+      <div class="g w9 r" data-in="9.00" data-out="10.05" data-fx="slam" style="top:1300px;font-size:175px;white-space:nowrap">ถึงตายได้ค่ะ</div>
+      <div class="g w7" data-in="10.16" data-out="11.25" data-fx="up" style="top:1180px;font-size:90px">ไม่</div>
+      <div class="g w9" data-in="10.30" data-out="11.25" data-fx="slam" style="top:1290px;font-size:120px;white-space:nowrap">เส้นเลือด<span class="ii on" data-hl="10.59"><svg viewBox="0 0 200 170"><path class="fill" d="M100 20C80 0 40 5 35 35C10 40 5 75 20 90C5 110 20 145 50 145C60 165 95 165 100 150C105 165 140 165 150 145C180 145 195 110 180 90C195 75 190 40 165 35C160 5 120 0 100 20Z"/><path class="fold" d="M100 22V150M38 68C58 58 70 80 86 70M30 110C50 100 66 122 86 110M162 68C142 58 130 80 114 70M170 110C150 100 134 122 114 110"/></svg></span>แตก</div>
+      <div class="g w9" data-in="11.29" data-out="12.30" data-fx="slam" style="top:1290px;font-size:150px;white-space:nowrap">ก็ <span class="ii on" data-hl="11.39"><svg viewBox="0 0 200 170"><path class="fill" d="M100 160C40 115 10 85 10 55C10 25 35 10 60 10C80 10 95 22 100 35C105 22 120 10 140 10C165 10 190 25 190 55C190 85 160 115 100 160Z"/></svg></span> วาย</div>
+      <!-- ประโยค 3 -->
+      <div class="g w7" data-in="12.46" data-out="15.20" data-fx="up" style="top:1170px;font-size:96px">โรคที่ฆ่าคนไทย</div>
+      <div class="g w9" data-in="13.55" data-out="14.38" data-fx="pop" style="top:1300px;font-size:170px"><span class="chip y">อันดับ 1</span></div>
+      <div class="g w9" data-in="14.40" data-out="15.20" data-fx="slam" style="top:1300px;font-size:130px;white-space:nowrap">คือ เส้นเลือด<span class="ii on" data-hl="14.63"><svg viewBox="0 0 200 170"><path class="fill" d="M100 20C80 0 40 5 35 35C10 40 5 75 20 90C5 110 20 145 50 145C60 165 95 165 100 150C105 165 140 165 150 145C180 145 195 110 180 90C195 75 190 40 165 35C160 5 120 0 100 20Z"/><path class="fold" d="M100 22V150M38 68C58 58 70 80 86 70M30 110C50 100 66 122 86 110M162 68C142 58 130 80 114 70M170 110C150 100 134 122 114 110"/></svg></span></div>
+      <div class="g w9" data-in="15.30" data-out="16.15" data-fx="jit" style="top:1290px;font-size:160px">ทำงานหนัก</div>
+      <div class="g w9" data-in="16.22" data-out="18.95" data-fx="up" style="top:1170px;font-size:110px;white-space:nowrap">ทำให้<span class="r">เสี่ยง</span> <span class="ii on" data-hl="16.84"><svg viewBox="0 0 200 170"><path class="fill" d="M100 20C80 0 40 5 35 35C10 40 5 75 20 90C5 110 20 145 50 145C60 165 95 165 100 150C105 165 140 165 150 145C180 145 195 110 180 90C195 75 190 40 165 35C160 5 120 0 100 20Z"/><path class="fold" d="M100 22V150M38 68C58 58 70 80 86 70M30 110C50 100 66 122 86 110M162 68C142 58 130 80 114 70M170 110C150 100 134 122 114 110"/></svg></span></div>
+      <div class="g w9" data-in="17.44" data-out="18.95" data-fx="up" style="top:1310px;font-size:110px">และ <span class="ii on" data-hl="17.87"><svg viewBox="0 0 200 170"><path class="fill" d="M100 160C40 115 10 85 10 55C10 25 35 10 60 10C80 10 95 22 100 35C105 22 120 10 140 10C165 10 190 25 190 55C190 85 160 115 100 160Z"/></svg></span></div>
+      <div class="g w9 r" data-in="18.24" data-out="18.95" data-fx="slam" style="top:1445px;font-size:130px">มากขึ้น ▲</div>
+      <div class="g w9" data-in="19.10" data-out="20.95" data-fx="up" style="top:1240px;font-size:140px">คนที่<span class="r">ตาย</span></div>
+      <div class="g w9" data-in="19.98" data-out="20.95" data-fx="wipe" style="top:1410px;font-size:100px;white-space:nowrap"><span class="chip">เพราะทำงานหนัก</span></div>
+      <div class="ico " data-in="21.12" data-out="23.10" data-fx="pop" data-hl="21.42" style="left:270px;top:1110px;width:120px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M10 126V96a40 40 0 0 1 80 0v30z"/></svg></div>
+      <div class="ico " data-in="21.20" data-out="23.10" data-fx="pop" data-hl="21.69" style="left:410px;top:1110px;width:120px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M10 126V96a40 40 0 0 1 80 0v30z"/></svg></div>
+      <div class="ico " data-in="21.28" data-out="23.10" data-fx="pop" data-hl="21.87" style="left:550px;top:1110px;width:120px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M10 126V96a40 40 0 0 1 80 0v30z"/></svg></div>
+      <div class="ico dim" data-in="21.36" data-out="23.10" data-fx="pop" style="left:690px;top:1110px;width:120px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M50 58C30 58 22 70 18 90L8 126H92L82 90C78 70 70 58 50 58Z"/></svg></div>
+      <div class="g w9" data-in="21.17" data-out="23.10" data-fx="pop" style="top:1300px;font-size:125px;white-space:nowrap">เกือบ <span class="y">3 ใน 4</span></div>
+      <div class="g w9" data-in="22.05" data-out="23.10" data-fx="slam" style="top:1450px;font-size:105px"><span class="chip r">เป็นผู้ชาย</span></div>
+      <!-- ทางออก -->
+      <div class="g w9" data-in="23.29" data-out="24.40" data-fx="slam" style="top:1300px;font-size:140px;white-space:nowrap"><span class="chip y">ไม่ต้องลาออก</span></div>
+      <div class="g w7" data-in="24.47" data-out="26.95" data-fx="up" style="top:1130px;font-size:84px">เริ่มจาก</div>
+      <div class="ico week" data-in="24.55" data-out="26.95" data-fx="pop" data-one="4" style="left:212px;top:1230px;width:656px"><i class="sq" data-k="0"></i><i class="sq" data-k="1"></i><i class="sq" data-k="2"></i><i class="sq" data-k="3"></i><i class="sq" data-k="4"></i><i class="sq" data-k="5"></i><i class="sq" data-k="6"></i></div>
+      <div class="g w9" data-in="24.77" data-out="25.98" data-fx="pop" style="top:1360px;font-size:140px;white-space:nowrap"><span class="y">อาทิตย์ละวัน</span></div>
+      <div class="g w9" data-in="26.01" data-out="26.95" data-fx="pop" style="top:1360px;font-size:140px;white-space:nowrap">เลือกมา <span class="y">1 วัน</span></div>
+      <div class="g w7" data-in="27.12" data-out="28.90" data-fx="up" style="top:1240px;font-size:115px;white-space:nowrap">ออกจากที่ทำงาน</div>
+      <div class="g w9" data-in="28.25" data-out="28.90" data-fx="slam" style="top:1390px;font-size:140px;white-space:nowrap"><span class="g2">ตรงเวลา</span> <span class="ii "><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="#34c759" stroke="#111" stroke-width="12"/><path d="M55 104L88 136L148 72" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      <div class="g w9" data-in="28.96" data-out="30.75" data-fx="pop" style="top:1230px;font-size:140px;white-space:nowrap">กลับบ้าน <span class="ii "><svg viewBox="0 0 220 200"><path class="fill" d="M110 12L208 96H180V188H40V96H12Z"/><rect x="92" y="122" width="36" height="66" rx="4" fill="#ffd400" stroke="#111" stroke-width="8"/></svg></span></div>
+      <div class="g w7" data-in="29.54" data-out="30.75" data-fx="up" style="top:1410px;font-size:110px;white-space:nowrap">พักผ่อนให้<span class="y">เต็มที่</span></div>
+      <div class="g w7" data-in="30.88" data-out="32.10" data-fx="up" style="top:1200px;font-size:110px">ผู้ชาย</div>
+      <div class="g w9 y" data-in="31.37" data-out="32.10" data-fx="pop" style="top:1310px;font-size:220px;white-space:nowrap">40 กว่า</div>
+      <div class="g w9" data-in="32.15" data-out="33.65" data-fx="slam" style="top:1250px;font-size:135px;white-space:nowrap">อย่าเอา<span class="r">ชีวิต</span></div>
+      <div class="g w7" data-in="32.83" data-out="33.65" data-fx="up" style="top:1410px;font-size:120px;white-space:nowrap">ไปแลกงานนะคะ</div>
+      <div class="g w9" data-in="33.71" data-out="34.90" data-fx="pop" style="top:1290px;font-size:180px"><span class="chip y">หนูขอ</span></div>
     </div>
   </div>
   <aside>
     <h1>โมชันกราฟิกทั้งเรื่อง · คลิป 1 (ใช้แทนซับ)</h1>
-    <p class="note">จังหวะตามไฟล์เสียง หนูขอ.WAV ของพี่ (0–36.9 วิ) · ไอคอน + คำสำคัญแทนซับ · ไม่มีแถบที่มา · กด เต็มจอ แล้วแคปเฉพาะเฟรม 9:16</p>
+    <p class="note">จังหวะตามไฟล์เสียง หนูขอ.WAV ของพี่ (0–36.9 วิ) · ตัวหนังสือแทนซับ ครึ่งล่าง · ไอคอนแทนบางคำ · ไม่มีแถบที่มา · กด เต็มจอ แล้วแคปเฉพาะเฟรม 9:16</p>
     <div class="row">
       <button class="main" id="play">▶ เล่น</button>
       <button id="restart">เริ่มใหม่</button>
@@ -171,10 +131,6 @@ body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
         <option value="green">พื้นเขียว (คีย์ออก)</option>
         <option value="black">พื้นดำ</option>
         <option value="video">ดูบนวิดีโอ (บล็อก 1 + ทางออก)</option>
-      </select>
-      <select id="pos" aria-label="ตำแหน่งกราฟิก">
-        <option value="bottom">กราฟิกครึ่งล่าง (แบบซับ)</option>
-        <option value="top">กราฟิกครึ่งบน</option>
       </select>
     </div>
     <div class="row">
@@ -195,46 +151,34 @@ body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
 const START=0,END=36.9;
 const stage=document.getElementById('stage'),holder=document.getElementById('holder');
 const aud=document.getElementById('aud'),vid=document.getElementById('vid');
-const els=[...stage.querySelectorAll('[data-in]')].map(el=>({el,a:+el.dataset.in,b:+el.dataset.out,fx:el.dataset.fx,hl:el.dataset.hl?+el.dataset.hl:null,grow:el.dataset.grow?+el.dataset.grow:null}));
-const cues=[['0.34','ผู้ชาย 40+'],['1.48','ทำงานแบบนี้ (โน้ตบุ๊ก)'],['2.90','รีบแก้ (ป้ายเตือน)'],['4.80','นาฬิกาขึ้น · ระบายแดง 8 โมง → 2 ทุ่ม (5.60–6.90)'],['6.95','ทุกวัน: 7 ช่องแดง'],['7.60','ร่างกายเครียดไม่ได้พัก: แบตหมด'],['9.00','ถึงตายได้: คลื่นหัวใจหยุด'],['10.59','สมองแดง · เส้นเลือดสมองแตก'],['11.39','หัวใจแดง · หัวใจวาย'],['12.46','สมอง'],['13.55','ป้าย อันดับ 1'],['15.30','ทำงานหนัก: กระเป๋าทำงาน'],['16.59','สมอง + ▲ เสี่ยง'],['17.87','หัวใจ + ▲ · มากขึ้น 18.24'],['19.15','คน 4 คน (ชาย 3 หญิง 1)'],['21.42','ผู้ชาย 3 คนเป็นสีแดงทีละคน (สามในสี่)'],['23.29','ไม่ต้องลาออก: ซอง ลาออก + ป้ายห้าม'],['24.47','สัปดาห์ 7 ช่อง · 1 ช่องเหลือง'],['27.12','นาฬิกา 5 โมงเย็น · ✓ ตรงเวลา 28.25'],['28.96','กลับบ้าน'],['29.54','พักผ่อน (เตียง)'],['30.88','ผู้ชาย 40+'],['32.15','ตาชั่ง หัวใจ vs กระเป๋าทำงาน · หัวใจหนักกว่า 33.0'],['33.71','หนูขอ: หัวใจเต้น'],['34.45','เสียงมอเตอร์ไซค์ · ไม่มีกราฟิก']];
+const els=[...stage.querySelectorAll('[data-in]')].map(el=>({el,a:+el.dataset.in,b:+el.dataset.out,fx:el.dataset.fx,len:+(el.dataset.len||0),bar:el.querySelector(':scope>i'),hl:el.dataset.hl?+el.dataset.hl:null}));
+const iis=[...stage.querySelectorAll('.ii[data-hl]')].map(el=>({el,hl:+el.dataset.hl}));
+const cues=[['0.34','ผู้ชาย 40+'],['1.48','ถ้ายังทำแบบนี้อยู่'],['2.90','รีบแก้ ก่อนจะเสียใจนะคะ'],['4.82','เข้างาน 08:00'],['6.37','กลับ 20:00 · ทุกวัน 6.99'],['7.60','ร่างกายเครียด (สั่น) · ไม่ได้พัก'],['9.00','ถึงตายได้ค่ะ (จอสะเทือน)'],['10.16','ไม่ เส้นเลือด🧠แตก'],['11.29','ก็ ❤ วาย'],['12.46','โรคที่ฆ่าคนไทย · อันดับ 1'],['14.40','คือ เส้นเลือด🧠'],['15.30','ทำงานหนัก (สั่น)'],['16.22','ทำให้เสี่ยง 🧠 · และ ❤ · มากขึ้น ▲'],['19.10','คนที่ตาย เพราะทำงานหนัก'],['21.12','ชาย 3 หญิง 1 · เกือบ 3 ใน 4 · เป็นผู้ชาย'],['23.29','ไม่ต้องลาออก'],['24.47','เริ่มจาก อาทิตย์ละวัน · เลือกมา 1 วัน'],['27.12','ออกจากที่ทำงาน ตรงเวลา ✓'],['28.96','กลับบ้าน 🏠 · พักผ่อนให้เต็มที่'],['30.88','ผู้ชาย 40 กว่า'],['32.15','อย่าเอาชีวิต ไปแลกงานนะคะ'],['33.71','หนูขอ'],['34.45','เสียงมอเตอร์ไซค์']];
 document.getElementById('cues').innerHTML=cues.map(c=>`<tr><td>${c[0]}</td><td>${c[1]}</td></tr>`).join('');
 const cl=x=>Math.max(0,Math.min(1,x));
 const eo=x=>1-Math.pow(1-x,3);
-const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
 const back=x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
-function beat(t,on){if(t<on)return 1;const d=t-on;const k=d%0.85;return 1+0.14*Math.exp(-k*9)+(d<0.35?0.12*(1-d/0.35):0)}
-const clock=document.getElementById('clock'),hh=document.getElementById('hh'),mh=document.getElementById('mh');
-const bat=document.getElementById('batLvl'),ecgP=document.getElementById('ecgP'),beam=document.getElementById('beam');
-const ecgLen=ecgP.getTotalLength();ecgP.style.strokeDasharray=ecgLen;
+function beat(t,on){if(t<on)return 1;const d=t-on;const k=d%0.8;return 1+0.16*Math.exp(-k*9)+(d<0.3?0.15*(1-d/0.3):0)}
 const weeks=[...stage.querySelectorAll('.week')];
 function render(t){
+  let shake=0;
   for(const o of els){
     const s=o.el.style;
     if(t<o.a||t>o.b+0.22){s.opacity=0;continue}
-    const p=cl((t-o.a)/0.3),q=cl((t-o.b)/0.22);
-    let op=eo(p)*(1-q),tf='';
-    if(o.fx==='pop')tf=`scale(${0.55+0.45*back(p)})`;
-    else if(o.fx==='up')tf=`translateY(${(1-eo(p))*40-q*24}px)`;
-    else if(o.fx==='slam'){tf=`scale(${1.7-0.7*eo(cl((t-o.a)/0.18))})`;op=cl((t-o.a)/0.08)*(1-q)}
-    else if(o.fx==='none')op=(1-q);
+    const p=cl((t-o.a)/0.3),e=eo(p),q=cl((t-o.b)/0.22);
+    let op=e*(1-q),tf='',clip='none';
+    if(o.fx==='up')tf=`translateY(${(1-e)*50-q*30}px)`;
+    else if(o.fx==='pop')tf=`scale(${0.55+0.45*back(p)})`;
+    else if(o.fx==='slam'){tf=`scale(${1.7-0.7*eo(cl((t-o.a)/0.18))})`;op=cl((t-o.a)/0.08)*(1-q);if(t-o.a<0.25)shake=Math.max(shake,1-(t-o.a)/0.25)}
+    else if(o.fx==='wipe'){clip=`inset(-40px ${(1-e)*100}% -40px -40px)`;op=(p>0?1:0)*(1-q)}
+    else if(o.fx==='jit'){const k=(1-q)*7;tf=`translateY(${(1-e)*50}px) translate(${Math.sin(t*61)*k}px,${Math.cos(t*47)*k}px)`}
+    else if(o.fx==='bar'){op=(1-q);o.bar.style.width=(eo(cl((t-o.a)/o.len))*100)+'%'}
     if(o.hl!==null){const on=t>=o.hl;o.el.classList.toggle('on',on);if(on)tf+=` scale(${beat(t,o.hl)})`}
-    if(o.grow!==null&&t>=o.grow)tf+=` scale(${1+0.5*eo(cl((t-o.grow)/0.3))})`;
-    s.opacity=op;s.transform=tf;
+    s.opacity=op;s.transform=tf;s.clipPath=clip;
   }
-  const sw=eio(cl((t-5.60)/(6.90-5.60)));
-  clock.style.setProperty('--a',(sw*360)+'deg');hh.style.transform=`rotate(${240+sw*360}deg)`;mh.style.transform=`rotate(${sw*360*12}deg)`;
-  for(const w of weeks){
-    const f0=+w.dataset.f0,f1=+w.dataset.f1,one=+w.dataset.one;
-    w.querySelectorAll('.sq').forEach((q,k)=>{
-      q.classList.toggle('red',f0>=0&&t>=f0+(f1-f0)*k/7);
-      const y=one===k&&t>=25.05;q.classList.toggle('yel',y);
-      q.style.transform=(one===k&&t>=26.10&&t<26.9)?`scale(${1+0.18*Math.exp(-((t-26.10)%0.45)*8)})`:'';
-    });
-  }
-  const lv=1-eio(cl((t-7.68)/(8.70-7.68)));
-  bat.setAttribute('width',Math.max(14,224*lv));bat.setAttribute('fill',lv>0.5?'#34c759':lv>0.25?'#ffd400':'#ff3b30');
-  ecgP.style.strokeDashoffset=ecgLen*(1-eo(cl((t-9.0)/0.85)));
-  beam.style.transform=`rotate(${-12*eio(cl((t-32.95)/0.6))}deg)`;
+  for(const o of iis){o.el.style.transform=`scale(${beat(t,o.hl)})`}
+  for(const w of weeks){const one=+w.dataset.one;w.querySelectorAll('.sq').forEach((q,k)=>{q.classList.toggle('yel',k===one&&t>=25.05);q.style.transform=(k===one&&t>=26.05&&t<26.95)?`scale(${1+0.2*Math.exp(-((t-26.05)%0.45)*8)})`:''})}
+  stage.style.translate=shake?`${Math.sin(t*90)*14*shake}px ${Math.cos(t*80)*10*shake}px`:'';
 }
 let t=START,playing=false,t0=0,c0=0;
 const tm=document.getElementById('tm'),scrub=document.getElementById('scrub'),playB=document.getElementById('play');
@@ -255,13 +199,10 @@ function tick(){
   if(t>=END){if(loop.checked){seek(START);play();return}t=END;show();pause();return}
   show();requestAnimationFrame(tick);
 }
-let bgMode='green',posMode='bottom';
-const applyCls=()=>{stage.className='bg-'+bgMode+' pos-'+posMode};
 playB.addEventListener('click',()=>playing?pause():play());
 document.getElementById('restart').addEventListener('click',()=>{pause();seek(START);play()});
 scrub.addEventListener('input',()=>{pause();seek(+scrub.value)});
-document.getElementById('bg').addEventListener('change',e=>{bgMode=e.target.value;applyCls();vid.currentTime=t;if(playing&&bgMode==='video')vid.play().catch(()=>{});show()});
-document.getElementById('pos').addEventListener('change',e=>{posMode=e.target.value;applyCls();show()});
+document.getElementById('bg').addEventListener('change',e=>{stage.className='bg-'+e.target.value;vid.currentTime=t;if(playing&&e.target.value==='video')vid.play().catch(()=>{});show()});
 snd.addEventListener('change',()=>{if(!snd.checked)aud.pause();else if(playing){aud.currentTime=t;aud.play().catch(()=>{})}});
 function fit(){
   const clean=document.body.classList.contains('clean')||innerWidth<=760;
@@ -285,7 +226,7 @@ addEventListener('keydown',e=>{
   else if(e.key==='h'||e.key==='H')toggleClean();
 });
 const ro=new ResizeObserver(fit);ro.observe(document.body);
-applyCls();fit();seek(START);
+fit();seek(START);
 }
 </script>
 </body>
