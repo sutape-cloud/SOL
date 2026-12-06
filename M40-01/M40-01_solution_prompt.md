@@ -126,3 +126,4 @@ DIALOGUE, IN THIS ORDER
 - ยิง v6 (user "ยิง"): run `87b3a300-225d-4cc6-8465-df095bb9e7f0` · 43.4 แต้ม
 - ❌ run `87b3a300` (v6 ตัดการแตะตัว + ตัด 恳求) ล้มรอบ 6: reference_content_rejected · คืนแต้ม 43.4 · ไม่ยิงซ้ำเอง
 - 2026-12-06 · user *"แอดบอกเป็นที่แพชใหม่ แก้อยู่ ลองยิงใหม่"* · ขอราคาใหม่: request_digest เดิม (`c45d11c4…`) ราคาเดิม 43.4 · manifest_revision เปลี่ยน (`7433cfea…` → `f326d19a…` = แพตช์ฝั่ง Fortal) · key `m40-01-solution-v6b-480-11s-20261206` · run `b8b81c9e-8213-4582-a2f7-ae819e078796` · 43.4 แต้ม
+- ❌ run `b8b81c9e` ล้มรอบ 7 หลังแพตช์ Fortal · error ละเอียดขึ้นแล้ว: reference_kind audio · ตำแหน่ง audio 1/1 = ไฟล์เสียง `cf9573e4` (ทางออก.wav) ไม่ผ่านการตรวจเนื้อหา · "Other references may not have been checked" · คืนแต้ม 43.4
