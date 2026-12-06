@@ -1,5 +1,5 @@
 GLOBAL STYLE
-Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 11 seconds, at real-time speed.
+Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 14 seconds, at real-time speed.
 The picture is in the style of director Alejandro G. Iñárritu and cinematographer Emmanuel Lubezki, lit only by natural sunlight.
 All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and natural, her lips moving small and soft; she seldom pushes her lips forward or rounds them. Whenever Aoy smiles, it is a closed-lip smile. It is late afternoon on a weekday, still bright: the sun is low behind them, so Aoy and Win are backlit by warm golden sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
 
@@ -27,25 +27,25 @@ WHERE EVERYONE IS
 A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in his helmet from @Image7. Aoy sits behind him, on the left of the frame, in her helmet from @Image7, which leaves her whole face open. Both helmets are exactly the size they are in @Image7, snug on the head. The camera stands still beside the motorbike, a little in front of it, at their eye level.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–11.0 s — ONE DAY A WEEK · Aoy, Win
+Shot 1 — 0.0–14.0 s — ONE DAY A WEEK · Aoy, Win
 Picture, in this order:
-- 1. 0.0–0.16 s: CU of the two of them on the motorbike: Win on the right of the frame, Aoy on the left, sitting behind him, facing the lens. Win looks ahead along the street.
+- 1. 0.0–0.35 s: CU of the two of them on the motorbike: Win on the right of the frame, Aoy on the left, sitting behind him, facing the lens. Win looks ahead along the street.
   - Aoy, emotion: 温柔劝慰.
   - Win, emotion: 平静.
-- 2. 0.16–4.74 s: Aoy says the first part of her line to the lens. Win sits still, waiting to ride off, looking ahead along the street.
+- 2. 0.35–5.98 s: Aoy says the first part of her line to the lens. Win sits still, waiting to ride off, looking ahead along the street.
   - Aoy, to the camera: "เริ่มจากอาทิตย์ละวันก่อน เลือกมาหนึ่งวัน ที่จะออกจากที่ทำงานตรงเวลา"
   - Aoy, emotion: 温柔劝慰.
-- 3. 4.96–6.74 s: Aoy goes on to the lens. When she says "กลับบ้าน", Win smiles, because going home early is what he is doing today.
+- 3. 6.20–7.98 s: Aoy goes on to the lens. When she says "กลับบ้าน", Win smiles, because going home early is what he is doing today.
   - Aoy, to the camera: "กลับบ้านไปพักผ่อนให้เต็มที่"
   - Aoy, emotion: 温柔劝慰.
   - Win, emotion: 微笑.
-- 4. 7.01–9.61 s: Aoy says the last part of her line to the lens.
+- 4. 8.21–12.11 s: Aoy says the last part of her line to the lens.
   - Aoy, to the camera: "อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ"
   - Aoy, emotion: 真诚，充满关切.
-- 5. 9.61–10.1 s: Once Aoy has said "หนูขอ", she turns to Win and smiles at him; Win twists the throttle.
+- 5. 12.11–12.6 s: Once Aoy has said "หนูขอ", she turns to Win and smiles at him; Win twists the throttle.
   - Aoy, emotion: 温柔微笑.
-- 6. 10.1–10.8 s: The motorbike pulls away and rides out of the right side of the frame; Aoy, sitting behind Win, keeps smiling at him as they go.
-- 7. 10.8–11.0 s: The camera stays where it is, on the empty street in the golden afternoon light.
+- 6. 12.6–13.6 s: The motorbike pulls away and rides out of the right side of the frame; Aoy, sitting behind Win, keeps smiling at him as they go.
+- 7. 13.6–14.0 s: The camera stays where it is, on the empty street in the golden afternoon light.
 Camera: one continuous shot, standing still beside the motorbike, a little in front of it, at their eye level. CU of the two of them, Win on the right of the frame and Aoy on the left, from 0.0 s until the motorbike rides out of the right side of the frame; then it holds on the empty street until the end.
 
 THE LAST FRAME
@@ -127,3 +127,7 @@ DIALOGUE, IN THIS ORDER
 - ❌ run `87b3a300` (v6 ตัดการแตะตัว + ตัด 恳求) ล้มรอบ 6: reference_content_rejected · คืนแต้ม 43.4 · ไม่ยิงซ้ำเอง
 - 2026-12-06 · user *"แอดบอกเป็นที่แพชใหม่ แก้อยู่ ลองยิงใหม่"* · ขอราคาใหม่: request_digest เดิม (`c45d11c4…`) ราคาเดิม 43.4 · manifest_revision เปลี่ยน (`7433cfea…` → `f326d19a…` = แพตช์ฝั่ง Fortal) · key `m40-01-solution-v6b-480-11s-20261206` · run `b8b81c9e-8213-4582-a2f7-ae819e078796` · 43.4 แต้ม
 - ❌ run `b8b81c9e` ล้มรอบ 7 หลังแพตช์ Fortal · error ละเอียดขึ้นแล้ว: reference_kind audio · ตำแหน่ง audio 1/1 = ไฟล์เสียง `cf9573e4` (ทางออก.wav) ไม่ผ่านการตรวจเนื้อหา · "Other references may not have been checked" · คืนแต้ม 43.4
+- v7 · 2026-12-06 · user ส่งเสียงเทคใหม่ *"อะ"* (`EP01_aliz_หนูขอ.wav`) → `refs/DRV_M40-01_solution_v4.wav` · 12.19 วิ 48k สเตริโอ · corr กับเทคเดิม 0.01 = เทคใหม่จริง
+  - ช่องเงียบ (silencedetect -35dB): 2.93–3.07 · 4.01–4.17 · 5.98–6.20 · 7.98–8.21 · 9.35–9.52 · 10.98–11.29 · พูด 0.32–12.11 · 7 ช่วง ยอดพยางค์รวม 40 = บท 40 พยางค์
+  - จับคู่กับบท (เราไม่ได้ฟัง เดาจากความยาว+พยางค์): "เริ่มจากอาทิตย์ละวันก่อน" 0.35–2.93 · "เลือกมาหนึ่งวัน" 3.07–4.01 · "ที่จะออกจากที่ทำงานตรงเวลา" 4.17–5.98 · "กลับบ้านไปพักผ่อนให้เต็มที่" 6.20–7.98 · "อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ" 8.21–12.11 (เว้น 9.35 · 10.98)
+  - คลิป 11 → 14 วิ (พูดจบ 12.11 + หันยิ้ม 0.5 + รถออก 1.0 + ถนนว่าง 0.4) · บีตเลื่อนตามเวลาใหม่ · คำพูดและแอ็กชันไม่เปลี่ยน
