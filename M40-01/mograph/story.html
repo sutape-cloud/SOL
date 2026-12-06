@@ -21,6 +21,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Kanit,system-u
 .holder{position:relative;width:calc(1080px*var(--k,.4));height:calc(1920px*var(--k,.4))}
 #stage{position:absolute;left:var(--ox,0px);top:var(--oy,0px);width:1080px;height:1920px;transform:scale(var(--k,.4));transform-origin:0 0;overflow:hidden;background:#00b140}
 #stage.bg-black{background:#000}#stage.bg-video{background:#000}
+#layer{position:absolute;inset:0}
 #vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
 #stage.bg-video #vid{display:block}
 .g{position:absolute;left:0;right:0;opacity:0;will-change:transform,opacity;text-align:center;font-family:Kanit,sans-serif;line-height:1.05;color:#fff;
@@ -67,6 +68,7 @@ body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
   <div class="holder" id="holder">
     <div id="stage">
       <video id="vid" src="preview_story.mp4" muted playsinline preload="auto"></video>
+      <div id="layer">
       <!-- ประโยค 1 -->
       <div class="g w7" data-in="0.34" data-out="1.45" data-fx="up" style="top:1200px;font-size:110px">ผู้ชาย</div>
       <div class="g w9 y" data-in="0.73" data-out="1.45" data-fx="pop" style="top:1310px;font-size:240px">40+</div>
@@ -115,6 +117,7 @@ body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
       <div class="g w9" data-in="32.15" data-out="35.80" data-fx="slam" style="top:1195px;font-size:125px;white-space:nowrap">อย่าเอา<span class="r">ชีวิต</span></div>
       <div class="g w7" data-in="32.83" data-out="35.80" data-fx="up" style="top:1325px;font-size:110px;white-space:nowrap">ไปแลกงานนะคะ</div>
       <div class="g w9" data-in="33.71" data-out="35.80" data-fx="pop" style="top:1440px;font-size:120px"><span class="chip y">หนูขอ</span></div>
+      </div>
     </div>
   </div>
   <aside>
@@ -159,7 +162,7 @@ const cl=x=>Math.max(0,Math.min(1,x));
 const eo=x=>1-Math.pow(1-x,3);
 const back=x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 function beat(t,on){if(t<on)return 1;const d=t-on;const k=d%0.8;return 1+0.16*Math.exp(-k*9)+(d<0.3?0.15*(1-d/0.3):0)}
-const weeks=[...stage.querySelectorAll('.week')];
+const weeks=[...stage.querySelectorAll('.week')];const layer=document.getElementById('layer');
 function render(t){
   let shake=0;
   for(const o of els){
@@ -169,16 +172,17 @@ function render(t){
     let op=e*(1-q),tf='',clip='none';
     if(o.fx==='up')tf=`translateY(${(1-e)*50-q*30}px)`;
     else if(o.fx==='pop')tf=`scale(${0.55+0.45*back(p)})`;
-    else if(o.fx==='slam'){tf=`scale(${1.7-0.7*eo(cl((t-o.a)/0.18))})`;op=cl((t-o.a)/0.08)*(1-q);if(t-o.a<0.25)shake=Math.max(shake,1-(t-o.a)/0.25)}
+    else if(o.fx==='slam'){tf=`scale(${1.3-0.3*eo(cl((t-o.a)/0.18))})`;op=cl((t-o.a)/0.08)*(1-q);if(t-o.a<0.25)shake=Math.max(shake,1-(t-o.a)/0.25)}
     else if(o.fx==='wipe'){clip=`inset(-40px ${(1-e)*100}% -40px -40px)`;op=(p>0?1:0)*(1-q)}
     else if(o.fx==='jit'){const k=(1-q)*7;tf=`translateY(${(1-e)*50}px) translate(${Math.sin(t*61)*k}px,${Math.cos(t*47)*k}px)`}
     else if(o.fx==='bar'){op=(1-q);o.bar.style.width=(eo(cl((t-o.a)/o.len))*100)+'%'}
     if(o.hl!==null){const on=t>=o.hl;o.el.classList.toggle('on',on);if(on)tf+=` scale(${beat(t,o.hl)})`}
+    if(window.__key)op=(t>=o.a&&t<=o.b)?1:0;
     s.opacity=op;s.transform=tf;s.clipPath=clip;
   }
   for(const o of iis){o.el.style.transform=`scale(${beat(t,o.hl)})`}
   for(const w of weeks){const one=+w.dataset.one;w.querySelectorAll('.sq').forEach((q,k)=>{q.classList.toggle('yel',k===one&&t>=25.05);q.style.transform=(k===one&&t>=26.05&&t<26.95)?`scale(${1+0.2*Math.exp(-((t-26.05)%0.45)*8)})`:''})}
-  stage.style.translate=shake?`${Math.sin(t*90)*14*shake}px ${Math.cos(t*80)*10*shake}px`:'';
+  layer.style.translate=shake?`${Math.sin(t*90)*14*shake}px ${Math.cos(t*80)*10*shake}px`:'';
 }
 let t=START,playing=false,t0=0,c0=0;
 const tm=document.getElementById('tm'),scrub=document.getElementById('scrub'),playB=document.getElementById('play');
@@ -227,6 +231,7 @@ addEventListener('keydown',e=>{
 });
 const ro=new ResizeObserver(fit);ro.observe(document.body);
 fit();seek(START);
+window.__frame=x=>{t=x;render(t)};
 }
 </script>
 </body>
