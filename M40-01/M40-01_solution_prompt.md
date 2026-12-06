@@ -140,3 +140,4 @@ DIALOGUE, IN THIS ORDER
 - เสียงเทคใหม่ asset `3af1ce56` → Mix Stage `DRV_M40-01_solution_v4` `5d84d98e-0185-448e-bc45-d2f4c7948a18` · ถอด `cf9573e4` · reference_ids @Image1–7 + @Audio1 `5d84d98e` · valid: true · พรอมต์ v7c บันทึกลงช็อตแล้ว (duration 14)
 - ขอราคา v7c 480p 14 วิ: 55.3 แต้ม · key `m40-01-solution-v7c-480-14s-20261206` · quote `1e99a28b` (หมดอายุ 03:27Z)
 - ยิง v7c (user "ยิง"): run `c792b562-7aaa-4658-87fd-890c116f9300` · 55.3 แต้ม
+- ✅ run `c792b562` เสร็จ (~11 นาที) · 14.08 วิ 480p · asset `2782b5fb` · `M40-01/M40-01_solution_V1_480.mp4` · รอ user ดู
