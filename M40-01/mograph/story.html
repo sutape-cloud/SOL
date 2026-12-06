@@ -110,11 +110,11 @@ body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
       <div class="g w9" data-in="28.25" data-out="28.90" data-fx="slam" style="top:1390px;font-size:140px;white-space:nowrap"><span class="g2">ตรงเวลา</span> <span class="ii "><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="#34c759" stroke="#111" stroke-width="12"/><path d="M55 104L88 136L148 72" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
       <div class="g w9" data-in="28.96" data-out="30.75" data-fx="pop" style="top:1230px;font-size:140px;white-space:nowrap">กลับบ้าน <span class="ii "><svg viewBox="0 0 220 200"><path class="fill" d="M110 12L208 96H180V188H40V96H12Z"/><rect x="92" y="122" width="36" height="66" rx="4" fill="#ffd400" stroke="#111" stroke-width="8"/></svg></span></div>
       <div class="g w7" data-in="29.54" data-out="30.75" data-fx="up" style="top:1410px;font-size:110px;white-space:nowrap">พักผ่อนให้<span class="y">เต็มที่</span></div>
-      <div class="g w7" data-in="30.88" data-out="32.10" data-fx="up" style="top:1200px;font-size:110px">ผู้ชาย</div>
-      <div class="g w9 y" data-in="31.37" data-out="32.10" data-fx="pop" style="top:1310px;font-size:220px;white-space:nowrap">40 กว่า</div>
-      <div class="g w9" data-in="32.15" data-out="33.65" data-fx="slam" style="top:1250px;font-size:135px;white-space:nowrap">อย่าเอา<span class="r">ชีวิต</span></div>
-      <div class="g w7" data-in="32.83" data-out="33.65" data-fx="up" style="top:1410px;font-size:120px;white-space:nowrap">ไปแลกงานนะคะ</div>
-      <div class="g w9" data-in="33.71" data-out="34.90" data-fx="pop" style="top:1290px;font-size:180px"><span class="chip y">หนูขอ</span></div>
+      <div class="g w7" data-in="30.88" data-out="35.80" data-fx="up" style="top:1070px;font-size:110px;right:auto;width:525px;text-align:right">ผู้ชาย</div>
+      <div class="g w9 y" data-in="31.37" data-out="35.80" data-fx="pop" style="top:1050px;font-size:135px;left:555px;right:auto;width:525px;text-align:left;white-space:nowrap;transform-origin:20% 50%">40 กว่า</div>
+      <div class="g w9" data-in="32.15" data-out="35.80" data-fx="slam" style="top:1195px;font-size:125px;white-space:nowrap">อย่าเอา<span class="r">ชีวิต</span></div>
+      <div class="g w7" data-in="32.83" data-out="35.80" data-fx="up" style="top:1325px;font-size:110px;white-space:nowrap">ไปแลกงานนะคะ</div>
+      <div class="g w9" data-in="33.71" data-out="35.80" data-fx="pop" style="top:1440px;font-size:120px"><span class="chip y">หนูขอ</span></div>
     </div>
   </div>
   <aside>
@@ -153,7 +153,7 @@ const stage=document.getElementById('stage'),holder=document.getElementById('hol
 const aud=document.getElementById('aud'),vid=document.getElementById('vid');
 const els=[...stage.querySelectorAll('[data-in]')].map(el=>({el,a:+el.dataset.in,b:+el.dataset.out,fx:el.dataset.fx,len:+(el.dataset.len||0),bar:el.querySelector(':scope>i'),hl:el.dataset.hl?+el.dataset.hl:null}));
 const iis=[...stage.querySelectorAll('.ii[data-hl]')].map(el=>({el,hl:+el.dataset.hl}));
-const cues=[['0.34','ผู้ชาย 40+'],['1.48','ถ้ายังทำแบบนี้อยู่'],['2.90','รีบแก้ ก่อนจะเสียใจนะคะ'],['4.82','เข้างาน 08:00'],['6.37','กลับ 20:00 · ทุกวัน 6.99'],['7.60','ร่างกายเครียด (สั่น) · ไม่ได้พัก'],['9.00','ถึงตายได้ค่ะ (จอสะเทือน)'],['10.16','ไม่ เส้นเลือด🧠แตก'],['11.29','ก็ ❤ วาย'],['12.46','โรคที่ฆ่าคนไทย · อันดับ 1'],['14.40','คือ เส้นเลือด🧠'],['15.30','ทำงานหนัก (สั่น)'],['16.22','ทำให้เสี่ยง 🧠 · และ ❤ · มากขึ้น ▲'],['19.10','คนที่ตาย เพราะทำงานหนัก'],['21.12','ชาย 3 หญิง 1 · เกือบ 3 ใน 4 · เป็นผู้ชาย'],['23.29','ไม่ต้องลาออก'],['24.47','เริ่มจาก อาทิตย์ละวัน · เลือกมา 1 วัน'],['27.12','ออกจากที่ทำงาน ตรงเวลา ✓'],['28.96','กลับบ้าน 🏠 · พักผ่อนให้เต็มที่'],['30.88','ผู้ชาย 40 กว่า'],['32.15','อย่าเอาชีวิต ไปแลกงานนะคะ'],['33.71','หนูขอ'],['34.45','เสียงมอเตอร์ไซค์']];
+const cues=[['0.34','ผู้ชาย 40+'],['1.48','ถ้ายังทำแบบนี้อยู่'],['2.90','รีบแก้ ก่อนจะเสียใจนะคะ'],['4.82','เข้างาน 08:00'],['6.37','กลับ 20:00 · ทุกวัน 6.99'],['7.60','ร่างกายเครียด (สั่น) · ไม่ได้พัก'],['9.00','ถึงตายได้ค่ะ (จอสะเทือน)'],['10.16','ไม่ เส้นเลือด🧠แตก'],['11.29','ก็ ❤ วาย'],['12.46','โรคที่ฆ่าคนไทย · อันดับ 1'],['14.40','คือ เส้นเลือด🧠'],['15.30','ทำงานหนัก (สั่น)'],['16.22','ทำให้เสี่ยง 🧠 · และ ❤ · มากขึ้น ▲'],['19.10','คนที่ตาย เพราะทำงานหนัก'],['21.12','ชาย 3 หญิง 1 · เกือบ 3 ใน 4 · เป็นผู้ชาย'],['23.29','ไม่ต้องลาออก'],['24.47','เริ่มจาก อาทิตย์ละวัน · เลือกมา 1 วัน'],['27.12','ออกจากที่ทำงาน ตรงเวลา ✓'],['28.96','กลับบ้าน 🏠 · พักผ่อนให้เต็มที่'],['30.88','ผู้ชาย 40 กว่า → อย่าเอาชีวิต → ไปแลกงานนะคะ → หนูขอ (หน้าเดียว ค้างถึง 35.8)'],['34.45','เสียงมอเตอร์ไซค์']];
 document.getElementById('cues').innerHTML=cues.map(c=>`<tr><td>${c[0]}</td><td>${c[1]}</td></tr>`).join('');
 const cl=x=>Math.max(0,Math.min(1,x));
 const eo=x=>1-Math.pow(1-x,3);
