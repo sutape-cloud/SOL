@@ -52,13 +52,13 @@ Camera: over Nuch's shoulder, Nuch on the left, her shoulder and the back of her
 
 Shot 2 — 4.5–9.0 s — THE GLOW · Tin
 Picture, in this order:
-- 4. 4.5–9.0 s: Tin takes the tablet in both hands and looks down at the screen. As he watches, a soft red-and-gold glow slowly comes up from the screen onto his face, gentle and subtle.
+- 4. 4.5–9.0 s: Tin takes the tablet in both hands and looks down at the screen, perfectly still, his face blank. As he watches, a soft red-and-gold glow slowly comes up from the screen onto his face, gentle and subtle; as it comes up, Tin slowly lifts his dark sunglasses up with one hand.
   - Win, heard: "อันนี้ยังทำไม่ 100% นะครับ แค่อยากนำเสนอไอเดียคร่าวๆ"
   - Win, emotion from the script: 诚恳谦和，循循善诱.
 Camera: MCU of Tin on the cream sofa, 120 cm high, at his eye level as he sits, 50mm lens; a slow dolly in toward his face as he watches; the aquarium of @Image1 soft and blurred behind him. The back of the tablet faces the camera; the screen faces Tin.
 
 THE LAST FRAME
-CU: Tin's face, looking down at the tablet, softly lit red and gold from the screen; the back of the tablet toward the camera.
+CU: Tin's face, his dark sunglasses lifted, looking down at the tablet, still, softly lit red and gold from the screen; the back of the tablet toward the camera.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, WIN, to Tin: "ไว้วันหลังก็ได้ครับ"
@@ -81,3 +81,6 @@ DIALOGUE, IN THIS ORDER
 - user *"แคปรูปวิน ใหม่ ครอปแคปไม่เห็นทิน"* → `refs/SB04-19_win_armchair_crop_noTin.jpg` 860×720 → Mix Stage `ed387340` · quote 4 วิ ทดสอบ: ยังโดน quote_request_rejected · คืน roles เป็นชุด v1b
 - v1c · user *"งั้นเฟรมคัทแรกให้เห็น วินใกล้เป็น CU ช่วงอกขึ้นไป"* (แทนเรฟโซฟาเดี่ยวที่ขอราคาไม่ผ่าน) → คัท 1 จาก MS เป็น "a close shot of Win from the chest up" ผ่านไหล่นุช · ขาตั้งภาพเบลอหลังวิน
 - ขอราคา v1c: 79.9 แต้ม · key sb04-19-v1c-q1-20261207 · quote eae329d0 (หมดอายุ 16:18Z) · เรฟ 7 + เสียง 1 (ชุด v1b)
+- v1d · user *"ทิน มองจอ อย่าเพิ่งแสดงความรู้สึกอะไรนะ นิ่งมาก อาจจะเล่นกับแว่นตาดำมั้ย ให้ค่อยๆยกขึ้นตอนแสงเรืองเข้าหน้า"* → คัท 2 ทินนิ่ง หน้าเฉย + ค่อยๆ ยกแว่นดำขึ้นมือเดียวตอนแสงเรืองขึ้น · LAST FRAME ตาม
+- ด่านยกเว้น: A22 ท่ายกแว่น = user สั่ง
+- ขอราคา v1d: 79.9 แต้ม · key sb04-19-v1d-q1-20261207 · quote decb8195 (หมดอายุ 16:21Z)
