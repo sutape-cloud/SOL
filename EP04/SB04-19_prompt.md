@@ -52,13 +52,13 @@ Camera: over Nuch's shoulder, Nuch on the left, her shoulder and the back of her
 
 Shot 2 — 4.5–9.0 s — THE GLOW · Tin
 Picture, in this order:
-- 4. 4.5–9.0 s: Tin takes the tablet in both hands and looks down at the screen, perfectly still, his face blank. As he watches, a soft red-and-gold glow slowly comes up from the screen onto his face, gentle and subtle; as it comes up, Tin slowly lifts his dark sunglasses with one hand, just clear of his eyes.
+- 4. 4.5–9.0 s: Tin takes the tablet in both hands and looks down at the screen, perfectly still, his face blank. As he watches, a soft red-and-gold glow slowly comes up from the screen onto his face, gentle and subtle; as it comes up, Tin slowly lifts his dark sunglasses a little with one hand, up onto his eyebrows.
   - Win, heard: "อันนี้ยังทำไม่ 100% นะครับ แค่อยากนำเสนอไอเดียคร่าวๆ"
   - Win, emotion from the script: 诚恳谦和，循循善诱.
 Camera: MCU of Tin on the cream sofa, 120 cm high, at his eye level as he sits, 50mm lens; a slow dolly in toward his face as he watches; the aquarium of @Image1 soft and blurred behind him. The back of the tablet faces the camera; the screen faces Tin.
 
 THE LAST FRAME
-CU: Tin's face, his dark sunglasses lifted just clear of his eyes, looking down at the tablet, still, softly lit red and gold from the screen; the back of the tablet toward the camera.
+CU: Tin's face, his dark sunglasses resting on his eyebrows, looking down at the tablet, still, softly lit red and gold from the screen; the back of the tablet toward the camera.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, WIN, to Tin: "ไว้วันหลังก็ได้ครับ"
@@ -87,3 +87,6 @@ DIALOGUE, IN THIS ORDER
 - v1e · user *"ยกขึ้นให้พ้นดวงตาพอ"* → "lifts his dark sunglasses with one hand, just clear of his eyes" · LAST FRAME ตาม
 - ด่านยกเว้น: A1 "his eyes" = user "ให้พ้นดวงตาพอ" (ตำแหน่งแว่น ไม่ได้สั่งดวงตา)
 - ขอราคา v1e: 79.9 แต้ม · key sb04-19-v1e-q1-20261207 · quote a5876bb0 (หมดอายุ 16:22Z)
+- v1f · user *"just clear of his eyes เขียนให้ sd เข้าใจง่ายๆมั้ย"* → ผมเสนอ "up onto his eyebrows" · user *"ได้ แก้แล้วยิงเลย"*
+- ด่านยกเว้น: A1 "eyebrows" = ตำแหน่งวางแว่น (user เคาะ)
+- ขอราคา v1f: 79.9 แต้ม · quote 21b5ce1b → ยิง (user "แก้แล้วยิงเลย"): run 747510d3 · 79.9 แต้ม
