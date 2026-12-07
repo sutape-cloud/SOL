@@ -78,3 +78,4 @@ DIALOGUE, IN THIS ORDER
 - v1 ขอราคาไม่ได้: quote_request_rejected · ไล่ด้วย quote 4 วิ 0 แต้ม: เรฟเก่า 8 ใบ + a71f2e3a ผ่าน · เสียงใหม่ `30d1e1ec` ผ่าน · รูปใหม่ทุกใบโดนปฏิเสธ (`425ba9fc` เฟรมโซฟาเดี่ยว jpg 1280×720, `55954ee2` เดิม png 1920×1080, `ccdddeb1` จิตรกรรม 1672×941) · check_reference_asset_access บอก accessible:true · manifest_revision เปลี่ยนจาก 73a53d33 → b1c0aa58 (ฝั่งเซิร์ฟเวอร์อัปเดต) · สาเหตุยังไม่รู้ ⚠️ ต้องถามแอดมิน
 - v1b (ทางเลือกระหว่างรอ): ตัดรูปใหม่ 2 ใบออก · เรฟเหลือ 7 + เสียง 1 · โซฟาเดี่ยว/แสงแดงทองเขียนเป็นข้อความแทน
 - ขอราคา v1b: 79.9 แต้ม · key sb04-19-v1b-q1-20261207 · quote 48877ec7 (หมดอายุ 16:10Z) · เรฟ 7 + เสียง `30d1e1ec`
+- user *"แคปรูปวิน ใหม่ ครอปแคปไม่เห็นทิน"* → `refs/SB04-19_win_armchair_crop_noTin.jpg` 860×720 → Mix Stage `ed387340` · quote 4 วิ ทดสอบ: ยังโดน quote_request_rejected · คืน roles เป็นชุด v1b
