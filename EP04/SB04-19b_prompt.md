@@ -74,3 +74,4 @@ DIALOGUE, IN THIS ORDER
 - v4 · user *"ไม่ใส่ชื่อละกัน watching him"* → ข้อ 6 "watching him intently, waiting to see whether he likes it."
 - v4 · user *"แก้บรรทัด 6 แล้วยิงเลย"* → ข้อ 6 ไม่เอ่ยถึงทิน: "watching intently toward the right of the frame, waiting to see whether his idea is liked"
 - ขอราคา v4: 44.4 แต้ม · quote 313be3d6 → ยิง (user "แก้บรรทัด 6 แล้วยิงเลย"): run 47129aa8 · 44.4 แต้ม
+- ผล v4 run 47129aa8: เสร็จ 5.06 วิ · asset 06924a4b · shot_asset c358485c · ไฟล์ EP04/SB04-19b_V1.mp4 · ส่งลิงก์ (ไม่ตรวจเฟรมตามสั่ง)
