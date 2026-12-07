@@ -1,0 +1,101 @@
+# SB04-18 · ซีน 3-8 ห้องทิน · "มีเรื่องอะไรเหรอครับ" · รีสอร์ต · กำแพงเมืองจีน · "น้องเค้ายังไม่พร้อม"
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 22 วิ
+
+## REFS
+| ref | Mix Stage | อะไร |
+|---|---|---|
+| @Image1 | `a71f2e3a` | ห้องทินมุม 1 v5 · ตู้ปลาหลังโซฟา = bg เบลอหลังทั้งคู่ |
+| @Image2 | `1b11b860` | ทิน |
+| @Image3 / 4 | `2aec936c` / `18d9da02` | วินหน้า / วินแจ็คเก็ตส้มเต็มตัว |
+| @Image5 | `15ac3d39` | หมวกปานามา (ถือบนตัก) |
+| @Audio1 | `231b705e` | `SB04-18_audio1_user.wav` 21.25 วิ · วางที่ 0.5 · ช่วงพูด (−35 dB): 0.09–1.12 · 1.49–3.12 · 3.59–6.80 · 7.18–8.47 · 8.80–11.15 · 11.44–16.42 · 16.61–19.41 · 19.67–21.25 |
+
+## PROMPT
+```
+GLOBAL STYLE
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Seven shots, 22 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Inside the office, no sunlight: it is lit by the warm hidden lights along the edge of the ceiling and soft, even daylight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+
+LIP SYNC AND SOUND
+One voice file, played exactly once. @Audio1, from 0.5 s: Tin, then Win, then Tin, then Win, then Tin. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. In Shot 6, Tin's voice carries on while the picture is on Win, who is listening. Otherwise only the quiet hum of the office.
+
+BEFORE THIS VIDEO
+All of this has already happened before the first frame. Tin has just sat down on the right half of the cream sofa in front of the aquarium.
+
+SCENE
+Tin, eager and a little nervous, asks why Win has come. Win goes straight to the point: Tin's resort project. Tin, perched on the very edge of the sofa, reminds him that two months ago Win turned it down. Win asks, gently, what a resort has to do with the Great Wall of China. Tin boasts about his slogan, then is sorry that his PR girl still needs more time before she can show him.
+
+ACTIVE REFERENCES
+@Image1 — TIN'S OFFICE: THE LARGE AQUARIUM ON THE WALL BEHIND THE CREAM SOFA. THIS REFERENCE IS THE BACKGROUND BEHIND TIN AND BEHIND WIN, SOFT AND BLURRED.
+@Image2 — TIN: Thai, the owner of the project. 100% matches the reference for his face, his body and his clothes, from the front and from behind.
+@Image3 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image4 is the authority for what he is wearing today. HIS FACE.
+@Image4 — HIS FULL BODY. 100% matches the reference for his clothes.
+@Image5 — WIN'S HAT, RESTING ON HIS KNEE: 100% matches the reference.
+@Audio1 — TIN'S VOICE AND WIN'S VOICE, TAKING TURNS.
+
+WHERE EVERYONE IS
+On the cream sofa in front of the aquarium of @Image1: Win sits on the left half, at ease, his hat of @Image5 resting on his knee; Tin sits on the right half, perched on the very edge of the seat, leaning toward Win. They face each other across the sofa.
+
+SHOT-BY-SHOT
+Shot 1 — 0.0–1.8 s — WHAT BRINGS YOU · Tin
+- 1. 0.0–1.8 s:
+  - Tin, to Win: "มีเรื่องอะไรเหรอครับ"
+  - Tin, emotion from the script: 小心翼翼，满怀期待.
+Camera: MCU of Tin, sitting on the edge of the sofa, turned to the left toward Win, 120 cm high, at his eye level as he sits, 50mm lens, locked-off; the aquarium of @Image1 soft and blurred behind him.
+
+Shot 2 — 1.8–3.85 s — THE RESORT · Win
+- 2. 1.8–3.85 s:
+  - Win, to Tin: "เรื่องโครงการรีสอร์ตของคุณทิน"
+  - Win, emotion from the script: 开门见山，语气平稳.
+Camera: MCU of Win, sitting back on the sofa, turned to the right toward Tin, 120 cm high, at his eye level as he sits, 50mm lens, locked-off; the aquarium of @Image1 soft and blurred behind him.
+
+Shot 3 — 3.85–7.45 s — TWO MONTHS AGO · Tin
+- 3. 3.85–7.45 s: Tin shifts forward, right onto the edge of the seat.
+  - Tin, to Win: "สองเดือนก่อนคุณบอกว่าไม่ตรงทิศทางของ W-Group"
+  - Tin, emotion from the script: 略显拘谨，试探回忆.
+Camera: as Shot 1.
+
+Shot 4 — 7.45–11.8 s — THE GREAT WALL? · Win
+- 4. 7.45–11.8 s:
+  - Win, to Tin: "ตอนนั้นผมติดนิดเดียวจริงๆ ครับ โครงการรีสอร์ตทำไมต้องไปเกี่ยวกับกำแพงเมืองจีนนะครับ"
+  - Win, emotion from the script: 温和委婉，切中要害.
+Camera: as Shot 2.
+
+Shot 5 — 11.8–16.95 s — SIX STARS · Tin
+- 5. 11.8–16.95 s:
+  - Tin, to Win: "รีสอร์ต 6 ดาว ก้าวสู่ความยิ่งใหญ่ ไม่มีอะไรยิ่งใหญ่ไปกว่ากำแพงเมืองจีนแล้ว"
+  - Tin, emotion from the script: 亢奋吹嘘.
+Camera: as Shot 1.
+
+Shot 6 — 16.95–19.9 s — WIN LISTENS · Win
+- 6. 16.95–19.9 s: Win listens to Tin, calm and still, with a small, polite smile, while Tin's voice goes on.
+  - Tin, heard: "แหม ผมนี่อยากให้คุณได้เห็น PR ของโครงการจริงๆ"
+Camera: as Shot 2.
+
+Shot 7 — 19.9–22.0 s — NOT READY · Tin
+- 7. 19.9–22.0 s:
+  - Tin, to Win: "พอดีน้องเค้ายังไม่พร้อม"
+  - Tin, emotion from the script: 随即遗憾惋惜.
+Camera: as Shot 1.
+
+THE LAST FRAME
+MCU: Tin, on the edge of the sofa, turned toward Win, sorry; the aquarium soft and blurred behind him.
+
+DIALOGUE, IN THIS ORDER
+1. Shot 1, @Audio1, TIN, to Win: "มีเรื่องอะไรเหรอครับ"
+2. Shot 2, @Audio1, WIN, to Tin: "เรื่องโครงการรีสอร์ตของคุณทิน"
+3. Shot 3, @Audio1, TIN, to Win: "สองเดือนก่อนคุณบอกว่าไม่ตรงทิศทางของ W-Group"
+4. Shot 4, @Audio1, WIN, to Tin: "ตอนนั้นผมติดนิดเดียวจริงๆ ครับ โครงการรีสอร์ตทำไมต้องไปเกี่ยวกับกำแพงเมืองจีนนะครับ"
+5. Shots 5 to 7, @Audio1, TIN, to Win: "รีสอร์ต 6 ดาว ก้าวสู่ความยิ่งใหญ่ ไม่มีอะไรยิ่งใหญ่ไปกว่ากำแพงเมืองจีนแล้ว แหม ผมนี่อยากให้คุณได้เห็น PR ของโครงการจริงๆ พอดีน้องเค้ายังไม่พร้อม"
+```
+
+## CHANGE LOG
+- v1 · ก๊อปจาก `SB04-17_prompt.md` (บ็อกล่าสุดที่ผ่าน) แล้วแก้ทับ · user *"MCU ทิน VS MCU วิน ตามบท จบที่ น้องยังไม่พร้อม"* · บท SCRIPT_EP13 บรรทัด 439–449
+- ที่นั่ง: ต่อจากเฟรมจบ SB04-17 (วินซ้ายโซฟา ทินขวาโซฟา) · บท "ทินนั่งลงตรงข้าม นั่งไม่ติดเก้าอี้" → ใช้ "นั่งขอบโซฟา" แทน "ตรงข้าม" เพราะ SB04-17 ผ่านแล้วนั่งโซฟาตัวเดียวกัน
+- เสียง: แบ่งผู้พูดจากช่วงเงียบ + pitch (ผมฟังไม่ได้): 0.09–1.12 ทิน (f0 158) · 1.49–3.12 วิน (117) · 3.59–6.80 ทิน (140) · 7.18–11.15 วิน (120/112) · 11.44–21.25 ทิน (142/146) ⚠️ ให้ user ยืนยัน · ไม่ตัดต่อไฟล์ วางที่ 0.5
+- ไลน์สุดท้ายทิน 9.8 วิ ยาวเกินจะค้าง MCU เดียว (user "อย่าทำให้คนดูง่วง") → แบ่ง ช็อต 5 ทิน "รีสอร์ต 6 ดาว…กำแพงเมืองจีนแล้ว" · ช็อต 6 วินฟังเงียบ เสียงทินต่อ "แหม…PR ของโครงการจริงๆ" · ช็อต 7 ทิน "พอดีน้องเค้ายังไม่พร้อม" · ตัดที่ช่วงเงียบในไฟล์ 16.42→16.95 ในคลิป, 19.41→19.9 ในคลิป · แท็ก 亢奋吹嘘，随即遗憾惋惜 แยกครึ่งหน้า/หลังตามบท
+- ไม่ใส่เรฟลิปสติก (วินเช็ดแล้วใน SB04-17) · ไม่ใส่นุช (ไม่อยู่ใน MCU)
+- ด่านยกเว้น: A8 nobody overacts / no sunlight = เหมือน SB04-16/17
+- แก้ตามด่าน: A1 ลบประโยคสั่งปากวินปิดในช็อต 6 (บรรทัด LIP SYNC คุมแล้ว) · A25 BEFORE เหลือแค่ทิน · A8 "is not ready" → "still needs more time"
+- ด่านยกเว้น: A16 WIN บรรทัดทะเบียนเดิม + "HIS FACE" (แบบ SB04-16/17)
+- ด่านยกเว้น: A17 小心翼翼，满怀期待 = บท บรรทัด 441 · 开门见山，语气平稳 = 443 · 略显拘谨，试探回忆 = 446 · 温和委婉，切中要害 = 448 · 亢奋吹嘘 / 随即遗憾惋惜 = 450 (แยกครึ่ง)
+- ขอราคา v1: 195.2 แต้ม · key sb04-18-v1-q2-20261207 · quote e747d054 (หมดอายุ 14:25Z) · roles: เรฟ 5 + เสียง 1 `231b705e` · (q1 โดน hook precheck บล็อก A1 จากบรรทัด log → แก้คำแล้ว)
