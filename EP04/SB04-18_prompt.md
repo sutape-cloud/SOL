@@ -1,5 +1,5 @@
 # SB04-18 · ซีน 3-8 ห้องทิน · "มีเรื่องอะไรเหรอครับ" · รีสอร์ต · กำแพงเมืองจีน · "น้องเค้ายังไม่พร้อม"
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 22 วิ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 21 วิ
 
 ## REFS
 | ref | Mix Stage | อะไร |
@@ -8,15 +8,15 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image2 | `1b11b860` | ทิน |
 | @Image3 / 4 | `2aec936c` / `18d9da02` | วินหน้า / วินแจ็คเก็ตส้มเต็มตัว |
 | @Image5 | `15ac3d39` | หมวกปานามา (ถือบนตัก) |
-| @Audio1 | `231b705e` | `SB04-18_audio1_user.wav` 21.25 วิ · วางที่ 0.5 · ช่วงพูด (−35 dB): 0.09–1.12 · 1.49–3.12 · 3.59–6.80 · 7.18–8.47 · 8.80–11.15 · 11.44–16.42 · 16.61–19.41 · 19.67–21.25 |
+| @Audio1 | `ebc3ac74` | `SB04-18_audio1_user_v2.wav` 20.96 วิ · วางที่ 0.0 · ช่วงพูด (−35 dB): 0.09–1.12 · 1.49–3.12 · 3.59–6.80 · 7.18–8.47 · 8.80–11.15 · 11.42–16.13 · 16.31–19.11 · 19.38–20.96 |
 
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Seven shots, 22 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Inside the office, no sunlight: it is lit by the warm hidden lights along the edge of the ceiling and soft, even daylight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Seven shots, 21 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Inside the office, no sunlight: it is lit by the warm hidden lights along the edge of the ceiling and soft, even daylight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file, played exactly once. @Audio1, from 0.5 s: Tin, then Win, then Tin, then Win, then Tin. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. In Shot 6, Tin's voice carries on while the picture is on Win, who is listening. Otherwise only the quiet hum of the office.
+One voice file, played exactly once. @Audio1, from 0.0 s: Tin, then Win, then Tin, then Win, then Tin. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. In Shot 6, Tin's voice carries on while the picture is on Win, who is listening. Otherwise only the quiet hum of the office.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Tin has just sat down on the right half of the cream sofa in front of the aquarium.
@@ -25,7 +25,7 @@ SCENE
 Tin, eager and a little nervous, asks why Win has come. Win goes straight to the point: Tin's resort project. Tin, perched on the very edge of the sofa, reminds him that two months ago Win turned it down. Win asks, gently, what a resort has to do with the Great Wall of China. Tin boasts about his slogan, then is sorry that his PR girl still needs more time before she can show him.
 
 ACTIVE REFERENCES
-@Image1 — TIN'S OFFICE: THE LARGE AQUARIUM ON THE WALL BEHIND THE CREAM SOFA. THIS REFERENCE IS THE BACKGROUND BEHIND TIN AND BEHIND WIN, SOFT AND BLURRED.
+@Image1 — TIN'S OFFICE: THE LARGE AQUARIUM ON THE WALL BEHIND THE CREAM SOFA, AND THE EASEL WITH THE PAINTING OF A WOMAN'S SILHOUETTE IN A QIPAO ON THE GREAT WALL OF CHINA. THIS REFERENCE IS THE BACKGROUND BEHIND TIN AND BEHIND WIN, SOFT AND BLURRED.
 @Image2 — TIN: Thai, the owner of the project. 100% matches the reference for his face, his body and his clothes, from the front and from behind.
 @Image3 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image4 is the authority for what he is wearing today. HIS FACE.
 @Image4 — HIS FULL BODY. 100% matches the reference for his clothes.
@@ -36,43 +36,43 @@ WHERE EVERYONE IS
 On the cream sofa in front of the aquarium of @Image1: Win sits on the left half, at ease, his hat of @Image5 resting on his knee; Tin sits on the right half, perched on the very edge of the seat, leaning toward Win. They face each other across the sofa.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–1.8 s — WHAT BRINGS YOU · Tin
-- 1. 0.0–1.8 s:
+Shot 1 — 0.0–1.3 s — WHAT BRINGS YOU · Tin
+- 1. 0.0–1.3 s:
   - Tin, to Win: "มีเรื่องอะไรเหรอครับ"
   - Tin, emotion from the script: 小心翼翼，满怀期待.
 Camera: MCU of Tin, sitting on the edge of the sofa, turned to the left toward Win, 120 cm high, at his eye level as he sits, 50mm lens, locked-off; the aquarium of @Image1 soft and blurred behind him.
 
-Shot 2 — 1.8–3.85 s — THE RESORT · Win
-- 2. 1.8–3.85 s:
+Shot 2 — 1.3–3.35 s — THE RESORT · Win
+- 2. 1.3–3.35 s:
   - Win, to Tin: "เรื่องโครงการรีสอร์ตของคุณทิน"
   - Win, emotion from the script: 开门见山，语气平稳.
-Camera: MCU of Win, sitting back on the sofa, turned to the right toward Tin, 120 cm high, at his eye level as he sits, 50mm lens, locked-off; the aquarium of @Image1 soft and blurred behind him.
+Camera: MCU of Win, sitting back on the sofa, turned to the right toward Tin, 120 cm high, at his eye level as he sits, 50mm lens, locked-off; behind him, soft and blurred, the easel of @Image1 with the painting of the woman's silhouette in a qipao on the Great Wall, and the edge of the aquarium.
 
-Shot 3 — 3.85–7.45 s — TWO MONTHS AGO · Tin
-- 3. 3.85–7.45 s: Tin shifts forward, right onto the edge of the seat.
+Shot 3 — 3.35–7.0 s — TWO MONTHS AGO · Tin
+- 3. 3.35–7.0 s: Tin shifts forward, right onto the edge of the seat.
   - Tin, to Win: "สองเดือนก่อนคุณบอกว่าไม่ตรงทิศทางของ W-Group"
   - Tin, emotion from the script: 略显拘谨，试探回忆.
 Camera: as Shot 1.
 
-Shot 4 — 7.45–11.8 s — THE GREAT WALL? · Win
-- 4. 7.45–11.8 s:
+Shot 4 — 7.0–11.3 s — THE GREAT WALL? · Win
+- 4. 7.0–11.3 s:
   - Win, to Tin: "ตอนนั้นผมติดนิดเดียวจริงๆ ครับ โครงการรีสอร์ตทำไมต้องไปเกี่ยวกับกำแพงเมืองจีนนะครับ"
   - Win, emotion from the script: 温和委婉，切中要害.
 Camera: as Shot 2.
 
-Shot 5 — 11.8–16.95 s — SIX STARS · Tin
-- 5. 11.8–16.95 s:
+Shot 5 — 11.3–16.2 s — SIX STARS · Tin
+- 5. 11.3–16.2 s:
   - Tin, to Win: "รีสอร์ต 6 ดาว ก้าวสู่ความยิ่งใหญ่ ไม่มีอะไรยิ่งใหญ่ไปกว่ากำแพงเมืองจีนแล้ว"
   - Tin, emotion from the script: 亢奋吹嘘.
 Camera: as Shot 1.
 
-Shot 6 — 16.95–19.9 s — WIN LISTENS · Win
-- 6. 16.95–19.9 s: Win listens to Tin, calm and still, with a small, polite smile, while Tin's voice goes on.
+Shot 6 — 16.2–19.25 s — WIN LISTENS · Win
+- 6. 16.2–19.25 s: Win listens to Tin with quiet, growing interest: he would quite like to see this PR girl Tin is talking about; it shows only a little, calmly, while Tin's voice goes on.
   - Tin, heard: "แหม ผมนี่อยากให้คุณได้เห็น PR ของโครงการจริงๆ"
 Camera: as Shot 2.
 
-Shot 7 — 19.9–22.0 s — NOT READY · Tin
-- 7. 19.9–22.0 s:
+Shot 7 — 19.25–21.0 s — NOT READY · Tin
+- 7. 19.25–21.0 s:
   - Tin, to Win: "พอดีน้องเค้ายังไม่พร้อม"
   - Tin, emotion from the script: 随即遗憾惋惜.
 Camera: as Shot 1.
@@ -99,3 +99,7 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A16 WIN บรรทัดทะเบียนเดิม + "HIS FACE" (แบบ SB04-16/17)
 - ด่านยกเว้น: A17 小心翼翼，满怀期待 = บท บรรทัด 441 · 开门见山，语气平稳 = 443 · 略显拘谨，试探回忆 = 446 · 温和委婉，切中要害 = 448 · 亢奋吹嘘 / 随即遗憾惋惜 = 450 (แยกครึ่ง)
 - ขอราคา v1: 195.2 แต้ม · key sb04-18-v1-q2-20261207 · quote e747d054 (หมดอายุ 14:25Z) · roles: เรฟ 5 + เสียง 1 `231b705e` · (q1 โดน hook precheck บล็อก A1 จากบรรทัด log → แก้คำแล้ว)
+- v2 · user ส่งเสียงใหม่ *"ปรับพูดไวขึ้นบางไลน์ เหลือ 21 วิ"* → ไลน์สุดท้ายทินสั้นลง (11.42–20.96) · วางที่ 0.0 (0.5 จะล้น 21 วิ) · รอยตัดใหม่ที่ช่วงเงียบ: 1.3 / 3.35 / 7.0 / 11.3 / 16.2 / 19.25 · 22 → 21 วิ
+- v2 · user *"คัทของวิน จะเห็นโปสเตอร์ สาวกี่เพ้า silhouette บนกำแพงเมืองจีนเบลอๆ อยู่เป็น bg"* → @Image1 เติมขาตั้งภาพ + กล้องวินเห็นภาพนั้นเบลอหลังวิน
+- v2 · user *"คัท 6 ดีมาก ให้วินทำหน้าสนใจ อยากเห็น pr ตามทินบอก เนียนๆ"* → วินฟังด้วยความสนใจเงียบๆ อยากเห็นน้อง PR ออกแค่นิดเดียว
+- ขอราคา v2: 186.3 แต้ม · key sb04-18-v2-q1-20261207 · quote cea22b1b (หมดอายุ 14:36Z) · เสียง `ebc3ac74`
