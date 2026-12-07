@@ -48,7 +48,7 @@ Picture, in this order:
 - 2. 1.1–1.7 s: Win turns to the left, toward Nuch, and takes the large tablet from her hands.
 - 3. 1.7–4.5 s: Speaking to Tin, Win glances down at the tablet screen for a moment, taps it once to start the video, and hands the tablet over to his right, toward Tin.
   - Win, to Tin: "ผมอยากให้คุณทินลองเปิดใจ ดูไอเดียผมนิดนึงครับ"
-Camera: MS over Nuch's shoulder, Nuch on the left, her shoulder and the back of her head soft and out of focus; Win in his single cream armchair, in focus, the easel and the painting of @Image1 behind him; 120 cm high, at his eye level as he sits, 50mm lens, locked-off. The tablet's screen faces Win, away from the camera.
+Camera: over Nuch's shoulder, Nuch on the left, her shoulder and the back of her head soft and out of focus; a close shot of Win from the chest up, in focus, the easel and the painting of @Image1 soft and blurred behind him; 120 cm high, at his eye level as he sits, 50mm lens, locked-off. The tablet's screen faces Win, away from the camera.
 
 Shot 2 — 4.5–9.0 s — THE GLOW · Tin
 Picture, in this order:
@@ -79,3 +79,5 @@ DIALOGUE, IN THIS ORDER
 - v1b (ทางเลือกระหว่างรอ): ตัดรูปใหม่ 2 ใบออก · เรฟเหลือ 7 + เสียง 1 · โซฟาเดี่ยว/แสงแดงทองเขียนเป็นข้อความแทน
 - ขอราคา v1b: 79.9 แต้ม · key sb04-19-v1b-q1-20261207 · quote 48877ec7 (หมดอายุ 16:10Z) · เรฟ 7 + เสียง `30d1e1ec`
 - user *"แคปรูปวิน ใหม่ ครอปแคปไม่เห็นทิน"* → `refs/SB04-19_win_armchair_crop_noTin.jpg` 860×720 → Mix Stage `ed387340` · quote 4 วิ ทดสอบ: ยังโดน quote_request_rejected · คืน roles เป็นชุด v1b
+- v1c · user *"งั้นเฟรมคัทแรกให้เห็น วินใกล้เป็น CU ช่วงอกขึ้นไป"* (แทนเรฟโซฟาเดี่ยวที่ขอราคาไม่ผ่าน) → คัท 1 จาก MS เป็น "a close shot of Win from the chest up" ผ่านไหล่นุช · ขาตั้งภาพเบลอหลังวิน
+- ขอราคา v1c: 79.9 แต้ม · key sb04-19-v1c-q1-20261207 · quote eae329d0 (หมดอายุ 16:18Z) · เรฟ 7 + เสียง 1 (ชุด v1b)
