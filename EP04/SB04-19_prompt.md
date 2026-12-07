@@ -90,3 +90,4 @@ DIALOGUE, IN THIS ORDER
 - v1f · user *"just clear of his eyes เขียนให้ sd เข้าใจง่ายๆมั้ย"* → ผมเสนอ "up onto his eyebrows" · user *"ได้ แก้แล้วยิงเลย"*
 - ด่านยกเว้น: A1 "eyebrows" = ตำแหน่งวางแว่น (user เคาะ)
 - ขอราคา v1f: 79.9 แต้ม · quote 21b5ce1b → ยิง (user "แก้แล้วยิงเลย"): run 747510d3 · 79.9 แต้ม
+- ผล v1f run 747510d3: เสร็จ 9.06 วิ · asset e724ce3c · shot_asset a81d633b · ไฟล์ EP04/SB04-19_V1.mp4 · ส่งลิงก์ (ไม่ตรวจเฟรมตามสั่ง)
