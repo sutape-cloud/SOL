@@ -67,7 +67,7 @@ Shot 5 — 11.3–16.2 s — SIX STARS · Tin
 Camera: as Shot 1.
 
 Shot 6 — 16.2–19.25 s — WIN LISTENS · Win
-- 6. 16.2–19.25 s: Win listens to Tin, interested, wanting to see the PR girl Tin is talking about, while Tin's voice goes on.
+- 6. 16.2–19.25 s: Win listens to Tin and puts on a show of interest, keen to see the PR girl Tin is talking about, while Tin's voice goes on.
   - Tin, heard: "แหม ผมนี่อยากให้คุณได้เห็น PR ของโครงการจริงๆ"
 Camera: as Shot 2.
 
@@ -105,3 +105,5 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v2: 186.3 แต้ม · key sb04-18-v2-q1-20261207 · quote cea22b1b (หมดอายุ 14:36Z) · เสียง `ebc3ac74`
 - v3 · user *"มันจะเป็นการสั่งท่าทางไง บอก SD แค่ว่า วินทำเป็นสนใจอยากเห็น PR ที่ทินบอก ดีกว่า"* → ช็อต 6 เหลือ "Win listens to Tin, interested, wanting to see the PR girl Tin is talking about" (ลบ "it shows only a little, calmly")
 - ขอราคา v3: 186.3 แต้ม · key sb04-18-v3-q1-20261207 · quote 70f3bba4 (หมดอายุ 14:43Z)
+- v4 · user *"ต้องแปล วินทำเป็นสนใจอยากเห็น"* → "ทำเป็น" = แกล้งทำ → "puts on a show of interest, keen to see the PR girl Tin is talking about"
+- ขอราคา v4: 186.3 แต้ม · key sb04-18-v4-q1-20261207 · quote d5b8c635 (หมดอายุ 14:44Z)
