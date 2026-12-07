@@ -1,0 +1,65 @@
+# SB04-19b · ซ่อมคัท 1 ของ SB04-19 · ผ่านไหล่นุช วินใกล้ช่วงอก "ไว้วันหลัง…" รับไอแพด กด play ส่งออกขวาก่อนพูดจบ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 5 วิ
+
+## REFS
+| ref | Mix Stage | อะไร |
+|---|---|---|
+| @Image1 | `a71f2e3a` | ห้องทินมุม 1 v5 · ขาตั้งภาพเบลอหลังวิน |
+| @Image2 / 3 | `e1776aa2` / `e08d25d1` | นุช CU / FS |
+| @Image4 / 5 | `2aec936c` / `18d9da02` | วินหน้า / วินแจ็คเก็ตส้มเต็มตัว |
+| @Image6 | `15ac3d39` | หมวกปานามา |
+| @Audio1 | `011d430e` | `SB04-19b_audio1_cut1.wav` = `SB04-19_audio1_user.wav` ตัด 0–4.5 · วางที่ 0.0 · ช่วงพูด: 0.18–1.09 · 1.68–4.30 |
+
+## PROMPT
+```
+GLOBAL STYLE
+Live-action microdrama, 16:9. Real people, a real place, natural skin. One shot, 5 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Inside the office, no sunlight: it is lit by the warm hidden lights along the edge of the ceiling and soft, even daylight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+
+LIP SYNC AND SOUND
+One voice file, played exactly once, at its own speed. @Audio1, from 0.0 s: all of it is Win. Win's lips are synced to his voice; Nuch's lips stay closed. Otherwise only the quiet hum of the office and the soft tap on the screen.
+
+BEFORE THIS VIDEO
+All of this has already happened before the first frame. Win sits in his single cream armchair; Nuch sits beside him, on his left, holding a large tablet.
+
+SCENE
+Win, gracious, lets a matter go and invites his host to open his mind to his own idea. Nuch hands him a large tablet; he starts a video on it and hands it straight on to the person sitting on his right.
+
+ACTIVE REFERENCES
+@Image1 — TIN'S OFFICE: THE WALNUT WALLS AND THE EASEL WITH THE PAINTING OF A WOMAN'S SILHOUETTE IN A QIPAO ON THE GREAT WALL OF CHINA. THIS REFERENCE IS THE BACKGROUND BEHIND WIN, SOFT AND BLURRED.
+@Image2 — NUCH: 60s, the chairman's secretary. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE.
+@Image3 — HER FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for her face and her clothes.
+@Image4 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image5 is the authority for what he is wearing today. HIS FACE.
+@Image5 — HIS FULL BODY. 100% matches the reference for his clothes.
+@Image6 — WIN'S HAT, ON HIS KNEE: 100% matches the reference.
+@Audio1 — WIN'S VOICE.
+
+SHOT-BY-SHOT
+Shot 1 — 0.0–5.0 s — OPEN YOUR MIND · Win, Nuch
+Picture, in this order:
+- 1. 0.0–1.1 s: Win, turned a little to the right of the lens, speaks from the first moment.
+  - Win, speaking to the right of the lens: "ไว้วันหลังก็ได้ครับ"
+- 2. 1.1–1.7 s: Win turns to the left, toward Nuch, and takes a large 12.9-inch tablet, about the size of a magazine, from her hands.
+- 3. 1.7–3.8 s: Speaking, Win glances down at the tablet screen for a moment and taps it once to start the video.
+  - Win, speaking to the right of the lens: "ผมอยากให้คุณทินลองเปิดใจ ดูไอเดียผมนิดนึงครับ"
+- 4. 3.8–4.3 s: Still speaking, Win reaches out to the right with the tablet in both hands and hands it over; the tablet leaves the picture on the right before he finishes his line.
+- 5. 4.3–5.0 s: Win sits back, turned a little to the right of the lens, with a calm, gracious smile.
+Camera: over Nuch's shoulder, Nuch on the left, her shoulder and the back of her head soft and out of focus; a close shot of Win from the chest up, in focus; the easel and the painting of @Image1 soft and blurred behind him; 120 cm high, at his eye level as he sits, 50mm lens, locked-off. The tablet's screen faces Win, away from the camera.
+
+THE LAST FRAME
+Over Nuch's shoulder: Win from the chest up, sitting back, a calm, gracious smile; the easel soft behind him.
+
+DIALOGUE, IN THIS ORDER
+1. Shot 1, @Audio1, WIN: "ไว้วันหลังก็ได้ครับ"
+2. Shot 1, @Audio1, WIN: "ผมอยากให้คุณทินลองเปิดใจ ดูไอเดียผมนิดนึงครับ"
+```
+
+## CHANGE LOG
+- v1 · ก๊อปจาก `SB04-19_prompt.md` แล้วแก้ทับ · user *"ยิงใหม่แค่คัท 1 5วิ ต้องให้วินส่งไอแพดออกไปให้ (คน) ที่นั่งขวาเฟรมก่อนพูดจบนะ เพราะคัท 2 เริ่มที่ทินจับ 2 มือแล้ว"* · คัท 2 ของ SB04-19_V1 ใช้ต่อ
+- แก้จากบทเรียน V1: ไม่เอ่ยชื่อทิน/ไม่ใส่เรฟทินในคัทนี้ (V1 ทินถูกลากเข้าเฟรมแล้วรับไอแพดเอง) · ทิศทางใช้ "to the right of the lens" · ไม่มีหมวด WHERE EVERYONE IS · ชื่อ "คุณทิน" เหลือแค่ในไลน์บทพูดไทย
+- เสียง: ตัดไฟล์เดิม 0–4.5 (ไลน์ 3 "อันนี้ยังทำไม่ 100%" อยู่ในคัท 2 ของ V1 แล้ว) · ส่งไอแพดออกขวา 3.8–4.3 ก่อนเสียงจบ 4.30 · 4.3–5.0 วินนั่งพิง มือว่าง
+- ด่านยกเว้น: A8 nobody overacts / no sunlight = เหมือนบ็อกก่อน
+- ด่านยกเว้น: A16 NUCH/WIN บรรทัดทะเบียนเดิม + "HER FACE"/"HIS FACE"
+- ด่านยกเว้น: A4 "glances down at the tablet screen" = user (SB04-19) "ตอนพูดเขามองที่จอแป๊บนึง"
+- ด่านยกเว้น: A20/A24 "leaves the picture on the right" / นุชซ้าย = user "ส่งไอแพดออกไปให้ (คน) ที่นั่งขวาเฟรม" · "ผ่านไหล่นุช"
+- แก้ตามด่าน: A26 ลบคำบรรยายว่ามือว่างทั้งสองที่
+- ขอราคา v1: 44.4 แต้ม · key sb04-19b-v1-q1-20261207 · quote cbcc8cae (หมดอายุ 16:51Z) · เรฟ 6 + เสียง `011d430e` · user ขอ "ทำตารางมาก่อน"
