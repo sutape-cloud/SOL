@@ -22,7 +22,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Win sits in his single cream armchair; Nuch sits beside him, on his left, holding a large tablet.
 
 SCENE
-Win, gracious, lets a matter go and invites his host to open his mind to his own idea. Nuch hands him a large tablet; he starts a video on it and hands it straight on to the person sitting on his right.
+Tin's office. Tin, the owner of a resort project, sits on the cream sofa just beyond the right of the frame; he has just said, sorry, that his own PR girl is still getting ready to present his project. Win, the chairman of W-Group, lets it go graciously and asks Tin to open his mind to Win's own idea instead. Nuch, his secretary, hands Win a large tablet; Win starts a video on it and hands it straight on to Tin, then watches him closely, waiting to see whether Tin likes it. This shot holds only Nuch's shoulder and Win; Tin stays beyond the right of the frame.
 
 ACTIVE REFERENCES
 @Image1 — TIN'S OFFICE: THE WALNUT WALLS AND THE EASEL WITH THE PAINTING OF A WOMAN'S SILHOUETTE IN A QIPAO ON THE GREAT WALL OF CHINA. THIS REFERENCE IS THE BACKGROUND BEHIND WIN, SOFT AND BLURRED.
@@ -43,11 +43,11 @@ Picture, in this order:
 - 4. 1.6–3.7 s: Speaking, Win glances down at the tablet screen for a moment and taps it once to start the video.
   - Win, speaking toward the right of the frame: "ผมอยากให้คุณทินลองเปิดใจ ดูไอเดียผมนิดนึงครับ"
 - 5. 3.7–4.2 s: Still speaking, Win reaches out to the right with the tablet in both hands and hands it over; the tablet leaves the picture on the right before he finishes his line.
-- 6. 4.2–5.0 s: Win sits back, turned toward the right of the frame, with a calm, gracious smile.
+- 6. 4.2–5.0 s: Win stays leaning a little forward, turned toward the right of the frame, watching Tin intently, waiting to see whether Tin likes it.
 Camera: over Nuch's shoulder, Nuch on the left, her shoulder and the back of her head soft and out of focus; a close shot of Win from the chest up, in focus; the easel and the painting of @Image1 soft and blurred behind him; 120 cm high, at his eye level as he sits, 50mm lens, locked-off. The tablet's screen faces Win, away from the camera.
 
 THE LAST FRAME
-Over Nuch's shoulder: Win from the chest up, sitting back, a calm, gracious smile; the easel soft behind him.
+Over Nuch's shoulder: Win from the chest up, leaning a little forward, turned toward the right of the frame, watching intently; the easel soft behind him.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, WIN: "ไว้วันหลังก็ได้ครับ"
@@ -67,3 +67,7 @@ DIALOGUE, IN THIS ORDER
 - v2 · user *"วินหันไปทางขวาของเฟรมเลย ไม่ใช่ของเลนส์ วินทำหน้าเสียดาย (ที่น้องไม่พร้อม) แล้วเริ่มพูด ที่ 0.1 วิ"* → "right of the lens" → "toward the right of the frame" ทุกที่ · ข้อ 1 ใหม่ 0.0–0.1 หน้าเสียดายที่น้อง PR ยังไม่พร้อม · เริ่มพูด 0.1 · ตัดหัวไฟล์ 0.08 ให้เสียงเริ่ม 0.10 พอดี · เลื่อนเวลาข้อถัดไปตามช่วงพูดใหม่ (ส่งไอแพดออก 3.7–4.2 ก่อนเสียงจบ 4.22)
 - ด่านยกเว้น: A20 "right of the frame" = user สั่ง
 - ขอราคา v2: 44.4 แต้ม · key sb04-19b-v2-q1-20261207 · quote f847a410 (หมดอายุ 16:56Z) · เสียง `296223d2`
+- v3 · user *"ต้องบอก SD มั้ยว่าคนที่นั่งขวาคือใคร ไม่มีเรฟแล้วนี่ ควรอธิบายเรื่องราวนะ"* → SCENE เขียนเรื่องใหม่: ทินนั่งโซฟาขวานอกเฟรม เพิ่งบอกว่าน้อง PR ยังไม่พร้อม · วินให้เปิดใจดูไอเดียตัวเอง · นุชส่งไอแพด · วินกด play ส่งให้ทิน แล้วเฝ้าดู · ปิดด้วย "This shot holds only Nuch's shoulder and Win; Tin stays beyond the right of the frame."
+- v3 · user *"วินไม่นั่งพิงกลับ รอดูผลว่าทินจะสนใจมั้ยอย่างตั้งใจ"* → ข้อ 6 + LAST FRAME: วินเอนตัวไปข้างหน้านิดๆ หันขวาเฟรม เฝ้าดูทินอย่างตั้งใจ รอดูว่าทินชอบมั้ย
+- ด่านยกเว้น: A24 เอ่ยทินนอกเฟรมใน SCENE = user "ต้องบอก SD มั้ยว่าคนที่นั่งขวาคือใคร … ควรอธิบายเรื่องราว"
+- ขอราคา v3: 44.4 แต้ม · key sb04-19b-v3-q1-20261207 · quote bc9e92d3 (หมดอายุ 17:00Z)
