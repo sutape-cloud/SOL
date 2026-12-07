@@ -1,5 +1,5 @@
 GLOBAL STYLE
-Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 11 seconds, at real-time speed.
+Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 14 seconds, at real-time speed.
 The picture is in the style of director Alejandro G. Iñárritu and cinematographer Emmanuel Lubezki, lit only by natural sunlight.
 All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and natural, her lips moving small and soft; she seldom pushes her lips forward or rounds them. Whenever Aoy smiles, it is a closed-lip smile. It is late afternoon on a weekday, still bright: the sun is low behind them, so Aoy and Win are backlit by warm golden sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
 
@@ -27,32 +27,32 @@ WHERE EVERYONE IS
 A motorbike stands still at the side of a city street, its engine idling, facing the right of the frame. Win sits at the front, on the right of the frame, his hands on the handlebars, in his helmet from @Image7. Aoy sits behind him, on the left of the frame, in her helmet from @Image7, which leaves her whole face open. Both helmets are exactly the size they are in @Image7, snug on the head. The camera stands still beside the motorbike, a little in front of it, at their eye level.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–11.0 s — ONE DAY A WEEK · Aoy, Win
+Shot 1 — 0.0–14.0 s — ONE DAY A WEEK · Aoy, Win
 Picture, in this order:
-- 1. 0.0–0.16 s: CU of the two of them on the motorbike: Win on the right of the frame, Aoy on the left, sitting behind him, facing the lens. Win looks ahead along the street.
+- 1. 0.0–0.35 s: CU of the two of them on the motorbike: Win on the right of the frame, Aoy on the left, sitting behind him, facing the lens. Win looks ahead along the street.
   - Aoy, emotion: 温柔劝慰.
   - Win, emotion: 平静.
-- 2. 0.16–4.74 s: Aoy says the first part of her line to the lens. Win sits still, waiting to ride off, looking ahead along the street.
-  - Aoy, to the camera: "เริ่มจากอาทิตย์ละวันก่อน เลือกมาหนึ่งวัน ที่จะออกจากที่ทำงานตรงเวลา"
+- 2. 0.35–5.98 s: Aoy says the first part of her line to the lens. Win sits still, waiting to ride off, looking ahead along the street.
+  - Aoy, to the camera: "ไม่ต้องลาออกค่ะ เริ่มจากอาทิตย์ละวันก่อน เลือกมาหนึ่งวัน ที่จะออกจากที่ทำงานตรงเวลา"
   - Aoy, emotion: 温柔劝慰.
-- 3. 4.96–6.74 s: Aoy goes on to the lens. When she says "กลับบ้าน", Win smiles, because going home early is what he is doing today.
+- 3. 6.20–7.98 s: Aoy goes on to the lens. When she says "กลับบ้าน", Win smiles, because going home early is what he is doing today.
   - Aoy, to the camera: "กลับบ้านไปพักผ่อนให้เต็มที่"
   - Aoy, emotion: 温柔劝慰.
   - Win, emotion: 微笑.
-- 4. 7.01–9.61 s: Aoy says the last part of her line to the lens.
-  - Aoy, to the camera: "อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ"
-  - Aoy, emotion: 真诚，充满关切.
-- 5. 9.61–10.1 s: Once Aoy has said "หนูขอ", she turns to Win and smiles at him; Win twists the throttle.
+- 4. 8.21–12.11 s: Aoy says the last part of her line to the lens.
+  - Aoy, to the camera: "ผู้ชายสี่สิบกว่า อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ"
+  - Aoy, emotion: 真诚恳求，充满关切.
+- 5. 12.11–12.6 s: Once Aoy has said "หนูขอ", she turns to Win and smiles at him; Win twists the throttle.
   - Aoy, emotion: 温柔微笑.
-- 6. 10.1–10.8 s: The motorbike pulls away and rides out of the right side of the frame; Aoy, sitting behind Win, keeps smiling at him as they go.
-- 7. 10.8–11.0 s: The camera stays where it is, on the empty street in the golden afternoon light.
+- 6. 12.6–13.6 s: The motorbike pulls away and rides out of the right side of the frame; Aoy, sitting behind Win, keeps smiling at him as they go.
+- 7. 13.6–14.0 s: The camera stays where it is, on the empty street in the golden afternoon light.
 Camera: one continuous shot, standing still beside the motorbike, a little in front of it, at their eye level. CU of the two of them, Win on the right of the frame and Aoy on the left, from 0.0 s until the motorbike rides out of the right side of the frame; then it holds on the empty street until the end.
 
 THE LAST FRAME
 The empty city street in warm golden late-afternoon light, where the motorbike stood a moment ago.
 
 DIALOGUE, IN THIS ORDER
-1. Shot 1, @Audio1, AOY, to the camera: "เริ่มจากอาทิตย์ละวันก่อน เลือกมาหนึ่งวัน ที่จะออกจากที่ทำงานตรงเวลา กลับบ้านไปพักผ่อนให้เต็มที่ อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ"
+1. Shot 1, @Audio1, AOY, to the camera: "ไม่ต้องลาออกค่ะ เริ่มจากอาทิตย์ละวันก่อน เลือกมาหนึ่งวัน ที่จะออกจากที่ทำงานตรงเวลา กลับบ้านไปพักผ่อนให้เต็มที่ ผู้ชายสี่สิบกว่า อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ"
 
 ---
 
@@ -61,7 +61,7 @@ DIALOGUE, IN THIS ORDER
 | แท็ก | แปลไทย | ที่มา |
 |---|---|---|
 | `温柔劝慰` | เกลี้ยกล่อมอย่างอ่อนโยน | user 2026-12-05 แท็กเสียงไฟล์ `หนูขอ_ทางออก.wav` *"温柔劝慰，真诚恳求，充满关切"* |
-| `真诚，充满关切` | จริงใจ เต็มไปด้วยความห่วงใย | user 2026-12-05 แท็กเสียง `真诚恳求，充满关切` ตัด 恳求 (อ้อนวอน) ออก · user *"แก้เป็น v6"* |
+| `真诚恳求，充满关切` | ขอร้องจากใจจริง เต็มไปด้วยความห่วงใย | user 2026-12-06 แท็กเสียงเทคใหม่ *"(温柔劝慰，真诚恳求，充满关切)"* (v6 เคยตัด 恳求 ตอนสงสัยพรอมต์ · แพตช์ยืนยันแล้วว่าเป็นที่เสียง เลยคืนตามแท็ก user) |
 | `温柔微笑` | ยิ้มอย่างอ่อนโยน (อลิซหันไปยิ้มให้วินตอนรถออก) | user 2026-12-05 *"ให้อลิซพูดจบแล้วหันไปยิ้มให้วินตอนรถวิ่งไป"* · อ่อนโยน ย่อจาก `温柔劝慰` ของ user |
 | `平静` | สงบ นิ่ง (วิน) | เราเสนอ รอ user เคาะ |
 | `微笑` | ยิ้ม (วิน) | เราเสนอ รอ user เคาะ |
@@ -125,3 +125,19 @@ DIALOGUE, IN THIS ORDER
 - พรอมต์ v6 บันทึกลงช็อตแล้ว (duration 11) · เรฟเดิม (@Image1–7 + เสียง `cf9573e4`) · ขอราคา v6 480p 11 วิ: 43.4 แต้ม · key `m40-01-solution-v6-480-11s-20261205` · quote `de481aef` (หมดอายุ 13:09Z)
 - ยิง v6 (user "ยิง"): run `87b3a300-225d-4cc6-8465-df095bb9e7f0` · 43.4 แต้ม
 - ❌ run `87b3a300` (v6 ตัดการแตะตัว + ตัด 恳求) ล้มรอบ 6: reference_content_rejected · คืนแต้ม 43.4 · ไม่ยิงซ้ำเอง
+- 2026-12-06 · user *"แอดบอกเป็นที่แพชใหม่ แก้อยู่ ลองยิงใหม่"* · ขอราคาใหม่: request_digest เดิม (`c45d11c4…`) ราคาเดิม 43.4 · manifest_revision เปลี่ยน (`7433cfea…` → `f326d19a…` = แพตช์ฝั่ง Fortal) · key `m40-01-solution-v6b-480-11s-20261206` · run `b8b81c9e-8213-4582-a2f7-ae819e078796` · 43.4 แต้ม
+- ❌ run `b8b81c9e` ล้มรอบ 7 หลังแพตช์ Fortal · error ละเอียดขึ้นแล้ว: reference_kind audio · ตำแหน่ง audio 1/1 = ไฟล์เสียง `cf9573e4` (ทางออก.wav) ไม่ผ่านการตรวจเนื้อหา · "Other references may not have been checked" · คืนแต้ม 43.4
+- v7 · 2026-12-06 · user ส่งเสียงเทคใหม่ *"อะ"* (`EP01_aliz_หนูขอ.wav`) → `refs/DRV_M40-01_solution_v4.wav` · 12.19 วิ 48k สเตริโอ · corr กับเทคเดิม 0.01 = เทคใหม่จริง
+  - ช่องเงียบ (silencedetect -35dB): 2.93–3.07 · 4.01–4.17 · 5.98–6.20 · 7.98–8.21 · 9.35–9.52 · 10.98–11.29 · พูด 0.32–12.11 · 7 ช่วง ยอดพยางค์รวม 40 = บท 40 พยางค์
+  - จับคู่กับบท (เราไม่ได้ฟัง เดาจากความยาว+พยางค์): "เริ่มจากอาทิตย์ละวันก่อน" 0.35–2.93 · "เลือกมาหนึ่งวัน" 3.07–4.01 · "ที่จะออกจากที่ทำงานตรงเวลา" 4.17–5.98 · "กลับบ้านไปพักผ่อนให้เต็มที่" 6.20–7.98 · "อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ" 8.21–12.11 (เว้น 9.35 · 10.98)
+  - คลิป 11 → 14 วิ (พูดจบ 12.11 + หันยิ้ม 0.5 + รถออก 1.0 + ถนนว่าง 0.4) · บีตเลื่อนตามเวลาใหม่ · คำพูดและแอ็กชันไม่เปลี่ยน
+- v7b · user ทวนท่อนท้ายของเทคใหม่ *"ผู้ชายสี่สิบกว่า อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ"* → บีต 4 + DIALOGUE เติม "ผู้ชายสี่สิบกว่า" หน้าท่อนสุดท้าย · ท่อนแรกคงเดิม (เราตีความว่า user ทวนเฉพาะท่อนที่เปลี่ยน)
+  - 7 ช่วงเสียงตรง 7 วลีพอดี: "ผู้ชายสี่สิบกว่า" 8.21–9.35 (5 พยางค์ ยอด 5) · "อย่าเอาชีวิตไปแลกงานนะคะ" 9.52–10.98 · "หนูขอ" 11.29–12.11
+- v7c · user ส่งบทเต็มของเทคใหม่ *"อลิซ: ไม่ต้องลาออกค่ะ เริ่มจากอาทิตย์ละวันก่อน เลือกมา 1 วัน ที่จะออกจากที่ทำงานตรงเวลา กลับบ้านไปพักผ่อนให้เต็มที่ ผู้ชาย 40 กว่า อย่าเอาชีวิตไปแลกงานนะคะ หนูขอ (温柔劝慰，真诚恳求，充满关切)"*
+  - เติม "ไม่ต้องลาออกค่ะ" หน้าบีต 2 + DIALOGUE · ตัวเลขเขียนเป็นคำ ("หนึ่งวัน" "สี่สิบกว่า")
+  - ช่องเงียบสั้นใน 0.35–2.93 (silencedetect -30dB d=0.06): 1.38–1.53 → "ไม่ต้องลาออกค่ะ" 0.35–1.38 · "เริ่มจากอาทิตย์ละวันก่อน" 1.53–2.93 · 8 วลีตรง 8 ช่วงเสียง
+  - แท็กบีต 4 คืนเป็น `真诚恳求，充满关切` ตามแท็กเสียงของ user (แพตช์ Fortal ยืนยันแล้วว่าตัวที่ถูกปัดคือไฟล์เสียง ไม่ใช่พรอมต์) · การแตะตัวที่ตัดใน v6 ยังตัดอยู่ (เราเติมเอง user ไม่ได้สั่ง)
+- เสียงเทคใหม่ asset `3af1ce56` → Mix Stage `DRV_M40-01_solution_v4` `5d84d98e-0185-448e-bc45-d2f4c7948a18` · ถอด `cf9573e4` · reference_ids @Image1–7 + @Audio1 `5d84d98e` · valid: true · พรอมต์ v7c บันทึกลงช็อตแล้ว (duration 14)
+- ขอราคา v7c 480p 14 วิ: 55.3 แต้ม · key `m40-01-solution-v7c-480-14s-20261206` · quote `1e99a28b` (หมดอายุ 03:27Z)
+- ยิง v7c (user "ยิง"): run `c792b562-7aaa-4658-87fd-890c116f9300` · 55.3 แต้ม
+- ✅ run `c792b562` เสร็จ (~11 นาที) · 14.08 วิ 480p · asset `2782b5fb` · `M40-01/M40-01_solution_V1_480.mp4` · รอ user ดู
