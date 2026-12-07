@@ -35,7 +35,7 @@ ACTIVE REFERENCES
 @Image5 — HER FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for her face and her clothes.
 @Image6 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image7 is the authority for what he is wearing today. HIS FACE.
 @Image7 — HIS FULL BODY. 100% matches the reference for his clothes.
-@Image8 — WIN'S HAT: 100% matches the reference; a wide brim, worn down low on his head.
+@Image8 — WIN'S HAT: 100% matches the reference.
 @Image9 — WIN'S FACE: 100% matches the reference for his face and for the faint, wiped-off lipstick smudge on his left cheek.
 @Audio1 — TIN'S VOICE AND WIN'S VOICE, TAKING TURNS.
 
@@ -48,7 +48,7 @@ Picture, in this order:
 - 1. 0.0–2.2 s: Tin, by the easel, starts walking toward Win, speaking as he walks.
   - Tin, to Win: "คุณ คุณวิญญู"
   - Tin, emotion from the script: 大吃一惊，受宠若惊.
-  As Tin walks, Win walks in to meet him, and on the way takes off his hat with his left hand, holding it at his side, like a chairman.
+  As Tin walks, Win walks in to meet him; the moment Win comes into the shot he is already lifting his hat off with his left hand, and holds it at his side, like a chairman.
 - 2. 2.2–4.2 s: They shake right hands, warmly, and keep shaking.
   - Win, to Tin: "คุณทินสบายดีนะครับ"
   - Win, emotion from the script: 沉稳大气，总裁风范.
@@ -58,7 +58,7 @@ Camera: opens on an MCU of Tin, on the left, facing right, the easel and the wal
 
 Shot 2 — 4.2–6.6 s — THE TISSUE · Nuch, Win
 Picture, in this order:
-- 3. 4.2–6.6 s: Tin is heard, not seen, starting to speak as he walks to the sofa. Nuch comes up close to Win, quickly hands him a tissue, and touches her own left cheek with one finger, the same side as the lipstick on his cheek, to show him where it is.
+- 3. 4.2–6.6 s: Tin is heard, not seen, starting to speak as he walks to the sofa. Nuch comes up close to Win, quickly hands him a tissue with her left hand, and at the same time touches her own right cheek with one finger of her right hand, mirroring the lipstick on his left cheek, to show him where it is.
   - Tin, heard: "เชิญครับ เชิญครับ ให้เกียรติมาหาผมถึงที่เลย"
 Camera: MCU of Nuch, on the right, facing left, 160 cm high, eye level, 50mm lens, locked-off; the door wall of @Image2 soft and blurred behind her; as Win steps in to take the tissue, his shoulder and the back of his head come into the shot, out of focus, as an over-the-shoulder shot.
 
@@ -88,3 +88,6 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A16 NUCH/WIN บรรทัดทะเบียนเดิม + ต่อท้าย "HER FACE"/"HIS FACE" (แบบ SB04-16)
 - ด่านยกเว้น: A17 大吃一惊，受宠若惊 = บท SCRIPT_EP13 บรรทัด 433 · 沉稳大气，总裁风范 = บรรทัด 436 · 热情洋溢，谄媚恭迎 = บรรทัด 438
 - ขอราคา v1: 97.6 แต้ม · key sb04-17-v1-q2-20261207 · quote ea1ee6f3 (หมดอายุ 13:34Z) · roles: เรฟ 9 + เสียง 1 `5fec09f7` · (q1 compact handle ใช้ไม่ได้ generation_quote_handle_unavailable)
+- v2 · user *"นุชส่งทิชชู่ด้วยมือซ้าย พร้อมใช้มือขวา ชี้ที่แก้มตัวเอง ให้ mirror กับของวิน"* → ส่งทิชชู่มือซ้าย + นิ้วมือขวาแตะแก้มขวาตัวเอง (mirror แก้มซ้ายวิน) · นุชหันซ้ายในคัท 2 แก้มขวาจึงอยู่ฝั่งกล้อง
+- v2 · user *"อย่าบรรยายหมวก เดี๋ยวจะยิ่งเพี้ยน คัทแรกเข้าเฟรมแรกเห็นวินกำลังถอดหมวกเลย"* → ลบ "a wide brim, worn down low" กลับเป็นบรรทัดเรฟเดิม · วินเข้าช็อตมาก็กำลังยกหมวกออกแล้ว
+- ขอราคา v2: 97.6 แต้ม · key sb04-17-v2-q1-20261207 · quote 9200be21 (หมดอายุ 13:41Z)
