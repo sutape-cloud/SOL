@@ -67,8 +67,9 @@ Shot 5 — 11.3–16.2 s — SIX STARS · Tin
 Camera: as Shot 1.
 
 Shot 6 — 16.2–19.25 s — WIN LISTENS · Win
-- 6. 16.2–19.25 s: Win listens to Tin and puts on a show of interest, keen to see the PR girl Tin is talking about, while Tin's voice goes on.
+- 6. 16.2–19.25 s: Win listens to Tin while Tin's voice goes on.
   - Tin, heard: "แหม ผมนี่อยากให้คุณได้เห็น PR ของโครงการจริงๆ"
+  - Win, emotion: 装作饶有兴趣，想一睹为快.
 Camera: as Shot 2.
 
 Shot 7 — 19.25–21.0 s — NOT READY · Tin
@@ -107,3 +108,6 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v3: 186.3 แต้ม · key sb04-18-v3-q1-20261207 · quote 70f3bba4 (หมดอายุ 14:43Z)
 - v4 · user *"ต้องแปล วินทำเป็นสนใจอยากเห็น"* → "ทำเป็น" = แกล้งทำ → "puts on a show of interest, keen to see the PR girl Tin is talking about"
 - ขอราคา v4: 186.3 แต้ม · key sb04-18-v4-q1-20261207 · quote d5b8c635 (หมดอายุ 14:44Z)
+- v5 · user *"ใช้แท็กจีนจะดีกว่ามั้ย?"* → ผมเสนอ 装作饶有兴趣，想一睹为快 · user *"ได้ แก้แล้วยิงเลย"*
+- ด่านยกเว้น: A17 装作饶有兴趣，想一睹为快 = user เคาะ (ไม่มีในบท)
+- ขอราคา v5: 186.3 แต้ม · key sb04-18-v5-q1-20261207 · quote 464af4f1 → ยิง (user "แก้แล้วยิงเลย"): run 89176380 · 186.3 แต้ม
