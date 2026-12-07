@@ -16,10 +16,10 @@ GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. Seven shots, 21 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Inside the office, no sunlight: it is lit by the warm hidden lights along the edge of the ceiling and soft, even daylight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file, played exactly once. @Audio1, from 0.0 s: Tin, then Win, then Tin, then Win, then Tin. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. In Shot 6, Tin's voice carries on while the picture is on Win, who is listening. Otherwise only the quiet hum of the office.
+One voice file, played exactly once, at its own natural speed from start to end. @Audio1, from 0.0 s: Tin, then Win, then Tin, then Win, then Tin. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. In Shot 6, Tin's voice carries on while the picture is on Win, who is listening. Otherwise only the quiet hum of the office.
 
 BEFORE THIS VIDEO
-All of this has already happened before the first frame. Tin has just sat down on the right half of the cream sofa in front of the aquarium.
+All of this has already happened before the first frame. Tin has just sat down at the right end of the long three-seat cream sofa in front of the aquarium.
 
 SCENE
 Tin, eager and a little nervous, asks why Win has come. Win goes straight to the point: Tin's resort project. Tin, perched on the very edge of the sofa, reminds him that two months ago Win turned it down. Win asks, gently, what a resort has to do with the Great Wall of China. Tin boasts about his slogan, then is sorry that his PR girl still needs more time before she can show him.
@@ -33,20 +33,20 @@ ACTIVE REFERENCES
 @Audio1 — TIN'S VOICE AND WIN'S VOICE, TAKING TURNS.
 
 WHERE EVERYONE IS
-On the cream sofa in front of the aquarium of @Image1: Win sits on the left half, at ease, his hat of @Image5 resting on his knee; Tin sits on the right half, perched on the very edge of the seat, leaning toward Win. They face each other across the sofa.
+On the long three-seat cream sofa in front of the aquarium of @Image1, both on the same sofa: Win sits at its left end, against the left armrest, at ease, his hat of @Image5 resting on his knee; Tin sits at its right end, perched on the very edge of the seat, leaning toward Win. They face each other along the sofa.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–1.3 s — WHAT BRINGS YOU · Tin
-- 1. 0.0–1.3 s:
+- 1. 0.0–1.3 s: Tin is already turned toward Win; after the briefest beat, a tenth of a second, he speaks.
   - Tin, to Win: "มีเรื่องอะไรเหรอครับ"
   - Tin, emotion from the script: 小心翼翼，满怀期待.
-Camera: MCU of Tin, sitting on the edge of the sofa, turned to the left toward Win, 120 cm high, at his eye level as he sits, 50mm lens, locked-off; the aquarium of @Image1 soft and blurred behind him.
+Camera: MCU of Tin, sitting on the edge of the long sofa, turned to the left toward Win, 120 cm high, at his eye level as he sits, 50mm lens, locked-off; the aquarium of @Image1 soft and blurred behind him.
 
 Shot 2 — 1.3–3.35 s — THE RESORT · Win
 - 2. 1.3–3.35 s:
   - Win, to Tin: "เรื่องโครงการรีสอร์ตของคุณทิน"
   - Win, emotion from the script: 开门见山，语气平稳.
-Camera: MCU of Win, sitting back on the sofa, turned to the right toward Tin, 120 cm high, at his eye level as he sits, 50mm lens, locked-off; behind him, soft and blurred, the easel of @Image1 with the painting of the woman's silhouette in a qipao on the Great Wall, and the edge of the aquarium.
+Camera: MCU of Win, sitting back at the left end of the long sofa, turned to the right toward Tin, 120 cm high, at his eye level as he sits, 50mm lens, locked-off; behind him, soft and blurred, the easel of @Image1 with the painting of the woman's silhouette in a qipao on the Great Wall, and the edge of the aquarium.
 
 Shot 3 — 3.35–7.0 s — TWO MONTHS AGO · Tin
 - 3. 3.35–7.0 s: Tin shifts forward, right onto the edge of the seat.
@@ -79,7 +79,7 @@ Shot 7 — 19.25–21.0 s — NOT READY · Tin
 Camera: as Shot 1.
 
 THE LAST FRAME
-MCU: Tin, on the edge of the sofa, turned toward Win, sorry; the aquarium soft and blurred behind him.
+MCU: Tin, on the edge of the long sofa, turned toward Win, sorry; the aquarium soft and blurred behind him.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, TIN, to Win: "มีเรื่องอะไรเหรอครับ"
@@ -115,3 +115,6 @@ DIALOGUE, IN THIS ORDER
 - user ตรวจ V1: *"slop โซฟาเละ จากโซฟายาวกลายเป็นเดี่ยว"* · *"SD ก็ดันไปเพิ่ม acting ก่อนพูดประโยคแรก แล้วไปเร่งสปีดประโยคท้ายๆจนเพี้ยน ต้องสโลว์คัทเอา"*
   - วัดจากคลิป: ช็อตวินนั่งโซฟาเดี่ยว (ช็อตทินยังเห็นโซฟายาว + หมวกวางข้าง) · รอยตัด 2.58 / 4.71 / 9.13 / 13.92 / 18.04 / 20.0 (แผน 1.3 / 3.35 / 7.0 / 11.3 / 16.2 / 19.25) · เสียงพูดแรกในคลิปเริ่ม 1.61 (ไฟล์ 0.09) · ไลน์ท้ายทินในไฟล์ 11.42–20.96 (9.5 วิ) ในคลิปเหลือ 14.02–21.06 (7.0 วิ) = ถูกเร่ง
   - เฟรม: SB04-18_V1_frames.jpg
+- v6 · user *"มีห้าม? ลองพร้อมป์แอคนิดเดียว 0.1 วิพอ"* → ช็อต 1 ทินหันหาวินอยู่แล้ว เว้นจังหวะ 0.1 วิ แล้วพูด · LIP SYNC เติม "at its own natural speed from start to end" (ไม่ใช้คำห้าม)
+- v6 · แก้โซฟาเละ (V1 วินนั่งโซฟาเดี่ยว): "long three-seat cream sofa … both on the same sofa" · วินปลายซ้ายชิดที่วางแขน · ทินปลายขวา · กล้องวิน "at the left end of the long sofa"
+- user: *"ไม่ต้อง กูแก้เองแล้ว"* → V1 ผ่าน (user แก้เองในตัดต่อ)
