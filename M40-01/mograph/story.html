@@ -11,7 +11,7 @@
 /* VOICE: a warning said straight — loud kinetic type that pops, slams and shakes on each spoken phrase.
    IDEA: a broadcast lower-third that replaces subtitles; a few words become icons (brain, heart, house, check).
    PICTURE: the 9:16 stage, timed to the user's full voice file, keyable on green.
-   COLOUR and TYPE: white type with a black edge, warning yellow #ffd400, alarm red #ff3b30, green #34c759; Kanit 900/700.
+   COLOUR and TYPE: white type with a black edge, warning yellow #ffd400, alarm red #ff3b30 — no green anywhere, it is keyed out; Kanit 900/700.
    LAYOUT: stage left, controls right; text band in the lower half like subtitles. */
 :root{color-scheme:light dark;--bg:light-dark(#f2f2f0,#141414);--ink:light-dark(#141414,#f2f2f0);--line:light-dark(#d6d6d2,#2c2c2c);--panel:light-dark(#fff,#1d1d1d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -57,7 +57,6 @@ body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
 .ico.dim .fill{fill:#a9a9a9}
 .ii{display:inline-block;height:1.1em;vertical-align:-0.18em;margin:0 .06em;-webkit-text-stroke:0}
 .ii svg{height:100%;width:auto;display:block;overflow:visible;filter:drop-shadow(0 8px 0 rgba(0,0,0,.28))}
-.g2{color:#34c759}
 .week{display:flex;gap:16px}
 .week .sq{flex:0 0 80px;height:80px;border-radius:16px;background:#fff;border:9px solid #111;box-sizing:border-box;box-shadow:0 8px 0 rgba(0,0,0,.28)}
 .week .sq.yel{background:#ffd400}
@@ -109,7 +108,7 @@ body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
       <div class="g w9" data-in="24.77" data-out="25.98" data-fx="pop" style="top:1360px;font-size:140px;white-space:nowrap"><span class="y">อาทิตย์ละวัน</span></div>
       <div class="g w9" data-in="26.01" data-out="26.95" data-fx="pop" style="top:1360px;font-size:140px;white-space:nowrap">เลือกมา <span class="y">1 วัน</span></div>
       <div class="g w7" data-in="27.12" data-out="28.90" data-fx="up" style="top:1240px;font-size:115px;white-space:nowrap">ออกจากที่ทำงาน</div>
-      <div class="g w9" data-in="28.25" data-out="28.90" data-fx="slam" style="top:1390px;font-size:140px;white-space:nowrap"><span class="g2">ตรงเวลา</span> <span class="ii "><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="#34c759" stroke="#111" stroke-width="12"/><path d="M55 104L88 136L148 72" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      <div class="g w9" data-in="28.25" data-out="28.90" data-fx="slam" style="top:1390px;font-size:140px;white-space:nowrap"><span class="y">ตรงเวลา</span> <span class="ii "><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="#ffd400" stroke="#111" stroke-width="12"/><path d="M55 104L88 136L148 72" fill="none" stroke="#111" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
       <div class="g w9" data-in="28.96" data-out="30.75" data-fx="pop" style="top:1230px;font-size:140px;white-space:nowrap">กลับบ้าน <span class="ii "><svg viewBox="0 0 220 200"><path class="fill" d="M110 12L208 96H180V188H40V96H12Z"/><rect x="92" y="122" width="36" height="66" rx="4" fill="#ffd400" stroke="#111" stroke-width="8"/></svg></span></div>
       <div class="g w7" data-in="29.54" data-out="30.75" data-fx="up" style="top:1410px;font-size:110px;white-space:nowrap">พักผ่อนให้<span class="y">เต็มที่</span></div>
       <div class="g w7" data-in="30.88" data-out="35.80" data-fx="up" style="top:1070px;font-size:110px;right:auto;width:525px;text-align:right">ผู้ชาย</div>
