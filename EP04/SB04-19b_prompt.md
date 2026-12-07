@@ -43,7 +43,7 @@ Picture, in this order:
 - 4. 1.6–3.7 s: Speaking, Win glances down at the tablet screen for a moment and taps it once to start the video.
   - Win, speaking toward the right of the frame: "ผมอยากให้คุณทินลองเปิดใจ ดูไอเดียผมนิดนึงครับ"
 - 5. 3.7–4.2 s: Still speaking, Win reaches out to the right with the tablet in both hands and hands it over; the tablet leaves the picture on the right before he finishes his line.
-- 6. 4.2–5.0 s: Win stays leaning a little forward, turned toward the right of the frame, watching Tin intently, waiting to see whether Tin likes it.
+- 6. 4.2–5.0 s: Win stays leaning a little forward, watching intently toward the right of the frame, waiting to see whether his idea is liked.
 Camera: over Nuch's shoulder, Nuch on the left, her shoulder and the back of her head soft and out of focus; a close shot of Win from the chest up, in focus; the easel and the painting of @Image1 soft and blurred behind him; 120 cm high, at his eye level as he sits, 50mm lens, locked-off. The tablet's screen faces Win, away from the camera.
 
 THE LAST FRAME
@@ -71,3 +71,6 @@ DIALOGUE, IN THIS ORDER
 - v3 · user *"วินไม่นั่งพิงกลับ รอดูผลว่าทินจะสนใจมั้ยอย่างตั้งใจ"* → ข้อ 6 + LAST FRAME: วินเอนตัวไปข้างหน้านิดๆ หันขวาเฟรม เฝ้าดูทินอย่างตั้งใจ รอดูว่าทินชอบมั้ย
 - ด่านยกเว้น: A24 เอ่ยทินนอกเฟรมใน SCENE = user "ต้องบอก SD มั้ยว่าคนที่นั่งขวาคือใคร … ควรอธิบายเรื่องราว"
 - ขอราคา v3: 44.4 แต้ม · key sb04-19b-v3-q1-20261207 · quote bc9e92d3 (หมดอายุ 17:00Z)
+- v4 · user *"ไม่ใส่ชื่อละกัน watching him"* → ข้อ 6 "watching him intently, waiting to see whether he likes it."
+- v4 · user *"แก้บรรทัด 6 แล้วยิงเลย"* → ข้อ 6 ไม่เอ่ยถึงทิน: "watching intently toward the right of the frame, waiting to see whether his idea is liked"
+- ขอราคา v4: 44.4 แต้ม · quote 313be3d6 → ยิง (user "แก้บรรทัด 6 แล้วยิงเลย"): run 47129aa8 · 44.4 แต้ม
