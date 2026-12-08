@@ -10,6 +10,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image5 / 6 / 7 | `647d4b67` / `c87d5782` / `1cff7915` | อลิซ ไม่แต่งหน้า หน้าตรง / 3/4 / ชุด |
 | @Image8 | `f8d0e7d7` | กะเทย หัวหน้าช่างแต่งหน้า (คนถือพัด) |
 | @Image9 | `73e53ff2` | ST-01 ช่างทำผม (บน) + ST-02 ผู้ช่วยชุด (ล่าง) |
+| @Image10 | `150d5ade` | ทางเดินแดด (user เจน) · bg หลังทิน คัท 2/4 (มุมกลับจากมุมโซฟา) |
 | @Audio1 | `7cea35af` | `SB04-22_audio1_user.wav` 14.77 วิ · วางที่ 0.1 · ช่วงพูด (ในไฟล์, −35 dB): 0.07–3.02 แจ็ค · 3.49–3.98 ทิน · 4.32–7.38 แจ็ค · 7.80–9.30 ทิน · 9.92–13.58 ทิน (อ้อ / กำแพง… / W-Group…ธีมใหม่) · 13.73–14.63 ทิน "ไอชอบมากๆ" |
 
 ## PROMPT
@@ -36,10 +37,11 @@ ACTIVE REFERENCES
 @Image7 — HER FULL BODY, FROM THE FRONT AND BEHIND. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image5 AND @Image6.
 @Image8 — HEAD MAKEUP ARTIST: Thai, a fashionable kathoey in his thirties, the head makeup artist of the styling team. 100% matches the reference for his face, his body and his clothes, from the front, the side and behind.
 @Image9 — TWO WOMEN OF THE STYLING TEAM, ONE ABOVE THE OTHER IN THE PICTURE. On top — HAIR STYLIST: Thai, a woman in her thirties, the styling team's hairdresser. Below — WARDROBE ASSISTANT: 20s, the styling team's assistant. 100% matches the reference for each one's face, her body and her clothes, from the front, the side and behind.
+@Image10 — THE SUNLIT HALL CORRIDOR, ON THE FAR SIDE OF THE HALL, FACING THE SOFA CORNER. THIS CORRIDOR IS WHAT LIES BEHIND TIN, SOFT AND BLURRED.
 @Audio1 — JUK'S VOICE AND TIN'S VOICE.
 
 WHERE EVERYONE IS
-The camera looks toward the sofa corner of @Image1. Tin stands on the left, in front of the walnut dressing-room door. Juk stands on the right, facing Tin, with the sofa corner behind him. In the sofa corner, exactly as in @Image1: the hair stylist in the cream armchair on the left; the head makeup artist on the left half of the cream sofa, holding the cream paper fan, fanning Aoy; Aoy on the right half; the wardrobe assistant in the cream armchair on the right.
+The camera looks toward the sofa corner of @Image1. Tin stands on the left, with the sunlit corridor of @Image10 behind him. Juk stands on the right, facing Tin, with the sofa corner of @Image1 behind him. In the sofa corner, exactly as in @Image1: the hair stylist in the cream armchair on the left; the head makeup artist on the left half of the cream sofa, holding the cream paper fan, fanning Aoy; Aoy on the right half; the wardrobe assistant in the cream armchair on the right.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–3.35 s — CONGRATULATIONS · Juk, Tin
@@ -55,7 +57,7 @@ Picture:
 - 1. 3.35–4.25 s: Tin answers Juk.
   - Tin, to Juk: "เลื่อนไปก่อน"
   - Tin, emotion from the script: 果断拍板，不容置疑.
-Camera: MCU of Tin, over Juk's shoulder on the right; 160 cm high, 50mm lens, locked-off; behind Tin, the walnut wall and the walnut dressing-room door of @Image1, soft.
+Camera: MCU of Tin, over Juk's shoulder on the right; 160 cm high, 50mm lens, locked-off; this is the reverse angle, looking away from the sofa corner, so behind Tin is the sunlit corridor of @Image10, soft and blurred.
 
 Shot 3 — 4.25–7.7 s — MY EXPENSES · Juk, Tin
 Picture:
@@ -74,12 +76,13 @@ Picture, in this order:
   - Tin, emotion from the script: 随即兴奋改口.
 Camera: the same framing as Shot 2, locked-off.
 
-Shot 5 — 13.76–16.0 s — JUK SITS DOWN · Juk, Tin, the head makeup artist
+Shot 5 — 13.76–16.0 s — JUK SITS DOWN · Juk, Tin, the hair stylist, the head makeup artist
 Picture, in this order:
 - 1. 13.76–15.0 s: From the first frame of this shot, Juk starts stepping backwards to sit down, while Tin, his back to the camera on the left, says:
   - Tin, to Juk: "ไอชอบมากๆ"
   - Tin, emotion from the script: 兴奋.
-- 2. 15.0–16.0 s: Juk staggers down and sits at the end of the cream sofa, next to the head makeup artist, who turns the cream paper fan away from Aoy and fans Juk instead.
+- 2. 14.2–15.0 s: As Juk steps back, the hair stylist, the woman with her hair in a bun, gets up and moves out of the frame on the right.
+- 3. 15.0–16.0 s: Juk staggers down and sits at the end of the cream sofa, next to the head makeup artist, who turns the cream paper fan away from Aoy and fans Juk instead.
 Camera: the same framing as Shot 1 at the start; the camera pans with Juk as he goes to sit.
 
 THE LAST FRAME
@@ -107,3 +110,7 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A4/A20 ขวา/ซ้าย/มองซ้าย/ผ่านไหล่ = user สั่ง · last frame ตามคัท 5 user
 - ด่านยกเว้น: A23 "threatens" = บท "(ขู่จนแจ็คหงอ)"
 - ขอราคา v1: 141.9 แต้ม · key sb04-22-v1-q1-20261208 · quote 54f5274f (หมดอายุ 10:58Z) · เรฟ 9 + เสียง `7cea35af`
+- v2 · user *"ฝั่งทิน bg อะไรของแก?"* → bg หลังทินคัท 2/4 = ทางเดินแดด `150d5ade` (@Image10 · มุมกลับ มองออกจากมุมโซฟา) · WHERE: ทินหลังเป็นทางเดิน ไม่ใช่ประตูห้องแต่งตัว
+- v2 · user *"ฝั่งแจ็คตอนถอยต้องให้ สาวมวยผมลุกหลบออกขวาเฟรมไป"* → "the hair stylist, the woman with her hair in a bun, gets up and moves out of the frame on the right"
+- ด่านยกเว้น: A24 "moves out of the frame on the right" = user "ลุกหลบออกขวาเฟรมไป"
+- ขอราคา v2: 141.9 แต้ม · key sb04-22-v2-q1-20261208 · quote 3b095083 (หมดอายุ 11:04Z) · เรฟ 10 + เสียง
