@@ -47,34 +47,38 @@ Shot 2 — 1.4–12.55 s — W-GROUP? · Nuch, Win, Tin
 Picture, in this order:
 - 2. 1.4–3.0 s: Nuch, on the left, seen side-on, and Win, in the middle, both turned to the right toward Tin, stand up from their armchairs after him. Tin stands on the right, turned three-quarters to the left toward them, the tablet in his hand.
 - 3. 1.5–7.6 s:
-  - Tin, to Win and Nuch: "สวรรค์สุวรรณภูมิ น้องนางหงส์คนนี้ ตรงกับตำนานของจีนเลย ผมซื้อเลยไอเดียนี้"
+  - Tin, to Win and Nuch: "สวรรค์สุวรรณภูมิ ผมซื้อเลยไอเดียนี้ น้องนางหงส์คนนี้ ตรงกับตำนานของจีนเลย"
   - Tin, emotion from the script: 眼前一亮，激动赞叹，果断拍板.
 - 4. 7.7–9.2 s:
   - Nuch, to Tin: "ของไทยก็มีนะคะ"
   - Nuch, emotion from the script: 从容补充，语调温和.
-- 5. 9.3–12.55 s: Tin turns to Win.
-  - Tin, to Win: "ยิ่งซื้อเลยครับ ถ้ายังงี้หมายความว่าทาง W-Group..."
+- 5. 9.3–10.4 s: Tin turns to Nuch.
+  - Tin, to Nuch: "ยิ่งซื้อเลยครับ"
   - Tin, emotion from the script: 兴奋加码，期待确认.
-Camera: wide shot, 160 cm high, eye level, 35mm lens, locked-off; all three standing in the shot; the walnut wall and the easel of @Image1 soft behind them.
+- 6. 10.4–12.55 s: Then Tin turns to Win and asks him.
+  - Tin, to Win: "ถ้ายังงี้หมายความว่าทาง W-Group..."
+  - Tin, emotion from the script: 兴奋加码，期待确认.
+Camera: wide shot from a slightly low angle, 120 cm high, looking a little up at them, 35mm lens; a slow, steady truck sideways to the right across the whole shot; all three standing in the shot; the walnut wall and the easel of @Image1 soft behind them.
 
 Shot 3 — 12.55–16.0 s — THE DEAL · Win, Tin
 Picture, in this order:
-- 6. 12.55–13.0 s: Win holds out his right hand to Tin.
+- 7. 12.55–13.0 s: Win holds out his right hand to Tin.
   - Win, to Tin: "ครับ"
   - Win, emotion from the script: 沉稳笃定，一锤定音.
-- 7. 13.0–14.6 s: Tin grabs Win's hand and they shake hands firmly. Tin gives a soft, pleased laugh and turns his face to the camera, beaming, still shaking Win's hand.
-- 8. 14.6–16.0 s: A bright white camera flash goes off, and the picture freezes on the handshake, a still photo, until the end.
-Camera: MS two-shot of Win and Tin, side by side, shaking hands, 160 cm high, eye level, 50mm lens, locked-off; the office of @Image1 soft and blurred behind them.
+- 8. 13.0–14.6 s: Tin grabs Win's hand and they shake hands firmly. Tin gives a soft, pleased laugh and turns his face to the camera, beaming, still shaking Win's hand.
+- 9. 14.6–16.0 s: A bright white camera flash goes off, and the picture freezes on the handshake, a still photo, until the end.
+Camera: MS two-shot of Win and Tin, side by side, shaking hands, 160 cm high, eye level, 50mm lens, locked-off; behind them, only the large aquarium of @Image1, filling the whole background, soft and blurred.
 
 THE LAST FRAME
 A frozen still, just after a white camera flash: Win and Tin shaking hands, Tin beaming at the camera.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, TIN: "ชอบ ชอบมาก"
-2. Shot 2, @Audio1, TIN, to Win and Nuch: "สวรรค์สุวรรณภูมิ น้องนางหงส์คนนี้ ตรงกับตำนานของจีนเลย ผมซื้อเลยไอเดียนี้"
+2. Shot 2, @Audio1, TIN, to Win and Nuch: "สวรรค์สุวรรณภูมิ ผมซื้อเลยไอเดียนี้ น้องนางหงส์คนนี้ ตรงกับตำนานของจีนเลย"
 3. Shot 2, @Audio1, NUCH, to Tin: "ของไทยก็มีนะคะ"
-4. Shot 2, @Audio1, TIN, to Win: "ยิ่งซื้อเลยครับ ถ้ายังงี้หมายความว่าทาง W-Group..."
-5. Shot 3, @Audio1, WIN, to Tin: "ครับ"
+4. Shot 2, @Audio1, TIN, to Nuch: "ยิ่งซื้อเลยครับ"
+5. Shot 2, @Audio1, TIN, to Win: "ถ้ายังงี้หมายความว่าทาง W-Group..."
+6. Shot 3, @Audio1, WIN, to Tin: "ครับ"
 ```
 
 ## CHANGE LOG
@@ -88,3 +92,6 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A20/A4 ตำแหน่ง ซ้าย/กลาง/ขวา, หันข้าง, 3/4, หันมองกล้อง = user สั่ง
 - แก้ตามด่าน: A25 BEFORE ตัดชื่อวินออก ("watched a video")
 - เสียงอัปแล้ว `16ec9aee` · roles ตั้งแล้ว (เรฟ 7 + เสียง 1) · user "เอาตารางมาดูก่อน" → ยังไม่ขอราคา
+- v2 · user *"คัท 2 กว้าง กล้องต่ำนิดๆ"* → 120 cm "slightly low angle, looking a little up" · *"สวรรค์สุวรรณภูมิ ผมซื้อเลยไอเดียนี้ น้องนางหงส์คนนี้ ตรงกับตำนานของจีนเลย"* → แก้ลำดับบทพูดตามไฟล์ (ข้อ 3 + DIALOGUE) · *"ตอนพูด ยิ่งซื้อเลยครับ มองไปที่นุช แล้วค่อยหันไปหาวิน แล้วถาม"* → แยกข้อ 5 หันหานุช 9.3–10.4 / ข้อ 6 หันหาวิน 10.4–12.55 (ช่วงเงียบ 10.29–10.60) · *"คัท 3 bg blur เห็นแต่ตู้ปลา เต็มเฟรม"* → bg คัท 3 ตู้ปลาเต็มเฟรมเบลอ
+- v2b · เติม truck ที่ user ขอ ("กล้อง truck ช้าๆ ไม่ให้ง่วง") → "a slow, steady truck sideways to the right across the whole shot" แทน locked-off (เลือกกำหนดเอง ไม่ปล่อย SD เพราะช็อต 11 วิ ถ้า SD เลือก locked-off จะนิ่งทั้งช็อต)
+- ขอราคา v2b: 141.9 แต้ม · key sb04-20-v2b-q1-20261208 · quote caa1213e (หมดอายุ 07:25Z) · manifest/price_policy เปลี่ยนอีกรอบ (6eaade9c / ebe1a2a0)
