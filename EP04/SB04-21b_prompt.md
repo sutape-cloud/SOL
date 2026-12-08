@@ -88,3 +88,4 @@ DIALOGUE, IN THIS ORDER
 - v5 · user *"ตัด 惊疑 เหลือ 低声嘀咕 · "but no suspecious" แทน · ยิงเลย"* → แท็ก 低声嘀咕 · "but she only wonders about it a little" → "but not suspicious" (แก้สะกด)
 - ด่านยกเว้น: A8 "but not suspicious" = คำ user ตรงตัว · A17 低声嘀咕 = บท 487 ตัด 收住哭声 + 惊疑 ตาม user
 - ขอราคา v5: 53.3 · quote 3bfa37f3 · ยิง v5 (user "ยิงเลย"): run 6b0c3602 · 53.3 แต้ม
+- ผล v5 run 6b0c3602: เสร็จ 6.08 วิ · asset 733d3fe9 · shot_asset 0c22ea5d · ไฟล์ EP04/SB04-21b_V2.mp4 · ส่งลิงก์ (ไม่ตรวจเฟรมตามสั่ง)
