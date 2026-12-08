@@ -99,3 +99,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A23 "confident, swaggering" (ฝีเท้า) = user "เดินมาแบบมีมาด"
 - ขอราคา v4: 88.7 แต้ม · key sb04-21-v4-q1-20261208 · quote fb7aad06 (หมดอายุ 09:10Z)
 - ยิง v4 (user "ยิง"): run b97ba242 · 88.7 แต้ม
+- ผล v4 run b97ba242: เสร็จ 10.08 วิ · asset a13184ff · shot_asset 1b54942b · ไฟล์ EP04/SB04-21_V1.mp4 · ส่งลิงก์ (ไม่ตรวจเฟรมตามสั่ง)
