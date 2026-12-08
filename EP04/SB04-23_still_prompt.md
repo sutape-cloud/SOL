@@ -12,3 +12,15 @@ Each person 100% matches their own reference for the face, the hair, the body an
 
 - path จริง: ทิน `ref/3890ee82` (asset 7a7dcd42) · อลิซหน้า `ref/5b82f441` · ที่เหลือ `studio/mix_stages/<id>.png`
 - ขอราคา v1: 2.4 แต้ม (ปกติ 4.0 ลด 40%) · key sb04-23-still-v1b-20261208 · quote 8c6975df (หมดอายุ 18:27Z) · โฟลเดอร์ Default
+
+## v2 · user ส่งเฟรมหน้าห้องแต่งตัวมุมตรง *"จาก SB03-37i_V1 แต่เลื่อนกล้องไปขวา เอาโซฟาเดี่ยวที่หันหลังมากล้องออก"*
+image 1 = `EP04/refs/SB03-37i_V1_door_straight_user.jpg` → `ref/4a407961` (asset 00ee1c5e) · image 2 = ภาพนิ่งโซฟาแดด `72b74ce5` (แสงเหลือง) · image 3 = เฟรมสุดท้าย SB04-22 `ref/8189d06c` · image 4 ทิน `ref/3890ee82` · image 5/6 แจ็ค · image 7 อลิซหน้า `ref/5b82f441` · image 8 อลิซชุด `1cff7915` · image 9 กะเทย `f8d0e7d7`
+- อาร์มแชร์ที่หันหลังให้กล้อง = ที่นั่งผู้ช่วยชุด → เอาออกตาม user → ผู้ช่วยชุดไม่อยู่ในภาพ
+
+A still frame from a live-action Thai drama, 16:9. The place of image 1, looking straight at the walnut dressing-room door, with the camera moved a little to the right so the sofa corner sits more into the frame. The cream armchair in the front right, with its back to the camera, is gone. The people of image 1 are gone. The warm yellow late-morning light of image 2. Four people are in it, and no one else:
+- Tin (image 4), full shot, standing on his feet beside Juk's armchair, having just walked in from the left edge of the frame and stopped there.
+- Juk (image 5, image 6), sitting slumped in the cream armchair on the left of the sofa, exactly as in image 3.
+- The head makeup artist (image 9), sitting on the left half of the cream sofa, side-on or three-quarter, turned to look at Juk, holding the cream paper Chinese folding fan and fanning Juk.
+- Aoy (image 7, image 8), standing in front of the right half of the cream sofa, talking with Tin.
+Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
+- ขอราคา v2: 2.6 แต้ม (ปกติ 4.3 ลด 40%) · key sb04-23-still-v2a-20261208 · quote 87c98880 (หมดอายุ 18:37Z)
