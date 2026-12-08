@@ -22,7 +22,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy sits on the cream sofa with a sad look. Tin stands in front of everyone and has just said: "Everyone, big news."
 
 SCENE
-Tin, beaming, tells everyone that W-Group is coming in as his partner and that its chairman shook his hand himself, then turns to Juk. Aoy, hearing the name W-Group, is only a little surprised and murmurs it to herself, softly, a small aside.
+Tin, beaming, tells everyone that W-Group is coming in as his partner and that its chairman shook his hand himself, then turns to Juk. Aoy, hearing the name W-Group, murmurs it to herself, softly, because it feels vaguely familiar to her, but she only wonders about it a little.
 
 ACTIVE REFERENCES
 @Image1 — THE SUNLIT HALL CORRIDOR, ON THE FAR SIDE OF THE HALL, FACING THE SOFA CORNER WHERE AOY SITS. SEEN FROM AOY'S SEAT, THIS CORRIDOR IS WHAT LIES BEHIND TIN AND JUK. THIS REFERENCE IS THE BACKGROUND BEHIND TIN AND JUK: THE LONG CORRIDOR RUNNING AWAY INTO THE DISTANCE, THE TALL GLASS WINDOWS WITH SUNLIGHT POURING IN, AND THE STRIPES OF SUNLIGHT ACROSS THE WHITE MARBLE FLOOR.
@@ -37,17 +37,17 @@ ACTIVE REFERENCES
 SHOT-BY-SHOT
 Shot 1 — 0.0–6.0 s — W-GROUP · Tin, Aoy, Juk
 Picture, in this order:
-- 1. 0.0–4.5 s: Aoy, in the foreground on the right, looks at Tin, who stands and carries on speaking to the end, beaming. Juk stands beyond Aoy, on the right of the frame, side-on, looking at Tin.
+- 1. 0.0–4.5 s: Aoy, in the foreground on the right, seen from behind and a little to the side: only the line of her cheek and the tip of her nose show past her hair, her face toward the left of the frame, toward Tin, who stands and carries on speaking to the end, beaming. Juk stands beyond Aoy, on the right of the frame, side-on, looking at Tin.
   - Tin, to everyone: "W-Group จะเข้ามาร่วมทุนกับเรา ประธานของเขามาขอจับมือกับไอเองเลย"
   - Tin, emotion from the script: 得意洋洋，亢奋宣告.
-- 2. 4.5–4.6 s: As soon as Tin finishes, he turns to Juk. Aoy turns her head only a little, just enough that her cheek, the tip of her nose and the edge of one eye show past her hair; her face stays turned mostly away from the camera. The focus shifts to her before she speaks.
-- 3. 4.6–6.0 s: Aoy, only a little surprised, murmurs to herself, softly, a small aside. Tin, soft beyond her, is turned to Juk.
+- 2. 4.5–4.6 s: As soon as Tin finishes, he turns to Juk. The focus shifts to Aoy before she speaks.
+- 3. 4.6–6.0 s: Aoy murmurs to herself, softly; her face stays exactly where it was, toward the left of the frame. The name feels vaguely familiar to her, but she only wonders about it a little. Tin, soft beyond her, is turned to Juk.
   - Aoy, to herself: "W-Group"
   - Aoy, emotion: 低声惊疑嘀咕.
 Camera: MCU over Aoy's shoulder, 120 cm high, at her eye level as she sits, 50mm lens, locked-off; Aoy's shoulder and the back of her head on the right, out of focus while Tin speaks; Tin standing beyond her, in focus; this is the reverse angle, looking out from the sofa corner, so behind Tin and Juk is the sunlit corridor of @Image1: the long corridor running away into the distance, the tall glass windows with sunlight pouring in, the stripes of sunlight across the white marble floor; slightly soft, with its depth still clear.
 
 THE LAST FRAME
-MCU over Aoy's shoulder: Aoy, her head turned only a little, her cheek and the tip of her nose showing past her hair, in focus, murmuring "W-Group" to herself; Tin, soft beyond her, turned to Juk on the right.
+MCU over Aoy's shoulder: Aoy, seen from behind and a little to the side, the line of her cheek and the tip of her nose showing past her hair, her face toward the left of the frame, in focus, murmuring "W-Group" to herself; Tin, soft beyond her, turned to Juk on the right.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, TIN, to everyone: "W-Group จะเข้ามาร่วมทุนกับเรา ประธานของเขามาขอจับมือกับไอเองเลย"
@@ -81,3 +81,7 @@ DIALOGUE, IN THIS ORDER
 - ขอราคา v2: 53.3 แต้ม · key sb04-21b-v2-q1-20261208 · quote 6b0d8f87 (หมดอายุ 10:12Z) · เรฟ 7 + เสียง (ไม่มีเฟรม user เพราะรูปใหม่ขอราคาไม่ผ่าน)
 - v3 · user *"กลับทำบ็อกก่อน คัท 2 อะ ลองดูใหม่"* หลัง SB04-22 V1 bg ฝั่งทินผิด (SD วาดผนังวอลนัทเรียบแทนทางเดิน เพราะเขียนแค่ "soft and blurred") → @Image1 + Camera บรรยายสิ่งที่ต้องเห็นหลังทินกับแจ็ค: ทางเดินยาวลึก · หน้าต่างกระจกสูงแดดส่อง · แถบแดดบนพื้นหินอ่อน · "slightly soft, with its depth still clear" · แกน: ทินซ้าย แจ็คขวา (ตรง SB04-22)
 - ขอราคา v3: 53.3 แต้ม · key sb04-21b-v3-q1-20261208 · quote e4c57adc (หมดอายุ 11:25Z) · manifest เปลี่ยนเป็น 88e75e8b · ลองรูปใหม่ ff4e37e2 บน shot ทดสอบอีกรอบ → ยังโดนปัด
+- v4 · user *"ได้ แก้แล้วขอราคามา"* (ตัดคำว่าหัน: อลิซอยู่ท่าตามเฟรม user ตั้งแต่ต้น · พึมพำโดยหน้าไม่เปลี่ยนทิศ · ตัด "ตาเหลือบลง" ที่ผมเติมเอง ด่าน A1) · เหตุ: v1 SB04-21 + v1 SB04-21b สั่ง "turn" แล้วหันมองกล้องทั้งสองเทค
+- v4 · user *"พึมพำ w-group เพราะรู้สึกคุ้นๆกับคำนี้ แต่ไม่ได้สงสัยอะไรมากมาย"* → "because it feels vaguely familiar to her, but she only wonders about it a little" (SCENE + ข้อ 3) · ตัด "only a little surprised … a small aside"
+- ด่านยกเว้น: A23 "vaguely familiar / only wonders about it a little" = คำ user
+- ขอราคา v4: 53.3 แต้ม · key sb04-21b-v4-q1-20261208 · quote 4a3a7c67 (หมดอายุ 11:31Z)
