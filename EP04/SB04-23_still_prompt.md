@@ -46,3 +46,4 @@ A still frame from a live-action Thai drama, 16:9. The place of image 1, looking
 Juk and the head makeup artist are right in the middle between Tin and Aoy.
 Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 - ขอราคา v4: 2.6 แต้ม · key sb04-23-still-v4a-20261208 · quote 8373d5cc (หมดอายุ 18:46Z)
+- ยิง v4 (user "ยิง"): run f8974bf9 · 2.6 แต้ม → asset ea929a60 · `EP04/refs/SB04-23_still_v4.png`
