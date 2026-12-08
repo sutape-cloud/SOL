@@ -1,0 +1,68 @@
+# SB04-21b · ซ่อมคัท 2 ของ SB04-21 · ผ่านไหล่อลิซ MCU · ทินพูดต่อ "W-Group จะ…ไอเองเลย" · อลิซหันเกือบ side view พึมพำ "W-Group"
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 6 วิ
+
+## REFS
+| ref | Mix Stage | อะไร |
+|---|---|---|
+| @Image1 | `150d5ade` | ทางเดินแดด (user เจน) · bg หลังทิน (มุมกลับจากโซฟา) |
+| @Image2 | `1b11b860` | ทิน |
+| @Image3 / 4 | `a34d98fc` / `6bf2d2ca` | แจ็ค หน้า / ชีท |
+| @Image5 / 6 / 7 | `647d4b67` / `c87d5782` / `1cff7915` | อลิซ ไม่แต่งหน้า หน้าตรง / 3/4 / ชุด |
+| @Audio1 | `1d846cdb` | `SB04-21b_audio1_cut2.wav` = `SB04-21_audio1_user.wav` ตัดจาก 1.41 ถึงจบ · วางที่ 0.0 · ช่วงพูด: 0.10–4.46 ทิน (เงียบสั้น 1.94–2.15) · 4.60–5.56 อลิซ |
+
+## PROMPT
+```
+GLOBAL STYLE
+Live-action microdrama, 16:9. Real people, a real place, natural skin. One shot, 6 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Bright, warm sunshine comes in through the tall windows, exactly as in @Image1. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty, bare of makeup, and dry. Every person has two arms and two legs, natural and correct.
+
+LIP SYNC AND SOUND
+One voice file, played exactly once, at its own speed. @Audio1, from 0.0 s: Tin, then Aoy. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the quiet sound of the hall.
+
+BEFORE THIS VIDEO
+All of this has already happened before the first frame. Aoy sits on the cream sofa with a sad look. Tin stands in front of everyone and has just said: "Everyone, big news."
+
+SCENE
+Tin, beaming, tells everyone that W-Group is coming in as his partner and that its chairman shook his hand himself. Aoy, hearing the name W-Group, murmurs it to herself, softly, surprised.
+
+ACTIVE REFERENCES
+@Image1 — THE SUNLIT HALL CORRIDOR. THIS REFERENCE IS THE BACKGROUND BEHIND TIN AND JUK, SOFT AND BLURRED.
+@Image2 — TIN: Thai, the owner of the project. 100% matches the reference for his face, his body and his clothes, from the front and from behind.
+@Image3 — JUK: 28, Thai. 100% matches the reference, and @Image4 is the authority for what he is wearing today.
+@Image4 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image3.
+@Image5 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image7 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
+@Image6 — HER FACE FROM THREE-QUARTER VIEW. 100% matches the reference for her face.
+@Image7 — HER FULL BODY, FROM THE FRONT AND BEHIND. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image5 AND @Image6.
+@Audio1 — TIN'S VOICE, THEN AOY'S VOICE.
+
+SHOT-BY-SHOT
+Shot 1 — 0.0–6.0 s — W-GROUP · Tin, Aoy, Juk
+Picture, in this order:
+- 1. 0.0–4.5 s: Aoy, on the right, looks at Tin, who stands and carries on speaking to the end, beaming. Juk, on the right, side-on, looks at Tin.
+  - Tin, to everyone: "W-Group จะเข้ามาร่วมทุนกับเรา ประธานของเขามาขอจับมือกับไอเองเลย"
+  - Tin, emotion from the script: 得意洋洋，亢奋宣告.
+- 2. 4.2–4.6 s: Aoy turns her face almost to a side view; the focus shifts to her before she speaks.
+- 3. 4.6–6.0 s: Aoy murmurs to herself, softly, surprised.
+  - Aoy, to herself: "W-Group"
+  - Aoy, emotion: 低声惊疑嘀咕.
+Camera: MCU over Aoy's shoulder, 120 cm high, at her eye level as she sits, 50mm lens, locked-off; Aoy's shoulder and the back of her head on the right, out of focus while Tin speaks; Tin standing beyond her, in focus; the corridor of @Image1 soft and blurred behind Tin.
+
+THE LAST FRAME
+MCU over Aoy's shoulder: Aoy's face almost in side view, in focus, murmuring "W-Group" to herself; Tin soft beyond her.
+
+DIALOGUE, IN THIS ORDER
+1. Shot 1, @Audio1, TIN, to everyone: "W-Group จะเข้ามาร่วมทุนกับเรา ประธานของเขามาขอจับมือกับไอเองเลย"
+2. Shot 1, @Audio1, AOY, to herself: "W-Group"
+```
+
+## CHANGE LOG
+- v1 · ก๊อปจาก `SB04-21_prompt.md` คัท 2 แล้วแก้ทับ · user *"ตัดออก ยิงใหม่เฉพาะคัท 2"*
+- แก้จาก SB04-21 V1: (1) อลิซหันมองกล้อง ← ผมแปล "หันหน้ามา เกือบๆ sideview" ผิดเป็น "toward the camera" → แปลตรงตัว "turns her face almost to a side view; the focus shifts to her before she speaks" (2) bg หลังทินเป็นมุมโซฟา (ผิด มุมกลับ) → ทางเดินแดด `150d5ade` (3) แท็กอลิซตัด 收住哭声 ตาม user เหลือ 低声惊疑嘀咕
+- แปลตรงตัวจาก user: "ผ่านไหล่อลิซ อยู่ขวามองไปที่ทินที่ยืนพูดต่อจนจบ" → "Aoy, on the right, looks at Tin, who stands and carries on speaking to the end" · "แจ็คอยู่ขวาหันข้างมองทิน" → "Juk, on the right, side-on, looks at Tin" · "อลิซหันมาพึมพำกับตัวเอง (พูดเบาๆ) … แปลกใจ" → "Aoy murmurs to herself, softly, surprised" · "MCU" → MCU
+- เสียง: ตัดไฟล์เดิมจาก 1.41 (ช่วงเงียบ 1.31–1.51) → ทินพูด 0.10 = แอค 0.1 ตามโน้ต
+- ไม่ใส่ภาพนิ่งโซฟา `72b74ce5` กัน SD เอามาเป็น bg
+- ด่านยกเว้น: A8 nobody overacts = เหมือนบ็อกก่อน
+- ด่านยกเว้น: A16 AOY/JUK บรรทัดทะเบียนเดิม (แบบ SB04-14)
+- ด่านยกเว้น: A17 得意洋洋，亢奋宣告 = บท 485 · 低声惊疑嘀咕 = บท 487 ตัด 收住哭声 ตาม user
+- ด่านยกเว้น: A20/A4 ขวา/หันข้าง/มองทิน/ผ่านไหล่ = user สั่ง · A23 "softly, surprised" = user "พูดเบาๆ … แปลกใจ"
+- ด่านยกเว้น: A23 "sad look" = user (SB04-21 v2) "อลิซทำทีเศร้าๆ"
+- ขอราคา v1: 53.3 แต้ม · key sb04-21b-v1-q1-20261208 · quote 8ee555ed (หมดอายุ 09:44Z) · เรฟ 7 + เสียง `1d846cdb`
