@@ -22,10 +22,10 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy sits on the cream sofa with a sad look. Tin stands in front of everyone and has just said: "Everyone, big news."
 
 SCENE
-Tin, beaming, tells everyone that W-Group is coming in as his partner and that its chairman shook his hand himself. Aoy, hearing the name W-Group, murmurs it to herself, softly, surprised.
+Tin, beaming, tells everyone that W-Group is coming in as his partner and that its chairman shook his hand himself, then turns to Juk. Aoy, hearing the name W-Group, is only a little surprised and murmurs it to herself, softly, a small aside.
 
 ACTIVE REFERENCES
-@Image1 — THE SUNLIT HALL CORRIDOR. THIS REFERENCE IS THE BACKGROUND BEHIND TIN AND JUK, SOFT AND BLURRED.
+@Image1 — THE SUNLIT HALL CORRIDOR, ON THE FAR SIDE OF THE HALL, FACING THE SOFA CORNER WHERE AOY SITS. SEEN FROM AOY'S SEAT, THIS CORRIDOR IS WHAT LIES BEHIND TIN AND JUK. THIS REFERENCE IS THE BACKGROUND BEHIND TIN AND JUK, SOFT AND BLURRED.
 @Image2 — TIN: Thai, the owner of the project. 100% matches the reference for his face, his body and his clothes, from the front and from behind.
 @Image3 — JUK: 28, Thai. 100% matches the reference, and @Image4 is the authority for what he is wearing today.
 @Image4 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image3.
@@ -37,17 +37,17 @@ ACTIVE REFERENCES
 SHOT-BY-SHOT
 Shot 1 — 0.0–6.0 s — W-GROUP · Tin, Aoy, Juk
 Picture, in this order:
-- 1. 0.0–4.5 s: Aoy, on the right, looks at Tin, who stands and carries on speaking to the end, beaming. Juk, on the right, side-on, looks at Tin.
+- 1. 0.0–4.5 s: Aoy, in the foreground on the right, looks at Tin, who stands and carries on speaking to the end, beaming. Juk stands beyond Aoy, on the right of the frame, side-on, looking at Tin.
   - Tin, to everyone: "W-Group จะเข้ามาร่วมทุนกับเรา ประธานของเขามาขอจับมือกับไอเองเลย"
   - Tin, emotion from the script: 得意洋洋，亢奋宣告.
-- 2. 4.2–4.6 s: Aoy turns her face almost to a side view; the focus shifts to her before she speaks.
-- 3. 4.6–6.0 s: Aoy murmurs to herself, softly, surprised.
+- 2. 4.5–4.6 s: As soon as Tin finishes, he turns to Juk. Aoy turns her head only a little, just enough that her cheek, the tip of her nose and the edge of one eye show past her hair; her face stays turned mostly away from the camera. The focus shifts to her before she speaks.
+- 3. 4.6–6.0 s: Aoy, only a little surprised, murmurs to herself, softly, a small aside. Tin, soft beyond her, is turned to Juk.
   - Aoy, to herself: "W-Group"
   - Aoy, emotion: 低声惊疑嘀咕.
-Camera: MCU over Aoy's shoulder, 120 cm high, at her eye level as she sits, 50mm lens, locked-off; Aoy's shoulder and the back of her head on the right, out of focus while Tin speaks; Tin standing beyond her, in focus; the corridor of @Image1 soft and blurred behind Tin.
+Camera: MCU over Aoy's shoulder, 120 cm high, at her eye level as she sits, 50mm lens, locked-off; Aoy's shoulder and the back of her head on the right, out of focus while Tin speaks; Tin standing beyond her, in focus; this is the reverse angle, looking out from the sofa corner, so behind Tin and Juk is the sunlit corridor of @Image1, soft and blurred.
 
 THE LAST FRAME
-MCU over Aoy's shoulder: Aoy's face almost in side view, in focus, murmuring "W-Group" to herself; Tin soft beyond her.
+MCU over Aoy's shoulder: Aoy, her head turned only a little, her cheek and the tip of her nose showing past her hair, in focus, murmuring "W-Group" to herself; Tin, soft beyond her, turned to Juk on the right.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, TIN, to everyone: "W-Group จะเข้ามาร่วมทุนกับเรา ประธานของเขามาขอจับมือกับไอเองเลย"
@@ -72,3 +72,10 @@ DIALOGUE, IN THIS ORDER
   - ✗ อลิซ 4.0+ หันมาเกือบหน้าตรง มองเข้าเลนส์ ไม่ใช่ side view (ผิดซ้ำ)
   - ✗ แจ็คยืนซ้ายเฟรม (สั่งขวา)
   - ✓ ผ่านไหล่อลิซขวา · ✓ ชิฟโฟกัส 4.0 · ✓ bg ทางเดินแดดอุ่น · เสียงเงียบสั้น 1.82–2.00 ตรงไฟล์ (1.94–2.15)
+- v2 · user ส่งเฟรม (`refs/SB04-21b_aoy_turn_user.jpg`) *"ให้อลิซหันหน้ามาแค่ตามภาพนี้พอ อย่ามากกว่านี้ และหันตอนทินพูดจบ (เทคก่อนเริ่มหันตั้งแต่ยังพูดไม่จบ)"* → อัปเป็นเรฟ `0d4ffb62` แต่ขอราคาไม่ผ่าน (quote_request_rejected เหมือนรูปใหม่ทุกใบ) → เขียนเป็นข้อความแทนตามภาพ: หันนิดเดียว เห็นแก้ม ปลายจมูก ขอบตาข้างเดียว พ้นผม · หันหลังทินพูดจบ (4.5)
+- v2 · user *"อลิซแค่แปลกใจนิดๆ เลยพึมพำกับตัวเอง ตอนนี้ SD มันตีความเป็นเรื่องใหญ่"* → "only a little surprised … a small aside" ใน SCENE + ข้อ 3
+- v2 · user *"พอพูดจบทินหันไปหาแจ็ค ไม่ใช่มองอลิซค้าง"* → ข้อ 2–3 + LAST FRAME ทินหันไปหาแจ็ค
+- v2 · แจ็คขวาตามเฟรม user ("beyond Aoy, on the right of the frame")
+- v2 · user *"บอก sd เรื่องเปลี่ยน bg ด้วย"* → @Image1 + Camera: บอกว่าเป็นมุมกลับ มองออกจากมุมโซฟา ด้านหลังทินกับแจ็คคือทางเดินแดด
+- ด่านยกเว้น: A20 "on the right of the frame" (แจ็ค) = เฟรม user · A23 "a little surprised / small aside" = user "แค่แปลกใจนิดๆ" · A4 "looks at Tin" = user
+- ขอราคา v2: 53.3 แต้ม · key sb04-21b-v2-q1-20261208 · quote 6b0d8f87 (หมดอายุ 10:12Z) · เรฟ 7 + เสียง (ไม่มีเฟรม user เพราะรูปใหม่ขอราคาไม่ผ่าน)
