@@ -18,7 +18,7 @@ GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 10 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Bright, warm sunshine comes in through the tall windows, exactly as in @Image1. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty, bare of makeup, and dry: her tears are over, she only keeps up a sad look. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file, played exactly once, at its own speed. @Audio1, from 2.4 s: Tin, then Aoy. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the real sound of the hall: Juk's low murmur into his phone in Shot 1, the flutter of the fan, Tin's footsteps on the marble.
+One voice file, played exactly once, at its own speed. @Audio1, from 2.4 s: Tin, then Aoy. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the real sound of the hall: from the very first frame, Tin's confident, swaggering footsteps on the marble, coming closer; Juk's low murmur into his phone in Shot 1; the flutter of the fan.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy has been crying in the sofa corner over her missing uncle; the styling team is still looking after her.
@@ -27,7 +27,7 @@ SCENE
 Juk paces in front of the sofa corner, on the phone, still hunting for the missing uncle. Tin arrives, a different man from a moment ago: beaming, striding, bursting with news. Juk hurries his phone away. Tin announces that W-Group is coming in as his partner and that its chairman shook his hand himself. Aoy, hearing the name W-Group, drops her sad look and murmurs it to herself, surprised.
 
 ACTIVE REFERENCES
-@Image1 — THE SOFA CORNER OF THE HALL IN THE SUN, WITH AOY AND THE STYLING TEAM SITTING IN IT. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE, THE LIGHT, WHERE EACH OF THEM SITS AND THE CREAM PAPER CHINESE FOLDING FAN; THE CAMERA ANGLE OF EACH SHOT IS GIVEN IN THAT SHOT.
+@Image1 — THE SOFA CORNER OF THE HALL IN THE SUN, WITH AOY AND THE STYLING TEAM SITTING IN IT. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE, THE LIGHT, WHERE EACH OF THEM SITS AND THE CREAM PAPER CHINESE FOLDING FAN; SHOT 1 STARTS FRAMED EXACTLY AS THIS REFERENCE.
 @Image2 — TIN: Thai, the owner of the project. 100% matches the reference for his face, his body and his clothes, from the front and from behind.
 @Image3 — JUK: 28, Thai. 100% matches the reference, and @Image4 is the authority for what he is wearing today.
 @Image4 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image3.
@@ -46,11 +46,11 @@ Shot 1 — 0.0–3.8 s — BIG NEWS · Juk, Tin, Aoy, the hair stylist, the head
 Picture, in this order:
 - 1. 0.0–1.6 s: In front of the sofa corner, Juk walks from right to left, two or three steps in front of them, side-on to the camera, talking quietly on his phone. Behind him, Aoy keeps up a sad look while the head makeup artist fans her.
 - 2. 1.6–2.0 s: On the left, in front of the hair stylist's armchair, Juk turns toward the camera, sees Tin coming, and quickly slips his phone into his pocket.
-- 3. 1.8–2.3 s: Tin strides into the frame from its bottom edge, his back to the camera, and stops in the lower half, in the centre, by 2.3 s.
+- 3. 1.8–2.3 s: Tin strides into the frame from its bottom edge, his back to the camera, and stops in the lower half, in the centre, by 2.3 s: an MS of Tin from behind, in front of everyone.
 - 4. 2.4–3.8 s: Tin, facing them all, beaming, speaks at 2.4 s.
   - Tin, to everyone: "ทุกคน ข่าวใหญ่"
   - Tin, emotion from the script: 得意洋洋，亢奋宣告.
-Camera: high angle, from above and behind the spot where Tin walks in, looking down over the open marble floor in front of the sofa corner, so that the floor fills the lower half of the frame and the sofa corner sits in the upper half; a higher camera position than @Image1; 35mm lens; a slow crane down across the whole shot, ending a little above eye level.
+Camera: starts at eye level, framed exactly as @Image1; a slow crane up across the whole shot, rising and tilting down to open up the marble floor in front of the sofa corner, so that by 2.3 s the floor fills the lower half of the frame for Tin to step into, and the sofa corner sits in the upper half; 35mm lens.
 
 Shot 2 — 3.8–10.0 s — W-GROUP · Tin, Aoy, Juk
 Picture, in this order:
@@ -95,3 +95,6 @@ DIALOGUE, IN THIS ORDER
 - v3 · user *"กล้องมุมสูงนะ ไม่ใช่ภาพตามเรฟตรงๆ ไม่งั้นทินจะเข้าเฟรมล่างกลางไม่ได้"* → กล้องสูงจากด้านหลังจุดที่ทินเดินเข้า มองลงพื้นหน้ามุมโซฟา พื้นกินครึ่งล่างเฟรม มุมโซฟาครึ่งบน · @Image1 เปลี่ยนเป็น "authority ของสถานที่/แสง/ที่นั่ง · มุมกล้องบอกในแต่ละช็อต" (เลิก "THIS REFERENCE IS THE BACKGROUND")
 - v3 · หัวช็อต 1 เติมช่างทำผม · BEFORE/SCENE เลิกใช้ "still crying"/"stops crying" ให้ตรงกับหน้าแห้ง
 - ขอราคา v3: 88.7 แต้ม · key sb04-21-v3-q1-20261208 · quote 03160376 (หมดอายุ 09:00Z)
+- v4 · user *"หรือจะแก้เป็น จากภาพระดับสายตาในเรฟ กล้องเครนขึ้นช้าๆเปิดพื้นที่ให้ทินเข้าเฟรมมาหยุดเป็น MS หันหลังให้กล้อง? มีเสียงผีเท้าที่เดินมาแบบมีมาด ตั้งแต่เฟรมแรก"* → กล้องคัท 1: เริ่มระดับสายตาตาม @Image1 เครนขึ้นช้าๆ เงยลงเปิดพื้น · ทินหยุดเป็น MS ด้านหลัง · เสียงฝีเท้ามีมาดตั้งแต่เฟรมแรก · @Image1 กลับเป็น "SHOT 1 STARTS FRAMED EXACTLY AS THIS REFERENCE"
+- ด่านยกเว้น: A23 "confident, swaggering" (ฝีเท้า) = user "เดินมาแบบมีมาด"
+- ขอราคา v4: 88.7 แต้ม · key sb04-21-v4-q1-20261208 · quote fb7aad06 (หมดอายุ 09:10Z)
