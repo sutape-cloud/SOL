@@ -35,3 +35,14 @@ A still frame from a live-action Thai drama, 16:9. The place of image 1, looking
 - Aoy (image 7, image 8), standing in front of the right half of the cream sofa, talking with Tin.
 Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 - ขอราคา v3: 2.6 แต้ม · key sb04-23-still-v3a-20261208 · quote a79db17f (หมดอายุ 18:43Z)
+
+## v4 · user *"ในทินยืนบังที่จับประตูห้องแต่งตัวละกัน แจ็ค+กะเทย จะอยู่กลางระหว่าง ทินกับอลิซพอดี"* → ทิน "his body covering the door handle" (แทน "where the man in the dark suit stands … or one step further to the right") · เพิ่ม "Juk and the head makeup artist are right in the middle between Tin and Aoy."
+
+A still frame from a live-action Thai drama, 16:9. The place of image 1, looking straight at the walnut dressing-room door, with the camera moved a little to the right so the sofa corner sits more into the frame. The cream armchair in the front right, with its back to the camera, is gone. The people of image 1 are gone. The warm yellow late-morning light of image 2. Four people are in it, and no one else:
+- Tin (image 4), full shot, standing in front of the walnut dressing-room door, his body covering the door handle; he has just walked in from the left edge of the frame and stopped there. He stands nearer the camera than Juk, on a different plane, but not as near the camera as in image 1.
+- Juk (image 5, image 6), sitting slumped in the cream armchair on the left of the sofa, his head resting back, exactly as in image 3.
+- The head makeup artist (image 9), perched on the very edge of the cream sofa, twisting his body round toward Juk, so his face is turned toward Juk and away from the camera; holding the cream paper Chinese folding fan and fanning Juk.
+- Aoy (image 7, image 8), standing in front of the right half of the cream sofa, talking with Tin.
+Juk and the head makeup artist are right in the middle between Tin and Aoy.
+Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
+- ขอราคา v4: 2.6 แต้ม · key sb04-23-still-v4a-20261208 · quote 8373d5cc (หมดอายุ 18:46Z)
