@@ -118,3 +118,4 @@ DIALOGUE, IN THIS ORDER
 - v3 (ต่อ) · ตัด "as if" (ด่านคำคลุมเครือ) · เหตุผลที่ user อธิบาย "เปลี่ยนธีมคือของที่ทำมา ยกเลิกหมด ค่าชุด ค่าออกแบบ เจ๊ง" → SCENE: "the new theme means everything he has already made is cancelled: the costumes, the design work, all of it money lost"
 - ขอราคา v3: 141.9 แต้ม · key sb04-22-v3-q1-20261208 · quote d0118236 (หมดอายุ 11:09Z)
 - ยิง v3 (user "ยิง"): run b008df45 · 141.9 แต้ม
+- ผล v3 run b008df45: เสร็จ 16.06 วิ · asset 52b7c8d7 · shot_asset b3571d10 · ไฟล์ EP04/SB04-22_V1.mp4 · ส่งลิงก์ (ไม่ตรวจเฟรมตามสั่ง)
