@@ -1,5 +1,5 @@
 # SB04-21 · ซีน 3-11 หน้าห้องแต่งตัว · แจ็คคุยโทรศัพท์เดินไปมา · ทินเข้ามา "ทุกคน ข่าวใหญ่" · อลิซ "W-Group"
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 11 วิ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 10 วิ
 
 ## REFS
 | ref | Mix Stage | อะไร |
@@ -10,15 +10,15 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image5 / 6 / 7 | `647d4b67` / `c87d5782` / `1cff7915` | อลิซ ไม่แต่งหน้า หน้าตรง / 3/4 / ชุด |
 | @Image8 | `f8d0e7d7` | กะเทย หัวหน้าช่างแต่งหน้า |
 | @Image9 | `73e53ff2` | ST-01 ช่างทำผม (บน · ไม่อยู่ในบ็อกนี้) + ST-02 ผู้ช่วยชุด (ล่าง) |
-| @Audio1 | `18912dee` | `SB04-21_audio1_user.wav` 6.97 วิ · วางที่ 3.0 · ช่วงพูด (−35 dB): 0.00–0.46 · 0.69–1.31 · 1.51–3.35 · 3.56–5.87 · 6.00–6.97 |
+| @Audio1 | `18912dee` | `SB04-21_audio1_user.wav` 6.97 วิ · วางที่ 2.4 · ช่วงพูด (−35 dB): 0.00–0.46 · 0.69–1.31 · 1.51–3.35 · 3.56–5.87 · 6.00–6.97 |
 
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 11 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Bright, warm sunshine comes in through the tall windows, exactly as in @Image1. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty, bare of makeup. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 10 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Bright, warm sunshine comes in through the tall windows, exactly as in @Image1. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty, bare of makeup, and dry: her tears are over, she only keeps up a sad look. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file, played exactly once, at its own speed. @Audio1, from 3.0 s: Tin, then Aoy. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the real sound of the hall: Juk's low murmur into his phone in Shot 1, Aoy's soft sniffles, the flutter of the fan, Tin's footsteps on the marble.
+One voice file, played exactly once, at its own speed. @Audio1, from 2.4 s: Tin, then Aoy. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise only the real sound of the hall: Juk's low murmur into his phone in Shot 1, the flutter of the fan, Tin's footsteps on the marble.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy is still crying in the sofa corner, worried about her missing uncle; the styling team is still looking after her.
@@ -39,31 +39,32 @@ ACTIVE REFERENCES
 @Audio1 — TIN'S VOICE, THEN AOY'S VOICE.
 
 WHERE EVERYONE IS
-In the sofa corner of @Image1: the cream armchair on the left is empty; the head makeup artist sits on the left half of the cream sofa, fanning Aoy with the cream paper fan; Aoy sits on the right half, crying softly; the wardrobe assistant sits in the cream armchair on the right, holding a box of tissues. Juk is on his feet in front of them.
+In the sofa corner of @Image1: the cream armchair on the left is empty; the head makeup artist sits on the left half of the cream sofa, fanning Aoy with the cream paper fan; Aoy sits on the right half, keeping up a sad look; the wardrobe assistant sits in the cream armchair on the right, holding a box of tissues. Juk is on his feet in front of them.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–4.4 s — BIG NEWS · Juk, Tin, Aoy, the head makeup artist, the wardrobe assistant
+Shot 1 — 0.0–3.8 s — BIG NEWS · Juk, Tin, Aoy, the head makeup artist, the wardrobe assistant
 Picture, in this order:
-- 1. 0.0–2.2 s: In front of the sofa corner, Juk paces from left to right and back to the left, side-on to the camera, talking quietly on his phone. Behind him, Aoy cries softly while the head makeup artist fans her.
-- 2. 2.2–2.6 s: Juk turns toward the camera, sees Tin coming, and quickly slips his phone into his pocket.
-- 3. 2.4–3.0 s: Tin strides into the frame from its bottom edge, his back to the camera, and stops in the lower half, in the centre, by 3.0 s.
-- 4. 3.0–4.4 s: Tin, facing them all, beaming, speaks at once.
+- 1. 0.0–1.6 s: In front of the sofa corner, Juk walks from right to left, side-on to the camera, talking quietly on his phone. Behind him, Aoy keeps up a sad look while the head makeup artist fans her.
+- 2. 1.6–2.0 s: On the left, by the empty armchair, Juk turns toward the camera, sees Tin coming, and quickly slips his phone into his pocket.
+- 3. 1.8–2.3 s: Tin strides into the frame from its bottom edge, his back to the camera, and stops in the lower half, in the centre, by 2.3 s.
+- 4. 2.4–3.8 s: Tin, facing them all, beaming, speaks at 2.4 s.
   - Tin, to everyone: "ทุกคน ข่าวใหญ่"
   - Tin, emotion from the script: 得意洋洋，亢奋宣告.
 Camera: high angle, looking down on the sofa corner of @Image1, 35mm lens; a slow crane down across the whole shot, ending a little above eye level.
 
-Shot 2 — 4.4–11.0 s — W-GROUP · Tin, Aoy, Juk
+Shot 2 — 3.8–10.0 s — W-GROUP · Tin, Aoy, Juk
 Picture, in this order:
-- 5. 4.4–8.9 s: Tin, standing, carries on, beaming. Juk stands on the right, side-on, watching Tin.
+- 5. 3.8–8.0 s: Tin, standing, in focus, carries on, beaming. Juk stands on the right, side-on, watching Tin.
   - Tin, to everyone: "W-Group จะเข้ามาร่วมทุนกับเรา ประธานของเขามาขอจับมือกับไอเองเลย"
   - Tin, emotion from the script: 得意洋洋，亢奋宣告.
-- 6. 9.0–11.0 s: Aoy stops crying, turns her face a little away, and murmurs to herself, very softly.
+- 6. 8.0–8.4 s: Aoy turns her face toward the camera, almost into profile, and the focus shifts from Tin to her.
+- 7. 8.4–10.0 s: In focus now, Aoy drops the sad look and murmurs to herself, very softly.
   - Aoy, to herself: "W-Group"
   - Aoy, emotion from the script: 收住哭声，低声惊疑嘀咕.
-Camera: over Aoy's shoulder, Aoy on the right, her shoulder and the back of her head soft and out of focus as she sits; Tin standing in focus, beyond her; 120 cm high, at her eye level as she sits, 50mm lens, locked-off; the hall of @Image1 soft behind Tin.
+Camera: MCU over Aoy's shoulder, Aoy on the right, her shoulder and the back of her head close to the lens, out of focus while Tin speaks; Tin standing beyond her, in focus; 120 cm high, at her eye level as she sits, 50mm lens, locked-off; the hall of @Image1 soft behind Tin; at 8.0 s the focus pulls to Aoy as she turns.
 
 THE LAST FRAME
-Over Aoy's shoulder: Aoy, turned a little away, murmuring "W-Group" to herself, surprised; Tin beaming beyond her; Juk on the right.
+MCU over Aoy's shoulder: Aoy, almost in profile, in focus, murmuring "W-Group" to herself, surprised; Tin soft beyond her.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, TIN, to everyone: "ทุกคน ข่าวใหญ่"
@@ -83,3 +84,9 @@ DIALOGUE, IN THIS ORDER
 - แก้ตามด่าน: A25 หัวช็อต 1 ระบุชื่อทุกคนที่อยู่ในช็อต (อลิซอยู่ในคัท 1 จริง)
 - ด่านยกเว้น: A23 "crying"/"crying softly"/"stops crying" = บท 478 "อลิซยังนั่งร้องไห้อยู่ที่เดิม" + แท็ก 收住哭声 · "quietly"/"softly" = user "พูดเบาๆ"
 - เสียงอัปแล้ว `18912dee` · roles ตั้งแล้ว (เรฟ 9 + เสียง 1) · ส่งตารางให้ user ดูก่อนขอราคา
+- v2 · user *"แจ็คเดินจากขวาไปซ้ายพอ พอดีเห็นทิน ตอนอยู่ซ้ายเฟรมใกล้ๆโซฟาที่ว่าง"* → ข้อ 1–2 เดินขวา→ซ้ายครั้งเดียว เห็นทินตอนอยู่ข้างเก้าอี้ว่างซ้าย
+- v2 · user *"อลิซทำทีเศร้าๆ แต่หน้าไม่มีน้ำตานองแล้วนะ"* → GLOBAL + WHERE + ข้อ 1: หน้าแห้ง ทำทีเศร้า (เลิกใช้ crying)
+- v2 · user *"ทินพูดเริ่มพูด 2.4 เลย คัทแรกไม่น่ายาว 4.4"* → @Audio1 วางที่ 2.4 · ทินเข้าเฟรม 1.8 หยุด 2.3 พูด 2.4 · คัท 1 จบ 3.8 (ช่วงเงียบในไฟล์ 1.31–1.51 → 3.71–3.91) · ทินไลน์ 2 → 3.91–8.27 · อลิซ 8.40–9.37 · 11 → 10 วิ
+- v2 · user *"คัท 2 ผ่านไหล่อลิซ MCU นะ พอหันหน้ามา เกือบๆ sideview ชิฟโฟกัสมาที่นางก่อนพูด"* → MCU ผ่านไหล่ · 8.0–8.4 อลิซหันเกือบ profile โฟกัสดึงจากทินมาที่อลิซ · 8.4 พึมพำ
+- v2 · ตัด "Aoy's soft sniffles" ในเสียง (หน้าแห้ง เลิกร้องแล้ว)
+- v2 · user *"ช่างทำผม นั่งอยู่ตามเรฟ ไม่ต้องตัดออก"* ⚠️ ขัดกับ "เอาผู้หญิงซ้ายสุดออก ให้เก้าอี้ซ้ายว่าง" (ผู้หญิงซ้ายสุดในภาพนิ่ง = ช่างทำผม ST-01) → ถาม user ก่อนแก้ · ยังไม่ขอราคา
