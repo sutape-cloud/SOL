@@ -117,3 +117,4 @@ DIALOGUE, IN THIS ORDER
 - v3 · user *"ไม่ใช่หงอสิ แต่เป็น หมดแรง ทุกอย่างพัง"* → คัท 5 แจ็ค "drained of all his strength, as if everything has fallen apart" · ด่านยกเว้น: A23 = คำ user
 - v3 (ต่อ) · ตัด "as if" (ด่านคำคลุมเครือ) · เหตุผลที่ user อธิบาย "เปลี่ยนธีมคือของที่ทำมา ยกเลิกหมด ค่าชุด ค่าออกแบบ เจ๊ง" → SCENE: "the new theme means everything he has already made is cancelled: the costumes, the design work, all of it money lost"
 - ขอราคา v3: 141.9 แต้ม · key sb04-22-v3-q1-20261208 · quote d0118236 (หมดอายุ 11:09Z)
+- ยิง v3 (user "ยิง"): run b008df45 · 141.9 แต้ม
