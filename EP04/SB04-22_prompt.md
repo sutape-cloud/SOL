@@ -25,7 +25,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. In the sunlit hall, Tin has just told everyone the big news: W-Group is coming in as his partner. Juk stands in front of Tin.
 
 SCENE
-Juk congratulates Tin and asks about the launch event. Tin tells him to postpone it. Juk says that he can't claim his expenses; Tin threatens him, then tells him about W-Group's new theme. Juk staggers back and sits down at the end of the sofa, and the head makeup artist turns the fan to him.
+Juk congratulates Tin and asks about the launch event. Tin tells him to postpone it. Juk says that he can't claim his expenses; Tin threatens him, then tells him about W-Group's new theme. For Juk, the new theme means everything he has already made is cancelled: the costumes, the design work, all of it money lost. Juk staggers back and sits down at the end of the sofa, and the head makeup artist turns the fan to him.
 
 ACTIVE REFERENCES
 @Image1 — THE SOFA CORNER OF THE HALL IN THE SUN: THE WALNUT WALL PANELS WITH THIN BRASS LINES, THE WALNUT DRESSING-ROOM DOOR ON THE LEFT, THE CREAM SOFA AND ARMCHAIRS, AND WHERE EACH OF THE STYLING TEAM AND AOY SITS. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE, THE LIGHT AND THE CREAM PAPER CHINESE FOLDING FAN.
@@ -82,7 +82,7 @@ Picture, in this order:
   - Tin, to Juk: "ไอชอบมากๆ"
   - Tin, emotion from the script: 兴奋.
 - 2. 14.2–15.0 s: As Juk steps back, the hair stylist, the woman with her hair in a bun, gets up and moves out of the frame on the right.
-- 3. 15.0–16.0 s: Juk staggers down and sits at the end of the cream sofa, next to the head makeup artist, who turns the cream paper fan away from Aoy and fans Juk instead.
+- 3. 15.0–16.0 s: Juk, drained of all his strength, everything fallen apart, staggers down and sits at the end of the cream sofa, next to the head makeup artist, who turns the cream paper fan away from Aoy and fans Juk instead.
 Camera: the same framing as Shot 1 at the start; the camera pans with Juk as he goes to sit.
 
 THE LAST FRAME
@@ -114,3 +114,6 @@ DIALOGUE, IN THIS ORDER
 - v2 · user *"ฝั่งแจ็คตอนถอยต้องให้ สาวมวยผมลุกหลบออกขวาเฟรมไป"* → "the hair stylist, the woman with her hair in a bun, gets up and moves out of the frame on the right"
 - ด่านยกเว้น: A24 "moves out of the frame on the right" = user "ลุกหลบออกขวาเฟรมไป"
 - ขอราคา v2: 141.9 แต้ม · key sb04-22-v2-q1-20261208 · quote 3b095083 (หมดอายุ 11:04Z) · เรฟ 10 + เสียง
+- v3 · user *"ไม่ใช่หงอสิ แต่เป็น หมดแรง ทุกอย่างพัง"* → คัท 5 แจ็ค "drained of all his strength, as if everything has fallen apart" · ด่านยกเว้น: A23 = คำ user
+- v3 (ต่อ) · ตัด "as if" (ด่านคำคลุมเครือ) · เหตุผลที่ user อธิบาย "เปลี่ยนธีมคือของที่ทำมา ยกเลิกหมด ค่าชุด ค่าออกแบบ เจ๊ง" → SCENE: "the new theme means everything he has already made is cancelled: the costumes, the design work, all of it money lost"
+- ขอราคา v3: 141.9 แต้ม · key sb04-22-v3-q1-20261208 · quote d0118236 (หมดอายุ 11:09Z)
