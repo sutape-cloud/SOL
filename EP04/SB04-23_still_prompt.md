@@ -24,3 +24,14 @@ A still frame from a live-action Thai drama, 16:9. The place of image 1, looking
 - Aoy (image 7, image 8), standing in front of the right half of the cream sofa, talking with Tin.
 Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 - ขอราคา v2: 2.6 แต้ม (ปกติ 4.3 ลด 40%) · key sb04-23-still-v2a-20261208 · quote 87c98880 (หมดอายุ 18:37Z)
+
+## v3 · user *"กะเทยต้องนั่งตูดแตะขอบโซฟานะ จะได้ต้องบิดตัวหันไปหาแจ็คที่หัวพิงโซฟา เพื่อไม่เห็นหน้าเด่นในกล้อง · ทินเดินมาหยุดตรงหน้าประตูห้องแต่งตัวแบบรูปนี้เลย หรือก้าวไปขวาอีก 1 ก้าวพอ ยืนใกล้กล้องกว่าแจ็คนะ คนละระนาบกัน แต่ไม่ใกล้กล้องแบบในเรฟรูปนี้"*
+- แปลตรงตัว: กะเทย "perched on the very edge of the cream sofa, twisting his body round toward Juk, whose head rests back against the chair, so his face is turned away and stays out of prominence for the camera" · ทิน "stopped in front of the dressing-room door, exactly where the man in the dark suit stands in image 1, or one step further to the right · nearer the camera than Juk, on a different plane, but not as near the camera as in image 1"
+
+A still frame from a live-action Thai drama, 16:9. The place of image 1, looking straight at the walnut dressing-room door, with the camera moved a little to the right so the sofa corner sits more into the frame. The cream armchair in the front right, with its back to the camera, is gone. The people of image 1 are gone. The warm yellow late-morning light of image 2. Four people are in it, and no one else:
+- Tin (image 4), full shot, standing in front of the walnut dressing-room door, exactly where the man in the dark suit stands in image 1, or one step further to the right; he has just walked in from the left edge of the frame and stopped there. He stands nearer the camera than Juk, on a different plane, but not as near the camera as in image 1.
+- Juk (image 5, image 6), sitting slumped in the cream armchair on the left of the sofa, his head resting back, exactly as in image 3.
+- The head makeup artist (image 9), perched on the very edge of the cream sofa, twisting his body round toward Juk, so his face is turned toward Juk and away from the camera; holding the cream paper Chinese folding fan and fanning Juk.
+- Aoy (image 7, image 8), standing in front of the right half of the cream sofa, talking with Tin.
+Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
+- ขอราคา v3: 2.6 แต้ม · key sb04-23-still-v3a-20261208 · quote a79db17f (หมดอายุ 18:43Z)
