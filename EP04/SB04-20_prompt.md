@@ -45,7 +45,7 @@ Camera: CU, 160 cm high, at the eye level of a standing man, 50mm lens, locked-o
 
 Shot 2 — 1.4–12.55 s — W-GROUP? · Nuch, Win, Tin
 Picture, in this order:
-- 2. 1.4–3.0 s: Nuch, on the left, seen side-on, and Win, in the middle, both turned to the right toward Tin, stand up from their armchairs after him. Tin stands on the right, turned three-quarters to the left toward them, the tablet in his hand.
+- 2. 1.4–3.0 s: Nuch, on the left, seen side-on, and Win, in the middle, both turned to the right toward Tin, stand up from their armchairs after him. As she stands, Nuch picks up her slim black leather work tote, big enough for the tablet, from her armchair and holds it by its handles. Win stands holding his hat of @Image7 in his left hand. Tin stands on the right, turned three-quarters to the left toward them, holding the tablet.
 - 3. 1.5–7.6 s:
   - Tin, to Win and Nuch: "สวรรค์สุวรรณภูมิ ผมซื้อเลยไอเดียนี้ น้องนางหงส์คนนี้ ตรงกับตำนานของจีนเลย"
   - Tin, emotion from the script: 眼前一亮，激动赞叹，果断拍板.
@@ -95,3 +95,5 @@ DIALOGUE, IN THIS ORDER
 - v2 · user *"คัท 2 กว้าง กล้องต่ำนิดๆ"* → 120 cm "slightly low angle, looking a little up" · *"สวรรค์สุวรรณภูมิ ผมซื้อเลยไอเดียนี้ น้องนางหงส์คนนี้ ตรงกับตำนานของจีนเลย"* → แก้ลำดับบทพูดตามไฟล์ (ข้อ 3 + DIALOGUE) · *"ตอนพูด ยิ่งซื้อเลยครับ มองไปที่นุช แล้วค่อยหันไปหาวิน แล้วถาม"* → แยกข้อ 5 หันหานุช 9.3–10.4 / ข้อ 6 หันหาวิน 10.4–12.55 (ช่วงเงียบ 10.29–10.60) · *"คัท 3 bg blur เห็นแต่ตู้ปลา เต็มเฟรม"* → bg คัท 3 ตู้ปลาเต็มเฟรมเบลอ
 - v2b · เติม truck ที่ user ขอ ("กล้อง truck ช้าๆ ไม่ให้ง่วง") → "a slow, steady truck sideways to the right across the whole shot" แทน locked-off (เลือกกำหนดเอง ไม่ปล่อย SD เพราะช็อต 11 วิ ถ้า SD เลือก locked-off จะนิ่งทั้งช็อต)
 - ขอราคา v2b: 141.9 แต้ม · key sb04-20-v2b-q1-20261208 · quote caa1213e (หมดอายุ 07:25Z) · manifest/price_policy เปลี่ยนอีกรอบ (6eaade9c / ebe1a2a0)
+- v2c · user *"หมวก ให้วินถือ ไอแพด ทินถือ นุชควรมีกระเป๋าหรือเป้ที่ใส่ไอแพดมาด้วย ไม่ใช่ตัวเปล่านะ ก่อนนี้คือวางไว้ตรงที่โซฟาที่นางนั่งเลยไม่เห็น"* → ข้อ 2: นุชหยิบกระเป๋าหนังสีดำทรงแบนใส่แท็บเล็ตได้จากเก้าอี้ขึ้นมาถือ · วินยืนถือหมวกมือซ้าย · ทินถือแท็บเล็ต
+- ขอราคา v2c: 141.9 แต้ม · key sb04-20-v2c-q1-20261208 · quote ff734cae (หมดอายุ 07:31Z)
