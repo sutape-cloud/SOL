@@ -4,7 +4,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 ## REFS
 | ref | Mix Stage | อะไร |
 |---|---|---|
-| @Image1 | `197a0609` | ฉากกว้าง user (bg v2) มุมตรงเข้าประตูห้องแต่งตัว · ช็อตเดียว |
+| @Image1 | (อัปใหม่) | bg มุมเฉียง user `refs/SB04-24_bg_oblique_user.png` (อาร์มแชร์ซ้าย · โซฟา · โต๊ะกลมกล้วยไม้ขวา) · ช็อตเดียว |
 | @Image2 | (อัปใหม่) | เฟรมสุดท้าย SB04-23 V1 · ตำแหน่งทุกคน |
 | @Image3 / 4 | `a34d98fc` / `6bf2d2ca` | แจ็ค หน้า / ชีท |
 | @Image5 / 6 / 7 | `647d4b67` / `c87d5782` / `1cff7915` | อลิซ หน้าตรง / 3/4 / ชุด |
@@ -27,8 +27,8 @@ SCENE
 Aoy sits back down on her corner of the sofa and calls Juk. The hospital phoned her: the card Juk swiped to pay has a problem, and they want the patient's husband to come back and sort it out; so she gave them Juk's real number. From this, the audience can guess that Juk swiped his card showing off as Aoy's husband, without the money to pay. Each line hits Juk harder, until his neck goes limp again; the head makeup artist, who has followed every line, stops fanning him.
 
 ACTIVE REFERENCES
-@Image1 — THE HALL, LOOKING STRAIGHT AT THE WALNUT DRESSING-ROOM DOOR: THE CREAM ARMCHAIR, THE GOLD FLOOR LAMP, THE CREAM SOFA WITH THE MARBLE COFFEE TABLE AND THE WHITE ORCHID, THE WINDOW ON THE RIGHT. THIS REFERENCE IS THE PLACE AND THE CAMERA DIRECTION OF THIS VIDEO.
-@Image2 — THE LAST FRAME OF THE PREVIOUS VIDEO. THIS REFERENCE IS THE AUTHORITY FOR WHERE JUK, THE HEAD MAKEUP ARTIST AND AOY ARE AT THE START. THIS VIDEO SEES THIS SAME PLACE FROM CLOSER: IT STARTS CLOSE ON THE RIGHT END OF THE CREAM SOFA.
+@Image1 — THE SEATING AREA OF THE HALL, SEEN AT AN ANGLE: THE CREAM ARMCHAIR ON THE LEFT, THE GOLD FLOOR LAMP, THE CREAM SOFA IN THE MIDDLE, THE ROUND MARBLE TABLE WITH THE WHITE ORCHID AND THE WINDOW ON THE RIGHT. THIS REFERENCE IS THE BACKGROUND AND THE CAMERA ANGLE OF THIS VIDEO.
+@Image2 — THE LAST FRAME OF THE PREVIOUS VIDEO. THIS REFERENCE IS THE AUTHORITY FOR WHERE JUK, THE HEAD MAKEUP ARTIST AND AOY ARE AT THE START. THIS VIDEO SEES THIS SAME MOMENT FROM THE ANGLE OF @Image1, STARTING CLOSE ON THE RIGHT END OF THE CREAM SOFA.
 @Image3 — JUK: 28, Thai. 100% matches the reference, and @Image4 is the authority for what he is wearing today.
 @Image4 — HIS FULL BODY, FROM THE FRONT AND FROM BEHIND. 100% matches the reference for his clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HIS FACE COMES FROM @Image3.
 @Image5 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image7 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -39,16 +39,16 @@ ACTIVE REFERENCES
 @Audio1 — AOY'S VOICE AND JUK'S VOICE.
 
 WHERE EVERYONE IS
-As in @Image2, from left to right of the frame: Juk in the cream armchair on the left; the head makeup artist in the middle, on the edge of the left end of the cream sofa, fanning Juk with the cream paper Chinese folding fan; Aoy on the right, on the right end of the cream sofa. Aoy faces left to talk to Juk; Juk faces right to Aoy.
+As in @Image2, seen at the angle of @Image1, from left to right of the frame: Juk in the cream armchair on the left; the head makeup artist in the middle, on the edge of the left end of the cream sofa, fanning Juk with the cream paper Chinese folding fan; Aoy on the right, on the right end of the cream sofa. Aoy faces left to talk to Juk. Juk stays slumped back in the armchair the whole video, his head resting against its back.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–17.0 s — "THE CARD" · Aoy, Juk, the head makeup artist
 Picture, in this order:
-- 1. 0.0–0.6 s: MCU on the right end of the cream sofa. Aoy sits down into the frame, onto her corner of the sofa, and turns to Juk.
-- 2. 0.1–1.4 s: as she turns, she calls him.
+- 1. 0.0–0.6 s: MCU on the right end of the cream sofa. Aoy sits down into the frame, onto her corner of the sofa, already looking at Juk.
+- 2. 0.1–1.4 s: as she sits, she calls him.
   - Aoy, to Juk: "เอ่อ พี่แจ็ค"
   - Aoy, emotion from the script: 随口叫他.
-- 3. 0.6–1.7 s: the camera dollies back into a wide three-shot: Juk, the head makeup artist and Aoy. Juk's head still rests against the back of the armchair, and he has lifted his face to Aoy; the slump is smaller than before.
+- 3. 0.6–1.7 s: the camera dollies back into a wide three-shot: Juk, the head makeup artist and Aoy. Juk is still slumped back in the armchair, his head resting against its back, the slump smaller than before.
 - 4. 1.7–2.3 s: Juk answers.
   - Juk, to Aoy: "ว่า"
   - Juk, emotion from the script: 敷衍应声，漫不经心.
@@ -65,11 +65,12 @@ Picture, in this order:
   - Juk, to Aoy: "เบอร์"
   - Juk, emotion from the script: 惊慌失措，声音发虚.
 - 9. 16.4–17.0 s: Juk's neck goes limp again, his head dropping back against the armchair as in @Video1; the head makeup artist stops fanning him.
+- From 1.7 s to 16.4 s, Juk stays slumped back; now and then, for a moment, he lifts his face toward Aoy, hardly able to meet her eyes.
 - From 0.6 s to 16.4 s, the head makeup artist fans Juk and turns his head back and forth to whoever is speaking.
-Camera: starts as an MCU on the right end of the cream sofa, facing the same way as @Image1; from 0.6 s it dollies back to a wide three-shot of the armchair and the cream sofa, as @Image1, and holds there to the end.
+Camera: at the angle of @Image1; starts as an MCU on the right end of the cream sofa; from 0.6 s it dollies back to a wide three-shot framed as @Image1, and holds there to the end.
 
 THE LAST FRAME
-Wide three-shot, as @Image1: Juk slumped in the armchair, his neck limp; the head makeup artist on the edge of the sofa, the fan still; Aoy on the right end of the sofa.
+Wide three-shot, framed as @Image1: Juk slumped in the armchair, his neck limp; the head makeup artist on the edge of the sofa, the fan still; Aoy on the right end of the sofa.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, AOY, to Juk: "เอ่อ พี่แจ็ค"
@@ -102,3 +103,5 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A16 AOY ทะเบียนเดิม (เหมือน SB04-23)
 - ด่านยกเว้น: A17 แท็กทั้ง 6 = บท 515–525 (ตารางข้างบน)
 - ด่านยกเว้น: A20 ซ้าย/กลาง/ขวา = เฟรมท้าย SB04-23 + user "กะเทยที่นั่งกลาง"
+- v2 · user: "เข้าเฟรมมานั่งลง บีต1 คือมองแจ็คอยู่แล้ว ไม่ใช่นั่งลงแล้วหันเป็นหุ่นยนต์" → "already looking at Juk" ตัด "turns" · "ใช้ bg เป็นมุมเฉียงดีกว่า" → @Image1 = รูปมุมเฉียงของ user (แทน 197a0609) · "แจ็คไม่ได้ลุกขึ้นมานั่งหลังตรงเลยนะ นั่งพิงตลอด มีเงยหน้าหันไปหาอลิซบ้างช่วงสั้นๆ แบบไม่ค่อยกล้าสู้หน้า" → stays slumped back + "now and then, for a moment, he lifts his face toward Aoy, hardly able to meet her eyes"
+- ด่านยกเว้น: A1 "lifts his face … meet her eyes" = user "เงยหน้าหันไปหาอลิซบ้างช่วงสั้นๆ แบบไม่ค่อยกล้าสู้หน้า"
