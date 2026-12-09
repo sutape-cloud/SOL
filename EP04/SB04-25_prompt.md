@@ -100,3 +100,4 @@ DIALOGUE, IN THIS ORDER
 - v5 · user: "คัท 2 กล้องดอลลี่เข้าไปช้าๆ ซึมๆ นะ" → zoom → "dollies in on Aoy, slow and quiet, creeping closer"
 - ตรวจก่อนยิง v5: 106.5 แต้ม · key sb04-25-v5-q1-20261209 · quote c779e683 (หมดอายุ 15:50Z) · เรฟ 11 รูป + เสียง 1 · POV 2d780b7a · คัท 2 1ec24c5a · เสียง 513c53eb
 - ยิง v5 (user "ยิง"): run 93a4af2c · 106.5 แต้ม
+- ผล v5 run 93a4af2c: เสร็จ 12.06 วิ · asset 9e41267f · shot_asset 297a9735 · ไฟล์ EP04/SB04-25_V1.mp4 · ส่งลิงก์ (ไม่ตรวจเฟรมตามสั่ง)
