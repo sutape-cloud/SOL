@@ -83,3 +83,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A16 NUCH/WIN/AOY ทะเบียนเดิม + HIS/HER FACE (แบบ SB04-17)
 - ด่านยกเว้น: A17 แท็ก = บท 531/533 (ตารางข้างบน)
 - ด่านยกเว้น: A4/A20 มองลง/ขวา→ซ้าย/เข้าเฟรมล่างออกเฟรมบน = user สั่ง · "smiles, remembering the old days" = user "ยิ้มตอนท้ายเมื่อนึกถึงความหลัง"
+- ภาพนิ่ง POV คัท 1 (user "เจนภาพคัท 1 มาดูก่อน pov"): Seedream 5.5 2K run f11fc704 · 1.6 แต้ม · เรฟ P01 + วิน FS + หมวก + นุช FS (อัปใหม่บัญชีปัจจุบัน) · refs/SB04-25_pov_still_v1.png
