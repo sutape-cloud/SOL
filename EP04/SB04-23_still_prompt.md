@@ -111,3 +111,4 @@ A still frame from a live-action Thai drama, 16:9. Exactly the place, the camera
 - Aoy (image 6, image 7), standing at the cream sofa on the right of the frame, talking with Tin.
 Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 - ขอราคา v9: 2.4 แต้ม · key sb04-23-still-v9a-20261209 · quote fd3edea5 (หมดอายุ 09:33Z)
+- ยิง v9 (user "ยิง"): run 6be7a2c7 · 2.4 แต้ม → asset e000819a · `EP04/refs/SB04-23_still_v9.png`
