@@ -98,3 +98,16 @@ Juk and the head makeup artist are right in the middle between Tin and Aoy.
 Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 - ขอราคา v8: 2.6 แต้ม · key sb04-23-still-v8a-20261209 · quote 68db1683 (หมดอายุ 07:47Z)
 - ยิง v8 (user "ยิง"): run 2b4da342 · 2.6 แต้ม → asset b4b1e19f · `EP04/refs/SB04-23_still_v8.png`
+
+## v9 · user วาดตำแหน่งทับครอป `EP04/refs/SB04-23_blocking_user.jpg` → `4e3b93cb…/ref/51cfdab2.jpg` (asset c4502977)
+- สเก็ตช์: T(น้ำเงิน)=ทิน ยืนหน้าประตู สูงเกือบเต็มประตู · J(เหลือง)=แจ็ค นั่งอาร์มแชร์ซ้าย · LB(เขียว)=กะเทย ขอบซ้ายโซฟา โน้มตัว แขนยื่นไปหาแจ็ค · A(แดง)=อลิซ ยืนหลังโซฟาฝั่งขวา ข้างกล้วยไม้ · X แดง = อาร์มแชร์หันหลัง เอาออก
+- แก้ต้นเหตุ: เหลือเรฟฉากรูปเดียว (ครอป user) + สเก็ตช์ · ตัดภาพนิ่งโซฟาและเฟรม SB04-22 ออก · แสงเหลือง / ท่าแจ็ค เป็นคำ
+- image 1 ครอป `ref/1726c274` · image 2 สเก็ตช์ `ref/51cfdab2` · 3 ทิน · 4/5 แจ็ค · 6/7 อลิซ · 8 กะเทย
+
+A still frame from a live-action Thai drama, 16:9. Exactly the place, the camera position and the framing of image 1. Image 2 is the same picture with a rough sketch drawn over it showing where each person is: the blue figure T is Tin, the yellow figure J is Juk, the green figure LB is the head makeup artist, the red figure A is Aoy, and the red X marks the cream armchair in the front that is gone. Put each person exactly where their figure is in image 2. The final picture is a clean photograph with no drawings. Warm yellow late-morning sunlight. Four people are in it, and no one else:
+- Tin (image 3), full shot, standing right in front of the walnut dressing-room door, nearer the camera than Juk.
+- Juk (image 4, image 5), sitting slumped in the cream armchair, his head resting back and turned to the right of the frame.
+- The head makeup artist (image 8) has shifted over to sit on the very edge of the cream sofa, his face turned to Juk, fanning him with a cream paper Chinese folding fan.
+- Aoy (image 6, image 7), standing at the cream sofa on the right of the frame, talking with Tin.
+Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
+- ขอราคา v9: 2.4 แต้ม · key sb04-23-still-v9a-20261209 · quote fd3edea5 (หมดอายุ 09:33Z)
