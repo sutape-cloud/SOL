@@ -9,7 +9,6 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image3 / 4 | `a34d98fc` / `6bf2d2ca` | แจ็ค หน้า / ชีท |
 | @Image5 / 6 / 7 | `647d4b67` / `c87d5782` / `1cff7915` | อลิซ หน้าตรง / 3/4 / ชุด |
 | @Image8 | `f8d0e7d7` | กะเทย หัวหน้าช่างแต่งหน้า |
-| @Video1 | `a4659801` | 2.08 วิสุดท้าย SB04-22 V1 · ท่าแจ็คคออ่อนพิงพนัก + กะเทยพัด |
 | @Audio1 | (อัปใหม่) | `SB04-24_audio1_user.wav` 16.30 วิ · วางที่ 0.1 · แบ่งจากช่องเงียบเทียบบท: 0.00–1.31 อลิซ "เอ่อ พี่แจ็ค" · 1.63–2.20 แจ็ค "ว่า" · 2.66–11.71 อลิซ · 12.07–12.82 แจ็ค "เอ่อ" · 13.10–15.25 อลิซ · 15.59–16.30 แจ็ค "เบอร์" |
 
 ## PROMPT
@@ -35,7 +34,6 @@ ACTIVE REFERENCES
 @Image6 — HER FACE FROM THREE-QUARTER VIEW. 100% matches the reference for her face.
 @Image7 — HER FULL BODY, FROM THE FRONT AND BEHIND. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image5 AND @Image6.
 @Image8 — HEAD MAKEUP ARTIST: Thai, a fashionable kathoey in his thirties, the head makeup artist of the styling team. 100% matches the reference for his face, his body and his clothes, from the front, the side and behind.
-@Video1 — ONLY FOR HOW JUK SITS SLUMPED IN THE ARMCHAIR, HIS NECK LIMP, AND HOW THE HEAD MAKEUP ARTIST FANS HIM. THE CAMERA FOLLOWS ITS OWN DESCRIPTION BELOW.
 @Audio1 — AOY'S VOICE AND JUK'S VOICE.
 
 WHERE EVERYONE IS
@@ -63,9 +61,8 @@ Picture, in this order:
   - Aoy, emotion from the script: 顺口交代，觉得理所当然.
 - 8. 15.6–16.4 s: Juk.
   - Juk, to Aoy: "เบอร์"
-  - Juk, emotion from the script: 惊慌失措，声音发虚.
-  - Juk says it with a shaky voice: he knows he is in big trouble now.
-- 9. 16.4–17.0 s: Juk's neck goes limp again, his head dropping back against the armchair as in @Video1.
+  - Juk, emotion: 声音发抖，心想完蛋了.
+- 9. 16.4–17.0 s: Juk's neck goes limp again, his head dropping back against the armchair as in @Image2.
 - From 1.7 s to 16.4 s, Juk stays slumped back; now and then, for a moment, he lifts his face toward Aoy, hardly able to meet her eyes.
 - From 0.6 s, the head makeup artist fans Juk, until he stops in beat 5. From 0.6 s to 16.4 s, he turns his head back and forth to whoever is speaking.
 Camera: at the angle of @Image1; starts as an MCU on the right end of the cream sofa; from 0.6 s it dollies back to a wide three-shot framed as @Image1, and holds there to the end.
@@ -90,7 +87,7 @@ DIALOGUE, IN THIS ORDER
 | 如实转告，没有多想 | บอกต่อตามที่ได้ยินมา ไม่ได้คิดอะไร | บท 519 |
 | 语塞结巴，心虚发慌 | พูดไม่ออกตะกุกตะกัก เริ่มมีพิรุธลนลาน | บท 521 |
 | 顺口交代，觉得理所当然 | บอกต่อสบายๆ คิดว่าเป็นเรื่องปกติ | บท 523 |
-| 惊慌失措，声音发虚 | ตกใจจนสติหลุด เสียงแผ่วลง | บท 525 |
+| 声音发抖，心想完蛋了 | เสียงสั่น ในใจคิดว่าซวยแล้ว | user "แจ็คพูด เบอร์ แต่เสียงสั่น แบบว่า ซวยแล้วกู" (แทนแท็กบท 525 惊慌失措，声音发虚) |
 
 ก๊อปจาก `SB04-23_prompt.md`
 
@@ -111,3 +108,5 @@ DIALOGUE, IN THIS ORDER
 - v4 · user: "เปลี่ยนเป็นหยุดพัดช่วงที่หันไปฟังอลิซในบีต5" → หยุดพัดในบีต 5 ตอนหันไปฟังอลิซ · "แจ็คพูด เบอร์ แต่เสียงสั่น แบบว่า ซวยแล้วกู" → "Juk says it with a shaky voice: he knows he is in big trouble now."
 - ด่านยกเว้น: A13/A23 "shaky voice … big trouble" = user สั่งตรง
 - ตรวจก่อนยิง v4: 153.9 แต้ม · key sb04-24-v4-q1-20261209 · quote 86c7fe77 (หมดอายุ 13:18Z)
+- v5 · user: "ตัด video1 ออก ท่ามันเปลี่ยนไปในบ็อคต่อมาแล้ว" → ลบ @Video1 (บรรทัดเรฟ + roles) · บีต 9 อ้าง @Image2 แทน · "แจ็ค \"เบอร์\" เขียนเป็นแท็กจีนสิ" → ลบประโยคอังกฤษ shaky voice ใช้แท็ก 声音发抖，心想完蛋了 แทน
+- ตรวจก่อนยิง v5: 150.8 แต้ม · key sb04-24-v5-q1-20261209 · quote 1aee8aeb (หมดอายุ 13:22Z) · เรฟ 8 รูป + เสียง 1 (ไม่มี @Video1)
