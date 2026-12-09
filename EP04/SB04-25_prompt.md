@@ -84,3 +84,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A17 แท็ก = บท 531/533 (ตารางข้างบน)
 - ด่านยกเว้น: A4/A20 มองลง/ขวา→ซ้าย/เข้าเฟรมล่างออกเฟรมบน = user สั่ง · "smiles, remembering the old days" = user "ยิ้มตอนท้ายเมื่อนึกถึงความหลัง"
 - ภาพนิ่ง POV คัท 1 (user "เจนภาพคัท 1 มาดูก่อน pov"): Seedream 5.5 2K run f11fc704 · 1.6 แต้ม · เรฟ P01 + วิน FS + หมวก + นุช FS (อัปใหม่บัญชีปัจจุบัน) · refs/SB04-25_pov_still_v1.png
+- ภาพนิ่ง POV v2 (เตรียม · รอ user ยืนยันเจน): user "นุชถืออะไร? กระเป๋าเอกสารล่ะ? วินควรเดินคู่กับนุช ไม่ใช่นำหน้ามั้ย? รถจอดเต็มทุกช่อง กล้องอยู่สูงกว่า ซูมมากกว่านี้ มองจากชั้น 5-6 และ ตัวอาคารสลับไปอยู่ขวาแทน และให้แดดมาจากล่าง จะได้เห็นเสื้อส้มชัดๆ ไม่ย้อนแสง" → carrying a document briefcase · walk side by side · every space full · 5th or 6th floor, zoomed in · tower on the right · sunlight from the bottom of the frame, from behind the camera · ขอราคา 1.6 key sb04-25-pov-still-v2-20261209
