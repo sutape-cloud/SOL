@@ -1,5 +1,5 @@
 # SB04-25 · ซีน 3-11 · POV ลานจอดรถ วิน+นุช · อลิซมองลง · กะเทย "ไม่น่าใช่ลุงมั้ง" · อลิซยิ้มนึกถึงความหลัง
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 12 วิ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 11 วิ
 
 ## REFS
 | ref | Mix Stage | อะไร |
@@ -10,15 +10,15 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image6 / 7 | `e1776aa2` / `e08d25d1` | นุช CU / FS |
 | @Image8 / 9 / 10 | `647d4b67` / `c87d5782` / `1cff7915` | อลิซ หน้าตรง / 3/4 / ชุด |
 | @Image11 | `f8d0e7d7` | กะเทย หัวหน้าช่างแต่งหน้า |
-| @Audio1 | (อัปใหม่) | `SB04-25_audio1_user.wav` 6.50 วิ · วางที่ 4.5 · แบ่งจากช่องเงียบเทียบบท: 0.00–1.44 กะเทย "ไม่น่าใช่ลุงมั้ง" · 1.74–1.99 อลิซ "อ่อ" · 2.39–3.12 "ไม่ใช่ค่ะ" · 3.47–6.23 "แค่เคยรู้จักคนใส่เสื้อแบบนั้น" |
+| @Audio1 | (อัปใหม่) | `SB04-25_audio1_user.wav` 6.50 วิ · วางที่ 3.6 · แบ่งจากช่องเงียบเทียบบท: 0.00–1.44 กะเทย "ไม่น่าใช่ลุงมั้ง" · 1.74–1.99 อลิซ "อ่อ" · 2.39–3.12 "ไม่ใช่ค่ะ" · 3.47–6.23 "แค่เคยรู้จักคนใส่เสื้อแบบนั้น" |
 
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 12 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Warm yellow late-morning sunlight. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty, bare of makeup, and dry. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and natural. Whenever Aoy smiles, it is a closed-lip smile. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 11 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Warm yellow late-morning sunlight. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty, bare of makeup, and dry. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and natural. Whenever Aoy smiles, it is a closed-lip smile. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file, played exactly once, at its own speed. @Audio1, from 4.5 s: the head makeup artist, then Aoy. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise, in Shot 1, the far sound of the city below; in Shot 2, the quiet sound of the hall.
+One voice file, played exactly once, at its own speed. @Audio1, from 3.6 s: the head makeup artist, then Aoy. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise, in Shot 1, the far sound of the city below; in Shot 2, the quiet sound of the hall.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy has got up from the sofa to go and change in the dressing room. On her way she passes the tall window, and she looks down through the glass at the parking lot below.
@@ -43,23 +43,23 @@ ACTIVE REFERENCES
 SHOT-BY-SHOT
 Shot 1 — 0.0–3.0 s — POV: THE PARKING LOT · Win, Nuch
 Picture, in this order:
-- 1. 0.0–3.0 s: Aoy's point of view, looking down at the parking lot. Win, in his orange jacket and his panama hat, and Nuch, in her suit, carrying a document briefcase, walk side by side, their backs to the camera: they walk in from the bottom edge of the frame and walk away across the lot, out at the top edge of the frame.
-Camera: framed exactly as @Image1; locked-off.
+- 1. 0.0–3.0 s: Aoy's point of view, looking down at the parking lot. Win, in his orange jacket and his panama hat, and Nuch, in her suit, carrying a document briefcase, walk side by side, their backs to the camera: they walk in from the bottom edge of the frame and walk away across the lot.
+Camera: framed exactly as @Image1. Once they reach the middle of the frame, the camera tilts up, following them as they walk away.
 
-Shot 2 — 3.0–12.0 s — AT THE WINDOW · Aoy, the head makeup artist
+Shot 2 — 3.0–11.0 s — AT THE WINDOW · Aoy, the head makeup artist
 Picture, in this order:
-- 1. 3.0–4.5 s: Aoy stands on the right of the frame, her face almost against the window glass, looking down through it. The head makeup artist walks in from the left side of the frame and stops on the left, a little apart from her, so she stays fully visible, as in @Image2; he looks down where she is looking.
-- 2. 4.5–6.0 s: the head makeup artist turns to Aoy and asks:
+- 1. 3.0–3.6 s: as in @Image2: Aoy on the right of the frame, her face almost against the window glass, looking down through it; the head makeup artist, who has come over to look too, is already in the frame at its left edge. He leans in after her to look down too.
+- 2. 3.6–5.0 s: straight away, the head makeup artist says:
   - Head makeup artist, to Aoy: "ไม่น่าใช่ลุงมั้ง"
   - Head makeup artist, emotion from the script: 随口猜测，语气自然.
-- 3. 6.2–10.8 s: Aoy answers, still looking down. As she answers, the head makeup artist walks out of the left side of the frame.
+- 3. 5.3–9.8 s: Aoy answers without turning to him, her eyes on the street below the whole time. As she answers, the head makeup artist walks out of the left side of the frame.
   - Aoy, to the head makeup artist: "อ่อ ไม่ใช่ค่ะ แค่เคยรู้จักคนใส่เสื้อแบบนั้น"
   - Aoy, emotion from the script: 轻描淡写，顺口圆场.
-- 4. 10.8–12.0 s: Aoy, still looking down, smiles, remembering the old days.
-Camera: framed exactly as @Image2; locked-off. At 3.0 s, Aoy alone is in the frame.
+- 4. 9.8–11.0 s: Aoy, still looking down, smiles, remembering the old days.
+Camera: starts as the MCU of @Image2 and slowly zooms in on Aoy until the end.
 
 THE LAST FRAME
-Framed as @Image2: Aoy alone at the window glass, looking down, smiling.
+Closer than @Image2, on Aoy at the window glass, looking down, smiling.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 2, @Audio1, HEAD MAKEUP ARTIST, to Aoy: "ไม่น่าใช่ลุงมั้ง"
@@ -92,3 +92,4 @@ DIALOGUE, IN THIS ORDER
 - ภาพนิ่งคัท 2 v1 (user "คัท 2 เจนมาอีกรูป อลิซอยู่ซ้ายหน้าเกือบชิดกระจก มองลงไป กะเทยเข้าเฟรมซ้ายมาแต่ไม่ชิดทำให้ไม่บังอลิซ และมองลงไปตามอลิซ … เจนภาพตอนอยู่ในเฟรม"): Seedream 5.5 run 0eb65b1b 1.8 แต้ม · เรฟ bg หน้าต่าง + อลิซ 3 ใบ + กะเทย (อัปใหม่บัญชีปัจจุบัน) · ตรวจเอง: อลิซซ้ายมองลง ✓ · หน้ายังห่างกระจก ✗ · กะเทยอยู่หลังขวาไม่บัง ✓ · กะเทยมองไปทางหลังอลิซมากกว่ามองออกนอกกระจก ~ · มือกะเทยอยู่ใกล้ผม/หลังอลิซ ✗
 - ภาพนิ่งคัท 2 v2 (user "แกเช็คเองสิ"): run c26af897 1.8 แต้ม · "framed exactly as Image 1" · ตรวจคู่ bg: ฉาก/มุม ✓ · อลิซไม่ได้ยืนที่กระจก ยืนข้างกรอบหน้าต่างก้มมองพื้น ✗ · อลิซอยู่กลาง ไม่ใช่ซ้าย ✗ · กะเทยชิดหลังอลิซ ✗ · มือข้างตัว ✓
 - v2 · user: "คัทแรกใช้อันนี้ละกัน" → @Image1 = รูป POV user · "คัท 2 … กะเทยเข้าเฟรมซ้ายมาแต่ไม่ชิดทำให้ไม่บังอลิซ และมองลงไปตามอลิซแล้วหันไปถาม พออลิซตอบกะเทยก็ออกเฟรมไป" · "คัท 2 ใช้นี่เป็นเรฟ" → @Image2 = รูป user (กะเทยซ้าย อลิซขวา) ทับ "อลิซอยู่ซ้าย" เดิม · คัท 1 เดินคู่ + กระเป๋าเอกสาร (user) · ผมเติม: กะเทยออกเฟรมทางซ้าย (ทางที่เข้ามา)
+- v3 · user: "คัท1 พอเดินมากลางเฟรม กล้องทิลท์ตาม" → tilt up following (ตัด "ออกขอบบน") · "คัท 2 จาก MCU ตามเรฟ ซูมช้าๆ เข้าไปที่อลิซ กะเทยที่เดินเข้ามาดูด้วย ให้อยู่ในเฟรม ขอบซ้ายเฟรม ตั้งแต่แรก แล้วตามเข้าไปดูด้วยคน แล้วพูดเลย อลิซตอบ ไม่หันมา ตามองที่ข้างล่างตลอด" → beat 1–3 + slow zoom · เสียงเลื่อนมาที่ 3.6 · คลิป 11 วิ · กะเทยเดินออกตอนอลิซตอบ = คำสั่งเดิม (ยังไม่ได้ยกเลิก) ถาม user
