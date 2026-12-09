@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>โมชันทั้งเรื่อง คลิป 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a warning said straight — loud kinetic type that pops, slams and shakes on each spoken phrase.
+   IDEA: a broadcast lower-third that replaces subtitles; a few words become icons (brain, heart, house, check).
+   PICTURE: the 9:16 stage, timed to the user's full voice file, keyable on green.
+   COLOUR and TYPE: white type with a black edge, warning yellow #ffd400, alarm red #ff3b30 — no green anywhere, it is keyed out; Kanit 900/700.
+   LAYOUT: stage left, controls right; text band in the lower half like subtitles. */
+:root{color-scheme:light dark;--bg:light-dark(#f2f2f0,#141414);--ink:light-dark(#141414,#f2f2f0);--line:light-dark(#d6d6d2,#2c2c2c);--panel:light-dark(#fff,#1d1d1d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Kanit,system-ui,sans-serif;overflow-x:clip}
+.wrap{display:grid;grid-template-columns:auto minmax(260px,340px);gap:28px;padding:20px max(3vw,16px);align-items:start;justify-content:center;min-height:100vh}
+.holder{position:relative;width:calc(1080px*var(--k,.4));height:calc(1920px*var(--k,.4))}
+#stage{position:absolute;left:var(--ox,0px);top:var(--oy,0px);width:1080px;height:1920px;transform:scale(var(--k,.4));transform-origin:0 0;overflow:hidden;background:#00b140}
+#stage.bg-black{background:#000}#stage.bg-video{background:#000}
+#layer{position:absolute;inset:0}
+#vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+#stage.bg-video #vid{display:block}
+.g{position:absolute;left:0;right:0;opacity:0;will-change:transform,opacity;text-align:center;font-family:Kanit,sans-serif;line-height:1.05;color:#fff;
+  -webkit-text-stroke:18px #111;paint-order:stroke fill;text-shadow:0 10px 0 rgba(0,0,0,.28)}
+.y{color:#ffd400}.r{color:#ff3b30}
+.w9{font-weight:900}.w7{font-weight:700}
+.chip{display:inline-block;-webkit-text-stroke:0;text-shadow:none;background:#111;color:#fff;border-radius:18px;padding:6px 34px 14px}
+.chip.y{background:#ffd400;color:#111}.chip.r{background:#ff3b30;color:#fff}
+.bar{position:absolute;left:170px;right:170px;height:26px;border-radius:13px;background:rgba(17,17,17,.85);opacity:0}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:13px;background:#ffd400}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:16px;position:sticky;top:20px}
+aside h1{font-size:22px;line-height:1.15;margin:0;font-weight:700}
+.note{font-size:14px;opacity:.75;margin:0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,select{font:inherit;font-size:16px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.main{background:#ffd400;color:#111;border-color:#e0bb00;font-weight:700}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ff3b30;outline-offset:2px}
+input[type=range]{width:100%;accent-color:#ff3b30;height:44px}
+.time{font-variant-numeric:tabular-nums;font-size:15px;white-space:nowrap}
+label{font-size:14px;display:flex;gap:8px;align-items:center;min-height:44px}
+table{border-collapse:collapse;font-size:13px;width:100%}td{padding:3px 6px;border-top:1px solid var(--line);vertical-align:top}td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+#holder:fullscreen{background:#000}
+body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
+@media(max-width:760px){.wrap{grid-template-columns:1fr;justify-items:center}aside{position:static;width:100%}}
+
+
+
+.ico{position:absolute;opacity:0;will-change:transform,opacity}
+.ico svg{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 0 rgba(0,0,0,.28))}
+.fill{fill:#fff;stroke:#111;stroke-width:9;stroke-linejoin:round}
+.fold{fill:none;stroke:#111;stroke-width:7;stroke-linecap:round}
+.on .fill{fill:#ff3b30}
+.ico.dim .fill{fill:#a9a9a9}
+.ii{display:inline-block;height:1.1em;vertical-align:-0.18em;margin:0 .06em;-webkit-text-stroke:0}
+.ii svg{height:100%;width:auto;display:block;overflow:visible;filter:drop-shadow(0 8px 0 rgba(0,0,0,.28))}
+.week{display:flex;gap:16px}
+.week .sq{flex:0 0 80px;height:80px;border-radius:16px;background:#fff;border:9px solid #111;box-sizing:border-box;box-shadow:0 8px 0 rgba(0,0,0,.28)}
+.week .sq.yel{background:#ffd400}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="holder" id="holder">
+    <div id="stage">
+      <video id="vid" src="preview_story.mp4" muted playsinline preload="auto"></video>
+      <div id="layer">
+      <!-- ประโยค 1 -->
+      <div class="g w7" data-in="0.34" data-out="1.45" data-fx="up" style="top:1200px;font-size:110px">ผู้ชาย</div>
+      <div class="g w9 y" data-in="0.73" data-out="1.45" data-fx="pop" style="top:1310px;font-size:240px">40+</div>
+      <div class="g w7" data-in="1.48" data-out="2.85" data-fx="wipe" style="top:1320px;font-size:112px;white-space:nowrap">ถ้ายังทำแบบนี้อยู่</div>
+      <div class="g w9" data-in="2.90" data-out="4.30" data-fx="slam" style="top:1240px;font-size:150px"><span class="chip y">รีบแก้</span></div>
+      <div class="g w7" data-in="3.30" data-out="4.30" data-fx="up" style="top:1440px;font-size:100px">ก่อนจะเสียใจนะคะ</div>
+      <!-- ประโยค 2 -->
+      <div class="g w7" data-in="4.82" data-out="7.45" data-fx="up" style="top:1090px;font-size:80px">นั่นคือ เข้างาน</div>
+      <div class="g w9 y" data-in="5.60" data-out="6.95" data-fx="pop" style="top:1160px;font-size:175px">08:00</div>
+            <div class="g w9 y" data-in="6.37" data-out="7.45" data-fx="pop" style="top:1370px;font-size:150px;white-space:nowrap"><span class="w7" style="font-size:.6em">กลับ </span>20:00</div>
+      <div class="g w9" data-in="6.99" data-out="7.45" data-fx="slam" style="top:1175px;font-size:130px;transform-origin:50% 50%"><span class="chip r" style="transform:rotate(-6deg);display:inline-block">ทุกวัน</span></div>
+      <div class="g w9" data-in="7.60" data-out="8.95" data-fx="jit" style="top:1250px;font-size:135px">ร่างกายเครียด</div>
+      <div class="g w7" data-in="8.15" data-out="8.95" data-fx="up" style="top:1410px;font-size:120px">ไม่ได้<span class="y">พัก</span></div>
+      <div class="g w9 r" data-in="9.00" data-out="10.05" data-fx="slam" style="top:1300px;font-size:175px;white-space:nowrap">ถึงตายได้ค่ะ</div>
+      <div class="g w7" data-in="10.16" data-out="11.25" data-fx="up" style="top:1180px;font-size:90px">ไม่</div>
+      <div class="g w9" data-in="10.30" data-out="11.25" data-fx="slam" style="top:1290px;font-size:120px;white-space:nowrap">เส้นเลือด<span class="ii on" data-hl="10.59"><svg viewBox="0 0 200 170"><path class="fill" d="M100 20C80 0 40 5 35 35C10 40 5 75 20 90C5 110 20 145 50 145C60 165 95 165 100 150C105 165 140 165 150 145C180 145 195 110 180 90C195 75 190 40 165 35C160 5 120 0 100 20Z"/><path class="fold" d="M100 22V150M38 68C58 58 70 80 86 70M30 110C50 100 66 122 86 110M162 68C142 58 130 80 114 70M170 110C150 100 134 122 114 110"/></svg></span>แตก</div>
+      <div class="g w9" data-in="11.29" data-out="12.30" data-fx="slam" style="top:1290px;font-size:150px;white-space:nowrap">ก็ <span class="ii on" data-hl="11.39"><svg viewBox="0 0 200 170"><path class="fill" d="M100 160C40 115 10 85 10 55C10 25 35 10 60 10C80 10 95 22 100 35C105 22 120 10 140 10C165 10 190 25 190 55C190 85 160 115 100 160Z"/></svg></span> วาย</div>
+      <!-- ประโยค 3 -->
+      <div class="g w7" data-in="12.46" data-out="15.20" data-fx="up" style="top:1170px;font-size:96px">โรคที่ฆ่าคนไทย</div>
+      <div class="g w9" data-in="13.55" data-out="14.38" data-fx="pop" style="top:1300px;font-size:170px"><span class="chip y">อันดับ 1</span></div>
+      <div class="g w9" data-in="14.40" data-out="15.20" data-fx="slam" style="top:1300px;font-size:130px;white-space:nowrap">คือ เส้นเลือด<span class="ii on" data-hl="14.63"><svg viewBox="0 0 200 170"><path class="fill" d="M100 20C80 0 40 5 35 35C10 40 5 75 20 90C5 110 20 145 50 145C60 165 95 165 100 150C105 165 140 165 150 145C180 145 195 110 180 90C195 75 190 40 165 35C160 5 120 0 100 20Z"/><path class="fold" d="M100 22V150M38 68C58 58 70 80 86 70M30 110C50 100 66 122 86 110M162 68C142 58 130 80 114 70M170 110C150 100 134 122 114 110"/></svg></span></div>
+      <div class="g w9" data-in="15.30" data-out="16.15" data-fx="jit" style="top:1290px;font-size:160px">ทำงานหนัก</div>
+      <div class="g w9" data-in="16.22" data-out="18.95" data-fx="up" style="top:1170px;font-size:110px;white-space:nowrap">ทำให้<span class="r">เสี่ยง</span> <span class="ii on" data-hl="16.84"><svg viewBox="0 0 200 170"><path class="fill" d="M100 20C80 0 40 5 35 35C10 40 5 75 20 90C5 110 20 145 50 145C60 165 95 165 100 150C105 165 140 165 150 145C180 145 195 110 180 90C195 75 190 40 165 35C160 5 120 0 100 20Z"/><path class="fold" d="M100 22V150M38 68C58 58 70 80 86 70M30 110C50 100 66 122 86 110M162 68C142 58 130 80 114 70M170 110C150 100 134 122 114 110"/></svg></span></div>
+      <div class="g w9" data-in="17.44" data-out="18.95" data-fx="up" style="top:1310px;font-size:110px">และ <span class="ii on" data-hl="17.87"><svg viewBox="0 0 200 170"><path class="fill" d="M100 160C40 115 10 85 10 55C10 25 35 10 60 10C80 10 95 22 100 35C105 22 120 10 140 10C165 10 190 25 190 55C190 85 160 115 100 160Z"/></svg></span></div>
+      <div class="g w9 r" data-in="18.24" data-out="18.95" data-fx="slam" style="top:1445px;font-size:130px">มากขึ้น ▲</div>
+      <div class="g w9" data-in="19.10" data-out="20.95" data-fx="up" style="top:1240px;font-size:140px">คนที่<span class="r">ตาย</span></div>
+      <div class="g w9" data-in="19.98" data-out="20.95" data-fx="wipe" style="top:1410px;font-size:100px;white-space:nowrap"><span class="chip">เพราะทำงานหนัก</span></div>
+      <div class="ico " data-in="21.12" data-out="23.10" data-fx="pop" data-hl="21.42" style="left:270px;top:1110px;width:120px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M10 126V96a40 40 0 0 1 80 0v30z"/></svg></div>
+      <div class="ico " data-in="21.20" data-out="23.10" data-fx="pop" data-hl="21.69" style="left:410px;top:1110px;width:120px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M10 126V96a40 40 0 0 1 80 0v30z"/></svg></div>
+      <div class="ico " data-in="21.28" data-out="23.10" data-fx="pop" data-hl="21.87" style="left:550px;top:1110px;width:120px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M10 126V96a40 40 0 0 1 80 0v30z"/></svg></div>
+      <div class="ico dim" data-in="21.36" data-out="23.10" data-fx="pop" style="left:690px;top:1110px;width:120px"><svg viewBox="0 0 100 130"><circle class="fill" cx="50" cy="30" r="24"/><path class="fill" d="M50 58C30 58 22 70 18 90L8 126H92L82 90C78 70 70 58 50 58Z"/></svg></div>
+      <div class="g w9" data-in="21.17" data-out="23.10" data-fx="pop" style="top:1300px;font-size:125px;white-space:nowrap">เกือบ <span class="y">3 ใน 4</span></div>
+      <div class="g w9" data-in="22.05" data-out="23.10" data-fx="slam" style="top:1450px;font-size:105px"><span class="chip r">เป็นผู้ชาย</span></div>
+      <!-- ทางออก -->
+      <div class="g w9" data-in="23.29" data-out="24.40" data-fx="slam" style="top:1300px;font-size:140px;white-space:nowrap"><span class="chip y">ไม่ต้องลาออก</span></div>
+      <div class="g w7" data-in="24.47" data-out="26.95" data-fx="up" style="top:1130px;font-size:84px">เริ่มจาก</div>
+      <div class="ico week" data-in="24.55" data-out="26.95" data-fx="pop" data-one="4" style="left:212px;top:1230px;width:656px"><i class="sq" data-k="0"></i><i class="sq" data-k="1"></i><i class="sq" data-k="2"></i><i class="sq" data-k="3"></i><i class="sq" data-k="4"></i><i class="sq" data-k="5"></i><i class="sq" data-k="6"></i></div>
+      <div class="g w9" data-in="24.77" data-out="25.98" data-fx="pop" style="top:1360px;font-size:140px;white-space:nowrap"><span class="y">อาทิตย์ละวัน</span></div>
+      <div class="g w9" data-in="26.01" data-out="26.95" data-fx="pop" style="top:1360px;font-size:140px;white-space:nowrap">เลือกมา <span class="y">1 วัน</span></div>
+      <div class="g w7" data-in="27.12" data-out="28.90" data-fx="up" style="top:1240px;font-size:115px;white-space:nowrap">ออกจากที่ทำงาน</div>
+      <div class="g w9" data-in="28.25" data-out="28.90" data-fx="slam" style="top:1390px;font-size:140px;white-space:nowrap"><span class="y">ตรงเวลา</span> <span class="ii "><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="#ffd400" stroke="#111" stroke-width="12"/><path d="M55 104L88 136L148 72" fill="none" stroke="#111" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      <div class="g w9" data-in="28.96" data-out="30.75" data-fx="pop" style="top:1230px;font-size:140px;white-space:nowrap">กลับบ้าน <span class="ii "><svg viewBox="0 0 220 200"><path class="fill" d="M110 12L208 96H180V188H40V96H12Z"/><rect x="92" y="122" width="36" height="66" rx="4" fill="#ffd400" stroke="#111" stroke-width="8"/></svg></span></div>
+      <div class="g w7" data-in="29.54" data-out="30.75" data-fx="up" style="top:1410px;font-size:110px;white-space:nowrap">พักผ่อนให้<span class="y">เต็มที่</span></div>
+      <div class="g w7" data-in="30.88" data-out="35.80" data-fx="up" style="top:1070px;font-size:110px;right:auto;width:525px;text-align:right">ผู้ชาย</div>
+      <div class="g w9 y" data-in="31.37" data-out="35.80" data-fx="pop" style="top:1050px;font-size:135px;left:555px;right:auto;width:525px;text-align:left;white-space:nowrap;transform-origin:20% 50%">40 กว่า</div>
+      <div class="g w9" data-in="32.15" data-out="35.80" data-fx="slam" style="top:1195px;font-size:125px;white-space:nowrap">อย่าเอา<span class="r">ชีวิต</span></div>
+      <div class="g w7" data-in="32.83" data-out="35.80" data-fx="up" style="top:1325px;font-size:110px;white-space:nowrap">ไปแลกงานนะคะ</div>
+      <div class="g w9" data-in="33.71" data-out="35.80" data-fx="pop" style="top:1440px;font-size:120px"><span class="chip y">หนูขอ</span></div>
+      </div>
+    </div>
+  </div>
+  <aside>
+    <h1>โมชันกราฟิกทั้งเรื่อง · คลิป 1 (ใช้แทนซับ)</h1>
+    <p class="note">จังหวะตามไฟล์เสียง หนูขอ.WAV ของพี่ (0–36.9 วิ) · ตัวหนังสือแทนซับ ครึ่งล่าง · ไอคอนแทนบางคำ · ไม่มีแถบที่มา · กด เต็มจอ แล้วแคปเฉพาะเฟรม 9:16</p>
+    <div class="row">
+      <button class="main" id="play">▶ เล่น</button>
+      <button id="restart">เริ่มใหม่</button>
+      <span class="time" id="tm">0.00 / 36.90</span>
+    </div>
+    <input type="range" id="scrub" min="0" max="36.9" step="0.01" value="0" aria-label="ตำแหน่งเวลา">
+    <div class="row">
+      <select id="bg" aria-label="พื้นหลัง">
+        <option value="green">พื้นเขียว (คีย์ออก)</option>
+        <option value="black">พื้นดำ</option>
+        <option value="video">ดูบนวิดีโอ (บล็อก 1 + ทางออก)</option>
+      </select>
+    </div>
+    <div class="row">
+      <label><input type="checkbox" id="snd" checked> เสียงพูด</label>
+      <label><input type="checkbox" id="loop"> วนซ้ำ</label>
+    </div>
+    <div class="row">
+      <button id="full">เต็มจอ (เฉพาะเฟรม)</button>
+      <button id="clean">ซ่อนแผงนี้</button>
+    </div>
+    <p class="note">ปุ่มลัด: Space เล่น/หยุด · R เริ่มใหม่ · H ซ่อน/โชว์แผง</p>
+    <table><tbody id="cues"></tbody></table>
+  </aside>
+</div>
+<audio id="aud" src="voice_story.mp3" preload="auto"></audio>
+<script>
+{
+const START=0,END=36.9;
+const stage=document.getElementById('stage'),holder=document.getElementById('holder');
+const aud=document.getElementById('aud'),vid=document.getElementById('vid');
+const els=[...stage.querySelectorAll('[data-in]')].map(el=>({el,a:+el.dataset.in,b:+el.dataset.out,fx:el.dataset.fx,len:+(el.dataset.len||0),bar:el.querySelector(':scope>i'),hl:el.dataset.hl?+el.dataset.hl:null}));
+const iis=[...stage.querySelectorAll('.ii[data-hl]')].map(el=>({el,hl:+el.dataset.hl}));
+const cues=[['0.34','ผู้ชาย 40+'],['1.48','ถ้ายังทำแบบนี้อยู่'],['2.90','รีบแก้ ก่อนจะเสียใจนะคะ'],['4.82','เข้างาน 08:00'],['6.37','กลับ 20:00 · ทุกวัน 6.99'],['7.60','ร่างกายเครียด (สั่น) · ไม่ได้พัก'],['9.00','ถึงตายได้ค่ะ (จอสะเทือน)'],['10.16','ไม่ เส้นเลือด🧠แตก'],['11.29','ก็ ❤ วาย'],['12.46','โรคที่ฆ่าคนไทย · อันดับ 1'],['14.40','คือ เส้นเลือด🧠'],['15.30','ทำงานหนัก (สั่น)'],['16.22','ทำให้เสี่ยง 🧠 · และ ❤ · มากขึ้น ▲'],['19.10','คนที่ตาย เพราะทำงานหนัก'],['21.12','ชาย 3 หญิง 1 · เกือบ 3 ใน 4 · เป็นผู้ชาย'],['23.29','ไม่ต้องลาออก'],['24.47','เริ่มจาก อาทิตย์ละวัน · เลือกมา 1 วัน'],['27.12','ออกจากที่ทำงาน ตรงเวลา ✓'],['28.96','กลับบ้าน 🏠 · พักผ่อนให้เต็มที่'],['30.88','ผู้ชาย 40 กว่า → อย่าเอาชีวิต → ไปแลกงานนะคะ → หนูขอ (หน้าเดียว ค้างถึง 35.8)'],['34.45','เสียงมอเตอร์ไซค์']];
+document.getElementById('cues').innerHTML=cues.map(c=>`<tr><td>${c[0]}</td><td>${c[1]}</td></tr>`).join('');
+const cl=x=>Math.max(0,Math.min(1,x));
+const eo=x=>1-Math.pow(1-x,3);
+const back=x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function beat(t,on){if(t<on)return 1;const d=t-on;const k=d%0.8;return 1+0.16*Math.exp(-k*9)+(d<0.3?0.15*(1-d/0.3):0)}
+const weeks=[...stage.querySelectorAll('.week')];const layer=document.getElementById('layer');
+function render(t){
+  let shake=0;
+  for(const o of els){
+    const s=o.el.style;
+    if(t<o.a||t>o.b+0.22){s.opacity=0;continue}
+    const p=cl((t-o.a)/0.3),e=eo(p),q=cl((t-o.b)/0.22);
+    let op=e*(1-q),tf='',clip='none';
+    if(o.fx==='up')tf=`translateY(${(1-e)*50-q*30}px)`;
+    else if(o.fx==='pop')tf=`scale(${0.55+0.45*back(p)})`;
+    else if(o.fx==='slam'){tf=`scale(${1.3-0.3*eo(cl((t-o.a)/0.18))})`;op=cl((t-o.a)/0.08)*(1-q);if(t-o.a<0.25)shake=Math.max(shake,1-(t-o.a)/0.25)}
+    else if(o.fx==='wipe'){clip=`inset(-40px ${(1-e)*100}% -40px -40px)`;op=(p>0?1:0)*(1-q)}
+    else if(o.fx==='jit'){const k=(1-q)*7;tf=`translateY(${(1-e)*50}px) translate(${Math.sin(t*61)*k}px,${Math.cos(t*47)*k}px)`}
+    else if(o.fx==='bar'){op=(1-q);o.bar.style.width=(eo(cl((t-o.a)/o.len))*100)+'%'}
+    if(o.hl!==null){const on=t>=o.hl;o.el.classList.toggle('on',on);if(on)tf+=` scale(${beat(t,o.hl)})`}
+    if(window.__key)op=(t>=o.a&&t<=o.b)?1:0;
+    s.opacity=op;s.transform=tf;s.clipPath=clip;
+  }
+  for(const o of iis){o.el.style.transform=`scale(${beat(t,o.hl)})`}
+  for(const w of weeks){const one=+w.dataset.one;w.querySelectorAll('.sq').forEach((q,k)=>{q.classList.toggle('yel',k===one&&t>=25.05);q.style.transform=(k===one&&t>=26.05&&t<26.95)?`scale(${1+0.2*Math.exp(-((t-26.05)%0.45)*8)})`:''})}
+  layer.style.translate=shake?`${Math.sin(t*90)*14*shake}px ${Math.cos(t*80)*10*shake}px`:'';
+}
+let t=START,playing=false,t0=0,c0=0;
+const tm=document.getElementById('tm'),scrub=document.getElementById('scrub'),playB=document.getElementById('play');
+const snd=document.getElementById('snd'),loop=document.getElementById('loop');
+function show(){render(t);tm.textContent=t.toFixed(2)+' / '+END.toFixed(2);scrub.value=t}
+function seek(x){t=Math.max(START,Math.min(END,x));try{aud.currentTime=t}catch(e){}try{vid.currentTime=t}catch(e){}c0=t;t0=performance.now();show()}
+function play(){
+  if(t>=END)seek(START);
+  playing=true;playB.textContent='❚❚ หยุด';c0=t;t0=performance.now();
+  if(snd.checked){aud.currentTime=t;aud.play().catch(()=>{})}
+  if(stage.classList.contains('bg-video')){vid.currentTime=t;vid.play().catch(()=>{})}
+  requestAnimationFrame(tick);
+}
+function pause(){playing=false;playB.textContent='▶ เล่น';aud.pause();vid.pause()}
+function tick(){
+  if(!playing)return;
+  t=(snd.checked&&!aud.paused)?aud.currentTime:c0+(performance.now()-t0)/1000;
+  if(t>=END){if(loop.checked){seek(START);play();return}t=END;show();pause();return}
+  show();requestAnimationFrame(tick);
+}
+playB.addEventListener('click',()=>playing?pause():play());
+document.getElementById('restart').addEventListener('click',()=>{pause();seek(START);play()});
+scrub.addEventListener('input',()=>{pause();seek(+scrub.value)});
+document.getElementById('bg').addEventListener('change',e=>{stage.className='bg-'+e.target.value;vid.currentTime=t;if(playing&&e.target.value==='video')vid.play().catch(()=>{});show()});
+snd.addEventListener('change',()=>{if(!snd.checked)aud.pause();else if(playing){aud.currentTime=t;aud.play().catch(()=>{})}});
+function fit(){
+  const clean=document.body.classList.contains('clean')||innerWidth<=760;
+  const aw=clean?innerWidth-32:innerWidth-420,ah=innerHeight-40;
+  const k=Math.max(0.12,Math.min(aw/1080,ah/1920));
+  document.documentElement.style.setProperty('--k',k);
+}
+const toggleClean=()=>{document.body.classList.toggle('clean');fit()};
+document.getElementById('clean').addEventListener('click',toggleClean);
+document.getElementById('full').addEventListener('click',()=>{
+  const r=holder.requestFullscreen?holder.requestFullscreen():null;
+  if(r&&r.catch)r.catch(()=>{document.body.classList.add('clean');fit()});else if(!r){document.body.classList.add('clean');fit()}
+});
+document.addEventListener('fullscreenchange',()=>{
+  const R=document.documentElement.style;if(document.fullscreenElement){const W=innerWidth,H=innerHeight,k=Math.min(W/1080,H/1920);R.setProperty('--k',k);R.setProperty('--ox',(W-1080*k)/2+'px');R.setProperty('--oy',(H-1920*k)/2+'px')}else{R.setProperty('--ox','0px');R.setProperty('--oy','0px');fit()}
+});
+addEventListener('keydown',e=>{
+  if(e.target.tagName==='SELECT'||e.target.tagName==='INPUT'&&e.target.type!=='range')return;
+  if(e.code==='Space'){e.preventDefault();playing?pause():play()}
+  else if(e.key==='r'||e.key==='R'){pause();seek(START);play()}
+  else if(e.key==='h'||e.key==='H')toggleClean();
+});
+const ro=new ResizeObserver(fit);ro.observe(document.body);
+fit();seek(START);
+window.__frame=x=>{t=x;render(t)};
+}
+</script>
+</body>
+</html>

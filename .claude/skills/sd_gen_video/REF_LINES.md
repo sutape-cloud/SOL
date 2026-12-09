@@ -78,6 +78,12 @@ WARDROBE ASSISTANT: 20s, the styling team's assistant. 100% matches the referenc
 ```
 user เคาะ 2026-10-23 (สั่ง "ยิง" SB02-46 หลังเสนอบรรทัดนี้) · Mix Stage `ST 02 · ผู้ช่วยแต่งตัว` `873cb52b` · ใบเดียวมีทั้งหน้าและชุด
 
+### SECRETARY (เลขาทิน)
+```
+SECRETARY: Thai, a woman in her late thirties, Tin's secretary. 100% matches the reference for her face, her body and her clothes, from the front, the side and behind.
+```
+user 2026-12-04 *"บรรทัดเลขาโอเค"* (SB04-15) · Mix Stage `TIN SECRETARY sheet sd55 v3` `73d21440` · ชีทหน้า ข้าง หลัง + CU 2
+
 ### TIN
 ```
 TIN: Thai, the owner of the project. 100% matches the reference for his face, his body and his clothes, from the front and from behind.
@@ -159,4 +165,11 @@ THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF.
 เรฟ `win bike` (`59aa7c25`) มีเงาคนสีเทาเทียบขนาด → ต่อท้ายบรรทัดว่า (user 2026-10-23 *"ตอนพร้อมป์อย่าลืมบอกได้ด้วย ไม่ให้รถออกมาเล็กเกิน"*):
 ```
 THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF AND FOR ITS SIZE: THE GREY FIGURE STANDING BESIDE IT IS WIN'S HEIGHT, AND IT SHOWS HOW BIG THE MOTORCYCLE IS NEXT TO HIM.
+```
+
+### AOY · แต่งหน้า C2 แบบ 3/4 เป็นหลัก (user เคาะ 2026-11-27 · SB03-39j)
+> ⚠️ ใช้เฉพาะซีนที่อลิซแต่งหน้า (ห้องแต่งตัวตึกทิน · ซีน 3-5 / 3-6) · user *"เฉพาะซีนที่อลิซแต่งหน้านะ น่าจะมีแค่ 2 ซีน"* · ซีนอื่นใช้บรรทัด AOY ปกติข้างบน
+```
+AOY: 26, Thai, pretty, long straight jet-black hair, FROM THREE-QUARTER VIEW. 100% matches the reference, and @ImageN is the authority for what she is wearing today. THIS REFERENCE IS THE AUTHORITY FOR HER MAKEUP.
+HER FACE FROM THE FRONT. 100% matches the reference for the shape of her face. HER MAKEUP COMES ONLY FROM @ImageN.
 ```

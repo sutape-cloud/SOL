@@ -1,0 +1,3 @@
+SB04-9 คัท 3 bg — มุมจากตำแหน่งอลิซ (ผ่านไหล่/POV) มองไปหาแจ็คกับ 2 สาว · แนบ image 1 = hall_door_open_nano_v3.jpg
+
+The same hall as image 1, the same materials, the same light, the same time of day. A new camera position: the camera now stands in the hall in front of the cream sofa group, at standing eye height, about 160 cm, and looks to the right, along the hall, toward the big walnut pillar. In frame: the walnut pillar, the walnut wall panels with thin brass lines, the long marble corridor running away beyond the pillar, and the tall windows with the city on the right. The cream sofa, the armchairs and the dressing-room door are behind the camera, out of view. 50mm lens, eye level, horizontal 16:9. The hall is empty.

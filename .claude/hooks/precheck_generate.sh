@@ -20,7 +20,8 @@ if [ -z "$SB" ]; then
   echo "precheck: shot $SHOT ไม่มีใน BOX_MAP.md — เติมแถวบ็อกก่อนยิง" >&2; exit 2
 fi
 
-FILE=$(ls "$ROOT"/EP*/"${SB}_prompt.md" 2>/dev/null | head -1)
+# EP* = ซีรีส์อย่าเทหนูนะ · M40-* = รายการผู้ชาย 40+ อย่านะ หนูขอ (2026-12-04)
+FILE=$(ls "$ROOT"/EP*/"${SB}_prompt.md" "$ROOT"/M40-*/"${SB}_prompt.md" 2>/dev/null | head -1)
 if [ -z "$FILE" ]; then
   echo "precheck: ไม่เจอไฟล์พรอมป์ ${SB}_prompt.md — บล็อกไว้ก่อน" >&2; exit 2
 fi

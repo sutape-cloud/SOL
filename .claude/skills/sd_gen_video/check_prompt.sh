@@ -14,6 +14,7 @@ flag () { # flag "ชื่อข้อ" "regex" ["regex ข้อยกเว�
 }
 
 echo "=== ตรวจ $F ==="
+flag "A26 บรรยายชุด/ของที่เรฟถืออยู่แล้ว (กฎ 15) — ลบทิ้ง ใส่เรฟคือจบ" '^WHAT THEY WEAR|ponytail|hairpin|earrings|nothing (hanging|at)|hands empty'
 flag "A8 ประโยคปฏิเสธ (เอ่ยชื่อของที่ไม่อยากได้)" '\b(never|is not|are not|does not|do not|no [a-z]|nothing|nobody|without)\b'
 flag "A1 สั่งอวัยวะ" '\b(her eyes|his eyes|eyebrow|her brow|his brow|her lips|his lips|her chin|his chin|eyelid|jaw|her mouth|his mouth|corner of (her|his) mouth|corners of (her|his) mouth)\b' '(height|level|line) of (his|her) eyes|(his|her) eye (line|level)'
 flag "A4 กำหนดสายตา" '\b(looks? (at|toward|up|down|away)|gaze|glances?|eyes (lift|drift|go))\b'
@@ -23,6 +24,7 @@ flag "สำนวน/คำคลุมเครือ" '\b(as if|as though|the
 flag "A13 กำกับเสียง (ดัง-เบา-เร็ว-ช้า-น้ำเสียง) — ไดรเวอร์คุมอยู่แล้ว ห้ามเขียน" '\b(louder|quieter|whispers?|shouts?|hushed|flatly|teasingly|dryly|deadpan|drawls?|breathy|sharply)\b|raises? (her|his) voice|under (her|his) breath|trails? off|raising it|voice rising|speaks? (faster|slower|more quickly)|says? it (faster|slower)|picks? up (the )?pace|speeds? up|slows? it down|drags? the word|lingers? on the word'
 flag "A22 ท่ารายอวัยวะ/ท่ารายคำ/ท่าโชว์จากสตอรี่บอร์ด ห้ามยกมา — เขียนว่ารู้สึกอะไร เพราะอะไร และเติมความสมเหตุสมผล (user 2026-10-21)" '^ *- *At "|as if presenting|brows? (draw|knit|furrow)|(little|small) bounce|opens? (her|his) arms'
 flag "A23 คำอารมณ์ภาษาอังกฤษที่ไม่มีในแท็ก — อารมณ์มาจากแท็กจีนในตาราง หรือคำ user เท่านั้น ห้ามเติมเอง" '\b(coldly|cold|icily|icy|sternly|stern|harshly|harsh|sharply|mocking(ly)?|sarcastic(ally)?|scornful(ly)?|contemptuous(ly)?|smug(ly)?|bitter(ly)?|angrily|angry|defiant(ly)?|dismissive(ly)?|haughty|haughtily|tears|tearful|teary|crying|cries|sobs?|sobbing|teasing(ly)?|knowing(ly)?|playful(ly)?|flirt(y|atious(ly)?)|coy(ly)?|sweetly|tender(ly)?|sad(ly)?|tearful(ly)?)\b'
+flag "A24 เอ่ยคน/ของนอกเฟรม — SD ลากเข้ามาวาด (SKILL: เอ่ยได้เฉพาะของที่อยู่ในเฟรม) · เขียนแค่ว่ามองไปทางไหนของเลนส์ เช่น just to the left of the lens · คนที่ไม่อยู่ในคัท ห้ามเอ่ยชื่อในคัทนั้น" '(out of (the )?frame|off[- ]?frame|off[- ]?screen|offscreen|(beyond|past) the (left|right) edge|outside the frame)'
 flag "A20สั่งคอมโพส/ตำแหน่งในเฟรม — บอกว่าตัวละครทำอะไร ใช้ของอะไร แล้วให้ SD จัดคอมโพสเอง" '\b(frame left|frame right|left of the frame|right of the frame|at frame|(near|bottom|top) edge of the frame|edge of the frame|bottom of the frame|top of the frame|out of the frame|in the near ground|near ground|foreground|cent(re|er) of (the )?frame|fills? (most of )?the (whole )?frame|fills? the (bottom|top|near edge)|runs? along the bottom|past the bottom of)\b|camera (is |stands )?(tipped|angled|tilted|pointed)|tipped (only )?slightly (down|up)|framed from'
 
 REFW='jacket|dress|shirt|tee|blouse|skirt|trousers|jeans|belt|buckle|tights|stockings|heels|shoes|boots|sneakers|handbag|purse|sleeves|hem|collar|cuffs|helmet|fringe|eyebrows|lips|nose|jaw|complexion|teardrop tank|leather seat|wheels|spokes|headlamp|handlebar|exhaust|engine cases|fenders'
@@ -82,11 +84,22 @@ if [ -n "$A19" ]; then
 fi
 
 ## A18 — ไฟล์ต้องระบุว่าก๊อปมาจากบ็อกไหน (ห้ามเขียนจากศูนย์)
-if ! grep -qE 'ก๊อปจาก `SB[0-9]+-[0-9A-Za-z]+_prompt\.md`|^base: `SB|^base: grandfathered' "$F"; then
+if ! grep -qE 'ก๊อปจาก `(SB|M)[0-9]+-[0-9A-Za-z_]+_prompt\.md`|^base: `SB|^base: grandfathered' "$F"; then
   hit=1
   echo "── A18 ไม่ได้ระบุว่าก๊อปจากไฟล์ไหน — บ็อกใหม่ต้อง cp จากบ็อกล่าสุดที่ผ่านแล้วแก้ทับ แล้วเขียนใน CHANGE LOG ว่า ก๊อปจาก \`SBxx-x_prompt.md\`"
   echo
 fi
+
+## A25 — BEFORE THIS VIDEO / SCENE ห้ามวางคนที่ไม่อยู่ในคัท 1 ไว้ในฉากตอนเริ่ม (SB04-8: "The two stylists ... are in the room too" → SD ลากผู้ช่วยมายืนตรงมาสก์ในคัท 1)
+ROSTER=$(printf '%s\n' "$BODY" | grep -m1 -E '^Shot 1 ' | sed 's/.*·//' | tr 'A-Z' 'a-z')
+BEFORE=$(printf '%s\n' "$BODY" | awk '/^BEFORE THIS VIDEO$/{b=1;next} /^SCENE$/{b=0} b' )
+A25=""
+for who in aoy juk win stylist assistant; do
+  printf '%s' "$ROSTER" | grep -q "$who" && continue
+  l=$(printf '%s\n' "$BEFORE" | grep -n -i -w "$who" | cut -c1-140)
+  [ -n "$l" ] && A25="$A25\n  [$who ไม่อยู่ในคัท 1] $l"
+done
+if [ -n "$A25" ]; then hit=1; echo "── A25 BEFORE THIS VIDEO เอ่ยคนที่ไม่อยู่ในคัท 1 — SD ลากเข้ามาวาดในคัท 1 · ตัดออก ให้เอ่ยครั้งแรกในคัทที่เขาเข้าเฟรม (Shot 1 roster: $ROSTER)"; printf "%b\n\n" "${A25#\\n}"; fi
 
 ## A21 — ต้องมีหมวด BEFORE THIS VIDEO ทุกบ็อก (user สั่ง 2026-10-01)
 if ! printf "%s" "$BODY" | grep -q '^BEFORE THIS VIDEO$'; then
