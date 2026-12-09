@@ -24,7 +24,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy has just finished talking with the project owner, and he has walked away. Juk sits slumped in the cream armchair, his head resting back, and the head makeup artist sits on the edge of the left end of the cream sofa, fanning him, as in @Image2.
 
 SCENE
-Aoy sits back down on her corner of the sofa and calls Juk. The hospital phoned her: the card Juk swiped to pay has a problem, and they want the patient's husband to come back and sort it out; so she gave them Juk's real number. From this, the audience can guess that Juk swiped his card showing off as Aoy's husband, without the money to pay. Each line hits Juk harder, until his neck goes limp again; the head makeup artist, who has followed every line, stops fanning him.
+Aoy sits back down on her corner of the sofa and calls Juk. The hospital phoned her: the card Juk swiped to pay has a problem, and they want the patient's husband to come back and sort it out; so she gave them Juk's real number. From this, the audience can guess that Juk swiped his card showing off as Aoy's husband, without the money to pay. Each line hits Juk harder, until his neck goes limp again. The head makeup artist follows every line, and when Juk stammers, he stops fanning him.
 
 ACTIVE REFERENCES
 @Image1 — THE SEATING AREA OF THE HALL, SEEN AT AN ANGLE: THE CREAM ARMCHAIR ON THE LEFT, THE GOLD FLOOR LAMP, THE CREAM SOFA IN THE MIDDLE, THE ROUND MARBLE TABLE WITH THE WHITE ORCHID AND THE WINDOW ON THE RIGHT. THIS REFERENCE IS THE BACKGROUND AND THE CAMERA ANGLE OF THIS VIDEO.
@@ -55,7 +55,7 @@ Picture, in this order:
 - 5. 2.7–11.8 s: Aoy tells him.
   - Aoy, to Juk: "ตะกี้ทาง รพ. โทรมาหาหนูค่ะ บอกว่าบัตรที่พี่แจ็ครูดจ่ายไว้มีปัญหา เขาบอกว่า ขอให้สามีของคนไข้รีบกลับไปเคลียร์ด้วย"
   - Aoy, emotion from the script: 如实转告，没有多想.
-- 6. 12.1–12.9 s: Juk.
+- 6. 12.1–12.9 s: Juk. The moment Juk starts this line, the head makeup artist stops fanning him and holds the fan still.
   - Juk, to Aoy: "เอ่อ"
   - Juk, emotion from the script: 语塞结巴，心虚发慌.
 - 7. 13.2–15.4 s: Aoy carries on.
@@ -64,9 +64,9 @@ Picture, in this order:
 - 8. 15.6–16.4 s: Juk.
   - Juk, to Aoy: "เบอร์"
   - Juk, emotion from the script: 惊慌失措，声音发虚.
-- 9. 16.4–17.0 s: Juk's neck goes limp again, his head dropping back against the armchair as in @Video1; the head makeup artist stops fanning him.
+- 9. 16.4–17.0 s: Juk's neck goes limp again, his head dropping back against the armchair as in @Video1.
 - From 1.7 s to 16.4 s, Juk stays slumped back; now and then, for a moment, he lifts his face toward Aoy, hardly able to meet her eyes.
-- From 0.6 s to 16.4 s, the head makeup artist fans Juk and turns his head back and forth to whoever is speaking.
+- From 0.6 s to 12.1 s, the head makeup artist fans Juk. From 0.6 s to 16.4 s, he turns his head back and forth to whoever is speaking.
 Camera: at the angle of @Image1; starts as an MCU on the right end of the cream sofa; from 0.6 s it dollies back to a wide three-shot framed as @Image1, and holds there to the end.
 
 THE LAST FRAME
@@ -105,3 +105,5 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A20 ซ้าย/กลาง/ขวา = เฟรมท้าย SB04-23 + user "กะเทยที่นั่งกลาง"
 - v2 · user: "เข้าเฟรมมานั่งลง บีต1 คือมองแจ็คอยู่แล้ว ไม่ใช่นั่งลงแล้วหันเป็นหุ่นยนต์" → "already looking at Juk" ตัด "turns" · "ใช้ bg เป็นมุมเฉียงดีกว่า" → @Image1 = รูปมุมเฉียงของ user (แทน 197a0609) · "แจ็คไม่ได้ลุกขึ้นมานั่งหลังตรงเลยนะ นั่งพิงตลอด มีเงยหน้าหันไปหาอลิซบ้างช่วงสั้นๆ แบบไม่ค่อยกล้าสู้หน้า" → stays slumped back + "now and then, for a moment, he lifts his face toward Aoy, hardly able to meet her eyes"
 - ด่านยกเว้น: A1 "lifts his face … meet her eyes" = user "เงยหน้าหันไปหาอลิซบ้างช่วงสั้นๆ แบบไม่ค่อยกล้าสู้หน้า"
+- v3 · user: "กะเทยหยุดพัดตั้งแต่ บีต 6" → หยุดพัดตอนแจ็คเริ่ม "เอ่อ" (12.1) · พัด 0.6–12.1 · หันตามคนพูดถึง 16.4 · บีต 9 เหลือแค่แจ็คคออ่อน
+- ตรวจก่อนยิง v3: 153.9 แต้ม · key sb04-24-v3-q1-20261209 · quote d5b185d0 (หมดอายุ 13:14Z) · เรฟ 9 รูป/วิดีโอ + เสียง 1 · bg 18ef11f5 · เฟรมท้าย 85474bc0 · เสียง 29c59e4c
