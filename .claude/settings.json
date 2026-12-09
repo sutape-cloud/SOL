@@ -2,7 +2,7 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "mcp__fotal_mcp__generate_shot_video",
+        "matcher": "mcp__.*__generate_shot_video",
         "hooks": [
           {
             "type": "command",

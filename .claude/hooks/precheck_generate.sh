@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# PreToolUse hook สำหรับ mcp__fotal_mcp__generate_shot_video
+# PreToolUse hook สำหรับ mcp__<connector>__generate_shot_video (ชื่อ connector ไหนก็ได้ — fotal / fortal)
 # หาบ็อกจาก shot_id ใน BOX_MAP → รัน check_prompt.sh กับไฟล์พรอมป์ของบ็อกนั้น
 # บล็อกการยิง (exit 2) ถ้ายังเจอ A1 สั่งอวัยวะ · A8 ประโยคปฏิเสธ · A13 กำกับเสียง · A23 คำอารมณ์นอกแท็ก
 # ที่ไม่ได้จดยกเว้นไว้ใน CHANGE LOG ด้วยบรรทัด  "- ด่านยกเว้น: A1 …เหตุผล…"
