@@ -57,7 +57,7 @@ Picture, in this order:
   - Aoy, emotion from the script: 轻描淡写，顺口圆场.
 - 4. 9.8–10.6 s: once Aoy has finished, the head makeup artist steps back out of the left side of the frame, leaving Aoy alone.
 - 5. 10.6–12.0 s: Aoy, alone, still looking down, smiles, remembering the old days.
-Camera: starts as the MCU of @Image2 and slowly zooms in on Aoy until the end.
+Camera: starts as the MCU of @Image2 and dollies in on Aoy, slow and quiet, creeping closer until the end.
 
 THE LAST FRAME
 Closer than @Image2, on Aoy at the window glass, looking down, smiling.
@@ -97,3 +97,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A1 "her eyes on the street below the whole time" = user "ตามองที่ข้างล่างตลอด"
 - v4 · user: "กะเทย มอง 0.5 วิ ค่อยพูด พออลิซพูดจบก็ถอยออกเฟรมไป" → ชะโงกมอง 3.0–3.5 แล้วพูด · เสียงวางที่ 3.5 · ถอยออกขอบซ้าย 9.8–10.6 หลังอลิซพูดจบ (ซ้าย = ทางที่ยืนอยู่) · "แก้คัท1 ให้นุชถือกระเป๋าเอกสาร" → รูป POV นุชหนีบกระเป๋าสีน้ำตาลอ่อนใต้แขน · เขียน black leather document briefcase in her hand on the left of the frame + บรรทัดเรฟ @Image1 บอกว่าของในมือนุชมาจากตัวหนังสือ
 - v4b · ต่อจาก v4 (อีก session แก้ไฟล์นี้พร้อมกัน ได้ไม่ครบ) · user "ปล่อยให้อลิซยิ้มคนเดียว" → beat 5 ย้ายเป็น 10.6–12.0 หลังกะเทยออก "Aoy, alone" · คลิป 12 วิ · "วินรองเท้าหนังดำ กางเกงสแลคดำ" → black slacks, black leather shoes (ต่างจากเรฟ FS ยีนส์ · กฎ 15) + บรรทัดเรฟ @Image1
+- v5 · user: "คัท 2 กล้องดอลลี่เข้าไปช้าๆ ซึมๆ นะ" → zoom → "dollies in on Aoy, slow and quiet, creeping closer"
