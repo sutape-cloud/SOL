@@ -79,3 +79,7 @@ A still frame from a live-action Thai drama, 16:9. Exactly the place, the camera
 Juk and the head makeup artist are right in the middle between Tin and Aoy.
 Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 - Seedream ไม่รับ studio_project_id (model_input_invalid) → ขอราคาไม่ใส่แท็ก · v6: 2.6 แต้ม · key sb04-23-still-v6b-20261209 · quote 084540f9 (หมดอายุ 07:36Z)
+
+## v7 · user ส่งครอปเอง *"ครอปงี้สิ"* → `EP04/refs/SB04-23_bg_TA_crop_user.jpg` (699×393 = hall_TA_v12 x1272 y608 1:1) → `4e3b93cb…/ref/1726c274.jpg` (asset 62731bb9) · prompt เดียวกับ v6
+- เรฟแจ็ค+กะเทย ยังอยู่: image 3 เฟรมสุดท้าย SB04-22 (ท่าแจ็คนั่งทรุด + กะเทยพัด) · image 5/6 แจ็ค · image 9 กะเทย
+- ขอราคา v7: 2.6 แต้ม · key sb04-23-still-v7a-20261209 · quote 8c15ee37 (หมดอายุ 07:43Z)
