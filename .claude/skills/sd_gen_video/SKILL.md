@@ -18,7 +18,7 @@ description: >-
 > ⛔ **กฎก่อนเขียนอยู่ใน `PROMPT_RULES.md` — อ่านทั้งไฟล์ทุกครั้ง ก่อนขั้น 4 (เลือกเรฟ) และก่อนขั้น 6 (เขียนพรอมป์)** · user 2026-12-02 *"ทำเป็นกฏให้แกอ่านทุกครั้งก่อนเขียนพร้อมป์"*
 > **`check_prompt.sh` บังคับกฎส่วนใหญ่ให้แล้ว** ไฟล์นี้เลยบอกแค่ *ทำไม* ไม่เล่าซ้ำว่าด่านไหนดักคำอะไร
 
-**ที่อยู่งาน (Fortal)** workspace **Aliz Arinya** `2b5adb44-34b0-4f27-a884-142644976e1b` · Studio project **อย่าเทหนูนะ (16:9)** `1e9eea74-150a-4432-8f29-ab15033275ae` · บัญชีที่ต่อ MCP คือ **Ceemon Lamate**
+**ที่อยู่งาน (Fortal)** workspace **Aliz Arinya** `2b5adb44-34b0-4f27-a884-142644976e1b` · Studio project **อย่าเทหนูนะ (16:9)** `1e9eea74-150a-4432-8f29-ab15033275ae` · บัญชีที่ต่อ MCP คือ **Sutape Tunnirut** (sutapet · owner · เปลี่ยนจาก Ceemon Lamate 2026-12-09 — ไฟล์ Workspace Gen เก่าเป็นของ Ceemon อาจใช้เป็นเรฟไม่ได้ ต้องดาวน์โหลดแล้วอัปใหม่)
 พรอมป์ `EPxx/SBxx-x_prompt.md` · ตรวจ `bash .claude/skills/sd_gen_video/check_prompt.sh EPxx/SBxx-x_prompt.md` · ทะเบียนเรฟ `REF_LINES.md` · ชื่อบ็อก `BOX_MAP.md` (ทั้งสามไฟล์อยู่ในโฟลเดอร์สกิลนี้)
 
 > ⚠️ **เริ่มทุก session: เช็ก workspace ก่อน** — `select_workspace` อยู่แค่ใน MCP process เดียว รีสตาร์ตแล้วเด้งกลับ workspace ส่วนตัว (พอยต์ 0) · `list_workspaces` → `select_workspace` Aliz Arinya → `get_balance`
@@ -132,7 +132,7 @@ description: >-
 
 > - ⛔ **รูปที่แนบในแชต / path `G:\` / ลิงก์ Dropbox เข้า Fortal ไม่ได้** — cloud session มองไม่เห็นเครื่อง user และ network บล็อก `*.supabase.co` (ที่เก็บไฟล์ของ Fortal) เลย `prepare_reference_upload` + PUT เองไม่ผ่าน · Fortal ไม่มีเครื่องมือดึงรูปจากลิงก์เข้า Studio
 > - **ทางเดียวที่ได้: user อัปที่ `https://fortal.studio/uploads` แล้วส่ง asset_id มา** → `view_asset` ทุกใบก่อนใช้
-> - ⛔ **asset_id ที่ `view_asset` ขึ้น `asset_not_accessible` = อัปคนละบัญชี** — ต้องล็อกอิน **Ceemon Lamate** ตอนอัป (เจอ 3 รอบ) · บอก user ตรงๆ ไม่ต้องเดาต่อ
+> - ⛔ **asset_id ที่ `view_asset` ขึ้น `asset_not_accessible` = อัปคนละบัญชี** — ต้องล็อกอินบัญชีเดียวกับ MCP (**Sutape Tunnirut** ตั้งแต่ 2026-12-09 · ก่อนหน้านั้น Ceemon Lamate) ตอนอัป (เจอ 3 รอบ) · บอก user ตรงๆ ไม่ต้องเดาต่อ
 > - ⛔ **ห้ามสรุปว่า "ไม่มีใน Mix Stage" จาก `list_mix_stage_refs` อย่างเดียว** — ช่องค้นหาตัดผล (`truncated: true` ทุกครั้ง · ไฟล์ที่เพิ่งเจอ ค้นอีกรอบหายได้) · 2026-10-22 ค้นไฟล์เสียง C2-9 ไม่เจอ 7 ไฟล์ บอก user ว่าไม่มี → user อัปซ้ำ แล้วพบว่ามีอยู่แล้วตั้งแต่แรก · user *"ก็เพราะ เอ็งบอกว่าไม่เจอไง เลยอัพมันก็ซ้ำดิ"* → **เช็กของครบหรือไม่ ใช้ `get_project` `sections:["entities"]`** (ผลใหญ่ ถูกเซฟเป็นไฟล์) แล้ว `grep` ชื่อ · ได้ id + `audio_path`/`image_path` ครบทุกตัว ใช้ `get_asset_url` ดึงไฟล์ได้ทันที · ⚠️ **พลาดซ้ำครั้งที่ 3 (2026-11-12 C3-0 เสียง 6 ไฟล์ + ภาพ 4 ไฟล์)** — ตอบ user ว่าไม่อยู่ใน Mix Stage ทั้งที่อยู่ครบ · user *"ส่วนไฟล์เสียงผม เอาเข้าไปแล้ว เช็คดีดี"* · **user บอกว่าอัปแล้ว = เปิด `get_project` entities ก่อนตอบทุกครั้ง ไม่ต้องลอง `list_mix_stage_refs` เลย** · ชื่อใน Mix Stage แปลง `_` / `-` เป็นช่องว่าง (`C3-0_clip01_1_Nuch` → `C3 0 clip01 1 Nuch`)
 > - **รูปจาก /uploads เข้า Mix Stage ตรงๆ ไม่ได้** (`source_not_in_project`) → ทางอ้อม: `create_entity` (cast/set/prop) → `set_entity_image` → `save_to_mix_stage` พร้อม `source_entity_id` · รูปที่สองของคนเดิม (3Q, FS) = สลับรูป entity ชั่วคราว → save → สลับกลับ · **save ทีละใบ** ยิงพร้อมกันเคยขึ้น `project_not_found`
 > - ⛔ **ไฟล์เสียงไม่มีทางอ้อม** — ต้องให้ user อัปจาก **Mix Stage ในหน้าโปรเจกต์** เท่านั้น (ไฟล์จาก /uploads ได้ `studio_project_id: null`) · แล้ว `list_mix_stage_refs` หาเอง
