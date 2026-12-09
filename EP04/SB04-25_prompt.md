@@ -4,8 +4,8 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 ## REFS
 | ref | Mix Stage | อะไร |
 |---|---|---|
-| @Image1 | P 01 `c30760d7` (รอ user เคาะ) | ลานจอดรถข้างตึกทิน · ใช้แค่หน้าตาสถานที่ คัท 1 |
-| @Image2 | (อัปใหม่) | bg อลิซ user `refs/SB04-25_bg_aoy_window_user.webp` (หน้าต่างสูง + อาร์มแชร์ + กล้วยไม้) · คัท 2 |
+| @Image1 | (อัปใหม่) | POV ลานจอดรถ user `refs/SB04-25_pov_user_final.jpg` (ตึกขวา · วิน+นุชเดินคู่ · แดดหลังกล้อง) · คัท 1 |
+| @Image2 | (อัปใหม่) | เฟรมคัท 2 user `refs/SB04-25_cut2_ref_user.jpg` (กะเทยซ้าย · อลิซขวาชิดกระจก ก้มมองลง) · คัท 2 |
 | @Image3 / 4 / 5 | `2aec936c` / `18d9da02` / `15ac3d39` | วิน หน้า / แจ็คเก็ตส้มเต็มตัว / หมวกปานามา |
 | @Image6 / 7 | `e1776aa2` / `e08d25d1` | นุช CU / FS |
 | @Image8 / 9 / 10 | `647d4b67` / `c87d5782` / `1cff7915` | อลิซ หน้าตรง / 3/4 / ชุด |
@@ -24,11 +24,11 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Aoy has got up from the sofa to go and change in the dressing room. On her way she passes the tall window, and she looks down through the glass at the parking lot below.
 
 SCENE
-Shot 1 is what Aoy sees from upstairs: a man in an orange jacket and a panama hat walking across the parking lot, a woman in a suit with a folder half a step behind him. It is Win with Nuch, but they are only seen from behind. In Shot 2, Aoy is at the window, looking down at them. The head makeup artist, passing by, comes back to look too, and makes a passing guess about who he is. Aoy, still looking down, plays it down: she only once knew someone who wore a jacket like that. At the end she smiles, remembering the old days.
+Shot 1 is what Aoy sees from upstairs: a man in an orange jacket and a panama hat walking across the parking lot, side by side with a woman in a suit carrying a document briefcase. It is Win with Nuch, but they are only seen from behind. In Shot 2, Aoy is at the window, looking down at them. The head makeup artist comes over, looks down where she is looking, and turns to her with a passing guess about who he is. Aoy, still looking down, plays it down: she only once knew someone who wore a jacket like that; the head makeup artist goes on his way. At the end she smiles, remembering the old days.
 
 ACTIVE REFERENCES
-@Image1 — THE PARKING LOT BESIDE THE OFFICE TOWER: THE GRANITE PAVING, THE TREES IN PLANTERS, THE PARKED CARS. THIS REFERENCE IS ONLY FOR WHAT THE PLACE LOOKS LIKE IN SHOT 1; SHOT 1 SEES IT FROM HIGH ABOVE, IN WARM YELLOW LATE-MORNING SUNLIGHT.
-@Image2 — THE TALL WINDOW WITH THE CITY VIEW BETWEEN THE WALNUT PANELS, THE CREAM ARMCHAIRS AND THE WHITE ORCHID: THE PLACE AND THE BACKGROUND OF SHOT 2.
+@Image1 — SHOT 1: AOY'S VIEW DOWN ONTO THE PARKING LOT, WIN AND NUCH WALKING AWAY SIDE BY SIDE. THIS REFERENCE IS THE PLACE, THE CAMERA AND THE LIGHT OF SHOT 1.
+@Image2 — SHOT 2: THE HEAD MAKEUP ARTIST ON THE LEFT, AOY ON THE RIGHT AT THE WINDOW GLASS, BOTH LOOKING DOWN. THIS REFERENCE IS THE PLACE, THE CAMERA AND THE POSITIONS OF SHOT 2.
 @Image3 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image4 is the authority for what he is wearing today. HIS FACE.
 @Image4 — HIS FULL BODY. 100% matches the reference for his clothes.
 @Image5 — WIN'S HAT: 100% matches the reference. HE WEARS IT ON HIS HEAD.
@@ -43,23 +43,23 @@ ACTIVE REFERENCES
 SHOT-BY-SHOT
 Shot 1 — 0.0–3.0 s — POV: THE PARKING LOT · Win, Nuch
 Picture, in this order:
-- 1. 0.0–3.0 s: Aoy's point of view, from the window high upstairs, looking down at the parking lot of @Image1. Win, in his orange jacket and his panama hat, walks in from the bottom edge of the frame, his back to the camera, and walks away across the lot; Nuch, in her suit, holding a folder, walks half a step behind him. Both walk out at the top edge of the frame.
-Camera: high above, looking down; locked-off.
+- 1. 0.0–3.0 s: Aoy's point of view, looking down at the parking lot. Win, in his orange jacket and his panama hat, and Nuch, in her suit, carrying a document briefcase, walk side by side, their backs to the camera: they walk in from the bottom edge of the frame and walk away across the lot, out at the top edge of the frame.
+Camera: framed exactly as @Image1; locked-off.
 
 Shot 2 — 3.0–12.0 s — AT THE WINDOW · Aoy, the head makeup artist
 Picture, in this order:
-- 1. 3.0–4.5 s: Aoy stands at the tall window of @Image2, close to the glass, looking down through it. The head makeup artist walks past behind her, from the right of the frame to the left; then he steps back and stands beside her on the right of the frame, and looks down through the glass too.
-- 2. 4.5–6.0 s: the head makeup artist, looking down:
+- 1. 3.0–4.5 s: Aoy stands on the right of the frame, her face almost against the window glass, looking down through it. The head makeup artist walks in from the left side of the frame and stops on the left, a little apart from her, so she stays fully visible, as in @Image2; he looks down where she is looking.
+- 2. 4.5–6.0 s: the head makeup artist turns to Aoy and asks:
   - Head makeup artist, to Aoy: "ไม่น่าใช่ลุงมั้ง"
   - Head makeup artist, emotion from the script: 随口猜测，语气自然.
-- 3. 6.2–10.8 s: Aoy answers, still looking down.
+- 3. 6.2–10.8 s: Aoy answers, still looking down. As she answers, the head makeup artist walks out of the left side of the frame.
   - Aoy, to the head makeup artist: "อ่อ ไม่ใช่ค่ะ แค่เคยรู้จักคนใส่เสื้อแบบนั้น"
   - Aoy, emotion from the script: 轻描淡写，顺口圆场.
 - 4. 10.8–12.0 s: Aoy, still looking down, smiles, remembering the old days.
-Camera: MCU of Aoy at the window, with @Image2 behind her; locked-off.
+Camera: framed exactly as @Image2; locked-off. At 3.0 s, Aoy alone is in the frame.
 
 THE LAST FRAME
-MCU: Aoy at the window, looking down, smiling; the head makeup artist beside her on the right.
+Framed as @Image2: Aoy alone at the window glass, looking down, smiling.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 2, @Audio1, HEAD MAKEUP ARTIST, to Aoy: "ไม่น่าใช่ลุงมั้ง"
@@ -91,3 +91,4 @@ DIALOGUE, IN THIS ORDER
 - bg คัท 1 = รูป user `refs/SB04-25_bg_pov_user.webp` (user flip เอง · "คัทแรกใช้อันนี้ละกัน")
 - ภาพนิ่งคัท 2 v1 (user "คัท 2 เจนมาอีกรูป อลิซอยู่ซ้ายหน้าเกือบชิดกระจก มองลงไป กะเทยเข้าเฟรมซ้ายมาแต่ไม่ชิดทำให้ไม่บังอลิซ และมองลงไปตามอลิซ … เจนภาพตอนอยู่ในเฟรม"): Seedream 5.5 run 0eb65b1b 1.8 แต้ม · เรฟ bg หน้าต่าง + อลิซ 3 ใบ + กะเทย (อัปใหม่บัญชีปัจจุบัน) · ตรวจเอง: อลิซซ้ายมองลง ✓ · หน้ายังห่างกระจก ✗ · กะเทยอยู่หลังขวาไม่บัง ✓ · กะเทยมองไปทางหลังอลิซมากกว่ามองออกนอกกระจก ~ · มือกะเทยอยู่ใกล้ผม/หลังอลิซ ✗
 - ภาพนิ่งคัท 2 v2 (user "แกเช็คเองสิ"): run c26af897 1.8 แต้ม · "framed exactly as Image 1" · ตรวจคู่ bg: ฉาก/มุม ✓ · อลิซไม่ได้ยืนที่กระจก ยืนข้างกรอบหน้าต่างก้มมองพื้น ✗ · อลิซอยู่กลาง ไม่ใช่ซ้าย ✗ · กะเทยชิดหลังอลิซ ✗ · มือข้างตัว ✓
+- v2 · user: "คัทแรกใช้อันนี้ละกัน" → @Image1 = รูป POV user · "คัท 2 … กะเทยเข้าเฟรมซ้ายมาแต่ไม่ชิดทำให้ไม่บังอลิซ และมองลงไปตามอลิซแล้วหันไปถาม พออลิซตอบกะเทยก็ออกเฟรมไป" · "คัท 2 ใช้นี่เป็นเรฟ" → @Image2 = รูป user (กะเทยซ้าย อลิซขวา) ทับ "อลิซอยู่ซ้าย" เดิม · คัท 1 เดินคู่ + กระเป๋าเอกสาร (user) · ผมเติม: กะเทยออกเฟรมทางซ้าย (ทางที่เข้ามา)
