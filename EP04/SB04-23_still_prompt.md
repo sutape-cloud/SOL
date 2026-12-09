@@ -112,3 +112,6 @@ A still frame from a live-action Thai drama, 16:9. Exactly the place, the camera
 Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 - ขอราคา v9: 2.4 แต้ม · key sb04-23-still-v9a-20261209 · quote fd3edea5 (หมดอายุ 09:33Z)
 - ยิง v9 (user "ยิง"): run 6be7a2c7 · 2.4 แต้ม → asset e000819a · `EP04/refs/SB04-23_still_v9.png`
+
+## ยกเลิกภาพนิ่ง · user *"ยังเละเหมือนเดิม ส่งรูปสเก็ตของกู กับ 2 วิสุดท้ายของบ็อกก่อนดีกว่ามั้ย?"* → ใช้เรฟตรงในวิดีโอแทน
+- Mix Stage ใหม่: สเก็ตช์ `6029ff4a` · ครอปสะอาด `0931c553` · คลิป 2 วิสุดท้าย SB04-22 V1 `c8a59e53` (`EP04/refs/SB04-22_V1_last2s.mp4` 1.96 วิ)
