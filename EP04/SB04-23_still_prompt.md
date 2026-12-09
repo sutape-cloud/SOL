@@ -47,3 +47,19 @@ Juk and the head makeup artist are right in the middle between Tin and Aoy.
 Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 - ขอราคา v4: 2.6 แต้ม · key sb04-23-still-v4a-20261208 · quote 8373d5cc (หมดอายุ 18:46Z)
 - ยิง v4 (user "ยิง"): run f8974bf9 · 2.6 แต้ม → asset ea929a60 · `EP04/refs/SB04-23_still_v4.png`
+
+## v5 · user *"ไม่ต้องทำฉากเปล่า ไปครอปเอาจาก hall_TA_v12"*
+image 1 = `EP04/refs/SB04-23_bg_TA_crop.jpg` (ครอป hall_TA_v12 x900 y516 1180×664) → `4e3b93cb…/ref/6efff33f` (asset 45e8bfbd) · หมายเหตุ: หลัง reconnect บัญชีที่ connector ใช้เปลี่ยน prefix เป็น 4e3b93cb (role owner) · path เก่า 354fb9f4 ยังอ่านได้
+image 2 = `72b74ce5` (แสงเหลือง) · image 3 = เฟรมสุดท้าย SB04-22 · image 4 ทิน · 5/6 แจ็ค · 7/8 อลิซ · 9 กะเทย
+- ไม่สั่งเลื่อนกล้องแล้ว (ครอปมาตรงแล้ว) · ยังเอาอาร์มแชร์หันหลังด้านหน้าออก (user v2)
+
+A still frame from a live-action Thai drama, 16:9. Exactly the place, the camera position and the framing of image 1, looking straight at the walnut dressing-room door. The cream armchair in the front, with its back to the camera, is gone. The warm yellow late-morning light of image 2. Four people are in it, and no one else:
+- Tin (image 4), full shot, standing in front of the walnut dressing-room door, his body covering the door handle; he has just walked in from the left edge of the frame and stopped there. He stands nearer the camera than Juk, on a different plane.
+- Juk (image 5, image 6), sitting slumped in the cream armchair beside the door, to the right of it, his head resting back, exactly as in image 3.
+- The head makeup artist (image 9), perched on the very edge of the cream sofa, twisting his body round toward Juk, so his face is turned toward Juk and away from the camera; holding the cream paper Chinese folding fan and fanning Juk.
+- Aoy (image 7, image 8), standing in front of the right half of the cream sofa, talking with Tin.
+Juk and the head makeup artist are right in the middle between Tin and Aoy.
+Each person 100% matches their own reference for the face, the hair, the body and the clothes. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
+- v5 ครั้งแรกโดนปัด asset_not_authorized: connector หลัง reconnect เป็นบัญชีใหม่ (prefix 4e3b93cb) ใช้เรฟของบัญชีเก่า (354fb9f4) ใน Workspace Gen ไม่ได้ → โหลดเรฟเก่ามาอัปใหม่ทั้งหมดในบัญชีใหม่:
+  - crop `ref/6efff33f.jpg` · sofa_still `ref/5169f812.png` · SB04-22 last `ref/dbdd0605.jpg` · ทิน `ref/336e4569.jpg` · แจ็คหน้า `ref/a0423ad4.png` · แจ็คชีท `ref/f6831cae.png` · อลิซหน้า `ref/d8504286.jpg` · อลิซชุด `ref/72d47faf.png` (asset 321a167c, ระบบ dedup) · กะเทย `ref/ab84c18a.png` (prefix ทั้งหมด `4e3b93cb-6e40-46e7-a952-a79a3fbbca72/`)
+- ขอราคา v5: 2.6 แต้ม · key sb04-23-still-v5b-20261209 · quote 4147628a (หมดอายุ 06:53Z) · manifest e121de6f · price_policy f4cf6ff7 (เปลี่ยนทั้งคู่)
