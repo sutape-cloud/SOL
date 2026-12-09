@@ -123,3 +123,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A23 SCENE "not quite sure of her name" = 略显生疏 (บท 499) · เรื่องย่อตามบท
 - ขอราคา v1: 153.9 แต้ม · key sb04-23-v1-q2-20261209 · quote eb57106d (หมดอายุ 10:16Z) · manifest 25375c41 · เรฟ 11 + วิดีโอ 1 + เสียง 1
 - quote eb57106d หมดอายุตอนส่ง (not admitted ไม่เสียแต้ม) → ขอใหม่ q3 153.9 · quote 92746905 · ยิง v1 (user "ยิง"): run 45eda310 · 153.9 แต้ม
+- ผล v1 run 45eda310: เสร็จ 17.06 วิ · asset 2e89b46d · shot_asset 47b3c069 · ไฟล์ EP04/SB04-23_V1.mp4 · ส่งลิงก์ (ไม่ตรวจเฟรมตามสั่ง)
