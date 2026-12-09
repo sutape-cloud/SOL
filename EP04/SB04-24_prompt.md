@@ -61,7 +61,7 @@ Picture, in this order:
   - Aoy, emotion from the script: 顺口交代，觉得理所当然.
 - 8. 15.6–16.4 s: Juk.
   - Juk, to Aoy: "เบอร์"
-  - Juk, emotion: 声音发抖，心想完蛋了.
+  - Juk, emotion: 惊慌失措，心想完蛋了.
 - 9. 16.4–17.0 s: Juk's neck goes limp again, his head dropping back against the armchair as in @Image2.
 - From 1.7 s to 16.4 s, Juk stays slumped back; now and then, for a moment, he lifts his face toward Aoy, hardly able to meet her eyes.
 - From 0.6 s, the head makeup artist fans Juk, until he stops in beat 5. From 0.6 s to 16.4 s, he turns his head back and forth to whoever is speaking.
@@ -87,7 +87,7 @@ DIALOGUE, IN THIS ORDER
 | 如实转告，没有多想 | บอกต่อตามที่ได้ยินมา ไม่ได้คิดอะไร | บท 519 |
 | 语塞结巴，心虚发慌 | พูดไม่ออกตะกุกตะกัก เริ่มมีพิรุธลนลาน | บท 521 |
 | 顺口交代，觉得理所当然 | บอกต่อสบายๆ คิดว่าเป็นเรื่องปกติ | บท 523 |
-| 声音发抖，心想完蛋了 | เสียงสั่น ในใจคิดว่าซวยแล้ว | user "แจ็คพูด เบอร์ แต่เสียงสั่น แบบว่า ซวยแล้วกู" (แทนแท็กบท 525 惊慌失措，声音发虚) |
+| 惊慌失措，心想完蛋了 | ตกใจจนสติหลุด ในใจคิดว่าซวยแล้ว | user "แจ็คพูด เบอร์ แต่เสียงสั่น แบบว่า ซวยแล้วกู" (แทนแท็กบท 525 惊慌失措，声音发虚) |
 
 ก๊อปจาก `SB04-23_prompt.md`
 
@@ -110,3 +110,5 @@ DIALOGUE, IN THIS ORDER
 - ตรวจก่อนยิง v4: 153.9 แต้ม · key sb04-24-v4-q1-20261209 · quote 86c7fe77 (หมดอายุ 13:18Z)
 - v5 · user: "ตัด video1 ออก ท่ามันเปลี่ยนไปในบ็อคต่อมาแล้ว" → ลบ @Video1 (บรรทัดเรฟ + roles) · บีต 9 อ้าง @Image2 แทน · "แจ็ค \"เบอร์\" เขียนเป็นแท็กจีนสิ" → ลบประโยคอังกฤษ shaky voice ใช้แท็ก 声音发抖，心想完蛋了 แทน
 - ตรวจก่อนยิง v5: 150.8 แต้ม · key sb04-24-v5-q1-20261209 · quote 1aee8aeb (หมดอายุ 13:22Z) · เรฟ 8 รูป + เสียง 1 (ไม่มี @Video1)
+- v6 · user: "เอาแท็กจีน ตกใจสติหลุด แทน เสียงสั่น เก็บในใจคิดว่าซวย ไว้" → 惊慌失措，心想完蛋了
+- ตรวจก่อนยิง v6: 150.8 แต้ม · key sb04-24-v6-q1-20261209 · quote 71e93451 (หมดอายุ 13:24Z)
