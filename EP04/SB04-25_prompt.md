@@ -1,5 +1,5 @@
 # SB04-25 · ซีน 3-11 · POV ลานจอดรถ วิน+นุช · อลิซมองลง · กะเทย "ไม่น่าใช่ลุงมั้ง" · อลิซยิ้มนึกถึงความหลัง
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 11 วิ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 12 วิ
 
 ## REFS
 | ref | Mix Stage | อะไร |
@@ -15,7 +15,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 11 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Warm yellow late-morning sunlight. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty, bare of makeup, and dry. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and natural. Whenever Aoy smiles, it is a closed-lip smile. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Two shots, 12 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Warm yellow late-morning sunlight. Every face keeps its natural skin tone. Aoy is a sweet young woman; her face stays soft and pretty, bare of makeup, and dry. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and natural. Whenever Aoy smiles, it is a closed-lip smile. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
 One voice file, played exactly once, at its own speed. @Audio1, from 3.5 s: the head makeup artist, then Aoy. Each speaker's lips are synced to their own voice; everyone else's lips stay closed. Otherwise, in Shot 1, the far sound of the city below; in Shot 2, the quiet sound of the hall.
@@ -27,7 +27,7 @@ SCENE
 Shot 1 is what Aoy sees from upstairs: a man in an orange jacket and a panama hat walking across the parking lot, side by side with a woman in a suit carrying a document briefcase. It is Win with Nuch, but they are only seen from behind. In Shot 2, Aoy is at the window, looking down at them. The head makeup artist comes over, looks down where she is looking, and turns to her with a passing guess about who he is. Aoy, still looking down, plays it down: she only once knew someone who wore a jacket like that; the head makeup artist goes on his way. At the end she smiles, remembering the old days.
 
 ACTIVE REFERENCES
-@Image1 — SHOT 1: AOY'S VIEW DOWN ONTO THE PARKING LOT, WIN AND NUCH WALKING AWAY SIDE BY SIDE. THIS REFERENCE IS THE PLACE, THE CAMERA AND THE LIGHT OF SHOT 1. WHAT NUCH CARRIES COMES FROM THE SHOT 1 TEXT.
+@Image1 — SHOT 1: AOY'S VIEW DOWN ONTO THE PARKING LOT, WIN AND NUCH WALKING AWAY SIDE BY SIDE. THIS REFERENCE IS THE PLACE, THE CAMERA AND THE LIGHT OF SHOT 1. WHAT NUCH CARRIES AND WIN'S SLACKS AND SHOES COME FROM THE SHOT 1 TEXT.
 @Image2 — SHOT 2: THE HEAD MAKEUP ARTIST ON THE LEFT, AOY ON THE RIGHT AT THE WINDOW GLASS, BOTH LOOKING DOWN. THIS REFERENCE IS THE PLACE, THE CAMERA AND THE POSITIONS OF SHOT 2.
 @Image3 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image4 is the authority for what he is wearing today. HIS FACE.
 @Image4 — HIS FULL BODY. 100% matches the reference for his clothes.
@@ -43,10 +43,10 @@ ACTIVE REFERENCES
 SHOT-BY-SHOT
 Shot 1 — 0.0–3.0 s — POV: THE PARKING LOT · Win, Nuch
 Picture, in this order:
-- 1. 0.0–3.0 s: Aoy's point of view, looking down at the parking lot. Win, in his orange jacket and his panama hat, and Nuch, in her suit, a black leather document briefcase in her hand on the left of the frame, hanging at her side, walk side by side, their backs to the camera: they walk in from the bottom edge of the frame and walk away across the lot.
+- 1. 0.0–3.0 s: Aoy's point of view, looking down at the parking lot. Win, in his orange jacket, black slacks, black leather shoes and his panama hat, and Nuch, in her suit, a black leather document briefcase in her hand on the left of the frame, hanging at her side, walk side by side, their backs to the camera: they walk in from the bottom edge of the frame and walk away across the lot.
 Camera: framed exactly as @Image1. Once they reach the middle of the frame, the camera tilts up, following them as they walk away.
 
-Shot 2 — 3.0–11.0 s — AT THE WINDOW · Aoy, the head makeup artist
+Shot 2 — 3.0–12.0 s — AT THE WINDOW · Aoy, the head makeup artist
 Picture, in this order:
 - 1. 3.0–3.5 s: as in @Image2: Aoy on the right of the frame, her face almost against the window glass, looking down through it; the head makeup artist, who has come over to look too, is already in the frame at its left edge. He leans in after her and looks down too.
 - 2. 3.5–4.9 s: after looking for that moment, the head makeup artist says:
@@ -55,8 +55,8 @@ Picture, in this order:
 - 3. 5.2–9.8 s: Aoy answers without turning to him, her eyes on the street below the whole time.
   - Aoy, to the head makeup artist: "อ่อ ไม่ใช่ค่ะ แค่เคยรู้จักคนใส่เสื้อแบบนั้น"
   - Aoy, emotion from the script: 轻描淡写，顺口圆场.
-- 4. 9.8–10.6 s: once Aoy has finished, the head makeup artist steps back out of the left side of the frame.
-- 5. 9.8–11.0 s: Aoy, still looking down, smiles, remembering the old days.
+- 4. 9.8–10.6 s: once Aoy has finished, the head makeup artist steps back out of the left side of the frame, leaving Aoy alone.
+- 5. 10.6–12.0 s: Aoy, alone, still looking down, smiles, remembering the old days.
 Camera: starts as the MCU of @Image2 and slowly zooms in on Aoy until the end.
 
 THE LAST FRAME
@@ -96,3 +96,4 @@ DIALOGUE, IN THIS ORDER
 - v3 · user: "คัท1 พอเดินมากลางเฟรม กล้องทิลท์ตาม" → tilt up following (ตัด "ออกขอบบน") · "คัท 2 จาก MCU ตามเรฟ ซูมช้าๆ เข้าไปที่อลิซ กะเทยที่เดินเข้ามาดูด้วย ให้อยู่ในเฟรม ขอบซ้ายเฟรม ตั้งแต่แรก แล้วตามเข้าไปดูด้วยคน แล้วพูดเลย อลิซตอบ ไม่หันมา ตามองที่ข้างล่างตลอด" → beat 1–3 + slow zoom · เสียงเลื่อนมาที่ 3.6 · คลิป 11 วิ · กะเทยเดินออกตอนอลิซตอบ = คำสั่งเดิม (ยังไม่ได้ยกเลิก) ถาม user
 - ด่านยกเว้น: A1 "her eyes on the street below the whole time" = user "ตามองที่ข้างล่างตลอด"
 - v4 · user: "กะเทย มอง 0.5 วิ ค่อยพูด พออลิซพูดจบก็ถอยออกเฟรมไป" → ชะโงกมอง 3.0–3.5 แล้วพูด · เสียงวางที่ 3.5 · ถอยออกขอบซ้าย 9.8–10.6 หลังอลิซพูดจบ (ซ้าย = ทางที่ยืนอยู่) · "แก้คัท1 ให้นุชถือกระเป๋าเอกสาร" → รูป POV นุชหนีบกระเป๋าสีน้ำตาลอ่อนใต้แขน · เขียน black leather document briefcase in her hand on the left of the frame + บรรทัดเรฟ @Image1 บอกว่าของในมือนุชมาจากตัวหนังสือ
+- v4b · ต่อจาก v4 (อีก session แก้ไฟล์นี้พร้อมกัน ได้ไม่ครบ) · user "ปล่อยให้อลิซยิ้มคนเดียว" → beat 5 ย้ายเป็น 10.6–12.0 หลังกะเทยออก "Aoy, alone" · คลิป 12 วิ · "วินรองเท้าหนังดำ กางเกงสแลคดำ" → black slacks, black leather shoes (ต่างจากเรฟ FS ยีนส์ · กฎ 15) + บรรทัดเรฟ @Image1
