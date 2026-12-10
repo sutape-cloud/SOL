@@ -36,7 +36,7 @@ ACTIVE REFERENCES
 @Image6 — THE ASSISTANT IN THE LIGHT BLUE SHIRT: 25, Thai, an assistant in the secretary team, low black ponytail. 100% matches the reference for her face and her clothes.
 @Image7 — THE COMPANY'S VIP VAN: a black luxury van. 100% matches the reference for its shape and colour.
 @Image8 — THE FIRST FRAME: framed exactly as this image, with this place, this light and this background.
-@Image9 — AROUND 4 s: framed as this image; the front of the van has come into the frame on the right.
+@Image9 — AROUND 4 s: framed as this image; the front of the van has come into the frame on the right, and the assistant is still outside the frame.
 @Image10 — THE END: ONLY WHERE THE PEOPLE AND THE VAN ARE AND HOW THEY STAND: Win on the left with the briefcase, Nuch next to him talking to him, the assistant in the light blue shirt at the right in front of the van holding Win's green jacket, the front of the van on the right. The background of the whole video stays the place of @Image8 and @Image9.
 @Audio1 — NUCH'S VOICE.
 
@@ -49,8 +49,8 @@ Picture, in this order:
 - 1. 0.0–3.0 s: framed as @Image8: a medium two-shot from the front: Win and Nuch walk toward the camera, side by side; Win is looking at Nuch as she talks.
   - Nuch, to Win: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้"
   - Nuch, emotion from the script: 语气平稳、专业.
-- 2. 3.0–4.6 s: the camera backs up, framed as @Image9: the front of the van comes into the frame on the right; the assistant in the light blue shirt is standing there waiting, holding the green jacket, smiling.
-- 3. 4.6–8.4 s: Win and Nuch stop by the front of the van and keep talking to each other, their eyes on each other; the assistant stands waiting, smiling.
+- 2. 3.0–4.6 s: the camera backs up, framed as @Image9: the front of the van comes into the frame on the right, with only Win, Nuch and the van in the frame.
+- 3. 4.6–8.4 s: Win and Nuch stop by the front of the van and keep talking to each other, their eyes on each other. The camera keeps backing up and the assistant in the light blue shirt comes into the frame on the right, standing in front of the van where she has been waiting, holding the green jacket, smiling.
   - Nuch, to Win: "คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
   - Nuch, emotion from the script: 语气平稳、专业.
 - 4. 8.4–9.2 s: Win nods to Nuch, 满意地点头.
@@ -77,4 +77,5 @@ DIALOGUE, IN THIS ORDER
 - v1 · user ส่งคีย์ 3 รูป "ใส่สาวเสื้อฟ้าคนเดียวและกว้างสุดแค่เฟรมรูปที่ 3" → เปลี่ยนรูป 3 "สาวเสื้อฟ้ายืนรออยู่หน้ารถพร้อมกับถือเสื้อสีเขียวของวิน ยิ้มแย้ม แต่ไม่ได้พยักหน้ากับใคร ให้วินกับนุชคุยกันตามบท ไม่ต้องหันมาทางนาง" → "รูปที่สาม bg มันตัดแปะ… สนใจแค่ตำแหน่งและท่าทางของตัวละครและรถตู้"
 - ตัดสาวบ็อบ (`da09a0d3`) และภาพตำแหน่งเก่า (`643a5d7b`) ออก
 - ผมเติม: หยุดเดินที่ 4.6 หน้าหัวรถ · ถือแจ็คเก็ตสองมือ (ตามรูป 3) · ไม่ใส่เรฟแจ็คเก็ตแยก
+- แก้: รูป 2 ไม่มีสาวเสื้อฟ้า (ผมเขียนผิดว่ายืนอยู่ในเฟรมรูป 2) → ช่วง 3.0–4.6 มีแค่วิน นุช หัวรถ · สาวเสื้อฟ้าเข้าเฟรมขวาหลัง 4.6 ตอนกล้องถอยต่อไปหารูป 3
 - ด่านยกเว้น: A1/A8 บรรทัดเดิมจาก 26b · A16 บรรทัดเรฟเดิม + บรรทัดคีย์เฟรมใหม่ (ตามคำ user) · A17 แท็ก = บท 541 + user (มีในตารางท้ายไฟล์) · A20 ตำแหน่ง = คีย์เฟรม user · A26 สีเสื้อใช้เป็นชื่อเรียก (user)
