@@ -96,3 +96,17 @@ DIALOGUE, IN THIS ORDER
 - v6b · user "เปลี่ยนจาก อธิบายกล้องให้ซับซ้อน เป็นแค่ จาก MS 2 shot เป็นกว้างตามรูปเรฟ ดีกว่ามั้ย?" → Camera: "from a medium two-shot to a wide shot framed as @Image9." · ตัด "camera keeps moving back" ในบีต 2
 - v6c · user (ส่งภาพเทคก่อน สองสาวยืนเรียงหน้ากระดาน) "2 สาวยืนเป็นแนวยังกะสวนสนาม ให้ยืนซ้อนกัน หรือ ให้เดินเข้าเฟรมมาเหมือนเพิ่งลงจากรถมา" → ผมเลือกเดินเข้าเฟรมจากข้างรถเหมือนเพิ่งลงจากรถ (3.0–4.6) แล้วหยุดยืนซ้อนกัน (บ็อบอยู่หลังหางม้าครึ่งตัว) · ได้ทั้งสองอย่าง · ผมเติม: เข้าจากข้างขวา, บ็อบตามหลังหนึ่งก้าว
 - v6d · user "ไม่เอาสองสาวไหว้นะ" → "the two assistants nod back, their hands at their sides" (เขียนเชิงบวก ไม่เอ่ยคำว่าไหว้)
+
+## CAPCUT AI EDIT (V2 · แก้แอคติ้งกลางคลิป)
+user: "นุชและวินพยักหน้าพร้อมกัน แถมพร้อมกับสองสาว ดูตลกกว่าเดิมอีก" → แก้ใน CapCut แทนการยิงใหม่
+```
+Edit only the acting in the middle of this clip. The first frame and the last frame stay exactly as they are, so the clip can replace the original. The voice, the lip sync, the camera move, the place and the light stay exactly as they are.
+
+New acting, around 3.0–6.5 s, in this order:
+1. The assistant with the ponytail nods to Win first.
+2. A short beat later, Win nods back to her.
+3. As Nuch finishes her first sentence, she turns to the assistant with the ponytail and smiles at her.
+4. Then Nuch turns back to Win and goes on talking to him.
+The assistant with the bob stands still beside the assistant with the ponytail.
+Each person moves on their own timing, one after another.
+```
