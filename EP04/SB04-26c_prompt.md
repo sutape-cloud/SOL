@@ -52,8 +52,7 @@ Picture, in this order:
 - 2. 3.0–4.6 s: the camera backs up, framed as @Image9: the front of the van comes into the frame on the right, with only Win, Nuch and the van in the frame.
 - 3. 4.6–6.0 s: the camera keeps backing up and the assistant in the light blue shirt comes into the frame on the right, standing in front of the van where she has been waiting, holding the green jacket, smiling. Win and Nuch stop walking by the front of the van, and the camera stops at the same moment, with everyone where they are in @Image10.
 - 4. 6.0–8.4 s: Win and Nuch stand there talking, their eyes on each other; the assistant stands waiting, smiling.
-- 5. 8.4–9.2 s: Win nods to Nuch, 满意地点头.
-- 6. 9.2–10.0 s: everyone stands where they are in @Image10.
+- 5. 8.4–10.0 s: Win nods to Nuch, 满意地点头, and keeps his eyes on her.
 Camera: from the medium two-shot of @Image8 to the shot of @Image10, which is the widest it gets.
 
 THE LAST FRAME
@@ -80,4 +79,5 @@ DIALOGUE
 - user "กล้องหยุดที่ 6 วิ ดีกว่า" → บีต 3 = 4.6–6.0 · หยุดพร้อมวิน/นุชที่ 6.0
 - user "สาวเสื้อฟ้า เตรียมเอาเสื้อเขียวที่วินฝากเธอไว้มาให้" → WHERE + บีต 4: วินฝากแจ็คเก็ตไว้ เธอเตรียมยื่นคืน (ถือยื่นออกมานิดๆ รอทั้งสองคุยจบ — "รอคุยจบ" ผมเติม)
 - user "ไม่เอาดีกว่า แค่บอก SD ว่าเสื้อเขียวเป็นของวินที่ฝากเธอไว้พอ" → ถอยท่าเตรียมยื่น · เหลือแค่ "the jacket is Win's, which he left with her"
+- user: บีต 6 "ทุกคนอยู่ตำแหน่งตามรูป 3" ซ้ำกับ 4.6–6.0 → ตัดทิ้ง · บีต 5 วินพยักหน้า ยาวถึง 10.0 ("มองนุชต่อ" ผมเติม)
 - ด่านยกเว้น: A1/A8 บรรทัดเดิมจาก 26b · A16 บรรทัดเรฟเดิม + บรรทัดคีย์เฟรมใหม่ (ตามคำ user) · A17 แท็ก = บท 541 + user (มีในตารางท้ายไฟล์) · A20 ตำแหน่ง = คีย์เฟรม user · A26 สีเสื้อใช้เป็นชื่อเรียก (user)
