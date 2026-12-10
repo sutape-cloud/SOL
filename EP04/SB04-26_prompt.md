@@ -10,6 +10,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image7 | `549e9f59` | STAFF01 ลูกทีมผมหางม้า (เสื้อฟ้า กางเกงเบจ) · จาก SB03-1 |
 | @Image8 | `da09a0d3` | STAFF02 ลูกทีมผมบ็อบ แว่น (เชิ้ตขาว กางเกงกรมท่า) · จาก SB03-1 |
 | @Image9 | (อัปใหม่) | รถตู้ VIP user `refs/SB04-26_van_vclass_user.webp` · Mercedes V-Class ดำ |
+| @Image10 | (อัปใหม่) | แจ็คเก็ตเขียววิน ครอปจาก `WIN_greenjkt_FS` `b0b68bd1` (ตัดหน้า+ขา) `refs/SB04-26_greenjkt_crop.jpg` |
 | @Audio1 | (อัปใหม่) | `SB04-26_audio1_user.wav` 16.56 วิ · วางที่ 1.74 · ช่องเงียบ (−30 dB): 0.26–6.31 นุช · 6.72–7.30 วิน "เยี่ยมเลยครับ" · 7.64–16.56 นุช |
 
 ## PROMPT
@@ -36,6 +37,7 @@ ACTIVE REFERENCES
 @Image7 — ASSISTANT WITH THE PONYTAIL: 25, Thai, an assistant in the secretary team, low black ponytail. 100% matches the reference for her face and her clothes.
 @Image8 — ASSISTANT WITH THE BOB: 28, Thai, an assistant in the secretary team, short black bob and glasses. 100% matches the reference for her face and her clothes.
 @Image9 — THE COMPANY'S VIP VAN: a black luxury van. 100% matches the reference for its shape and colour.
+@Image10 — WIN'S GREEN JACKET: 100% matches the reference for the jacket. IN THIS VIDEO IT HANGS ON A CLOTHES HANGER, HELD BY THE ASSISTANT WITH THE BOB. WIN WEARS HIS ORANGE JACKET FROM @Image3 FOR THE WHOLE VIDEO.
 @Audio1 — NUCH'S VOICE AND WIN'S VOICE.
 
 SHOT-BY-SHOT
@@ -55,11 +57,12 @@ Picture, in this order:
 - 1. 9.1–18.3 s: Win and Nuch keep walking toward the camera, side by side, and Nuch goes on talking: Win on the left of the frame, Nuch on the right.
   - Nuch, to Win: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้ คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
   - Nuch, emotion from the script: 语气平稳、专业.
-- 2. 18.3–19.0 s: as she finishes, they stop in front of the nose of the company's VIP van of @Image9: the other cars in the lot show their backs to the walkway, as in @Image1, while the van is parked the other way round, its front facing the walkway, its doors closed, so from the camera we see the front of the van. The assistant with the ponytail and the assistant with the bob stand at the front corner of the van, by the front wheel, waiting for them. The van's driver, a Thai man in his fifties in a driver's safari shirt, sits behind the wheel inside the van.
+  - As Nuch says the last words, "ประมาณนี้นะคะ", Win nods to her, 满意地点头.
+- 2. 18.3–19.0 s: as she finishes, they stop in front of the nose of the company's VIP van of @Image9: the other cars in the lot show their backs to the walkway, as in @Image1, while the van is parked the other way round, its front facing the walkway, its doors closed, so from the camera we see the front of the van. The assistant with the ponytail and the assistant with the bob stand at the front corner of the van, by the front wheel, waiting for them; the assistant with the bob holds Win's green jacket of @Image10 on a clothes hanger. The van's driver, a Thai man in his fifties in a driver's safari shirt, sits behind the wheel inside the van.
 Camera: a medium shot of the two of them from the front, the camera moving back as they walk, at their walking speed.
 
 THE LAST FRAME
-Win and Nuch stopped in front of the nose of the VIP van; the assistant with the ponytail and the assistant with the bob at its front corner, by the front wheel; the driver inside, behind the wheel.
+Win and Nuch stopped in front of the nose of the VIP van; the assistant with the ponytail and the assistant with the bob, holding the green jacket on its hanger, at its front corner, by the front wheel; the driver inside, behind the wheel.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, NUCH, to Win: "ตอนนี้คุณทินคงประกาศเลื่อนงานเปิดตัวไปแล้ว น้องอลิซก็หลุดจากสัญญา ไม่ต้องเสียค่าปรับสักบาทค่ะ"
@@ -72,6 +75,7 @@ DIALOGUE, IN THIS ORDER
 |---|---|---|
 | 语气平稳、专业 | น้ำเสียงเรียบนิ่ง เป็นมืออาชีพ | บท 537 / 541 |
 | 语气轻松、满意 | น้ำเสียงผ่อนคลาย พอใจ | บท 539 |
+| 满意地点头 | พยักหน้าอย่างพอใจ | user "วินพยักหน้ารับอย่างพอใจ" |
 
 ก๊อปจาก `SB04-25_prompt.md`
 
@@ -88,3 +92,4 @@ DIALOGUE, IN THIS ORDER
 - v2 · user ส่งรูป Mercedes V-Class ดำ "เอาคันนี้ สองสาวยืนตรงหัวรถฝั่งนี้ แถวๆ ล้อหน้า มีคนขับรถนั่งอยู่ในรถ เป็นผู้ชาย 50+ ใส่เสื้อซาฟารีแบบพวกคนขับรถ" → @Image9 + "stand at the front of the van on that side, by the front wheel" + คนขับ (ไม่มีเรฟ · เขียนเป็นตัวหนังสือ) · ผมเติม: "its sliding-door side toward the walkway" (ฝั่งในรูป)
 - v3 · user "ประตูปิดไว้ แต่จบคัท 2 ยังไม่ควรเห็นประตูข้าง เพราะเดินมาหยุดหน้าหัวรถ ถูกมั้ย" → หัวรถหันเข้าทางเดิน ประตูปิด กล้องเห็นหน้ารถ · ตัด "sliding-door side toward the walkway" (ที่ผมเติม) · ลูกทีมยืนมุมหน้ารถ ล้อหน้า
 - v3b · user "ผิด แกดูรูป pov เห็นมั้ยว่าคันอื่นเอาท้ายรถเข้า แต่รถตู้จะเอาหัวรถเข้า" → เขียนเทียบให้ชัด: รถคันอื่นโชว์ท้ายให้ทางเดิน (ตาม @Image1) รถตู้กลับด้าน หัวหันเข้าทางเดิน
+- v4 · user "เพิ่มให้สาวผมบ็อบถือแจ็คเก็ตสีเขียวของวินที่อยู่บนไม้แขวนเสื้อ มีเรฟ และตอนท้าย ที่นุชพูด ประมาณนี้นะคะ วินพยักหน้ารับอย่างพอใจ" → @Image10 แจ็คเก็ตเขียว (ครอปเฉพาะเสื้อจาก b0b68bd1 กันวินใส่เขียว · ผมเติม: บรรทัด "WIN WEARS HIS ORANGE JACKET … WHOLE VIDEO") · ลูกทีมบ็อบถือบนไม้แขวน · วินพยักหน้า 满意地点头 ตอน "ประมาณนี้นะคะ"
