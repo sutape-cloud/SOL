@@ -47,11 +47,11 @@ Picture, in this order:
 - 1. 0.0–7.6 s: exactly as @Image1, Win and Nuch keep walking toward the camera, side by side, and Nuch goes on talking.
   - Nuch, to Win: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้ คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
   - Nuch, emotion from the script: 语气平稳、专业.
-- 2. 6.0–7.6 s: the camera, still moving back ahead of them, slows down and comes to a stop; the two-shot opens up into a wide full shot, showing the front of the VIP van on the right and the assistant with the ponytail and the assistant with the bob standing by it, side-on to the camera, looking at Nuch.
+- 2. 6.0 s: as the camera keeps moving back ahead of them, the front of the VIP van comes into the frame on the right, with the assistant with the ponytail and the assistant with the bob standing by it, side-on to the camera, looking at Nuch.
 - 3. 7.6 s: Win and Nuch stop walking, in front of the van's front, and stand still there.
-- 4. 7.6–9.0 s: standing, Nuch says her last words, "ประมาณนี้นะคะ", and Win nods to her, 满意地点头.
-- 5. 9.0–10.0 s: Win and Nuch stand at the front of the van; the two assistants wait, looking at Nuch.
-Camera: starts exactly as @Image1, a medium two-shot from the front, moving back ahead of them at their walking speed; from 6.0 s it slows and stops, opening up into a full shot, and holds there to the end.
+- 4. 7.6–9.0 s: standing, Nuch says her last words, "ประมาณนี้นะคะ", and Win nods to her, 满意地点头. The camera is still moving back, slowing down, so it draws away from them and the two-shot opens up into a wide full shot.
+- 5. 9.0–10.0 s: the camera comes to a stop. Win and Nuch stand at the front of the van; the two assistants wait, looking at Nuch.
+Camera: starts exactly as @Image1, a medium two-shot from the front, moving back ahead of them at their walking speed; it keeps moving back the whole time; once they stop at 7.6 s it slows down, drawing away from them into a full shot, and comes to a stop at 9.0 s.
 
 THE LAST FRAME
 Full shot: Win and Nuch standing at the front of the VIP van; the assistant with the ponytail and the assistant with the bob by the van, side-on to the camera, looking at Nuch.
@@ -76,3 +76,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A8 "nobody overacts" · A16/A26 บรรทัดเรฟเดิม · A17 แท็ก = บท 541 + user · A20 ซ้าย/ขวา = เฟรมแรก
 - ด่านยกเว้น: A1 "Her lips are synced" = บรรทัด LIP SYNC มาตรฐาน · A25 แก้แล้ว: ตัดชื่ออลิซ/ทินออกจาก BEFORE/SCENE (กฎ 1)
 - v2 · user "ไม่ต้องพูดถึงคนขับเลยดีกว่า ตัดออกไป" → ลบคนขับ · "นุชและวินหยุดเดิน(หน้าหัวรถตู้ ไม่เดินเลย) ตอนก่อนจะพูด ประมาณนี้นะคะ" → หยุด 7.6 (ประมาณนี้นะคะ ราว 7.9–9.0 ประมาณจากท้ายประโยค) · "กล้องยังถอยนำแล้วชะลอหยุด ภาพ MS 2 shot กลายเป็นกว้าง FS เผยให้เห็นหัวรถกับสองสาวที่ยืนรออยู่หันข้างให้กล้องมองไปที่นุช" → beat 2 · "สาวบ็อบไม่ต้องถืออะไรแล้ว" → ลบแจ็คเก็ตเขียว + @Image10 · คลิป 10 วิ · วินพยักหน้าตอน "ประมาณนี้นะคะ" คงไว้ (SB04-26)
+- v3 · user "กล้องถอยเห็นสองสาว ตอน 7.6-9.0 ไม่มีกล้องนิ่ง กล้องถอยตลอด แต่ วิน นุชหยุดเดิน กล้องชะลอหยุดเลยห่างจาก 2 คนออกไป" → กล้องถอยตลอด · สองสาวเข้าเฟรมเพราะกล้องถอย (6.0) · คนหยุด 7.6 · กล้องชะลอ 7.6–9.0 ห่างออกเป็น FS · หยุด 9.0
