@@ -52,11 +52,11 @@ Picture, in this order:
 - 2. 3.0–4.6 s: the camera backs up, framed as @Image9: the front of the van comes into the frame on the right, with only Win, Nuch and the van in the frame.
 - 3. 4.6–6.0 s: the camera keeps backing up and the assistant in the light blue shirt comes into the frame on the right, standing in front of the van where she has been waiting, holding the green jacket, smiling. Win and Nuch stop walking by the front of the van, and the camera stops at the same moment, with everyone where they are in @Image10.
 - 4. 6.0–8.4 s: Win and Nuch stand there talking, their eyes on each other; the assistant stands waiting, smiling.
-- 5. 8.4–10.0 s: Win nods to Nuch, 满意地点头, and keeps his eyes on her.
+- 5. 8.4–10.0 s: Win nods to Nuch, 满意地点头, then his mind moves on to what he has to do next, his eyes drifting off into the distance. Nuch turns to the assistant in the light blue shirt and smiles at her.
 Camera: from the medium two-shot of @Image8 to the shot of @Image10, which is the widest it gets.
 
 THE LAST FRAME
-Everyone where they are in @Image10, in the place of @Image8: Win and Nuch facing each other beside the front of the van; the assistant in the light blue shirt at the right in front of the van, holding the green jacket, smiling.
+Everyone where they are in @Image10, in the place of @Image8: Win beside the front of the van, his mind on what he has to do next; Nuch smiling at the assistant in the light blue shirt; the assistant at the right in front of the van, holding the green jacket, smiling.
 
 DIALOGUE
 1. @Audio1, NUCH, to Win, one long line: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้ คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
@@ -80,4 +80,5 @@ DIALOGUE
 - user "สาวเสื้อฟ้า เตรียมเอาเสื้อเขียวที่วินฝากเธอไว้มาให้" → WHERE + บีต 4: วินฝากแจ็คเก็ตไว้ เธอเตรียมยื่นคืน (ถือยื่นออกมานิดๆ รอทั้งสองคุยจบ — "รอคุยจบ" ผมเติม)
 - user "ไม่เอาดีกว่า แค่บอก SD ว่าเสื้อเขียวเป็นของวินที่ฝากเธอไว้พอ" → ถอยท่าเตรียมยื่น · เหลือแค่ "the jacket is Win's, which he left with her"
 - user: บีต 6 "ทุกคนอยู่ตำแหน่งตามรูป 3" ซ้ำกับ 4.6–6.0 → ตัดทิ้ง · บีต 5 วินพยักหน้า ยาวถึง 10.0 ("มองนุชต่อ" ผมเติม)
+- user "วินพยักหน้าแล้ว นึกถึงเรื่องที่จะต้องทำต่อจากนี้ ไม่ใช่จ้องหน้านุช นุชหันไปยิ้มให้ลูกน้อง" → บีต 5 + LAST FRAME แก้ตาม ("สายตาลอยไปไกล" ผมเติม)
 - ด่านยกเว้น: A1/A8 บรรทัดเดิมจาก 26b · A16 บรรทัดเรฟเดิม + บรรทัดคีย์เฟรมใหม่ (ตามคำ user) · A17 แท็ก = บท 541 + user (มีในตารางท้ายไฟล์) · A20 ตำแหน่ง = คีย์เฟรม user · A26 สีเสื้อใช้เป็นชื่อเรียก (user)
