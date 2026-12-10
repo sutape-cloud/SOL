@@ -104,9 +104,9 @@ Edit only the acting in the middle of this clip. The first frame and the last fr
 
 New acting, around 3.0–6.5 s, in this order:
 1. The assistant with the ponytail nods to Win first.
-2. A short beat later, Win nods back to her.
-3. As Nuch finishes her first sentence, she turns to the assistant with the ponytail and smiles at her.
-4. Then Nuch turns back to Win and goes on talking to him.
-The assistant with the bob stands still beside the assistant with the ponytail.
+2. Right after her, the assistant with the bob nods too, following her lead, a moment later.
+3. A short beat later, Win nods back to them.
+4. As Nuch finishes her first sentence, she turns to the assistant with the ponytail and smiles at her.
+5. Then Nuch turns back to Win and goes on talking to him.
 Each person moves on their own timing, one after another.
 ```
