@@ -10,6 +10,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image7 | `549e9f59` | ลูกทีมผมหางม้า |
 | @Image8 | `da09a0d3` | ลูกทีมผมบ็อบ |
 | @Image9 | `b2c52e22` | รถตู้ V-Class ดำ |
+| @Image10 | (อัปใหม่) | ตำแหน่งตอนจบ user `refs/SB04-26b_end_positions_user.jpg` (หน้านุชถมแดง · ฟ้า/เขียว = สองสาว) |
 | @Audio1 | (อัปใหม่) | `SB04-26b_audio1_cut.wav` = ตัดจาก `SB04-26_audio1_user.wav` ตั้งแต่ 7.50 (ในช่องเงียบ) · 9.06 วิ · นุชพูด 0.14–9.06 · วางที่ 0.1 |
 
 ## PROMPT
@@ -27,7 +28,7 @@ SCENE
 Nuch goes on explaining the plan as they walk, and Win nods, pleased. They reach the company's VIP van, where two of Nuch's team are waiting.
 
 ACTIVE REFERENCES
-@Image1 — THE FIRST FRAME OF THIS VIDEO. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE, THE LIGHT, THE CAMERA AT THE START AND WHERE WIN AND NUCH ARE: WIN ON THE LEFT, NUCH ON THE RIGHT, WALKING TOWARD THE CAMERA. THE DOCUMENT BRIEFCASE IS NUCH'S, UNDER HER ARM; WIN WALKS WITH HIS HANDS FREE.
+@Image1 — THE FIRST FRAME OF THIS VIDEO. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE, THE LIGHT, THE CAMERA AT THE START AND WHERE WIN AND NUCH ARE: WIN ON THE LEFT, NUCH ON THE RIGHT, WALKING TOWARD THE CAMERA. NUCH HOLDS HER BLACK DOCUMENT FOLDER UNDER HER ARM; WIN CARRIES THE BROWN LEATHER BRIEFCASE IN HIS HAND ON THE LEFT OF THE FRAME, AS IN @Image10.
 @Image2 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image3 is the authority for what he is wearing today. HIS FACE.
 @Image3 — HIS FULL BODY. 100% matches the reference for his clothes.
 @Image4 — WIN'S HAT: 100% matches the reference. HE WEARS IT ON HIS HEAD.
@@ -36,10 +37,11 @@ ACTIVE REFERENCES
 @Image7 — ASSISTANT WITH THE PONYTAIL: 25, Thai, an assistant in the secretary team, low black ponytail. 100% matches the reference for her face and her clothes.
 @Image8 — ASSISTANT WITH THE BOB: 28, Thai, an assistant in the secretary team, short black bob and glasses. 100% matches the reference for her face and her clothes.
 @Image9 — THE COMPANY'S VIP VAN: a black luxury van. 100% matches the reference for its shape and colour.
+@Image10 — WHERE EVERYONE IS AT THE END OF THIS VIDEO: THE FRONT OF THE VAN ON THE RIGHT, WIN ON THE LEFT WITH THE BROWN BRIEFCASE, NUCH NEXT TO HIM. THE BLUE STICK FIGURE MARKS WHERE THE ASSISTANT WITH THE PONYTAIL STANDS AND THE GREEN STICK FIGURE MARKS WHERE THE ASSISTANT WITH THE BOB STANDS, BOTH AT THE RIGHT EDGE OF THE FRAME IN FRONT OF THE VAN. THE RED PATCH OVER NUCH'S FACE IS ONLY A MASK: HER FACE COMES FROM @Image5. NUCH IS SHORTER THAN IN THIS PICTURE: HER HEIGHT IS AS IN @Image1, THE TOP OF HER HEAD AT ABOUT WIN'S CHIN. THE VIDEO ITSELF HAS NO DRAWINGS.
 @Audio1 — NUCH'S VOICE.
 
 WHERE EVERYONE IS
-Win on the left of the frame and Nuch on the right, walking side by side toward the camera, as in @Image1. Ahead of them, on the right side of the walkway, the VIP van of @Image9 waits: the other cars in the lot show their backs to the walkway, as in @Image1, while the van is parked the other way round, its front facing the walkway, its doors closed. The assistant with the ponytail and the assistant with the bob stand by the front of the van, side-on to the camera, waiting.
+Win on the left of the frame and Nuch on the right, walking side by side toward the camera, as in @Image1. Ahead of them, on the right side of the walkway, the VIP van of @Image9 waits, its front toward the walkway, its doors closed, as in @Image10. The assistant with the ponytail and the assistant with the bob stand at the right edge of the frame in front of the van, side-on to the camera, waiting, where the blue and green figures are in @Image10.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–10.0 s — TO THE VAN · Win, Nuch, the two assistants
@@ -50,11 +52,11 @@ Picture, in this order:
 - 2. 6.0 s: as the camera keeps moving back ahead of them, the front of the VIP van comes into the frame on the right, with the assistant with the ponytail and the assistant with the bob standing by it, side-on to the camera, looking at Nuch.
 - 3. 7.6 s: Win and Nuch stop walking, in front of the van's front, and stand still there.
 - 4. 7.6–9.0 s: standing, Nuch says her last words, "ประมาณนี้นะคะ", and Win nods to her, 满意地点头. The camera is still moving back, slowing down, so it draws away from them and the two-shot opens up into a wide full shot.
-- 5. 9.0–10.0 s: the camera comes to a stop. Win and Nuch stand at the front of the van; the two assistants wait, looking at Nuch.
+- 5. 9.0–10.0 s: the camera comes to a stop, framed as @Image10. Win and Nuch stand still beside the front of the van; the two assistants wait at the right edge, looking at Nuch.
 Camera: starts exactly as @Image1, a medium two-shot from the front, moving back ahead of them at their walking speed; it keeps moving back the whole time; once they stop at 7.6 s it slows down, drawing away from them into a full shot, and comes to a stop at 9.0 s.
 
 THE LAST FRAME
-Full shot: Win and Nuch standing at the front of the VIP van; the assistant with the ponytail and the assistant with the bob by the van, side-on to the camera, looking at Nuch.
+Framed as @Image10: Win and Nuch standing still beside the front of the VIP van; the assistant with the ponytail and the assistant with the bob at the right edge in front of the van, side-on to the camera, looking at Nuch.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, NUCH, to Win: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้ คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
@@ -78,3 +80,4 @@ DIALOGUE, IN THIS ORDER
 - v2 · user "ไม่ต้องพูดถึงคนขับเลยดีกว่า ตัดออกไป" → ลบคนขับ · "นุชและวินหยุดเดิน(หน้าหัวรถตู้ ไม่เดินเลย) ตอนก่อนจะพูด ประมาณนี้นะคะ" → หยุด 7.6 (ประมาณนี้นะคะ ราว 7.9–9.0 ประมาณจากท้ายประโยค) · "กล้องยังถอยนำแล้วชะลอหยุด ภาพ MS 2 shot กลายเป็นกว้าง FS เผยให้เห็นหัวรถกับสองสาวที่ยืนรออยู่หันข้างให้กล้องมองไปที่นุช" → beat 2 · "สาวบ็อบไม่ต้องถืออะไรแล้ว" → ลบแจ็คเก็ตเขียว + @Image10 · คลิป 10 วิ · วินพยักหน้าตอน "ประมาณนี้นะคะ" คงไว้ (SB04-26)
 - v3 · user "กล้องถอยเห็นสองสาว ตอน 7.6-9.0 ไม่มีกล้องนิ่ง กล้องถอยตลอด แต่ วิน นุชหยุดเดิน กล้องชะลอหยุดเลยห่างจาก 2 คนออกไป" → กล้องถอยตลอด · สองสาวเข้าเฟรมเพราะกล้องถอย (6.0) · คนหยุด 7.6 · กล้องชะลอ 7.6–9.0 ห่างออกเป็น FS · หยุด 9.0
 - ภาพนิ่งเฟรมท้าย (user "เจนภาพเฟรมท้ายมาดูดีกว่ามั้ย?") เตรียม · Seedream 5.5 2K · เรฟ เฟรมแรก + วิน FS + หมวก + นุช FS + ลูกทีม 2 + รถตู้ (อัปบัญชีปัจจุบัน) · ราคา 3.6 key sb04-26b-end-still-v1-20261210 · รอ user "เจน"
+- v4 · user ส่งรูปตำแหน่งตอนจบ "นุชสูงกว่าตัวจริง ทั้ง2คนยังเดินอยู่ทั้งๆที่ควรหยุดเดินไปก่อนนี้แล้ว ฟ้า+เขียว คือ สองสาว ใช้เป็นเรฟตำแหน่งคนของช่วงท้ายได้มั้ย? เฟรมแรกมีแล้ว ทำพร้อมป์เลยได้มั้ย?" → @Image10 = ตำแหน่งตอนจบ · บอกว่านุชเตี้ยกว่าในรูป (สูงแค่คางวิน ตาม @Image1) · หยุดเดินที่ 7.6 (เดิม) · LAST FRAME framed as @Image10 · วินถือกระเป๋าหนังน้ำตาลมือซ้ายของเฟรม (user ก่อนหน้า + รูป) · นุชหนีบแฟ้มดำใต้แขน (เฟรมแรก) · ผมเติม: ฟ้า = ผมหางม้า เขียว = ผมบ็อบ · รถตู้/รถคันอื่นตัดคำบรรยายทิศ ให้รูปถือแทน
