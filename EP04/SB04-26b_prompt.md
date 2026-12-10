@@ -48,7 +48,7 @@ Picture, in this order:
   - Nuch, to Win: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้"
   - Nuch, emotion from the script: 语气平稳、专业.
 - 2. 3.0–4.6 s: the front of the VIP van comes into the frame on the right. The assistant with the ponytail and the assistant with the bob walk into the frame from the right side, from beside the van, having just stepped out of it, the assistant with the bob a step behind the assistant with the ponytail; they stop by the front wheel, one partly behind the other.
-- 3. 4.6–5.2 s: Win and Nuch stop walking, beside the front of the van, and together greet the two assistants with a small nod.
+- 3. 4.6–5.2 s: Win and Nuch stop walking, beside the front of the van, and together greet the two assistants with a small nod; the two assistants nod back, their hands at their sides.
 - 4. 5.2–8.4 s: Win and Nuch turn back to each other and stand there talking; Nuch looks at Win as she finishes.
   - Nuch, to Win: "คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
   - Nuch, emotion from the script: 语气平稳、专业.
@@ -93,3 +93,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A4 "Win is looking at Nuch" / "Nuch looks at Win" = user "เฟรมแรกวินต้องหันมองนุช" / "หันมองวินตอนพูด ประมาณนี้นะคะ"
 - v6b · user "เปลี่ยนจาก อธิบายกล้องให้ซับซ้อน เป็นแค่ จาก MS 2 shot เป็นกว้างตามรูปเรฟ ดีกว่ามั้ย?" → Camera: "from a medium two-shot to a wide shot framed as @Image9." · ตัด "camera keeps moving back" ในบีต 2
 - v6c · user (ส่งภาพเทคก่อน สองสาวยืนเรียงหน้ากระดาน) "2 สาวยืนเป็นแนวยังกะสวนสนาม ให้ยืนซ้อนกัน หรือ ให้เดินเข้าเฟรมมาเหมือนเพิ่งลงจากรถมา" → ผมเลือกเดินเข้าเฟรมจากข้างรถเหมือนเพิ่งลงจากรถ (3.0–4.6) แล้วหยุดยืนซ้อนกัน (บ็อบอยู่หลังหางม้าครึ่งตัว) · ได้ทั้งสองอย่าง · ผมเติม: เข้าจากข้างขวา, บ็อบตามหลังหนึ่งก้าว
+- v6d · user "ไม่เอาสองสาวไหว้นะ" → "the two assistants nod back, their hands at their sides" (เขียนเชิงบวก ไม่เอ่ยคำว่าไหว้)
