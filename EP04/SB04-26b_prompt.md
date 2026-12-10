@@ -10,7 +10,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image7 | `549e9f59` | ลูกทีมผมหางม้า |
 | @Image8 | `da09a0d3` | ลูกทีมผมบ็อบ |
 | @Image9 | `b2c52e22` | รถตู้ V-Class ดำ |
-| @Image10 | (อัปใหม่) | ตำแหน่งตอนจบ user `refs/SB04-26b_end_positions_user.jpg` (หน้านุชถมแดง · ฟ้า/เขียว = สองสาว) |
+| @Image10 | (อัปใหม่) | ตำแหน่งตอนจบ user `refs/SB04-26b_end_positions_user.jpg` (นุชถมแดงทั้งตัว · ฟ้า/เขียว = สองสาว) |
 | @Audio1 | (อัปใหม่) | `SB04-26b_audio1_cut.wav` = ตัดจาก `SB04-26_audio1_user.wav` ตั้งแต่ 7.50 (ในช่องเงียบ) · 9.06 วิ · นุชพูด 0.14–9.06 · วางที่ 0.1 |
 
 ## PROMPT
@@ -37,7 +37,7 @@ ACTIVE REFERENCES
 @Image7 — ASSISTANT WITH THE PONYTAIL: 25, Thai, an assistant in the secretary team, low black ponytail. 100% matches the reference for her face and her clothes.
 @Image8 — ASSISTANT WITH THE BOB: 28, Thai, an assistant in the secretary team, short black bob and glasses. 100% matches the reference for her face and her clothes.
 @Image9 — THE COMPANY'S VIP VAN: a black luxury van. 100% matches the reference for its shape and colour.
-@Image10 — WHERE EVERYONE IS AT THE END OF THIS VIDEO: THE FRONT OF THE VAN ON THE RIGHT, WIN ON THE LEFT WITH THE BROWN BRIEFCASE, NUCH NEXT TO HIM. THE BLUE STICK FIGURE MARKS WHERE THE ASSISTANT WITH THE PONYTAIL STANDS AND THE GREEN STICK FIGURE MARKS WHERE THE ASSISTANT WITH THE BOB STANDS, BOTH AT THE RIGHT EDGE OF THE FRAME IN FRONT OF THE VAN. THE RED PATCH OVER NUCH'S FACE IS ONLY A MASK: HER FACE COMES FROM @Image5. NUCH IS SHORTER THAN IN THIS PICTURE: HER HEIGHT IS AS IN @Image1, THE TOP OF HER HEAD AT ABOUT WIN'S CHIN. THE VIDEO ITSELF HAS NO DRAWINGS.
+@Image10 — WHERE EVERYONE IS AT THE END OF THIS VIDEO: THE FRONT OF THE VAN ON THE RIGHT, WIN ON THE LEFT WITH THE BROWN BRIEFCASE, NUCH NEXT TO HIM. THE BLUE STICK FIGURE MARKS WHERE THE ASSISTANT WITH THE PONYTAIL STANDS AND THE GREEN STICK FIGURE MARKS WHERE THE ASSISTANT WITH THE BOB STANDS, BOTH AT THE RIGHT EDGE OF THE FRAME IN FRONT OF THE VAN. THE RED FIGURE MARKS WHERE NUCH STANDS, NEXT TO WIN: SHE LOOKS EXACTLY AS IN @Image5 AND @Image6, AND HER HEIGHT IS AS IN @Image1, THE TOP OF HER HEAD AT ABOUT WIN'S CHIN. THE VIDEO ITSELF HAS NO DRAWINGS.
 @Audio1 — NUCH'S VOICE.
 
 WHERE EVERYONE IS
@@ -81,3 +81,4 @@ DIALOGUE, IN THIS ORDER
 - v3 · user "กล้องถอยเห็นสองสาว ตอน 7.6-9.0 ไม่มีกล้องนิ่ง กล้องถอยตลอด แต่ วิน นุชหยุดเดิน กล้องชะลอหยุดเลยห่างจาก 2 คนออกไป" → กล้องถอยตลอด · สองสาวเข้าเฟรมเพราะกล้องถอย (6.0) · คนหยุด 7.6 · กล้องชะลอ 7.6–9.0 ห่างออกเป็น FS · หยุด 9.0
 - ภาพนิ่งเฟรมท้าย (user "เจนภาพเฟรมท้ายมาดูดีกว่ามั้ย?") เตรียม · Seedream 5.5 2K · เรฟ เฟรมแรก + วิน FS + หมวก + นุช FS + ลูกทีม 2 + รถตู้ (อัปบัญชีปัจจุบัน) · ราคา 3.6 key sb04-26b-end-still-v1-20261210 · รอ user "เจน"
 - v4 · user ส่งรูปตำแหน่งตอนจบ "นุชสูงกว่าตัวจริง ทั้ง2คนยังเดินอยู่ทั้งๆที่ควรหยุดเดินไปก่อนนี้แล้ว ฟ้า+เขียว คือ สองสาว ใช้เป็นเรฟตำแหน่งคนของช่วงท้ายได้มั้ย? เฟรมแรกมีแล้ว ทำพร้อมป์เลยได้มั้ย?" → @Image10 = ตำแหน่งตอนจบ · บอกว่านุชเตี้ยกว่าในรูป (สูงแค่คางวิน ตาม @Image1) · หยุดเดินที่ 7.6 (เดิม) · LAST FRAME framed as @Image10 · วินถือกระเป๋าหนังน้ำตาลมือซ้ายของเฟรม (user ก่อนหน้า + รูป) · นุชหนีบแฟ้มดำใต้แขน (เฟรมแรก) · ผมเติม: ฟ้า = ผมหางม้า เขียว = ผมบ็อบ · รถตู้/รถคันอื่นตัดคำบรรยายทิศ ให้รูปถือแทน
+- v4b · user ส่งรูปตำแหน่งใหม่ นุชถมแดงทั้งตัว "เอาอันนี้แทนมั้ย?" → ใช้แทน · บรรทัดเรฟ: หุ่นแดง = ตำแหน่งนุช หน้าตาจาก @Image5/6 ความสูงตาม @Image1
