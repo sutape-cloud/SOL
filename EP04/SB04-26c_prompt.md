@@ -41,7 +41,7 @@ ACTIVE REFERENCES
 @Audio1 — NUCH'S VOICE.
 
 WHERE EVERYONE IS
-Win on the left of the frame and Nuch on the right, walking side by side toward the camera, as in @Image8. Nuch holds her black document folder against her side; Win carries the brown leather briefcase in his hand on the left of the frame. Ahead of them, on the right side of the walkway, the VIP van of @Image7 waits, its front toward the walkway, its doors closed. The assistant in the light blue shirt stands waiting in front of the van, holding Win's green jacket in both hands in front of her, smiling.
+Win on the left of the frame and Nuch on the right, walking side by side toward the camera, as in @Image8. Nuch holds her black document folder against her side; Win carries the brown leather briefcase in his hand on the left of the frame. Ahead of them, on the right side of the walkway, the VIP van of @Image7 waits, its front toward the walkway, its doors closed. The assistant in the light blue shirt stands waiting in front of the van, holding Win's green jacket in both hands in front of her, smiling: Win left the jacket with her, and she has it ready to give back to him.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–10.0 s — TO THE VAN · Win, Nuch, the assistant
@@ -51,7 +51,7 @@ Picture, in this order:
   - Nuch, emotion from the script: 语气平稳、专业.
 - 2. 3.0–4.6 s: the camera backs up, framed as @Image9: the front of the van comes into the frame on the right, with only Win, Nuch and the van in the frame.
 - 3. 4.6–6.0 s: the camera keeps backing up and the assistant in the light blue shirt comes into the frame on the right, standing in front of the van where she has been waiting, holding the green jacket, smiling. Win and Nuch stop walking by the front of the van, and the camera stops at the same moment, with everyone where they are in @Image10.
-- 4. 6.0–8.4 s: Win and Nuch stand there talking, their eyes on each other; the assistant stands waiting, smiling.
+- 4. 6.0–8.4 s: Win and Nuch stand there talking, their eyes on each other; the assistant gets Win's green jacket ready to give back to him, holding it out a little in both hands, smiling, waiting for them to finish.
 - 5. 8.4–9.2 s: Win nods to Nuch, 满意地点头.
 - 6. 9.2–10.0 s: everyone stands where they are in @Image10.
 Camera: from the medium two-shot of @Image8 to the shot of @Image10, which is the widest it gets.
@@ -78,4 +78,5 @@ DIALOGUE
 - แก้: รูป 2 ไม่มีสาวเสื้อฟ้า (ผมเขียนผิดว่ายืนอยู่ในเฟรมรูป 2) → ช่วง 3.0–4.6 มีแค่วิน นุช หัวรถ · สาวเสื้อฟ้าเข้าเฟรมขวาหลัง 4.6 ตอนกล้องถอยต่อไปหารูป 3
 - แก้ตาม user "ไม่มีประโยค 1 2 มีประโยคเดียวยาว กล้องถอยมาหยุดพร้อมกับ วิน นุช รับ เสื้อฟ้าที่ยืนอยู่ตามรูป" → บทเป็นบรรทัดเดียว · กล้องหยุดพร้อมวิน/นุชหยุดที่ 5.2 ได้ภาพตามรูป 3
 - user "กล้องหยุดที่ 6 วิ ดีกว่า" → บีต 3 = 4.6–6.0 · หยุดพร้อมวิน/นุชที่ 6.0
+- user "สาวเสื้อฟ้า เตรียมเอาเสื้อเขียวที่วินฝากเธอไว้มาให้" → WHERE + บีต 4: วินฝากแจ็คเก็ตไว้ เธอเตรียมยื่นคืน (ถือยื่นออกมานิดๆ รอทั้งสองคุยจบ — "รอคุยจบ" ผมเติม)
 - ด่านยกเว้น: A1/A8 บรรทัดเดิมจาก 26b · A16 บรรทัดเรฟเดิม + บรรทัดคีย์เฟรมใหม่ (ตามคำ user) · A17 แท็ก = บท 541 + user (มีในตารางท้ายไฟล์) · A20 ตำแหน่ง = คีย์เฟรม user · A26 สีเสื้อใช้เป็นชื่อเรียก (user)
