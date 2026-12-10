@@ -106,7 +106,7 @@ New acting, around 3.0–6.5 s, in this order:
 1. The woman in the light blue shirt nods to the man in the orange jacket first.
 2. Right after her, the woman in the white shirt nods too, following her lead, a moment later.
 3. A short beat later, the man in the orange jacket nods back to them.
-4. As the grey-haired woman in the navy suit finishes her first sentence, she turns to the woman in the light blue shirt and smiles at her.
-5. Then she turns back to the man in the orange jacket and goes on talking to him.
+4. The grey-haired woman in the navy suit, who has been looking at the two women from the start, smiles at them.
+5. Then she turns to the man in the orange jacket and talks to him until the end.
 Each person moves on their own timing, one after another.
 ```
