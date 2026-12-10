@@ -55,11 +55,11 @@ Picture, in this order:
 - 1. 9.1–18.3 s: Win and Nuch keep walking toward the camera, side by side, and Nuch goes on talking: Win on the left of the frame, Nuch on the right.
   - Nuch, to Win: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้ คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
   - Nuch, emotion from the script: 语气平稳、专业.
-- 2. 18.3–19.0 s: as she finishes, they stop in front of the company's VIP van of @Image9, parked nose-in in its bay, its sliding-door side toward the walkway. The assistant with the ponytail and the assistant with the bob stand at the front of the van on that side, by the front wheel, waiting for them. The van's driver, a Thai man in his fifties in a driver's safari shirt, sits behind the wheel inside the van.
+- 2. 18.3–19.0 s: as she finishes, they stop in front of the nose of the company's VIP van of @Image9: the van is parked with its front facing the walkway, its doors closed, so from the camera we see the front of the van. The assistant with the ponytail and the assistant with the bob stand at the front corner of the van, by the front wheel, waiting for them. The van's driver, a Thai man in his fifties in a driver's safari shirt, sits behind the wheel inside the van.
 Camera: a medium shot of the two of them from the front, the camera moving back as they walk, at their walking speed.
 
 THE LAST FRAME
-Win and Nuch stopped in front of the VIP van; the assistant with the ponytail and the assistant with the bob by its front wheel; the driver inside, behind the wheel.
+Win and Nuch stopped in front of the nose of the VIP van; the assistant with the ponytail and the assistant with the bob at its front corner, by the front wheel; the driver inside, behind the wheel.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, NUCH, to Win: "ตอนนี้คุณทินคงประกาศเลื่อนงานเปิดตัวไปแล้ว น้องอลิซก็หลุดจากสัญญา ไม่ต้องเสียค่าปรับสักบาทค่ะ"
@@ -86,3 +86,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A26 "ponytail / bob" = ชื่อเรียกลูกทีมจากบรรทัดเรฟ SB03-1 (แยกคนตามกฎ 17) ไม่ใช่บรรยายชุด
 - ด่านยกเว้น: A20 ซ้าย/ขวาคัท 2 = กฎ "คัทที่มีสองคน ระบุฝั่ง" · คัท 1 ตามเฟรมท้าย
 - v2 · user ส่งรูป Mercedes V-Class ดำ "เอาคันนี้ สองสาวยืนตรงหัวรถฝั่งนี้ แถวๆ ล้อหน้า มีคนขับรถนั่งอยู่ในรถ เป็นผู้ชาย 50+ ใส่เสื้อซาฟารีแบบพวกคนขับรถ" → @Image9 + "stand at the front of the van on that side, by the front wheel" + คนขับ (ไม่มีเรฟ · เขียนเป็นตัวหนังสือ) · ผมเติม: "its sliding-door side toward the walkway" (ฝั่งในรูป)
+- v3 · user "ประตูปิดไว้ แต่จบคัท 2 ยังไม่ควรเห็นประตูข้าง เพราะเดินมาหยุดหน้าหัวรถ ถูกมั้ย" → หัวรถหันเข้าทางเดิน ประตูปิด กล้องเห็นหน้ารถ · ตัด "sliding-door side toward the walkway" (ที่ผมเติม) · ลูกทีมยืนมุมหน้ารถ ล้อหน้า
