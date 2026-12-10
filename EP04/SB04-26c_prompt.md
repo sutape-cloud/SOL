@@ -46,23 +46,21 @@ Win on the left of the frame and Nuch on the right, walking side by side toward 
 SHOT-BY-SHOT
 Shot 1 — 0.0–10.0 s — TO THE VAN · Win, Nuch, the assistant
 Picture, in this order:
-- 1. 0.0–3.0 s: framed as @Image8: a medium two-shot from the front: Win and Nuch walk toward the camera, side by side; Win is looking at Nuch as she talks.
-  - Nuch, to Win: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้"
+- 1. 0.0–3.0 s: framed as @Image8: a medium two-shot from the front: Win and Nuch walk toward the camera, side by side; Win is looking at Nuch as she talks. Nuch speaks one long line, from 0.1 s to its end, to Win:
+  - Nuch, to Win: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้ คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
   - Nuch, emotion from the script: 语气平稳、专业.
 - 2. 3.0–4.6 s: the camera backs up, framed as @Image9: the front of the van comes into the frame on the right, with only Win, Nuch and the van in the frame.
-- 3. 4.6–8.4 s: Win and Nuch stop by the front of the van and keep talking to each other, their eyes on each other. The camera keeps backing up and the assistant in the light blue shirt comes into the frame on the right, standing in front of the van where she has been waiting, holding the green jacket, smiling.
-  - Nuch, to Win: "คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
-  - Nuch, emotion from the script: 语气平稳、专业.
-- 4. 8.4–9.2 s: Win nods to Nuch, 满意地点头.
-- 5. 9.2–10.0 s: everyone stands where they are in @Image10.
+- 3. 4.6–5.2 s: the camera keeps backing up and the assistant in the light blue shirt comes into the frame on the right, standing in front of the van where she has been waiting, holding the green jacket, smiling. Win and Nuch stop walking by the front of the van, and the camera stops at the same moment, with everyone where they are in @Image10.
+- 4. 5.2–8.4 s: Win and Nuch stand there talking, their eyes on each other; the assistant stands waiting, smiling.
+- 5. 8.4–9.2 s: Win nods to Nuch, 满意地点头.
+- 6. 9.2–10.0 s: everyone stands where they are in @Image10.
 Camera: from the medium two-shot of @Image8 to the shot of @Image10, which is the widest it gets.
 
 THE LAST FRAME
 Everyone where they are in @Image10, in the place of @Image8: Win and Nuch facing each other beside the front of the van; the assistant in the light blue shirt at the right in front of the van, holding the green jacket, smiling.
 
-DIALOGUE, IN THIS ORDER
-1. @Audio1, NUCH, to Win: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้"
-2. @Audio1, NUCH, to Win: "คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
+DIALOGUE
+1. @Audio1, NUCH, to Win, one long line: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้ คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
 ```
 
 ## แท็กจีน — แปลไทย — ที่มา
@@ -78,4 +76,5 @@ DIALOGUE, IN THIS ORDER
 - ตัดสาวบ็อบ (`da09a0d3`) และภาพตำแหน่งเก่า (`643a5d7b`) ออก
 - ผมเติม: หยุดเดินที่ 4.6 หน้าหัวรถ · ถือแจ็คเก็ตสองมือ (ตามรูป 3) · ไม่ใส่เรฟแจ็คเก็ตแยก
 - แก้: รูป 2 ไม่มีสาวเสื้อฟ้า (ผมเขียนผิดว่ายืนอยู่ในเฟรมรูป 2) → ช่วง 3.0–4.6 มีแค่วิน นุช หัวรถ · สาวเสื้อฟ้าเข้าเฟรมขวาหลัง 4.6 ตอนกล้องถอยต่อไปหารูป 3
+- แก้ตาม user "ไม่มีประโยค 1 2 มีประโยคเดียวยาว กล้องถอยมาหยุดพร้อมกับ วิน นุช รับ เสื้อฟ้าที่ยืนอยู่ตามรูป" → บทเป็นบรรทัดเดียว · กล้องหยุดพร้อมวิน/นุชหยุดที่ 5.2 ได้ภาพตามรูป 3
 - ด่านยกเว้น: A1/A8 บรรทัดเดิมจาก 26b · A16 บรรทัดเรฟเดิม + บรรทัดคีย์เฟรมใหม่ (ตามคำ user) · A17 แท็ก = บท 541 + user (มีในตารางท้ายไฟล์) · A20 ตำแหน่ง = คีย์เฟรม user · A26 สีเสื้อใช้เป็นชื่อเรียก (user)
