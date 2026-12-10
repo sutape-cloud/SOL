@@ -55,7 +55,7 @@ Picture, in this order:
 - 1. 9.1–18.3 s: Win and Nuch keep walking toward the camera, side by side, and Nuch goes on talking: Win on the left of the frame, Nuch on the right.
   - Nuch, to Win: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้ คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
   - Nuch, emotion from the script: 语气平稳、专业.
-- 2. 18.3–19.0 s: as she finishes, they stop in front of the nose of the company's VIP van of @Image9: the van is parked with its front facing the walkway, its doors closed, so from the camera we see the front of the van. The assistant with the ponytail and the assistant with the bob stand at the front corner of the van, by the front wheel, waiting for them. The van's driver, a Thai man in his fifties in a driver's safari shirt, sits behind the wheel inside the van.
+- 2. 18.3–19.0 s: as she finishes, they stop in front of the nose of the company's VIP van of @Image9: the other cars in the lot show their backs to the walkway, as in @Image1, while the van is parked the other way round, its front facing the walkway, its doors closed, so from the camera we see the front of the van. The assistant with the ponytail and the assistant with the bob stand at the front corner of the van, by the front wheel, waiting for them. The van's driver, a Thai man in his fifties in a driver's safari shirt, sits behind the wheel inside the van.
 Camera: a medium shot of the two of them from the front, the camera moving back as they walk, at their walking speed.
 
 THE LAST FRAME
@@ -87,3 +87,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A20 ซ้าย/ขวาคัท 2 = กฎ "คัทที่มีสองคน ระบุฝั่ง" · คัท 1 ตามเฟรมท้าย
 - v2 · user ส่งรูป Mercedes V-Class ดำ "เอาคันนี้ สองสาวยืนตรงหัวรถฝั่งนี้ แถวๆ ล้อหน้า มีคนขับรถนั่งอยู่ในรถ เป็นผู้ชาย 50+ ใส่เสื้อซาฟารีแบบพวกคนขับรถ" → @Image9 + "stand at the front of the van on that side, by the front wheel" + คนขับ (ไม่มีเรฟ · เขียนเป็นตัวหนังสือ) · ผมเติม: "its sliding-door side toward the walkway" (ฝั่งในรูป)
 - v3 · user "ประตูปิดไว้ แต่จบคัท 2 ยังไม่ควรเห็นประตูข้าง เพราะเดินมาหยุดหน้าหัวรถ ถูกมั้ย" → หัวรถหันเข้าทางเดิน ประตูปิด กล้องเห็นหน้ารถ · ตัด "sliding-door side toward the walkway" (ที่ผมเติม) · ลูกทีมยืนมุมหน้ารถ ล้อหน้า
+- v3b · user "ผิด แกดูรูป pov เห็นมั้ยว่าคันอื่นเอาท้ายรถเข้า แต่รถตู้จะเอาหัวรถเข้า" → เขียนเทียบให้ชัด: รถคันอื่นโชว์ท้ายให้ทางเดิน (ตาม @Image1) รถตู้กลับด้าน หัวหันเข้าทางเดิน
