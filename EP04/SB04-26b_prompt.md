@@ -103,10 +103,10 @@ user: "นุชและวินพยักหน้าพร้อมกั�
 Edit only the acting in the middle of this clip. The first frame and the last frame stay exactly as they are, so the clip can replace the original. The voice, the lip sync, the camera move, the place and the light stay exactly as they are.
 
 New acting, around 3.0–6.5 s, in this order:
-1. The woman in the light blue shirt nods to Win first.
+1. The woman in the light blue shirt nods to the man in the orange jacket first.
 2. Right after her, the woman in the white shirt nods too, following her lead, a moment later.
-3. A short beat later, Win nods back to them.
-4. As Nuch finishes her first sentence, she turns to the woman in the light blue shirt and smiles at her.
-5. Then Nuch turns back to Win and goes on talking to him.
+3. A short beat later, the man in the orange jacket nods back to them.
+4. As the grey-haired woman in the navy suit finishes her first sentence, she turns to the woman in the light blue shirt and smiles at her.
+5. Then she turns back to the man in the orange jacket and goes on talking to him.
 Each person moves on their own timing, one after another.
 ```
