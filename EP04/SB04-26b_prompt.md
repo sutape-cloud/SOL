@@ -47,7 +47,7 @@ Picture, in this order:
 - 1. 0.0–4.6 s: a medium two-shot from the front: Win and Nuch walk toward the camera, side by side; from the first frame Win is looking at Nuch as she talks, as at the end of the previous shot.
   - Nuch, to Win: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้"
   - Nuch, emotion from the script: 语气平稳、专业.
-- 2. 3.0–4.6 s: the front of the VIP van comes into the frame on the right. The assistant with the ponytail and the assistant with the bob walk into the frame from the right side, from beside the van, as if they have just stepped out of it, the assistant with the bob a step behind the assistant with the ponytail; they stop by the front wheel, one partly behind the other.
+- 2. 3.0–4.6 s: the front of the VIP van comes into the frame on the right. The assistant with the ponytail and the assistant with the bob walk into the frame from the right side, from beside the van, having just stepped out of it, the assistant with the bob a step behind the assistant with the ponytail; they stop by the front wheel, one partly behind the other.
 - 3. 4.6–5.2 s: Win and Nuch stop walking, beside the front of the van, and together greet the two assistants with a small nod.
 - 4. 5.2–8.4 s: Win and Nuch turn back to each other and stand there talking; Nuch looks at Win as she finishes.
   - Nuch, to Win: "คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
