@@ -47,14 +47,14 @@ Picture, in this order:
 - 1. 0.0–4.6 s: a medium two-shot from the front: Win and Nuch walk toward the camera, side by side; from the first frame Win is looking at Nuch as she talks, as at the end of the previous shot.
   - Nuch, to Win: "แล้วซักอาทิตย์หน้า ดิฉันจะแจ้งกับคุณทินว่าทางบอร์ดของ W-Group ไม่อนุมัติการร่วมทุนโครงการนี้"
   - Nuch, emotion from the script: 语气平稳、专业.
-- 2. 3.0 s: as the camera keeps moving back ahead of them, the front of the VIP van comes into the frame on the right, with the assistant with the ponytail and the assistant with the bob standing by it, side-on to the camera.
+- 2. 3.0 s: the front of the VIP van comes into the frame on the right, with the assistant with the ponytail and the assistant with the bob standing by it, side-on to the camera.
 - 3. 4.6–5.2 s: Win and Nuch stop walking, beside the front of the van, and together greet the two assistants with a small nod.
 - 4. 5.2–8.4 s: Win and Nuch turn back to each other and stand there talking; Nuch looks at Win as she finishes.
   - Nuch, to Win: "คุณวิญญูฝากขอโทษมาด้วยจริงๆ ประมาณนี้นะคะ"
   - Nuch, emotion from the script: 语气平稳、专业.
 - 5. 8.4–9.2 s: Win nods to Nuch, 满意地点头.
 - 6. 9.2–10.0 s: Win and Nuch stand facing each other beside the front of the van; the two assistants wait at the right edge.
-Camera: starts as a medium two-shot from the front, in the place of @Image9, moving back ahead of them at their walking speed; once they stop at 4.6 s it keeps moving back, slowing down, drawing away from them into a full shot, and comes to a stop at 7.0 s, framed as @Image9.
+Camera: from a medium two-shot to a wide shot framed as @Image9.
 
 THE LAST FRAME
 Framed as @Image9: Win and Nuch standing still beside the front of the VIP van, facing each other; the assistant with the ponytail and the assistant with the bob at the right edge in front of the van, side-on to the camera.
@@ -91,3 +91,4 @@ DIALOGUE, IN THIS ORDER
 - ตรวจก่อนยิง v5: 88.7 แต้ม · key sb04-26b-v5-q1-20261210 · quote d4cf9b09 (หมดอายุ 12:32Z) · เรฟ 9 รูป + เสียง 1 (ไม่มีเฟรมแรก)
 - v6 · user ส่งเสียงใหม่ "ใช้เสียงนี้ เผื่อให้มีช่วงท้ายเพิ่มขึ้น ให้วินพยักหน้า" → @Audio1 = SB04-26b_audio2_user.wav 8.67 วิ (จบ 8.39 ในคลิป) · วินพยักหน้า 8.4–9.2 · "เทคที่แล้ว นุชหันไปมองสองสาวแทนที่จะหันมองวินตอนพูด ประมาณนี้นะคะ" → "Nuch looks at Win as she finishes" · "วินและนุชอาจจะทักทายสองสาวด้วยกันพยักหน้าตอนที่หยุดเดิน แล้วก็หันมาคุยกันต่อจนจบ" → beat 3–4 · "เฟรมแรกวินต้องหันมองนุช เพื่อให้ต่อเนื่องจากเฟรมสุดท้ายคัทก่อนและกำลังเดินอยู่" → beat 1 · ผมเติม: เวลา หยุด 4.6 · ทักทาย 4.6–5.2 (ก่อนนุชพูดท่อน 2) · รถตู้เข้าเฟรม 3.0 · กล้องหยุด 7.0 · ตัดบท DIALOGUE เป็น 2 ท่อนตามช่องเงียบ
 - ด่านยกเว้น: A4 "Win is looking at Nuch" / "Nuch looks at Win" = user "เฟรมแรกวินต้องหันมองนุช" / "หันมองวินตอนพูด ประมาณนี้นะคะ"
+- v6b · user "เปลี่ยนจาก อธิบายกล้องให้ซับซ้อน เป็นแค่ จาก MS 2 shot เป็นกว้างตามรูปเรฟ ดีกว่ามั้ย?" → Camera: "from a medium two-shot to a wide shot framed as @Image9." · ตัด "camera keeps moving back" ในบีต 2
