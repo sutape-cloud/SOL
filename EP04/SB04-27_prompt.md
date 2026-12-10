@@ -29,7 +29,7 @@ At the open door of the van, Nuch and Win settle the last details: HR will call 
 
 ACTIVE REFERENCES
 @Image1 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image2 is the authority for what he is wearing today. HIS FACE.
-@Image2 — HIS FULL BODY: THE GREEN JACKET HE WEARS TODAY. 100% matches the reference for his clothes. His head is bare, his hair as in @Image1.
+@Image2 — HIS FULL BODY: THE GREEN JACKET HE WEARS TODAY. 100% matches the reference for his clothes.
 @Image3 — WIN'S PANAMA HAT: 100% matches the reference. NUCH HOLDS IT IN HER HAND.
 @Image4 — WIN'S ORANGE JACKET: 100% matches the reference for the jacket alone. IT HANGS ON A COAT HANGER IN NUCH'S HAND.
 @Image5 — NUCH: 60s, the chairman's secretary. 100% matches the reference, and @Image6 is the authority for what she is wearing today. HER FACE.
@@ -85,5 +85,6 @@ DIALOGUE, IN THIS ORDER
 
 ## CHANGE LOG
 - v1 · user "กล้องอยู่ในรถตู้ ประตูสไลด์ถูกวินเปิดออก เป็น 2 shot เขาอยู่ซ้ายเฟรม เปลี่ยนมาใส่เสื้อแจ็คเก็ตเขียว เรฟเดิมเรียบร้อย ทางขวาเฟรมคือนุช ถือหมวกปานามาและเสื้อส้มที่ใส่ไม้แขวนเสื้อเรียบร้อย ตัดบท เริ่มที่นุช "งั้นให้ทาง.."" · "ไม่ต้องมี 8 อะ เสียเวลา" (ตัดนุชขึ้นรถ) · "เสื้อส้ม ครอปเอาเฉพาะเสื้อนะ" · bg = รูปลานจอดของ user
-- ผมเติม: ตัดฉากถุงกระดาษ (วินใส่เขียวแล้ว) · นุชเหลือบมองเสื้อส้มตอนขอโทษ · ไม่มีหมวกไหมพรม · เสียงวางที่ 1.0 ให้เวลาเปิดประตู · ใช้ `WIN_greenjkt_FS` b0b68bd1 (ในรูปเสื้อยืดเทาเข้ม)
+- ผมเติม: ตัดฉากถุงกระดาษ (วินใส่เขียวแล้ว) · นุชเหลือบมองเสื้อส้มตอนขอโทษ · ไม่มีหมวกไหมพรม · เสียงวางที่ 1.0 ให้เวลาเปิดประตู · ใช้ `WIN_greenjkt_FS` b0b68bd1 (เสื้อยืดข้างในสีเข้มเกือบดำ — ผมเคยบอก user ผิดว่าเทาเข้ม)
 - ด่านยกเว้น: A8 บรรทัดเดิม · A4 นุชเหลือบมองเสื้อ (ผมเติม เสนอใน ตาราง user ไม่ค้าน) · A20 ซ้าย/ขวา = คำ user · A16 บรรทัดเรฟเดิม + บรรทัดชุด/ฉากใหม่ · A17 แท็ก = บท 549–561
+- user "เรฟวินไม่ใส่หมวกอยู่แล้ว จะเขียนทำไม" → ลบ "His head is bare…"
