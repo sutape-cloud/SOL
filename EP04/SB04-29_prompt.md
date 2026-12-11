@@ -14,45 +14,36 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · **happy-wan-1-0** (
 
 ## PROMPT
 ```
-REFERENCES
-Image 1, Image 2: Aoy's face (front, three-quarter).
-Image 3: Aoy's full body and her clothes: yellow ribbed knit top, black mini skirt, opaque jet-black tights, black flats, black shoulder bag. The blue patch on the face is a mask; her face comes from Image 1 and Image 2.
-Image 4: Win's face.
-Image 5: Win's full body and his clothes: green jacket, white shirt, dark trousers.
-Image 6: Win wearing his black helmet, the clear visor down over his face.
-Image 7: Win's black helmet.
-Image 8: Aoy's white helmet: glossy white open-face helmet with a chrome rim, her whole face open to the air.
-Image 9: Win's motorcycle.
-Image 10: the front of Aoy's dorm at sunset.
-Aoy and Win keep the same faces, clothes and helmets in every shot.
-
 STYLE
-Live action, real people, natural skin. 16:9, 20 seconds. A beautiful, romantic montage: warm golden late-afternoon light, soft lens flare, smooth gliding camera. Every shot shows the modern, clean, beautiful side of Bangkok: glass office towers, the skyline of high-rises, the elevated BTS train line, wide clean avenues lined with trees.
+Live action, real people, natural skin. 16:9, 20 seconds. A beautiful, romantic montage set to a romantic instrumental song: warm golden late-afternoon light, soft lens flare, smooth gliding camera, the feeling of two people falling in love with the city and with each other. Every shot shows the modern, clean, beautiful side of Bangkok: glass office towers, the skyline of high-rises, the elevated BTS train line gliding overhead, wide clean avenues lined with trees. The director chooses the shots and the cuts freely, moving between the two of them on the motorcycle and beautiful wide shots of the motorcycle riding through the city.
 
 SOUND
-Soundtrack: one romantic instrumental song from start to end, and only this song.
+The whole soundtrack is one romantic instrumental song. Their conversation and laughter are seen in the pictures and carried by the music.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Outside the glass office building, Aoy found Win waiting on his motorcycle, put on her white helmet and climbed on behind him.
 
-Shot 1 — 0–4 s · wide · Aoy, Win
-Against the golden skyline, the motorcycle of Image 9 rides into the frame: Win (Image 4, Image 6) riding, Aoy (Image 1, Image 3) behind him on the pillion, both in their helmets (Image 7, Image 8).
-
-Shot 2 — 4–8 s · wide tracking · Aoy, Win
-The motorcycle glides along the wide avenue under the elevated BTS line, past the glass office towers. Aoy (Image 1) sits astride the pillion, upright, her hands holding Win's waist at his sides.
-
-Shot 3 — 8–15 s · medium two-shot from the front, riding · Aoy, Win
-Aoy (Image 1, Image 2) sits upright behind Win (Image 4, Image 6), her hands holding his waist at his sides, and tells him her news, her lips moving clearly with these Thai words, heard only as the music:
+STORY
+Late afternoon in Bangkok. The montage opens with a beautiful shot in which the motorcycle, Win riding and Aoy behind him on the pillion, rides into the frame against the golden skyline. Then the ride through the city: past the glass office towers, the skyline and the elevated BTS line. Aoy sits astride the pillion behind him, sitting upright, her hands holding his waist at his sides, telling him her news, her lips moving clearly with these Thai words, heard only as the music:
 "ลุงรู้มั้ย HR โทรมาเรียกหนูสัมภาษณ์ใหม่ พรุ่งนี้สิบโมง"
 "ทั้งที่หนูเบี้ยวนัดเค้าไปตั้งสองรอบนะ"
 "แล้วพี่ๆรปภ.ทั้งตึกต้องวิ่งกันวุ่นเลย ตามหาชายชราอายุเจ็ดสิบปี หาทั้งวันจะเจอมั้ยเนี่ย"
-After the last line the two of them laugh together. Win smiles as he listens.
+After the last line the two of them laugh together. Win smiles as he listens. The mood is beautiful, warm and romantic. The montage ends on a wide shot in front of Aoy's dorm of @Image10, framed exactly as @Image10, under the orange and pink evening sky: the motorcycle rides into the frame from behind and under the camera and pulls up at the dorm entrance.
 
-Shot 4 — 15–20 s · wide · Aoy, Win
-The front of the dorm of Image 10, framed exactly as in Image 10, under the orange and pink evening sky. The motorcycle rides into the frame from behind and under the camera and pulls up at the glass entrance, Aoy (Image 1) and Win (Image 4) on it.
+WHO AND WHAT
+@Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
+@Image2 — HER FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for her face.
+@Image3 — HER FULL BODY. 100% matches the reference for her clothes, with her opaque jet-black tights exactly as in the reference. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
+@Image4 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image5 is the authority for what he is wearing today. HIS FACE.
+@Image5 — HIS FULL BODY: THE GREEN JACKET HE WEARS TODAY. 100% matches the reference for his clothes.
+@Image6 — WIN WEARING HIS BLACK HELMET. THIS REFERENCE IS THE AUTHORITY FOR HOW THE HELMET SITS ON HIS HEAD. THE CLEAR VISOR IS DOWN OVER HIS FACE. HIS CLOTHES COME FROM @Image5.
+@Image7 — WIN'S BLACK HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF.
+@Image8 — AOY'S WHITE HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF: A GLOSSY WHITE OPEN-FACE HELMET WITH A CHROME RIM, HER WHOLE FACE OPEN TO THE AIR, EXACTLY AS IN THE REFERENCE. SHE WEARS IT THE WHOLE RIDE.
+@Image9 — THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF.
+@Image10 — THE FRONT OF AOY'S DORM AT SUNSET: THE PLACE AND THE SKY OF THE LAST SHOT.
 
 THE LAST FRAME
-The front of the dorm of Image 10 under the orange and pink sky, the motorcycle stopped at the glass entrance, Aoy and Win on it, smiling at each other.
+A wide shot of the front of the dorm of @Image10 under the orange and pink sky, the motorcycle stopped at the dorm entrance, Win and Aoy on it, smiling at each other.
 ```
 
 ก๊อปจาก `SB04-28c_prompt.md`
@@ -89,3 +80,4 @@ The front of the dorm of Image 10 under the orange and pink sky, the motorcycle 
 - V3 ผมเติม: รายการช็อต 4 ช็อต + เวลา · ชุดอลิซ/วินเขียนเป็นคำ (จากรูปเรฟ) · ช็อต 3 ถ่ายหน้ารถ medium two-shot · generate_audio ยังไม่ตัดสิน (เสี่ยงพากย์บทออกเสียง)
 - ด่านยกเว้น: A1 ปากขยับตามบท (user สั่ง) · A16 บรรทัดเรฟเขียนแบบ HW (Image N) ตามผลค้น · A25 BEFORE THIS VIDEO เอ่ยวิน/อลิซ (ทั้งคู่อยู่ช็อต 1)
 - V3 A20 ตัด "ซ้ายเฟรม" ออก (framed exactly as พอ) · A21 ใส่ BEFORE THIS VIDEO กลับ
+- V3 user "เทคก่อน แกสั่งช็อตเองมั้ย ถ้าไม่อย่าเติม เอาแบบเดิม แก้เท่าที่ต้องแก้ ตอนจบใส่รูปเรฟหอพักที่เพิ่งให้ไป" → ทิ้งรายการช็อต/บล็อกเรฟแบบ HW · กลับไปใช้พรอมป์ V2 (รวมแก้ท่านั่ง/ถุงน่อง/เสียง) แก้แค่: บทอลิซ 3 ประโยค ขยับปาก + หัวเราะ · @Image6 กระจกปิดลง · @Image10 หอใหม่ framed exactly as · LAST FRAME อ้าง @Image10
