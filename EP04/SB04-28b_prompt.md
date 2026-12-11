@@ -68,3 +68,4 @@ DIALOGUE
 - user "ผ่าน ขอราคามา" → อัปรูปประตู fe6dfec9 · roles @Image1–5 + @Audio1 · quote f206eff7 = 97.6 pts · 11 วิ · key sb04-28b-v1-q1-20261211 · รอ "ยิง"
 - user "standing still, the phone in her hand มั่วอีกแล้ว ทำไม ไม่เขียนต่อเนื่องกับ feel lonely" → บีต 4 "still lonely, she slowly turns…" · LAST FRAME ตัดมือถือ/standing still · quote เดิม f206eff7 ใช้ไม่ได้แล้ว
 - user "เอาตามนั้น" → คัท 2 "from the first frame of Shot 2, a medium close-up" · บีต 4 "her eyes searching the distance" (แทน "look for someone" กันวาดคน)
+- quote ใหม่ 53e2dbc0 = 97.6 pts · key sb04-28b-v1-q2-20261211 · รอ "ยิง"
