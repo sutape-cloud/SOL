@@ -21,12 +21,12 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Outside the glass office building, Aoy found Win waiting on his motorcycle, put on her white helmet and climbed on behind him.
 
 STORY
-Late afternoon in Bangkok. The montage opens with a beautiful shot in which the motorcycle, Win riding and Aoy behind him on the pillion, rides into the frame against the golden skyline. Then the ride through the city: past the glass office towers, the skyline and the elevated BTS line. Aoy leans forward and talks to Win over his shoulder, her hands resting on his waist, and the two of them laugh softly together. Win smiles as he listens. The mood is beautiful, warm and romantic. The ride ends in front of Aoy's dorm, under an orange and pink evening sky, as the motorcycle pulls up at the kerb.
+Late afternoon in Bangkok. The montage opens with a beautiful shot in which the motorcycle, Win riding and Aoy behind him on the pillion, rides into the frame against the golden skyline. Then the ride through the city: past the glass office towers, the skyline and the elevated BTS line. Aoy leans forward and talks to Win over his shoulder, her hands resting on his waist, and the two of them laugh softly together. Win smiles as he listens. The mood is beautiful, warm and romantic. The montage ends on a wide shot in front of Aoy's dorm, under an orange and pink evening sky: the motorcycle rides into the frame from behind and under the camera and pulls up at the dorm entrance.
 
 
 
 THE LAST FRAME
-In front of the dorm, under the orange and pink sky, the motorcycle stopped at the kerb, Win and Aoy on it, smiling at each other.
+A wide shot of the front of the dorm under the orange and pink sky, the motorcycle stopped at the dorm entrance, Win and Aoy on it, smiling at each other.
 ```
 
 ก๊อปจาก `SB04-28c_prompt.md`
@@ -44,3 +44,4 @@ In front of the dorm, under the orange and pink sky, the motorcycle stopped at t
 - 2026-12-11 · เช็คแชตแล้ว: user เลือก ข. (ส่งเพลงให้ Happy Wan) + "ไม่ต้องไปกำหนดอะไรกับโมเดล" แต่พรอมป์ยังเขียนสั่งเรื่องเพลง (SOUND + บรรทัด @Audio1) · ภาพ V1 ใช้ได้ เสียงในคลิปโมเดลแต่งเอง ต้องปิดเสียงแล้ววางเพลงตอนตัดต่อ
 - V2 · user "ลองใหม่อีกที ไม่ส่งเรฟฉากและเพลง ให้โมเดลทำมอนตาจเอง อยากได้ภาพรถมอไซค์ของวิน+อลิซวิ่งไปในเมืองกรุงเทพ อยากให้อารมณ์ทั้งหมดสวย+โรแมนติค ผ่านย่านตึกออฟฟิศ สกายไรส์ รถไฟฟ้า ไม่เอาภาพไม่สวยนะ พวกตึกแถวเก่าๆ เสาไฟฟ้าที่รกๆ ไม่เอาเด็ดขาด · ต้องมี คัทที่รถมอไซค์ที่ทั้งสองนั่ง เปิดตัวเข้าเฟรม มาแบบสวยๆ · อลิซคุยกับวินและหัวเราะกันเบาๆ ไม่ต้องวาดมือ"
 - V2 ผมเติม: ไม่ใส่ชื่อ ผกก. (บรรยายลุคเป็นคำแทน) · ช็อตเปิดตัวเป็นช็อตแรก + ฉากหลังสกายไลน์ทอง · ถนนกว้างสะอาดมีต้นไม้ · อลิซโน้มตัวคุยข้ามไหล่ มือวางที่เอววิน (แทนวาดมือ) · วินยิ้มฟัง · ยังจบหน้าหอฟ้าส้มอมชมพูตามบรีฟเดิม (ไม่มีเรฟหอ โมเดลจะสร้างหอเอง) · ตัด SOUND ออก + generate_audio=false (เพลงใส่ตอนตัดต่อ) · เฟรมสุดท้าย "ยิ้มให้กัน" แทน "อลิซยังหัวเราะ"
+- V2 user "จบที่ภาพกว้าง ที่หน้าหอพัก รถวิ่งเข้าเฟรมจากหลังหรือใต้กล้องเข้าไปจอดหน้าประตู" → แก้ STORY ท้าย + LAST FRAME
