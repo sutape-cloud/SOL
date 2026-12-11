@@ -77,4 +77,4 @@ DIALOGUE, IN THIS ORDER
 - ผมเติม: "her joy small and held in" (= "เก็บอาการ") · อลิซยิ้มหวานตอนจบ · ไม่มีจังหวะวินพยักหน้า (หันหลังให้กล้อง)
 - ด่านยกเว้น: A1 ปาก = กันเร่งสปีดเสียง (user) · A8 "nobody overacts" บรรทัดเดิม · A16 บรรทัดเรฟเดิม + บรรทัดเรฟตำแหน่งใหม่ · A20 ตำแหน่ง/ผ่านไหล่ = คำ user · A23 "smiles sweetly" = คำ user "ยิ้มหวาน"
 - user "ผ่าน ขอราคามา" → อัปรูปตำแหน่ง 729fafbf · roles @Image1–10 + @Audio1 7092fbdb · quote 3b4ffd9f = 71.0 pts · 8 วิ · key sb04-28c-v1-q1-20261211 · รอ "ยิง"
-- ยิง run cd51f54c (71.0 pts) · รอผล
+- ยิง run cd51f54c (71.0 pts) → `SB04-28c_V1.mp4` 8.06 วิ · รอ user ดู
