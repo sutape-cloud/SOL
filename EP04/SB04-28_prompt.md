@@ -11,6 +11,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image8 | `caed6777` | หมวกกันน็อคอลิซ (ขาว) แขวนที่แฮนด์ |
 | @Image9 | `59aa7c25` | มอไซค์วิน (`win bike`) |
 | @Image10 | `8424fc87` | ฉาก `P01_v2c_169` (เรฟฉากเดียวที่ SB03-11 V4 ใช้) · `EP03/P01_v2c_169.png` |
+| @Image11 | (อัปใหม่) | ฉากคัท 1 user: เฟรม 0.0 วิ SB03-11 V4 ปิดคนด้วยหมึกฟ้า `refs/SB04-28_door_V4_0s_masked_user.jpg` |
 | @Audio1 | (อัปใหม่) | `SB04-28_audio1_hr_user.wav` 7.13 วิ · อลิซคุย HR · เริ่มตอนอลิซเดินออกประตู มือถือแนบหู |
 | @Audio2 | (อัปใหม่) | `SB04-28_audio2_paiNai_pad2s.wav` 2.1 วิ (ต้นฉบับ 1.27 เติมเงียบท้ายให้ถึงขั้นต่ำ 2 วิ) · วิน "ไปไหนครับ คุณลูกค้า" · เริ่มใน CU หลังอลิซหันกลับมาทางกล้อง เศร้า เหงา |
 | @Audio3 | (อัปใหม่) | `SB04-28_audio3_lung_user.wav` 5.52 วิ · อลิซ "ลุงหายไปไหนมา…อยากฟังมั้ย" 0.32–4.02 + วิน "ได้ครับ" 4.68–5.38 · เริ่มตอนมอไซค์จอดแล้ว อลิซเดินไปหาวิน |
@@ -40,6 +41,7 @@ ACTIVE REFERENCES
 @Image8 — AOY'S WHITE HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. IT HANGS FROM THE HANDLEBAR OF WIN'S MOTORCYCLE.
 @Image9 — THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF.
 @Image10 — THE WALKWAY AND THE CAR PARK BESIDE THE GLASS OFFICE BUILDING. THIS REFERENCE IS ONLY INFORMATION ABOUT THE PLACE, TO KNOW WHAT IS WHERE: THE GLASS WALL, THE TREES IN DARK GRANITE PLANTERS HELD UP BY WOODEN STAKES, THE STAINLESS STEEL BOLLARDS, THE CREAM STONE WALKWAY, THE PARKING BAYS, AND THE LOW GOLDEN SUN. EVERY SHOT HAS ITS OWN NEW, CINEMATIC CAMERA ANGLE.
+@Image11 — SHOT 1 IS FRAMED EXACTLY AS THIS IMAGE: THE BIG GLASS DOOR WITH ITS STEEL HANDLES ON THE LEFT, THE GRANITE PLANTER AND THE TREE ON ITS WOODEN STAKES IN THE MIDDLE, A PARKED WHITE CAR SOFT ON THE RIGHT. THE BLUE SCRIBBLES ARE ONLY MASKS OVER PEOPLE FROM ANOTHER DAY: IN THIS VIDEO THAT SPACE BEHIND THE GLASS IS EMPTY, AND THE VIDEO ITSELF HAS NO DRAWINGS.
 @Audio1 — AOY'S VOICE, ON THE PHONE, IN SHOT 1.
 @Audio2 — WIN'S VOICE, CALLING FROM FAR BEHIND THE CAMERA, IN SHOT 3.
 @Audio3 — AOY'S VOICE, THEN WIN'S SHORT ANSWER "ได้ครับ" AT ITS END, IN SHOT 4.
@@ -47,7 +49,7 @@ ACTIVE REFERENCES
 SHOT-BY-SHOT
 Shot 1 — 0.0–7.6 s — ON THE PHONE · Aoy
 Picture, in this order:
-- 1. 0.0–7.6 s: the big glass door of the building of @Image10 is pushed open and Aoy comes out, her phone at her ear, and walks toward the left of frame along the walkway beside the glass wall, her reflection walking with her in the glass, talking to HR, smiling. The camera is on the car park side, facing the glass wall.
+- 1. 0.0–7.6 s: framed exactly as @Image11, the big glass door is pushed open and Aoy comes out, her phone at her ear, and walks toward the left of frame along the walkway beside the glass wall, her reflection walking with her in the glass, talking to HR, smiling.
   - Aoy, on the phone: "ได้ค่ะ พรุ่งนี้สิบโมง พี่เพ็ญคะ ขอบคุณมากๆ เลยที่ยังให้โอกาสทั้งที่หนูเบี้ยวนัดไปสองรอบ ค่ะ"
   - Aoy, emotion from the script: 语气礼貌、感激、带点开心.
 - 2. 7.3–7.6 s: she starts to lower the phone from her ear.
@@ -101,3 +103,4 @@ DIALOGUE, IN THIS ORDER
 - user "ทำไมไม่แยก HR กะ ไปไหน" → แยกเสียงเป็น @Audio1–3 ตามไฟล์ user · ไฟล์ "ไปไหน" เติมเงียบท้ายเป็น 2.1 วิ · ไม่ใช้ไฟล์รวม
 - user "เสียงเริ่มตอนที่แอคชั่นอะไร ไม่ใช่ไปใส่เวลา แกทำแบบนี้ sd มันไม่เคยตามเวลาแก" → LIP SYNC บอกจุดเริ่มเสียงเป็นแอคชั่นแทนวินาที
 - user "ฉากตอนเดินออกประตูกระจกละ?" → SB03-11 V4 คัท 1 ไม่มีเรฟประตูแยก ใช้ P01_v2c + คำบรรยาย → ก๊อปคำบรรยายคัท 1 ของ SB03-11 (ประตูกระจกใหญ่ผลักเปิด · เดินไปซ้ายเฟรมเลียบผนังกระจก · เงาในกระจก · กล้องฝั่งลานจอดหันหาผนังกระจก)
+- user ส่งเฟรม 0.0 วิ V4 ที่ระบายฟ้าทับคน "ใช้นี่แทน?" → @Image11 ฉากคัท 1 (framed exactly) · บอกว่าหมึกฟ้าเป็นแค่หน้ากาก หลังกระจกว่าง
