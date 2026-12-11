@@ -89,3 +89,4 @@ A wide shot of the front of the dorm of @Image10 under the orange and pink sky, 
 - V3 ราคาใหม่ 81.3 (quote 9b70eafd · key sb04-29-v3c-happywan-ws-20261211) · รอ "ยิง"
 - V3 ยิง · run a3dd8f86 · 81.3 แต้ม
 - V3 เสร็จ → EP04/SB04-29_V3.mp4 (20.04 วิ · asset c01c7d2c)
+- V3 **ผ่าน** (user)
