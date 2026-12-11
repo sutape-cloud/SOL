@@ -5,7 +5,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | ref | Mix Stage | อะไร |
 |---|---|---|
 | @Image1 / 2 / 3 | `703403cb` / `be938093` / `d0240777` | อลิซ ชุดเหลือง หน้าตรง / 3/4 / เต็มตัว |
-| @Image4 | (อัปใหม่) | ฉากคัท 1 user: ประตูกระจก ไม่มีคน `refs/SB04-28b_door_clean_user.jpg` |
+| @Image4 | `fe6dfec9` | ฉากคัท 1 user: ประตูกระจก ไม่มีคน `refs/SB04-28b_door_clean_user.jpg` |
 | @Image5 | `8424fc87` | ฉาก `P01_v2c_169` (ทางเดิน ลานจอด) |
 | @Audio1 | `2917bf4d` | `SB04-28_audio1_hr_user.wav` 7.13 วิ · อลิซคุย HR |
 
@@ -66,3 +66,4 @@ DIALOGUE
 - ไม่ใส่เรฟวิน/หมวก/มอไซค์ · ไม่เอ่ยชื่อวิน · user "ไม่ต้องใส่" คำบอกรูปร่าง (user เดาว่าเรฟระบายหมึกทำให้งง)
 - ผมเติม: ถือมือถือในมือหลังวางสาย (ต่อกับคัท 3 V1)
 - ด่านยกเว้น: A1 "her lips follow it at that same natural pace" = คำ user ห้ามเปลี่ยนสปีด · A4 หันมองขวา = คำ user · A8 "nobody overacts" บรรทัดเดิม · A20 ซ้าย/ขวา = คำ user · A16 บรรทัดเรฟเดิม + บรรทัดฉากใหม่ · A23 "lonely" = คำ user "เหงา"
+- user "ผ่าน ขอราคามา" → อัปรูปประตู fe6dfec9 · roles @Image1–5 + @Audio1 · quote f206eff7 = 97.6 pts · 11 วิ · key sb04-28b-v1-q1-20261211 · รอ "ยิง"
