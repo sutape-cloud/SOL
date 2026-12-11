@@ -68,3 +68,13 @@ Change the motorcycle (image 7): it is parked parallel to the kerb of the footpa
 Both of them have taken their helmets off: Aoy's glossy white open-face helmet with a chrome rim hangs on the handlebar, and Win's matte black open-face helmet with a clear visor sits on the seat in front of Aoy.
 Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 4. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 ```
+
+## v6 · user "รถมีในรูปแล้ว ไม่ต้องส่งซ้ำ" → ตัดเรฟมอไซค์ · เรฟ 6 รูป: 1 ภาพรถ user · 2/3/4 อลิซ · 5/6 วิน
+```
+A still frame from a live-action Thai drama, 16:9. Exactly the place, the camera position, the framing and the orange-pink dusk light of image 1.
+Change only how the motorcycle of image 1 is parked: parallel to the kerb of the footpath, its front facing toward the camera, standing on its kickstand. The motorcycle itself stays exactly as in image 1.
+- Aoy (image 2, image 3, image 4): sitting side-saddle on the seat of the motorcycle, both legs together on the footpath side, her face turned three-quarters to the left, toward Win.
+- Win (image 5, image 6): standing on the footpath beside the motorcycle, in profile to the camera, looking to the right at Aoy.
+Both of them have taken their helmets off: Aoy's glossy white open-face helmet with a chrome rim hangs on the handlebar, and Win's matte black open-face helmet with a clear visor sits on the seat in front of Aoy.
+Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 4. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
+```
