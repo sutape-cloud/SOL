@@ -66,3 +66,4 @@ A wide shot of the front of the dorm under the orange and pink sky, the motorcyc
 - V2 ราคา 81.3 (quote ecb8f9f9 · key sb04-29-v2-happywan-ws-20261211 · 9 รูป ไม่มีเสียงเรฟ · 20 วิ · generate_audio true) · รอ "ยิง"
 - V2 ยิง · run 4d862679 · 81.3 แต้ม
 - V2 user ส่งรูปหอพักใหม่ (ไม่ใช่ bg3 เก่า) → EP04/refs/SB04-29_dorm_new_user.jpg · ยังไม่ได้อัป
+- V2 เสร็จ → EP04/SB04-29_V2.mp4 (20.04 วิ · asset ea782cf5)
