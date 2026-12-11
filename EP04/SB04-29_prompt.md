@@ -25,10 +25,8 @@ All of this has already happened before the first frame. Outside the glass offic
 
 STORY
 Late afternoon in Bangkok. The montage opens with a beautiful shot in which the motorcycle, Win riding and Aoy behind him on the pillion, rides into the frame against the golden skyline. Then the ride through the city: past the glass office towers, the skyline and the elevated BTS line. Aoy sits astride the pillion behind him, sitting upright, her hands holding his waist at his sides, telling him her news, which we see while we hear only the music:
-"ลุงรู้มั้ย HR โทรมาเรียกหนูสัมภาษณ์ใหม่ พรุ่งนี้สิบโมง"
-"ทั้งที่หนูเบี้ยวนัดเค้าไปตั้งสองรอบนะ"
 "แล้วพี่ๆรปภ.ทั้งตึกต้องวิ่งกันวุ่นเลย ตามหาชายชราอายุเจ็ดสิบปี หาทั้งวันจะเจอมั้ยเนี่ย"
-After the last line the two of them laugh together. Win smiles as he listens. The mood is beautiful, warm and romantic. The montage ends on a wide shot in front of Aoy's dorm of @Image10 under the orange and pink evening sky: the motorcycle rides into the frame from behind and under the camera and pulls up at the dorm entrance.
+Then the two of them laugh together. Win smiles as he listens. The mood is beautiful, warm and romantic. The montage ends on a wide shot in front of Aoy's dorm of @Image10 under the orange and pink evening sky: the motorcycle rides into the frame from behind and under the camera and pulls up at the dorm entrance.
 
 WHO AND WHAT
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -82,3 +80,4 @@ A wide shot of the front of the dorm of @Image10 under the orange and pink sky, 
 - V3 A20 ตัด "ซ้ายเฟรม" ออก (framed exactly as พอ) · A21 ใส่ BEFORE THIS VIDEO กลับ
 - V3 user "เทคก่อน แกสั่งช็อตเองมั้ย ถ้าไม่อย่าเติม เอาแบบเดิม แก้เท่าที่ต้องแก้ ตอนจบใส่รูปเรฟหอพักที่เพิ่งให้ไป" → ทิ้งรายการช็อต/บล็อกเรฟแบบ HW · กลับไปใช้พรอมป์ V2 (รวมแก้ท่านั่ง/ถุงน่อง/เสียง) แก้แค่: บทอลิซ 3 ประโยค ขยับปาก + หัวเราะ · @Image6 กระจกปิดลง · @Image10 หอใหม่ framed exactly as · LAST FRAME อ้าง @Image10
 - V3 user "ไม่เอา framed exactly as @Image10 … แค่บอกว่าหอพักให้ใช้ตามรูป พอ ให้โมเดลไปกำหนดเฟรมเอง" · "ไปสั่งปากขยับทำไม เขียนไปแค่ว่าอลิซเล่าอะไรให้วินฟัง แต่เราไม่ได้ยินเสียงสิ" · "เอาแบบเทคที่แล้ว" (generate_audio=true) → แก้ 2 จุด · ด่าน A1 หายแล้ว
+- V3 user "กูบอกเอาข้อ 3" → ผมเข้าใจผิดว่าเอาทั้ง 3 ข้อ · ตัดบท 1–2 ออก เหลือบท 3 ของ user · "After the last line" → "Then"
