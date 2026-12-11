@@ -15,7 +15,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · **happy-wan-1-0** (
 ## PROMPT
 ```
 STYLE
-Live action, real people, natural skin. 16:9, 20 seconds. A beautiful, romantic montage set to a romantic instrumental song: warm golden late-afternoon light, soft lens flare, smooth gliding camera, the feeling of two people falling in love with the city and with each other. Every shot shows the modern, clean, beautiful side of Bangkok: glass office towers, the skyline of high-rises, the elevated BTS train line gliding overhead, wide clean avenues lined with trees. The director chooses the shots and the cuts freely, moving between the two of them on the motorcycle and beautiful wide shots of the motorcycle riding through the city.
+Live action, real people, natural skin. 16:9, 20 seconds. A beautiful, romantic montage set to a romantic instrumental song: warm golden late-afternoon light, soft lens flare, smooth gliding camera, the feeling of a sweet, budding closeness between two people who are still getting to know each other, enjoying the city together. Every shot shows the modern, clean, beautiful side of Bangkok: glass office towers, the skyline of high-rises, the elevated BTS train line gliding overhead, wide clean avenues lined with trees. The director chooses the shots and the cuts freely, moving between the two of them on the motorcycle and beautiful wide shots of the motorcycle riding through the city.
 
 SOUND
 The soundtrack is one romantic instrumental song, with Aoy's voice from @Audio1 over it when she tells Win her news.
@@ -24,7 +24,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Outside the glass office building, Aoy found Win waiting on his motorcycle, put on her white helmet and climbed on behind him.
 
 STORY
-Late afternoon in Bangkok. The montage opens with a beautiful shot in which the motorcycle, Win riding and Aoy behind him on the pillion, rides into the frame against the golden skyline. Then the ride through the city: past the glass office towers, the skyline and the elevated BTS line. Aoy sits astride the pillion behind him, sitting upright, her hands holding his waist at his sides, telling him her news in her voice from @Audio1, at exactly the same speaking speed as @Audio1:
+Late afternoon in Bangkok. The montage opens with a beautiful shot in which the motorcycle, Win riding and Aoy behind him on the pillion, rides into the frame against the golden skyline. Then the ride through the city: past the glass office towers, the skyline and the elevated BTS line. Aoy sits astride the pillion behind him, sitting upright with a little space between her and his back, her hands lightly holding his waist at his sides, telling him her news in her voice from @Audio1, at exactly the same speaking speed as @Audio1:
 "แล้วพี่พี่รอปอภอทั้งตึกก็เลยวิ่งหาชายชราอายุเจ็ดสิบ หาทั้งวันจะเจอมั้ยเนี่ย"
 Then the two of them laugh together. Win smiles as he listens. The mood is beautiful, warm and romantic. The montage ends on a wide shot in front of Aoy's dorm of @Image10 under the orange and pink evening sky: the motorcycle rides into the frame from behind and under the camera and pulls up at the dorm entrance.
 
@@ -85,3 +85,4 @@ A wide shot of the front of the dorm of @Image10 under the orange and pink sky, 
 - V3 หอใหม่ asset 4aa98ae5 (@Image10) · ราคา 81.3 (quote abe0c8ea · key sb04-29-v3-happywan-ws-20261211 · 10 รูป · 20 วิ · generate_audio true) · รอ "ยิง"
 - V3 user ส่งเสียงอลิซ "CH3_S11_14_อลิซเล่าระหว่างทาง.wav" (6.06 วิ) → EP04/SB04-29_audio_aoy_user.wav · "ใส่เสียงอลิซเข้าไปด้วย แล้วพี่พี่รอปอภอทั้งตึกก็เลยวิ่งหาชายชราอายุเจ็ดสิบ หาทั้งวันจะเจอมั้ยเนี่ย" → บทเปลี่ยนตามนี้ · SOUND: เพลงบรรเลง + เสียงอลิซ @Audio1 · สปีดพูดเท่า @Audio1 · quote abe0c8ea ใช้ไม่ได้แล้ว
 - V3 เสียงอลิซ asset 25d12258 (@Audio1) · ราคาใหม่ 81.3 (quote 5c1a9ba8 · key sb04-29-v3b-happywan-ws-20261211 · 10 รูป + 1 เสียง) · รอ "ยิง"
+- V3 user "แก้เรื่องอลิซไม่คลอเคลียกับวินแบบผัวเมียนะ ยังไม่ไปถึงขั้นนั้น" → STYLE: "falling in love … with each other" → ความใกล้ชิดหวานๆ ที่เพิ่งเริ่ม ยังทำความรู้จักกันอยู่ · STORY: นั่งตัวตรง เว้นช่องว่างเล็กน้อยจากหลังวิน มือจับเอวเบาๆ · quote 5c1a9ba8 ใช้ไม่ได้แล้ว
