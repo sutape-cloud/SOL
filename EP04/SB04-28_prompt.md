@@ -10,8 +10,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image7 | `c89ed1da` | หมวกกันน็อควิน (ดำ) |
 | @Image8 | `caed6777` | หมวกกันน็อคอลิซ (ขาว) แขวนที่แฮนด์ |
 | @Image9 | `59aa7c25` | มอไซค์วิน (`win bike`) |
-| @Image10 | (อัปใหม่) | ฉากคัท 1 = เฟรมแรก SB03-11 V4 `refs/SB04-28_bg_cut1_first.jpg` (ในกระจกมีเงาคน) |
-| @Image11 | (อัปใหม่) | ฉากคัท 2 = เฟรมสุดท้ายคัทแรก SB03-11 V2 (12.80) `refs/SB04-28_bg_V2cut1_last.jpg` |
+| @Image10 | `8424fc87` | ฉาก `P01_v2c_169` (เรฟฉากเดียวที่ SB03-11 V4 ใช้) · `EP03/P01_v2c_169.png` |
 | @Audio1 | (อัปใหม่) | `SB04-28_audio_combined.wav` 21.0 วิ · รวม 3 ไฟล์ user: HR วางที่ 0.5 · "ไปไหนครับ" 11.6 · "ลุงหายไปไหนมา…ได้ครับ" 14.8 · ช่วงพูด: 0.62–7.50 อลิซ · 11.76–12.82 วิน · 15.12–18.82 อลิซ · 19.48–20.18 วิน |
 
 ## PROMPT
@@ -38,21 +37,20 @@ ACTIVE REFERENCES
 @Image7 — WIN'S HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF.
 @Image8 — AOY'S WHITE HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. IT HANGS FROM THE HANDLEBAR OF WIN'S MOTORCYCLE.
 @Image9 — THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF.
-@Image10 — THE GLASS DOOR OF THE OFFICE BUILDING, THE GRANITE PLANTER AND THE TREE ON ITS WOODEN STAKES: THE PLACE AND THE LIGHT OF SHOT 1 AND SHOT 4. THE PEOPLE IN ITS GLASS ARE ONLY REFLECTIONS FROM ANOTHER DAY.
-@Image11 — THE WALKWAY BESIDE THE BUILDING, AT THE EDGE OF THE CAR PARK, LOOKING TOWARD THE ROAD: SHOT 2 IS FRAMED EXACTLY AS THIS IMAGE, WITH AOY STANDING ALONE WHERE THE GIRL STANDS IN IT, IN HER OWN CLOTHES FROM @Image3.
+@Image10 — THE WALKWAY AND THE CAR PARK BESIDE THE GLASS OFFICE BUILDING. THIS REFERENCE IS ONLY INFORMATION ABOUT THE PLACE, TO KNOW WHAT IS WHERE: THE GLASS WALL, THE TREES IN DARK GRANITE PLANTERS HELD UP BY WOODEN STAKES, THE STAINLESS STEEL BOLLARDS, THE CREAM STONE WALKWAY, THE PARKING BAYS, AND THE LOW GOLDEN SUN. EVERY SHOT HAS ITS OWN NEW, CINEMATIC CAMERA ANGLE.
 @Audio1 — THE VOICES OF AOY AND WIN.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–7.6 s — ON THE PHONE · Aoy
 Picture, in this order:
-- 1. 0.0–7.6 s: in the place of @Image10, Aoy comes out of the glass door and walks along the walkway, her phone at her ear, talking to HR, smiling.
+- 1. 0.0–7.6 s: at the building of @Image10, Aoy comes out of the big glass door and walks along the walkway, her phone at her ear, talking to HR, smiling.
   - Aoy, on the phone: "ได้ค่ะ พรุ่งนี้สิบโมง พี่เพ็ญคะ ขอบคุณมากๆ เลยที่ยังให้โอกาสทั้งที่หนูเบี้ยวนัดไปสองรอบ ค่ะ"
   - Aoy, emotion from the script: 语气礼貌、感激、带点开心.
 - 2. 7.3–7.6 s: she starts to lower the phone from her ear.
 
 Shot 2 — 7.6–10.0 s — WHERE HE WAITED · Aoy
 Picture, in this order:
-- 1. 7.6–8.6 s: framed exactly as @Image11, Aoy alone: she goes on lowering the phone, her face happy, smiling.
+- 1. 7.6–8.6 s: Aoy alone on the walkway at the edge of the car park, the trees and the glass wall behind her, the road beyond the car park on the right of the frame: she goes on lowering the phone, her face happy, smiling.
 - 2. 8.6–10.0 s: she turns her head to the right of the frame and looks across the road, to the far pavement where Win once stood waiting.
 
 Shot 3 — 10.0–13.4 s — EMPTY · Aoy
@@ -64,7 +62,7 @@ Picture, in this order:
 
 Shot 4 — 13.4–21.0 s — HE CAME · Aoy, Win
 Picture, in this order:
-- 1. 13.4–14.6 s: a wide shot from the side, in the place of @Image10, looking toward the building; every parking bay near them is empty. Aoy on the left of the frame, finishing her turn, looking to the right of the frame. From the first frame Win's motorcycle is already in the frame on the right, with Win on it in his black helmet, the visor up and Aoy's white helmet hanging from the handlebar; he slows toward her and stops.
+- 1. 13.4–14.6 s: a wide shot from the side, from the car park looking toward the glass building of @Image10; every parking bay near them is empty. Aoy on the left of the frame, finishing her turn, looking to the right of the frame. From the first frame Win's motorcycle is already in the frame on the right, with Win on it in his black helmet, the visor up and Aoy's white helmet hanging from the handlebar; he slows toward her and stops.
 - 2. 14.6–21.0 s: a wide two-shot, both full figure: Aoy walks over to Win, happy.
   - Aoy, to Win: "ลุงหายไปไหนมา หนูมีเรื่องจะเล่าเยอะเลย อยากฟังมั้ย"
   - Aoy, emotion from the script: 语气惊讶、开心、带点撒娇.
@@ -72,7 +70,7 @@ Picture, in this order:
   - Win, emotion from the script: 语气温柔、慈祥、宠溺.
 
 THE LAST FRAME
-A wide two-shot from the side, in the place of @Image10: Aoy standing beside Win's motorcycle, Win on it in his black helmet with the visor up, the white helmet hanging from the handlebar, the two of them looking at each other.
+A wide two-shot from the side, the glass building of @Image10 behind them: Aoy standing beside Win's motorcycle, Win on it in his black helmet with the visor up, the white helmet hanging from the handlebar, the two of them looking at each other.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, AOY, on the phone: "ได้ค่ะ พรุ่งนี้สิบโมง พี่เพ็ญคะ ขอบคุณมากๆ เลยที่ยังให้โอกาสทั้งที่หนูเบี้ยวนัดไปสองรอบ ค่ะ"
@@ -95,3 +93,4 @@ DIALOGUE, IN THIS ORDER
 - เรฟ: ชุดเหลือง = เรฟ SB03-19 · หมวก = เรฟที่ SB02-36 ใช้ (user "ก็ไปดูว่าพร้อมป์ในคัทนั้นใช้เรฟอะไรสิ") · ฉากคัท 2 = เฟรมสุดท้ายคัทแรก SB03-11 V2 · คัทแทนสายตาไม่ทำ (ใช้เทคเก่า) · CU ตอนเศร้า · เสียงเรียกมาจากหลังกล้องไกลๆ · คัท 4 ต่อเนื่อง มุมข้าง อลิซซ้าย วินขวา มอไซค์อยู่ในเฟรมตั้งแต่เฟรมแรก ชะลอจอด · ลดมือถือต่อเนื่องคัท 1→2 ยิ้ม แล้วหันมองขวา · วินยกกระจกบังหน้าขึ้นสุด · ไม่มียื่นหมวกขาว
 - ผมเติม: หมวกขาวแขวนที่แฮนด์ · เสียงรวม 3 ไฟล์ (ไฟล์ "ไปไหนครับ" 1.27 วิ ต่ำกว่าขั้นต่ำ 2 วิ)
 - check_prompt: A26 ตัดหัวข้อ WHAT THEY WEAR (เรฟถือชุดอยู่แล้ว) · ด่านยกเว้น: A8 บรรทัดเดิม · A23 "sad and lonely" = คำ user "เศร้า เหงา" · A20 ซ้าย/ขวา/หันไปขวา+หลัง = คำ user · A16 บรรทัดเรฟเดิม · A17 แท็ก = บท 3-13
+- user "ทำไมส่งรูปเรฟฉาก ไม่เอาฉากจากพร้อมป์วะ ไปเอาภาพจากคลิปทำไม?" → ถอดเฟรมคลิป 2 ใบ · ใช้ `P01_v2c_169` `8424fc87` ตามที่ SB03-11 V4 ใช้ (บรรทัดเรฟเดิมจาก SB03-11) · คัท 2 บรรยายมุมเป็นคำแทน
