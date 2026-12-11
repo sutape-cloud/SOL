@@ -11,7 +11,9 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image8 | `caed6777` | หมวกกันน็อคอลิซ (ขาว) แขวนที่แฮนด์ |
 | @Image9 | `59aa7c25` | มอไซค์วิน (`win bike`) |
 | @Image10 | `8424fc87` | ฉาก `P01_v2c_169` (เรฟฉากเดียวที่ SB03-11 V4 ใช้) · `EP03/P01_v2c_169.png` |
-| @Audio1 | (อัปใหม่) | `SB04-28_audio_combined.wav` 21.0 วิ · รวม 3 ไฟล์ user: HR วางที่ 0.5 · "ไปไหนครับ" 11.6 · "ลุงหายไปไหนมา…ได้ครับ" 14.8 · ช่วงพูด: 0.62–7.50 อลิซ · 11.76–12.82 วิน · 15.12–18.82 อลิซ · 19.48–20.18 วิน |
+| @Audio1 | (อัปใหม่) | `SB04-28_audio1_hr_user.wav` 7.13 วิ · อลิซคุย HR · วางที่ 0.5 |
+| @Audio2 | (อัปใหม่) | `SB04-28_audio2_paiNai_pad2s.wav` 2.1 วิ (ต้นฉบับ 1.27 เติมเงียบท้ายให้ถึงขั้นต่ำ 2 วิ) · วิน "ไปไหนครับ คุณลูกค้า" · วางที่ 11.6 |
+| @Audio3 | (อัปใหม่) | `SB04-28_audio3_lung_user.wav` 5.52 วิ · อลิซ "ลุงหายไปไหนมา…อยากฟังมั้ย" 0.32–4.02 + วิน "ได้ครับ" 4.68–5.38 · วางที่ 14.8 |
 
 ## PROMPT
 ```
@@ -19,7 +21,7 @@ GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 21 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Warm golden early-evening sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file, played exactly once, at its own speed. @Audio1, from 0.0 s. Two people speak in it, Aoy and Win, by turns, as listed under SHOT-BY-SHOT. Each speaker's lips are synced to their own lines; the listener's lips stay closed. Otherwise only the real sound of the place: the evening air, the traffic far away, the motorcycle's engine as it slows and stops.
+Three voice files, each played exactly once, in order, at its own speed: @Audio1 from 0.5 s, Aoy on the phone; @Audio2 from 11.6 s, Win calling from far behind the camera; @Audio3 from 14.8 s, Aoy, then Win's short answer at its end. Each speaker's lips are synced to their own lines; the listener's lips stay closed. Otherwise only the real sound of the place: the evening air, the traffic far away, the motorcycle's engine as it slows and stops.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. It is the end of the day at the glass office building. Aoy has changed back into her own yellow top. HR has just called to give her one more chance at the job.
@@ -38,7 +40,9 @@ ACTIVE REFERENCES
 @Image8 — AOY'S WHITE HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. IT HANGS FROM THE HANDLEBAR OF WIN'S MOTORCYCLE.
 @Image9 — THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF.
 @Image10 — THE WALKWAY AND THE CAR PARK BESIDE THE GLASS OFFICE BUILDING. THIS REFERENCE IS ONLY INFORMATION ABOUT THE PLACE, TO KNOW WHAT IS WHERE: THE GLASS WALL, THE TREES IN DARK GRANITE PLANTERS HELD UP BY WOODEN STAKES, THE STAINLESS STEEL BOLLARDS, THE CREAM STONE WALKWAY, THE PARKING BAYS, AND THE LOW GOLDEN SUN. EVERY SHOT HAS ITS OWN NEW, CINEMATIC CAMERA ANGLE.
-@Audio1 — THE VOICES OF AOY AND WIN.
+@Audio1 — AOY'S VOICE, ON THE PHONE, IN SHOT 1.
+@Audio2 — WIN'S VOICE, CALLING FROM FAR BEHIND THE CAMERA, IN SHOT 3.
+@Audio3 — AOY'S VOICE, THEN WIN'S SHORT ANSWER "ได้ครับ" AT ITS END, IN SHOT 4.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–7.6 s — ON THE PHONE · Aoy
@@ -74,9 +78,9 @@ A wide two-shot from the side, the glass building of @Image10 behind them: Aoy s
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, AOY, on the phone: "ได้ค่ะ พรุ่งนี้สิบโมง พี่เพ็ญคะ ขอบคุณมากๆ เลยที่ยังให้โอกาสทั้งที่หนูเบี้ยวนัดไปสองรอบ ค่ะ"
-2. @Audio1, WIN, from far behind the camera: "ไปไหนครับ คุณลูกค้า"
-3. @Audio1, AOY, to Win: "ลุงหายไปไหนมา หนูมีเรื่องจะเล่าเยอะเลย อยากฟังมั้ย"
-4. @Audio1, WIN, to Aoy: "ได้ครับ"
+2. @Audio2, WIN, from far behind the camera: "ไปไหนครับ คุณลูกค้า"
+3. @Audio3, AOY, to Win: "ลุงหายไปไหนมา หนูมีเรื่องจะเล่าเยอะเลย อยากฟังมั้ย"
+4. @Audio3, WIN, to Aoy: "ได้ครับ"
 ```
 
 ## แท็กจีน — แปลไทย — ที่มา
@@ -94,3 +98,4 @@ DIALOGUE, IN THIS ORDER
 - ผมเติม: หมวกขาวแขวนที่แฮนด์ · เสียงรวม 3 ไฟล์ (ไฟล์ "ไปไหนครับ" 1.27 วิ ต่ำกว่าขั้นต่ำ 2 วิ)
 - check_prompt: A26 ตัดหัวข้อ WHAT THEY WEAR (เรฟถือชุดอยู่แล้ว) · ด่านยกเว้น: A8 บรรทัดเดิม · A23 "sad and lonely" = คำ user "เศร้า เหงา" · A20 ซ้าย/ขวา/หันไปขวา+หลัง = คำ user · A16 บรรทัดเรฟเดิม · A17 แท็ก = บท 3-13
 - user "ทำไมส่งรูปเรฟฉาก ไม่เอาฉากจากพร้อมป์วะ ไปเอาภาพจากคลิปทำไม?" → ถอดเฟรมคลิป 2 ใบ · ใช้ `P01_v2c_169` `8424fc87` ตามที่ SB03-11 V4 ใช้ (บรรทัดเรฟเดิมจาก SB03-11) · คัท 2 บรรยายมุมเป็นคำแทน
+- user "ทำไมไม่แยก HR กะ ไปไหน" → แยกเสียงเป็น @Audio1–3 ตามไฟล์ user · ไฟล์ "ไปไหน" เติมเงียบท้ายเป็น 2.1 วิ · ไม่ใช้ไฟล์รวม
