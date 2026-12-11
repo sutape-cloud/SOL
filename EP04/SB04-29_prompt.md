@@ -22,6 +22,9 @@ A short, wordless montage in the style of Shunji Iwai: soft handheld camera, war
 SOUND
 No dialogue and no sound effects; the picture is cut to music added afterwards.
 
+BEFORE THIS VIDEO
+All of this has already happened before the first frame. Outside the glass office building, Aoy found Win waiting on his motorcycle, put on her white helmet and climbed on behind him.
+
 STORY
 Late afternoon in Bangkok. Win rides his old motorcycle through the city, with Aoy behind him on the pillion. All the way she tells him everything that has happened since he went away: she talks and talks, laughing, her hands drawing the story in the air. Win listens and smiles, nodding now and then. The mood is light, warm and funny. They ride along the wide avenue under the elevated train line of @Image10 and @Image11, where the late sun turns the sky a deep golden yellow and orange, warmer than in those images. The ride ends in front of Aoy's dorm in @Image12, under an orange and pink evening sky, as the motorcycle pulls up at the kerb.
 
@@ -48,3 +51,4 @@ In front of the dorm of @Image12, under the orange and pink sky, the motorcycle 
 ## CHANGE LOG
 - v1 · user "เป็นมอนตาจ วินขับ อลิซนั่งซ้อนท้ายและเล่าเรื่อง "เยอะเลย" ที่เกิดขึ้นตั้งแต่เขาหายตัวไป เป็น MOS จบที่ หน้าหอพักเวลาแสงเย็น ท้องฟ้าส้มอมชมพู ยาว 10-15 วิ" · "เอาแนวอิวาอิ ปิดเสียง ใส่เพลงให้ด้วย ไม่เอาช็อตกระจกข้าง ลองไม่กำหนดช็อตเลยมั้ย ปล่อยให้ ผกก.ทำงาน ฉาก 2 อันแรกต้องปรับเวลาให้ท้องฟ้าเหลืองส้มกว่านี้ · เฉพาะบ็อกนี้ แกส่งไปให้ happywan" · "1. ก (เขียนในพรอมต์) 2. เอาตามแก อย่าให้เหงาเศร้านะ อลิซเล่าแบบสนุก มีหัวเราะผสมบ้าง 3. ใช่ (หมวกตลอด)"
 - ผมเติม: กรุงเทพ · มอไซค์เก่า · มือวาดเรื่องกลางอากาศ · วินพยักหน้าเป็นระยะ (จากบท 3-13)
+- A21 เติม BEFORE THIS VIDEO · ด่านยกเว้น: A16 บรรทัดเรฟเดิม + บรรทัดฉากใหม่
