@@ -39,3 +39,10 @@ Both of them have taken their helmets off: Aoy's white helmet (image 9) hangs on
 Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 5. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 ```
 - ผมเติม: "ยิงเฉียงออกไป" → looks out diagonally across the scene · รถจอดชิดขอบทาง เลยประตูไปนิด หันข้างให้กล้อง หัวรถไปซ้ายเฟรม (ตามบรีฟเดิม) · ยังใส่วินกับอลิซตามบรีฟคัทแรก
+
+## v3 · user "ยังไม่ต้องใส่คน เอาแค่รถ เอาพร้อมป์มา กูไปเจนเอง" → ตัดคน/หมวก · เรฟ 3 รูป: 1 หอ · 2 รูปมาร์ก · 3 มอไซค์
+```
+A still frame from a live-action Thai drama, 16:9. Late evening at the dorm of image 1, under an orange and pink sunset sky. The light is realistic, like a real photograph taken at dusk: soft, low, warm orange-pink light from the sky, natural shadows, natural colour.
+Image 2 is image 1 with two marks drawn on it: the green camera mark shows where the camera stands, and the yellow motorcycle mark shows where the motorcycle is parked. The marks are only notes; the picture shows the real place.
+The camera stands at the green mark, beside the glass entrance of the dorm, and looks out diagonally across the scene. The motorcycle of image 3 is parked alone at the yellow mark, at the kerb just past the entrance, side-on to the camera, its front wheel toward the left of the frame, standing on its kickstand. The motorcycle 100% matches image 3.
+```
