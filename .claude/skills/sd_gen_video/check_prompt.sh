@@ -104,16 +104,17 @@ if [ -n "$A25" ]; then hit=1; echo "── A25 BEFORE THIS VIDEO เอ่ยค
 ## A27 — ในแต่ละคัท ห้ามเอ่ยชื่อคนที่ไม่อยู่ในคัทนั้น (SB04-7 "looking left at Juk" → SD วาดแจ็คกลางเฟรม · SB04-28 "where Win once stood waiting" → SD วาดผู้ชายเสื้อเขียว)
 ## roster = ชื่อหลัง · ในหัว Shot N — ... · Aoy, Win
 A27=$(printf '%s\n' "$BODY" | awk '
-  BEGIN{n=split("aoy juk win nuch tin jack",names," ")}
+  # รอบแรก: เก็บชื่อทุกคนจากหัว Shot ทุกคัท (หลัง ·) · ไม่มีรายชื่อตายตัว
+  NR==FNR{ if($0 ~ /^Shot [0-9]+ — /){ r=tolower($0); sub(/.*·/,"",r); k=split(r,a,","); for(i=1;i<=k;i++){ g=a[i]; gsub(/^ +| +$/,"",g); if(g!="" && g !~ / /) all[g]=1 } } next }
   /^(THE LAST FRAME|DIALOGUE)/{inshot=0}
-  /^Shot [0-9]+ /{inshot=1; r=tolower($0); sub(/.*·/,"",r); roster=r; shot=$1" "$2; next}
+  /^Shot [0-9]+ — /{inshot=1; r=tolower($0); sub(/.*·/,"",r); roster=r; shot=$1" "$2; next}
   inshot{
     low=tolower($0)
-    for(i=1;i<=n;i++){ w=names[i]
+    for(w in all){
       if(index(roster,w)) continue
-      if(match(low,"(^|[^a-z])" w "([^a-z]|$)")) print "  ["shot": "w" ไม่อยู่ในคัท] "NR": "substr($0,1,130)
+      if(match(low,"(^|[^a-z])" w "([^a-z]|$)")) print "  ["shot": "w" ไม่อยู่ในคัท] "FNR": "substr($0,1,130)
     }
-  }')
+  }' - <(printf '%s\n' "$BODY"))
 if [ -n "$A27" ]; then hit=1; echo "── A27 เอ่ยชื่อคนที่ไม่อยู่ในคัทนั้น — SD ลากเข้ามาวาด · เขียนแค่ทิศ/ที่ว่าง หรือ 'a man's voice' แทนชื่อ · ถ้าเขาอยู่ในคัทจริง ให้ใส่ชื่อในหัว Shot หลัง ·"; echo "$A27"; echo; fi
 
 ## A21 — ต้องมีหมวด BEFORE THIS VIDEO ทุกบ็อก (user สั่ง 2026-10-01)
