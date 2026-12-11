@@ -58,3 +58,4 @@ In front of the dorm of @Image12, under the orange and pink sky, the motorcycle 
 - 2026-12-11 · อัปเรฟ + Mix Stage: bg1 97505102 · bg2 d14cc758 · bg3 98431a52 · เพลง b0dd9f77 · แนบช็อต cf0238e3 + ตั้ง roles 13 ตัวแล้ว · ขอราคา happy-wan-1-0 ผ่านช็อตสตูดิโอ → 422 prompt_compose_invalid (ลองพรอมป์สั้นทดสอบก็โดนเหมือนกัน = ทางช็อตสตูดิโอรับ Happy Wan ไม่ได้)
 - 2026-12-11 · ย้ายไป Workspace Gen (โฟลเดอร์ Default) · Happy Wan ใส่แท็กโปรเจกต์สตูดิโอไม่ได้ · อัปเรฟใหม่ให้ได้ asset id: aoy_cu 0c0516af · aoy_3q 37a0520d · aoy_fs 9d6fd955 · win_cu 09c1b13b · win_fs 583e5fa6 · win_helmet_on 02c84bab · helmet_black c4ca22dc · helmet_white 3dd8a0d4 · bike 1c3a883e · bg1 7b78daf4 · bg2 ba581e92 · bg3 a8af03ca · เพลง 5ec767b0 · ราคา 56.9 (quote 8954f0b2 · key sb04-29-v1-happywan-ws-20261211b) · รอ "ยิง"
 - 2026-12-11 · ยิง V1 · run 3d345ac2 · 56.9 แต้ม · Workspace Gen โฟลเดอร์ Default
+- 2026-12-11 · V1 เสร็จ → EP04/SB04-29_V1.mp4 (14.04 วิ · asset a8d5299a)
