@@ -47,7 +47,7 @@ ACTIVE REFERENCES
 SHOT-BY-SHOT
 Shot 1 — 0.0–7.6 s — ON THE PHONE · Aoy
 Picture, in this order:
-- 1. 0.0–7.6 s: at the building of @Image10, Aoy comes out of the big glass door and walks along the walkway, her phone at her ear, talking to HR, smiling.
+- 1. 0.0–7.6 s: the big glass door of the building of @Image10 is pushed open and Aoy comes out, her phone at her ear, and walks toward the left of frame along the walkway beside the glass wall, her reflection walking with her in the glass, talking to HR, smiling. The camera is on the car park side, facing the glass wall.
   - Aoy, on the phone: "ได้ค่ะ พรุ่งนี้สิบโมง พี่เพ็ญคะ ขอบคุณมากๆ เลยที่ยังให้โอกาสทั้งที่หนูเบี้ยวนัดไปสองรอบ ค่ะ"
   - Aoy, emotion from the script: 语气礼貌、感激、带点开心.
 - 2. 7.3–7.6 s: she starts to lower the phone from her ear.
@@ -100,3 +100,4 @@ DIALOGUE, IN THIS ORDER
 - user "ทำไมส่งรูปเรฟฉาก ไม่เอาฉากจากพร้อมป์วะ ไปเอาภาพจากคลิปทำไม?" → ถอดเฟรมคลิป 2 ใบ · ใช้ `P01_v2c_169` `8424fc87` ตามที่ SB03-11 V4 ใช้ (บรรทัดเรฟเดิมจาก SB03-11) · คัท 2 บรรยายมุมเป็นคำแทน
 - user "ทำไมไม่แยก HR กะ ไปไหน" → แยกเสียงเป็น @Audio1–3 ตามไฟล์ user · ไฟล์ "ไปไหน" เติมเงียบท้ายเป็น 2.1 วิ · ไม่ใช้ไฟล์รวม
 - user "เสียงเริ่มตอนที่แอคชั่นอะไร ไม่ใช่ไปใส่เวลา แกทำแบบนี้ sd มันไม่เคยตามเวลาแก" → LIP SYNC บอกจุดเริ่มเสียงเป็นแอคชั่นแทนวินาที
+- user "ฉากตอนเดินออกประตูกระจกละ?" → SB03-11 V4 คัท 1 ไม่มีเรฟประตูแยก ใช้ P01_v2c + คำบรรยาย → ก๊อปคำบรรยายคัท 1 ของ SB03-11 (ประตูกระจกใหญ่ผลักเปิด · เดินไปซ้ายเฟรมเลียบผนังกระจก · เงาในกระจก · กล้องฝั่งลานจอดหันหาผนังกระจก)
