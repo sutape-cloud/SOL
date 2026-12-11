@@ -15,7 +15,10 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · **happy-wan-1-0** (
 ## PROMPT
 ```
 STYLE
-Live action, real people, natural skin. 16:9, 20 seconds. A beautiful, romantic montage: warm golden late-afternoon light, soft lens flare, smooth gliding camera, the feeling of two people falling in love with the city and with each other. Every shot shows the modern, clean, beautiful side of Bangkok: glass office towers, the skyline of high-rises, the elevated BTS train line gliding overhead, wide clean avenues lined with trees. The director chooses the shots and the cuts freely, moving between the two of them on the motorcycle and beautiful wide shots of the motorcycle riding through the city.
+Live action, real people, natural skin. 16:9, 20 seconds. A beautiful, romantic montage set to a romantic song: warm golden late-afternoon light, soft lens flare, smooth gliding camera, the feeling of two people falling in love with the city and with each other. Every shot shows the modern, clean, beautiful side of Bangkok: glass office towers, the skyline of high-rises, the elevated BTS train line gliding overhead, wide clean avenues lined with trees. The director chooses the shots and the cuts freely, moving between the two of them on the motorcycle and beautiful wide shots of the motorcycle riding through the city.
+
+SOUND
+A romantic song plays over the whole montage.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Outside the glass office building, Aoy found Win waiting on his motorcycle, put on her white helmet and climbed on behind him.
@@ -58,3 +61,4 @@ A wide shot of the front of the dorm under the orange and pink sky, the motorcyc
 - V2 user "เทคก่อน HW เติมกระจกหน้าที่หมวกให้อลิซนะ มาได้ไง" · เช็คแล้ว: เรฟหมวกขาว @Image8 ไม่มีกระจก · หมวกดำวิน @Image7 มีกระจกใส · พรอมป์พูดถึงกระจกแค่บรรทัด @Image6 (ของวิน) · สองใบทรงเดียวกัน (โอเพ่นเฟซเรโทร) → บรรทัด @Image8 เติม "หมวกขาวเงา โอเพ่นเฟซ ขอบโครเมียม หน้าเปิดทั้งหน้า ตรงตามเรฟ" (เขียนเชิงบวก)
 - V2 user "นั่งคร่อม มือกอดเอววินและหน้ายื่นไปใกล้ได้ ดูโรแมนติคกว่า ใส่ถุงน่องดำเข้มดูโอเค" → STORY: นั่งคร่อมเบาะหลัง กอดเอววิน โน้มหน้าเข้าใกล้ไหล่ คุยและหัวเราะเบาๆ (ถุงน่องมาจากเรฟ @Image3 อยู่แล้ว ไม่เขียนเพิ่ม)
 - V2 user "ให้ hw เจนเสียงมาให้ ลองทำยาว 20วิมา" → generate_audio=true (ไม่เขียน SOUND ให้โมเดลเลือกเอง) · 14 → 20 วิ (STYLE + หัวไฟล์)
+- V2 user "บอกว่าเป็น มอนมาจประกอบเพลงโรแมนติคยัง?" → ยังไม่ได้บอก · STYLE เติม "set to a romantic song" + เพิ่ม SOUND "A romantic song plays over the whole montage."
