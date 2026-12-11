@@ -88,3 +88,4 @@ A wide shot of the front of the dorm of @Image10 under the orange and pink sky, 
 - V3 user "แก้เรื่องอลิซไม่คลอเคลียกับวินแบบผัวเมียนะ ยังไม่ไปถึงขั้นนั้น" → STYLE: "falling in love … with each other" → ความใกล้ชิดหวานๆ ที่เพิ่งเริ่ม ยังทำความรู้จักกันอยู่ · STORY: นั่งตัวตรง เว้นช่องว่างเล็กน้อยจากหลังวิน มือจับเอวเบาๆ · quote 5c1a9ba8 ใช้ไม่ได้แล้ว
 - V3 ราคาใหม่ 81.3 (quote 9b70eafd · key sb04-29-v3c-happywan-ws-20261211) · รอ "ยิง"
 - V3 ยิง · run a3dd8f86 · 81.3 แต้ม
+- V3 เสร็จ → EP04/SB04-29_V3.mp4 (20.04 วิ · asset c01c7d2c)
