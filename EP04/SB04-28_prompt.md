@@ -11,9 +11,9 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image8 | `caed6777` | หมวกกันน็อคอลิซ (ขาว) แขวนที่แฮนด์ |
 | @Image9 | `59aa7c25` | มอไซค์วิน (`win bike`) |
 | @Image10 | `8424fc87` | ฉาก `P01_v2c_169` (เรฟฉากเดียวที่ SB03-11 V4 ใช้) · `EP03/P01_v2c_169.png` |
-| @Audio1 | (อัปใหม่) | `SB04-28_audio1_hr_user.wav` 7.13 วิ · อลิซคุย HR · วางที่ 0.5 |
-| @Audio2 | (อัปใหม่) | `SB04-28_audio2_paiNai_pad2s.wav` 2.1 วิ (ต้นฉบับ 1.27 เติมเงียบท้ายให้ถึงขั้นต่ำ 2 วิ) · วิน "ไปไหนครับ คุณลูกค้า" · วางที่ 11.6 |
-| @Audio3 | (อัปใหม่) | `SB04-28_audio3_lung_user.wav` 5.52 วิ · อลิซ "ลุงหายไปไหนมา…อยากฟังมั้ย" 0.32–4.02 + วิน "ได้ครับ" 4.68–5.38 · วางที่ 14.8 |
+| @Audio1 | (อัปใหม่) | `SB04-28_audio1_hr_user.wav` 7.13 วิ · อลิซคุย HR · เริ่มตอนอลิซเดินออกประตู มือถือแนบหู |
+| @Audio2 | (อัปใหม่) | `SB04-28_audio2_paiNai_pad2s.wav` 2.1 วิ (ต้นฉบับ 1.27 เติมเงียบท้ายให้ถึงขั้นต่ำ 2 วิ) · วิน "ไปไหนครับ คุณลูกค้า" · เริ่มใน CU หลังอลิซหันกลับมาทางกล้อง เศร้า เหงา |
+| @Audio3 | (อัปใหม่) | `SB04-28_audio3_lung_user.wav` 5.52 วิ · อลิซ "ลุงหายไปไหนมา…อยากฟังมั้ย" 0.32–4.02 + วิน "ได้ครับ" 4.68–5.38 · เริ่มตอนมอไซค์จอดแล้ว อลิซเดินไปหาวิน |
 
 ## PROMPT
 ```
@@ -21,7 +21,7 @@ GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. Four shots, 21 seconds, at real-time speed. A light comedy: every reaction is small, real, at the size of real life; nobody overacts. Warm golden early-evening sunlight. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-Three voice files, each played exactly once, in order, at its own speed: @Audio1 from 0.5 s, Aoy on the phone; @Audio2 from 11.6 s, Win calling from far behind the camera; @Audio3 from 14.8 s, Aoy, then Win's short answer at its end. Each speaker's lips are synced to their own lines; the listener's lips stay closed. Otherwise only the real sound of the place: the evening air, the traffic far away, the motorcycle's engine as it slows and stops.
+Three voice files, each played exactly once, in order, at its own speed. @Audio1 starts as Aoy comes out of the glass door with the phone at her ear: Aoy on the phone. @Audio2 starts in the close-up, once Aoy has turned back toward the camera, sad and lonely: Win calling from far behind the camera. @Audio3 starts once Win's motorcycle has stopped and Aoy walks over to him: Aoy, then Win's short answer at its end. Each speaker's lips are synced to their own lines; the listener's lips stay closed. Otherwise only the real sound of the place: the evening air, the traffic far away, the motorcycle's engine as it slows and stops.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. It is the end of the day at the glass office building. Aoy has changed back into her own yellow top. HR has just called to give her one more chance at the job.
@@ -99,3 +99,4 @@ DIALOGUE, IN THIS ORDER
 - check_prompt: A26 ตัดหัวข้อ WHAT THEY WEAR (เรฟถือชุดอยู่แล้ว) · ด่านยกเว้น: A8 บรรทัดเดิม · A23 "sad and lonely" = คำ user "เศร้า เหงา" · A20 ซ้าย/ขวา/หันไปขวา+หลัง = คำ user · A16 บรรทัดเรฟเดิม · A17 แท็ก = บท 3-13
 - user "ทำไมส่งรูปเรฟฉาก ไม่เอาฉากจากพร้อมป์วะ ไปเอาภาพจากคลิปทำไม?" → ถอดเฟรมคลิป 2 ใบ · ใช้ `P01_v2c_169` `8424fc87` ตามที่ SB03-11 V4 ใช้ (บรรทัดเรฟเดิมจาก SB03-11) · คัท 2 บรรยายมุมเป็นคำแทน
 - user "ทำไมไม่แยก HR กะ ไปไหน" → แยกเสียงเป็น @Audio1–3 ตามไฟล์ user · ไฟล์ "ไปไหน" เติมเงียบท้ายเป็น 2.1 วิ · ไม่ใช้ไฟล์รวม
+- user "เสียงเริ่มตอนที่แอคชั่นอะไร ไม่ใช่ไปใส่เวลา แกทำแบบนี้ sd มันไม่เคยตามเวลาแก" → LIP SYNC บอกจุดเริ่มเสียงเป็นแอคชั่นแทนวินาที
