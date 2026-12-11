@@ -78,3 +78,4 @@ Change only how the motorcycle of image 1 is parked: parallel to the kerb of the
 Both of them have taken their helmets off: Aoy's glossy white open-face helmet with a chrome rim hangs on the handlebar, and Win's matte black open-face helmet with a clear visor sits on the seat in front of Aoy.
 Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 4. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 ```
+- v6 ยิง Seedream 5.5 · 3.3 แต้ม · run 7554ac49 · asset 26ba6ecb · `EP04/refs/SB04-30_still_v6.png` · ภาพรถ user asset 1b955ecb
