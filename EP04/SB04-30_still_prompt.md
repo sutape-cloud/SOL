@@ -46,3 +46,15 @@ A still frame from a live-action Thai drama, 16:9. Late evening at the dorm of i
 Image 2 is image 1 with two marks drawn on it: the green camera mark shows where the camera stands, and the yellow motorcycle mark shows where the motorcycle is parked. The marks are only notes; the picture shows the real place.
 The camera stands at the green mark, beside the glass entrance of the dorm, and looks out diagonally across the scene. The motorcycle of image 3 is parked alone at the yellow mark, at the kerb just past the entrance, side-on to the camera, its front wheel toward the left of the frame, standing on its kickstand. The motorcycle 100% matches image 3.
 ```
+
+## v4 · user เจนรถเองได้ภาพ `refs/SB04-30_bike_plate_user.jpg` (1672×941) · *"ใช้ SD เจนภาพ แก้ให้หัวรถหันมาและจอดขนานกับขอบฟุตบาท และอลิซนั่งบนเบาะ หันหน้าไป 3/4ซ้าย วินยืนบนฟุตบาทหันข้างให้กล้อง มองไปขวาที่อลิซนั่งอยู่"*
+image 1 = ภาพรถของ user · image 2/3/4 = อลิซ · image 5/6 = วิน · image 7 = มอไซค์ · image 8 = หมวกขาว · image 9 = หมวกดำ
+```
+A still frame from a live-action Thai drama, 16:9. Exactly the place, the camera position, the framing and the orange-pink dusk light of image 1.
+Change the motorcycle (image 7): it is parked parallel to the kerb of the footpath, its front facing toward the camera, standing on its kickstand.
+- Aoy (image 2, image 3, image 4): sitting side-saddle on the seat of the motorcycle, both legs together on the footpath side, her face turned three-quarters to the left, toward Win.
+- Win (image 5, image 6): standing on the footpath beside the motorcycle, in profile to the camera, looking to the right at Aoy.
+Both of them have taken their helmets off: Aoy's white helmet (image 8) hangs on the handlebar, and Win's black helmet (image 9) sits on the seat in front of Aoy.
+Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 4. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
+```
+- ผมเติม: นั่งข้าง ขาไปฝั่งฟุตบาท (ต่อจากบรีฟเดิม "นั่งข้างแบบไทย") · หมวกตามที่ user สั่งรอบก่อน (ขาวแขวนแฮนด์ ดำวางเบาะหน้าอลิซ)
