@@ -93,3 +93,16 @@ Each person 100% matches their own reference for the face, the hair, the body an
 - v7 user "ล้อไม่ได้ชี้มาทางกล้อง แต่เฉียดกล้องทางขวาเฟรม" → ล้อหน้าชี้มาหน้าฉาก เฉียดกล้องไปทางขวาเฟรม
 - v7 user "เลื่อนทั้งรถและคนเข้ามาใกล้กล้อง ให้วินยืนตรงหน้าประตูเข้าหอพัก" → รถจอดใกล้กล้องขึ้น หน้าประตูกระจกหอ · วินยืนบนฟุตบาทตรงหน้าประตูกระจก
 - v7 ยิง · 3.3 แต้ม · run 21e7d6ee · asset f8522c31 · `EP04/refs/SB04-30_still_v7.png`
+- v7 ตรวจ: ประตูกระจกกลายเป็น 2 ชุด (user) · หมวกดำอยู่บนถัง · อลิซหันเกือบเต็มข้าง
+
+## v8 · user "ประตูกระจกหอพักกลายเป็นมี 2 ประตู ทำไงดี · สลับให้วินเป็นคนนั่งแทนที่อลิซ แล้วให้อลิซไปยืนพิงตรงขอบกำแพงขาว ทั้งคู่อยู่ใกล้กันขึ้น"
+```
+A still frame from a live-action Thai drama, 16:9. Exactly the place, the camera position, the framing and the orange-pink dusk light of image 1. The glass entrance of the dorm stays exactly as in image 1, one single glass door, unchanged.
+Change only where and how the motorcycle of image 1 is parked: closer to the camera, beside the corner of the white wall, right against the kerb of the footpath, its whole length running straight along the kerb line, exactly parallel to it, its front wheel pointing toward the foreground, aimed just past the camera on the right side of the frame, standing on its kickstand. The motorcycle itself stays exactly as in image 1.
+The two of them are close to each other:
+- Win (image 5, image 6): sitting sideways on the seat of the motorcycle, both feet on the footpath side, his body turned toward Aoy.
+- Aoy (image 2, image 3, image 4): standing on the footpath, leaning back against the edge of the white wall, her face turned three-quarters to the right, toward Win.
+Both of them have taken their helmets off: Aoy's glossy white open-face helmet with a chrome rim hangs on the handlebar, and Win's matte black open-face helmet with a clear visor rests on the fuel tank.
+Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 4. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
+```
+- ผมเติม: ประตู → "ประตูกระจกเหมือนรูป 1 บานเดียว ไม่เปลี่ยน" · รถจอดข้างมุมกำแพงขาว (ให้อลิซพิงใกล้ๆ) · วินนั่งข้าง เท้าฝั่งฟุตบาท หันตัวหาอลิซ · อลิซหันหน้า 3/4 ขวาหาวิน · หมวกดำวางบนถัง (ตามที่ v7 ออกมา)
