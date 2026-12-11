@@ -10,7 +10,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image7 | `c89ed1da` | หมวกดำวิน |
 | @Image8 | `caed6777` | หมวกขาวอลิซ แขวนแฮนด์ |
 | @Image9 | `59aa7c25` | มอไซค์วิน |
-| @Image10 | (อัปใหม่) | user: เฟรมคัท 4 V1 `refs/SB04-28c_positions_user.jpg` · ใช้แค่ตำแหน่งคน/รถ/สถานที่ ไม่ใช้แสง |
+| @Image10 | `729fafbf` | user: เฟรมคัท 4 V1 `refs/SB04-28c_positions_user.jpg` · ใช้แค่ตำแหน่งคน/รถ/สถานที่ ไม่ใช้แสง |
 | @Audio1 | `7092fbdb` | `SB04-28_audio3_lung_user.wav` 5.52 วิ · อลิซ 0.32–4.02 · วิน "ได้ครับ" 4.68–5.38 |
 
 ## PROMPT
@@ -76,3 +76,4 @@ DIALOGUE, IN THIS ORDER
 - รูป user เป็นเรฟตำแหน่ง/สถานที่เท่านั้น ไม่ใช้แสง
 - ผมเติม: "her joy small and held in" (= "เก็บอาการ") · อลิซยิ้มหวานตอนจบ · ไม่มีจังหวะวินพยักหน้า (หันหลังให้กล้อง)
 - ด่านยกเว้น: A1 ปาก = กันเร่งสปีดเสียง (user) · A8 "nobody overacts" บรรทัดเดิม · A16 บรรทัดเรฟเดิม + บรรทัดเรฟตำแหน่งใหม่ · A20 ตำแหน่ง/ผ่านไหล่ = คำ user · A23 "smiles sweetly" = คำ user "ยิ้มหวาน"
+- user "ผ่าน ขอราคามา" → อัปรูปตำแหน่ง 729fafbf · roles @Image1–10 + @Audio1 7092fbdb · quote 3b4ffd9f = 71.0 pts · 8 วิ · key sb04-28c-v1-q1-20261211 · รอ "ยิง"
