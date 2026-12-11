@@ -41,10 +41,10 @@ Picture, in this order:
 
 Shot 2 — 4.0–11.0 s — ALONE · Aoy
 Picture, in this order:
-- 1. 4.0–7.4 s: a medium close-up of Aoy walking toward the camera along the walkway of @Image5, the camera moving back ahead of her at her pace, the walkway behind her soft and blurred. She goes on talking on the phone to the end of the call.
+- 1. 4.0–7.4 s: from the first frame of Shot 2, a medium close-up of Aoy walking toward the camera along the walkway of @Image5, the camera moving back ahead of her at her pace, the walkway behind her soft and blurred. She goes on talking on the phone to the end of the call.
 - 2. 7.4–8.4 s: she lowers the phone and smiles to herself, happy, alone.
 - 3. 8.4–9.4 s: the smile fades; she feels lonely, and her steps slow to a stop.
-- 4. 9.4–11.0 s: still lonely, she slowly turns her head to look toward the right of the frame.
+- 4. 9.4–11.0 s: still lonely, she slowly turns her head toward the right of the frame, her eyes searching the distance.
 
 THE LAST FRAME
 A medium close-up of Aoy on the walkway, lonely, the background soft and blurred, her head turned toward the right of the frame.
@@ -67,3 +67,4 @@ DIALOGUE
 - ด่านยกเว้น: A1 "her lips follow it at that same natural pace" = คำ user ห้ามเปลี่ยนสปีด · A4 หันมองขวา = คำ user · A8 "nobody overacts" บรรทัดเดิม · A20 ซ้าย/ขวา = คำ user · A16 บรรทัดเรฟเดิม + บรรทัดฉากใหม่ · A23 "lonely" = คำ user "เหงา"
 - user "ผ่าน ขอราคามา" → อัปรูปประตู fe6dfec9 · roles @Image1–5 + @Audio1 · quote f206eff7 = 97.6 pts · 11 วิ · key sb04-28b-v1-q1-20261211 · รอ "ยิง"
 - user "standing still, the phone in her hand มั่วอีกแล้ว ทำไม ไม่เขียนต่อเนื่องกับ feel lonely" → บีต 4 "still lonely, she slowly turns…" · LAST FRAME ตัดมือถือ/standing still · quote เดิม f206eff7 ใช้ไม่ได้แล้ว
+- user "เอาตามนั้น" → คัท 2 "from the first frame of Shot 2, a medium close-up" · บีต 4 "her eyes searching the distance" (แทน "look for someone" กันวาดคน)
