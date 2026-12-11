@@ -23,3 +23,19 @@ Each person 100% matches their own reference for the face, the hair, the body an
 - อัป: หอ asset d1b12844 (ref/a76fb245) · ตัวอย่าง asset 9e467bd6 (ref/7b696842) · ส่งเรฟเป็น storage path 10 รูป
 - ขอราคา: 4.7 แต้ม · byteplus-seedream-5-5 · 2816×1584 · key sb04-30-still-v1-seedream · quote 16b51501 (หมดอายุ 15:05Z) · รอ "ยิง"
 - user "ไม่ใช้ hw แล้วนะ กลับไปใช้ SD" → วิดีโอบ็อกต่อไปกลับไปใช้ Seedance 2.5 (ภาพนิ่งนี้ใช้ Seedream ต่อ)
+
+## v2 · user ส่งรูปหอที่มาร์กไว้ `refs/SB04-30_cam_bike_marks_user.jpg` *"เขียนพร้อมป์ให้เจนรูปถ้าตั้งกล้องตรงสีเขียว ยิงเฉียงออกไป แล้วจอดรถไว้ตามสีเหลือง"*
+image 1 = หอ `refs/SB04-30_dorm_user.jpg` (d1b12844) · image 2 = รูปมาร์กกล้อง (เขียว) + รถ (เหลือง) (ยังไม่อัป)
+image 3/4/5 = อลิซ · image 6/7 = วิน · image 8 = มอไซค์ · image 9 = หมวกขาว · image 10 = หมวกดำ
+(ตัดรูปตัวอย่างตำแหน่งเดิมออก เพราะรูปมาร์กกำหนดกล้องกับรถแล้ว)
+
+```
+A still frame from a live-action Thai drama, 16:9. Late evening at Aoy's dorm of image 1, under an orange and pink sunset sky. The light is realistic, like a real photograph taken at dusk: soft, low, warm orange-pink light from the sky, natural shadows, natural colour.
+Image 2 is image 1 with two marks drawn on it: the green camera mark shows where the camera stands, and the yellow motorcycle mark shows where the motorcycle is parked. The marks are only notes; the picture shows the real place.
+The camera stands at the green mark, beside the glass entrance of the dorm, and looks out diagonally across the scene. The motorcycle of image 8 is parked at the yellow mark, at the kerb just past the entrance, side-on to the camera, its front wheel toward the left of the frame.
+- Win (image 6, image 7): standing at the front of the motorcycle, turned toward Aoy.
+- Aoy (image 3, image 4, image 5): sitting side-saddle on the rear seat of the motorcycle, both legs together on the near side, her body turned three-quarters toward Win, looking at him.
+Both of them have taken their helmets off: Aoy's white helmet (image 9) hangs on the handlebar, and Win's black helmet (image 10) sits on the rider's seat.
+Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 5. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
+```
+- ผมเติม: "ยิงเฉียงออกไป" → looks out diagonally across the scene · รถจอดชิดขอบทาง เลยประตูไปนิด หันข้างให้กล้อง หัวรถไปซ้ายเฟรม (ตามบรีฟเดิม) · ยังใส่วินกับอลิซตามบรีฟคัทแรก
