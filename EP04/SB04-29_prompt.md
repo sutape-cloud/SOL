@@ -23,7 +23,16 @@ All of this has already happened before the first frame. Outside the glass offic
 STORY
 Late afternoon in Bangkok. The montage opens with a beautiful shot in which the motorcycle, Win riding and Aoy behind him on the pillion, rides into the frame against the golden skyline. Then the ride through the city: past the glass office towers, the skyline and the elevated BTS line. Aoy leans forward and talks to Win over his shoulder, her hands resting on his waist, and the two of them laugh softly together. Win smiles as he listens. The mood is beautiful, warm and romantic. The montage ends on a wide shot in front of Aoy's dorm, under an orange and pink evening sky: the motorcycle rides into the frame from behind and under the camera and pulls up at the dorm entrance.
 
-
+WHO AND WHAT
+@Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
+@Image2 — HER FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for her face.
+@Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
+@Image4 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image5 is the authority for what he is wearing today. HIS FACE.
+@Image5 — HIS FULL BODY: THE GREEN JACKET HE WEARS TODAY. 100% matches the reference for his clothes.
+@Image6 — WIN WEARING HIS BLACK HELMET. THIS REFERENCE IS THE AUTHORITY FOR HOW THE HELMET SITS ON HIS HEAD. THE CLEAR VISOR IS FLIPPED ALL THE WAY UP AND HIS WHOLE FACE SHOWS. HIS CLOTHES COME FROM @Image5.
+@Image7 — WIN'S BLACK HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF.
+@Image8 — AOY'S WHITE HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF: A GLOSSY WHITE OPEN-FACE HELMET WITH A CHROME RIM, HER WHOLE FACE OPEN TO THE AIR, EXACTLY AS IN THE REFERENCE. SHE WEARS IT THE WHOLE RIDE.
+@Image9 — THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF.
 
 THE LAST FRAME
 A wide shot of the front of the dorm under the orange and pink sky, the motorcycle stopped at the dorm entrance, Win and Aoy on it, smiling at each other.
@@ -45,3 +54,5 @@ A wide shot of the front of the dorm under the orange and pink sky, the motorcyc
 - V2 · user "ลองใหม่อีกที ไม่ส่งเรฟฉากและเพลง ให้โมเดลทำมอนตาจเอง อยากได้ภาพรถมอไซค์ของวิน+อลิซวิ่งไปในเมืองกรุงเทพ อยากให้อารมณ์ทั้งหมดสวย+โรแมนติค ผ่านย่านตึกออฟฟิศ สกายไรส์ รถไฟฟ้า ไม่เอาภาพไม่สวยนะ พวกตึกแถวเก่าๆ เสาไฟฟ้าที่รกๆ ไม่เอาเด็ดขาด · ต้องมี คัทที่รถมอไซค์ที่ทั้งสองนั่ง เปิดตัวเข้าเฟรม มาแบบสวยๆ · อลิซคุยกับวินและหัวเราะกันเบาๆ ไม่ต้องวาดมือ"
 - V2 ผมเติม: ไม่ใส่ชื่อ ผกก. (บรรยายลุคเป็นคำแทน) · ช็อตเปิดตัวเป็นช็อตแรก + ฉากหลังสกายไลน์ทอง · ถนนกว้างสะอาดมีต้นไม้ · อลิซโน้มตัวคุยข้ามไหล่ มือวางที่เอววิน (แทนวาดมือ) · วินยิ้มฟัง · ยังจบหน้าหอฟ้าส้มอมชมพูตามบรีฟเดิม (ไม่มีเรฟหอ โมเดลจะสร้างหอเอง) · ตัด SOUND ออก + generate_audio=false (เพลงใส่ตอนตัดต่อ) · เฟรมสุดท้าย "ยิ้มให้กัน" แทน "อลิซยังหัวเราะ"
 - V2 user "จบที่ภาพกว้าง ที่หน้าหอพัก รถวิ่งเข้าเฟรมจากหลังหรือใต้กล้องเข้าไปจอดหน้าประตู" → แก้ STORY ท้าย + LAST FRAME
+- V2 · เจอว่า WHO AND WHAT หายไปตอนผมเขียน V2 (สคริปต์ตัดผิดช่วง) → ใส่ @Image1–9 กลับ
+- V2 user "เทคก่อน HW เติมกระจกหน้าที่หมวกให้อลิซนะ มาได้ไง" · เช็คแล้ว: เรฟหมวกขาว @Image8 ไม่มีกระจก · หมวกดำวิน @Image7 มีกระจกใส · พรอมป์พูดถึงกระจกแค่บรรทัด @Image6 (ของวิน) · สองใบทรงเดียวกัน (โอเพ่นเฟซเรโทร) → บรรทัด @Image8 เติม "หมวกขาวเงา โอเพ่นเฟซ ขอบโครเมียม หน้าเปิดทั้งหน้า ตรงตามเรฟ" (เขียนเชิงบวก)
