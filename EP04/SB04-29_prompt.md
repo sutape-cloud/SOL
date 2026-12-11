@@ -1,0 +1,50 @@
+# SB04-29 · ซีน 3-13→3-14 · มอนตาจขี่มอไซค์ (MOS + เพลง) · แนวชุนจิ อิวาอิ · จบหน้าหอพักฟ้าส้มอมชมพู
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · **happy-wan-1-0** (ทดลองตาม user) · 16:9 · 720p · 14 วิ
+
+## REFS
+| ref | Mix Stage | อะไร |
+|---|---|---|
+| @Image1 / 2 / 3 | `703403cb` / `be938093` / `d0240777` | อลิซ ชุดเหลือง หน้าตรง / 3/4 / เต็มตัว |
+| @Image4 / 5 | `2aec936c` / `b0b68bd1` | วิน หน้า / เต็มตัวแจ็คเก็ตเขียว |
+| @Image6 | `ac9ad0a9` | วินใส่หมวก |
+| @Image7 | `c89ed1da` | หมวกดำวิน |
+| @Image8 | `caed6777` | หมวกขาวอลิซ |
+| @Image9 | `59aa7c25` | มอไซค์วิน |
+| @Image10 / 11 | (อัปใหม่) | ถนนใต้รถไฟฟ้า user `refs/SB04-29_bg1_user.jpg` / `bg2` (ฟ้าต้องเหลืองส้มกว่ารูป) |
+| @Image12 | (อัปใหม่) | หน้าหอพัก ฟ้าส้มอมชมพู user `refs/SB04-29_bg3_user.jpg` |
+| เพลง | — | `SB04-29_music_user.wav` 155 วิ (เพลง "อย่าเทหนูนะ" ตัดเสียงร้อง) · รอ user เลือกช่วง |
+
+## PROMPT
+```
+STYLE
+A short, wordless montage in the style of Shunji Iwai: soft handheld camera, warm golden backlight with gentle lens flare, pastel colour, the feeling of a happy memory. Live action, real people, natural skin. 16:9, 14 seconds. The director chooses the shots and the cuts freely.
+
+SOUND
+No dialogue and no sound effects; the picture is cut to music added afterwards.
+
+STORY
+Late afternoon in Bangkok. Win rides his old motorcycle through the city, with Aoy behind him on the pillion. All the way she tells him everything that has happened since he went away: she talks and talks, laughing, her hands drawing the story in the air. Win listens and smiles, nodding now and then. The mood is light, warm and funny. They ride along the wide avenue under the elevated train line of @Image10 and @Image11, where the late sun turns the sky a deep golden yellow and orange, warmer than in those images. The ride ends in front of Aoy's dorm in @Image12, under an orange and pink evening sky, as the motorcycle pulls up at the kerb.
+
+WHO AND WHAT
+@Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
+@Image2 — HER FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for her face.
+@Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
+@Image4 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image5 is the authority for what he is wearing today. HIS FACE.
+@Image5 — HIS FULL BODY: THE GREEN JACKET HE WEARS TODAY. 100% matches the reference for his clothes.
+@Image6 — WIN WEARING HIS BLACK HELMET. THIS REFERENCE IS THE AUTHORITY FOR HOW THE HELMET SITS ON HIS HEAD. THE CLEAR VISOR IS FLIPPED ALL THE WAY UP AND HIS WHOLE FACE SHOWS. HIS CLOTHES COME FROM @Image5.
+@Image7 — WIN'S BLACK HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF.
+@Image8 — AOY'S WHITE HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. SHE WEARS IT THE WHOLE RIDE.
+@Image9 — THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF.
+@Image10 — THE AVENUE UNDER THE ELEVATED TRAIN LINE: THE PLACE OF THE RIDE.
+@Image11 — THE SAME AVENUE FROM ANOTHER ANGLE.
+@Image12 — THE FRONT OF AOY'S DORM AT SUNSET: THE PLACE AND THE SKY OF THE LAST SHOT.
+
+THE LAST FRAME
+In front of the dorm of @Image12, under the orange and pink sky, the motorcycle stopped at the kerb, Win and Aoy on it, Aoy still laughing.
+```
+
+ก๊อปจาก `SB04-28c_prompt.md`
+
+## CHANGE LOG
+- v1 · user "เป็นมอนตาจ วินขับ อลิซนั่งซ้อนท้ายและเล่าเรื่อง "เยอะเลย" ที่เกิดขึ้นตั้งแต่เขาหายตัวไป เป็น MOS จบที่ หน้าหอพักเวลาแสงเย็น ท้องฟ้าส้มอมชมพู ยาว 10-15 วิ" · "เอาแนวอิวาอิ ปิดเสียง ใส่เพลงให้ด้วย ไม่เอาช็อตกระจกข้าง ลองไม่กำหนดช็อตเลยมั้ย ปล่อยให้ ผกก.ทำงาน ฉาก 2 อันแรกต้องปรับเวลาให้ท้องฟ้าเหลืองส้มกว่านี้ · เฉพาะบ็อกนี้ แกส่งไปให้ happywan" · "1. ก (เขียนในพรอมต์) 2. เอาตามแก อย่าให้เหงาเศร้านะ อลิซเล่าแบบสนุก มีหัวเราะผสมบ้าง 3. ใช่ (หมวกตลอด)"
+- ผมเติม: กรุงเทพ · มอไซค์เก่า · มือวาดเรื่องกลางอากาศ · วินพยักหน้าเป็นระยะ (จากบท 3-13)
