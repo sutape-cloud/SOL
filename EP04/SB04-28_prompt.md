@@ -107,4 +107,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A8 "nobody overacts" บรรทัดเดิมทุกบ็อก · A23 "sad and lonely" = คำ user "เศร้า เหงา" · A20 ซ้าย/ขวา = คำ user · A16 บรรทัดเรฟเดิม
 - roles: @Image1–11 + @Audio1–3 (2917bf4d / 9516cdaa / 7092fbdb) · ประตู 8111f9fa
 - user "ผ่าน ขอราคามา" → quote a59241e5 = 186.3 pts · 21 วิ · key sb04-28-v1-q1-20261211 · รอ "ยิง"
-- ยิง run c6696f44 (186.3 pts) · รอผล
+- ยิง run c6696f44 (186.3 pts) → `SB04-28_V1.mp4` 21.06 วิ · รอ user ดู
