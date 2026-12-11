@@ -21,7 +21,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Outside the glass office building, Aoy found Win waiting on his motorcycle, put on her white helmet and climbed on behind him.
 
 STORY
-Late afternoon in Bangkok. The montage opens with a beautiful shot in which the motorcycle, Win riding and Aoy behind him on the pillion, rides into the frame against the golden skyline. Then the ride through the city: past the glass office towers, the skyline and the elevated BTS line. Aoy leans forward and talks to Win over his shoulder, her hands resting on his waist, and the two of them laugh softly together. Win smiles as he listens. The mood is beautiful, warm and romantic. The montage ends on a wide shot in front of Aoy's dorm, under an orange and pink evening sky: the motorcycle rides into the frame from behind and under the camera and pulls up at the dorm entrance.
+Late afternoon in Bangkok. The montage opens with a beautiful shot in which the motorcycle, Win riding and Aoy behind him on the pillion, rides into the frame against the golden skyline. Then the ride through the city: past the glass office towers, the skyline and the elevated BTS line. Aoy sits astride the pillion behind him, her arms wrapped around his waist, leaning in close with her face near his shoulder, talking to him, and the two of them laugh softly together. Win smiles as he listens. The mood is beautiful, warm and romantic. The montage ends on a wide shot in front of Aoy's dorm, under an orange and pink evening sky: the motorcycle rides into the frame from behind and under the camera and pulls up at the dorm entrance.
 
 WHO AND WHAT
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -56,3 +56,4 @@ A wide shot of the front of the dorm under the orange and pink sky, the motorcyc
 - V2 user "จบที่ภาพกว้าง ที่หน้าหอพัก รถวิ่งเข้าเฟรมจากหลังหรือใต้กล้องเข้าไปจอดหน้าประตู" → แก้ STORY ท้าย + LAST FRAME
 - V2 · เจอว่า WHO AND WHAT หายไปตอนผมเขียน V2 (สคริปต์ตัดผิดช่วง) → ใส่ @Image1–9 กลับ
 - V2 user "เทคก่อน HW เติมกระจกหน้าที่หมวกให้อลิซนะ มาได้ไง" · เช็คแล้ว: เรฟหมวกขาว @Image8 ไม่มีกระจก · หมวกดำวิน @Image7 มีกระจกใส · พรอมป์พูดถึงกระจกแค่บรรทัด @Image6 (ของวิน) · สองใบทรงเดียวกัน (โอเพ่นเฟซเรโทร) → บรรทัด @Image8 เติม "หมวกขาวเงา โอเพ่นเฟซ ขอบโครเมียม หน้าเปิดทั้งหน้า ตรงตามเรฟ" (เขียนเชิงบวก)
+- V2 user "นั่งคร่อม มือกอดเอววินและหน้ายื่นไปใกล้ได้ ดูโรแมนติคกว่า ใส่ถุงน่องดำเข้มดูโอเค" → STORY: นั่งคร่อมเบาะหลัง กอดเอววิน โน้มหน้าเข้าใกล้ไหล่ คุยและหัวเราะเบาๆ (ถุงน่องมาจากเรฟ @Image3 อยู่แล้ว ไม่เขียนเพิ่ม)
