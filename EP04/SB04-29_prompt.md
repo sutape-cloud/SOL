@@ -18,18 +18,18 @@ STYLE
 Live action, real people, natural skin. 16:9, 20 seconds. A beautiful, romantic montage set to a romantic instrumental song: warm golden late-afternoon light, soft lens flare, smooth gliding camera, the feeling of two people falling in love with the city and with each other. Every shot shows the modern, clean, beautiful side of Bangkok: glass office towers, the skyline of high-rises, the elevated BTS train line gliding overhead, wide clean avenues lined with trees. The director chooses the shots and the cuts freely, moving between the two of them on the motorcycle and beautiful wide shots of the motorcycle riding through the city.
 
 SOUND
-A romantic instrumental song plays over the whole montage.
+The whole soundtrack is one romantic instrumental song. Their conversation and laughter are seen in the pictures and carried by the music.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Outside the glass office building, Aoy found Win waiting on his motorcycle, put on her white helmet and climbed on behind him.
 
 STORY
-Late afternoon in Bangkok. The montage opens with a beautiful shot in which the motorcycle, Win riding and Aoy behind him on the pillion, rides into the frame against the golden skyline. Then the ride through the city: past the glass office towers, the skyline and the elevated BTS line. Aoy sits astride the pillion behind him, her arms wrapped around his waist, leaning in close with her face near his shoulder, talking to him, and the two of them laugh softly together. Win smiles as he listens. The mood is beautiful, warm and romantic. The montage ends on a wide shot in front of Aoy's dorm, under an orange and pink evening sky: the motorcycle rides into the frame from behind and under the camera and pulls up at the dorm entrance.
+Late afternoon in Bangkok. The montage opens with a beautiful shot in which the motorcycle, Win riding and Aoy behind him on the pillion, rides into the frame against the golden skyline. Then the ride through the city: past the glass office towers, the skyline and the elevated BTS line. Aoy sits astride the pillion behind him, sitting upright, her hands holding his waist at his sides, chatting with him, and the two of them laugh softly together. Win smiles as he listens. The mood is beautiful, warm and romantic. The montage ends on a wide shot in front of Aoy's dorm, under an orange and pink evening sky: the motorcycle rides into the frame from behind and under the camera and pulls up at the dorm entrance.
 
 WHO AND WHAT
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
 @Image2 — HER FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for her face.
-@Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
+@Image3 — HER FULL BODY. 100% matches the reference for her clothes, with her opaque jet-black tights exactly as in the reference. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
 @Image4 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image5 is the authority for what he is wearing today. HIS FACE.
 @Image5 — HIS FULL BODY: THE GREEN JACKET HE WEARS TODAY. 100% matches the reference for his clothes.
 @Image6 — WIN WEARING HIS BLACK HELMET. THIS REFERENCE IS THE AUTHORITY FOR HOW THE HELMET SITS ON HIS HEAD. THE CLEAR VISOR IS FLIPPED ALL THE WAY UP AND HIS WHOLE FACE SHOWS. HIS CLOTHES COME FROM @Image5.
@@ -67,3 +67,5 @@ A wide shot of the front of the dorm under the orange and pink sky, the motorcyc
 - V2 ยิง · run 4d862679 · 81.3 แต้ม
 - V2 user ส่งรูปหอพักใหม่ (ไม่ใช่ bg3 เก่า) → EP04/refs/SB04-29_dorm_new_user.jpg · ยังไม่ได้อัป
 - V2 เสร็จ → EP04/SB04-29_V2.mp4 (20.04 วิ · asset ea782cf5)
+- V2 ผลตรวจ: หน้าอลิซหลุดเรฟ (หน้ากลม ตาเล็ก) · แขนกอดเอวยาวเกินจริง · วินปิดกระจกหมวก · หอสร้างเอง · โมเดลแต่งบทพูดเอง (ผมลบ "No dialogue" ของ V1 ทิ้ง แต่ยังเขียน talking) · ถุงน่องสีอ่อนกว่าเรฟ
+- V3 user "อลิซไม่ควรเอาหน้าซบไหล่ แค่คุยกัน แบบไม่มีเสียง มือเกาะเอว ถุงน่องในเรฟดำสนิท แต่ดันเจนออกมาสีอ่อน" → STORY: นั่งตัวตรง มือจับเอวด้านข้าง คุยกัน หัวเราะเบาๆ · SOUND: ทั้งแทร็กเป็นเพลงบรรเลงเพลงเดียว การคุย/หัวเราะเห็นในภาพ ไปกับเพลง · @Image3 เติม "ถุงน่องดำทึบสนิทตามเรฟ" (A16 บรรทัดเรฟเปลี่ยน ตาม user)
