@@ -44,10 +44,10 @@ Picture, in this order:
 - 1. 4.0–7.4 s: a medium close-up of Aoy walking toward the camera along the walkway of @Image5, the camera moving back ahead of her at her pace, the walkway behind her soft and blurred. She goes on talking on the phone to the end of the call.
 - 2. 7.4–8.4 s: she lowers the phone and smiles to herself, happy, alone.
 - 3. 8.4–9.4 s: the smile fades; she feels lonely, and her steps slow to a stop.
-- 4. 9.4–11.0 s: standing still, the phone in her hand, she slowly turns her head to look toward the right of the frame.
+- 4. 9.4–11.0 s: still lonely, she slowly turns her head to look toward the right of the frame.
 
 THE LAST FRAME
-A medium close-up of Aoy standing still on the walkway, the background soft and blurred, the phone in her hand, her head turned toward the right of the frame.
+A medium close-up of Aoy on the walkway, lonely, the background soft and blurred, her head turned toward the right of the frame.
 
 DIALOGUE
 1. @Audio1, AOY, on the phone: "ได้ค่ะ พรุ่งนี้สิบโมง พี่เพ็ญคะ ขอบคุณมากๆ เลยที่ยังให้โอกาสทั้งที่หนูเบี้ยวนัดไปสองรอบ ค่ะ"
@@ -64,6 +64,6 @@ DIALOGUE
 - v1 · user "ยิงใหม่2คัทแรก ใช้รูปนี้เป็นฉากคัท1 ให้อลิซเดินออกประตูคู่ซ้าย (บานที่อยู่ขวา) จะได้ไม่โดนบัง เดินไปซ้ายกล้อง truck ตาม · เทคที่แล้ว SD ไปเร่งสปีดเสียงจนพูดรัว ฟังไม่รู้เรื่อง ต้องสั่งว่าห้ามเปลี่ยนสปิดการพูด · ให้เดินแค่ 4 วิก็คัทไป คัท2 MCU กล้องถอยตาม ข้างหลังเบลอ พูดกับ HR ต่อจนจบ ยิ้มดีใจอยู่คนเดียวแล้วรู้สึกเหงา หยุดเดิน แล้วหันไปมองทางขวาเฟรมอย่างช้าๆ"
 - V1 วัดแล้ว: เสียง HR 6.9 วิ ถูกบีบเหลือ 5.8 วิ → สั่งเป็นบวก "its own original speed … full 7 seconds"
 - ไม่ใส่เรฟวิน/หมวก/มอไซค์ · ไม่เอ่ยชื่อวิน · user "ไม่ต้องใส่" คำบอกรูปร่าง (user เดาว่าเรฟระบายหมึกทำให้งง)
-- ผมเติม: ถือมือถือในมือหลังวางสาย (ต่อกับคัท 3 V1)
 - ด่านยกเว้น: A1 "her lips follow it at that same natural pace" = คำ user ห้ามเปลี่ยนสปีด · A4 หันมองขวา = คำ user · A8 "nobody overacts" บรรทัดเดิม · A20 ซ้าย/ขวา = คำ user · A16 บรรทัดเรฟเดิม + บรรทัดฉากใหม่ · A23 "lonely" = คำ user "เหงา"
 - user "ผ่าน ขอราคามา" → อัปรูปประตู fe6dfec9 · roles @Image1–5 + @Audio1 · quote f206eff7 = 97.6 pts · 11 วิ · key sb04-28b-v1-q1-20261211 · รอ "ยิง"
+- user "standing still, the phone in her hand มั่วอีกแล้ว ทำไม ไม่เขียนต่อเนื่องกับ feel lonely" → บีต 4 "still lonely, she slowly turns…" · LAST FRAME ตัดมือถือ/standing still · quote เดิม f206eff7 ใช้ไม่ได้แล้ว
