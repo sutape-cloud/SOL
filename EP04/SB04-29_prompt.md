@@ -64,3 +64,4 @@ A wide shot of the front of the dorm under the orange and pink sky, the motorcyc
 - V2 user "บอกว่าเป็น มอนมาจประกอบเพลงโรแมนติคยัง?" → ยังไม่ได้บอก · STYLE เติม "set to a romantic song" + เพิ่ม SOUND "A romantic song plays over the whole montage."
 - V2 user "ดนตรีล้วน" → romantic instrumental song (STYLE + SOUND)
 - V2 ราคา 81.3 (quote ecb8f9f9 · key sb04-29-v2-happywan-ws-20261211 · 9 รูป ไม่มีเสียงเรฟ · 20 วิ · generate_audio true) · รอ "ยิง"
+- V2 ยิง · run 4d862679 · 81.3 แต้ม
