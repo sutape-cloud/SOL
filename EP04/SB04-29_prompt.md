@@ -12,15 +12,15 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · **happy-wan-1-0** (
 | @Image9 | `59aa7c25` | มอไซค์วิน |
 | @Image10 / 11 | (อัปใหม่) | ถนนใต้รถไฟฟ้า user `refs/SB04-29_bg1_user.jpg` / `bg2` (ฟ้าต้องเหลืองส้มกว่ารูป) |
 | @Image12 | (อัปใหม่) | หน้าหอพัก ฟ้าส้มอมชมพู user `refs/SB04-29_bg3_user.jpg` |
-| เพลง | — | `SB04-29_music_user.wav` 155 วิ (เพลง "อย่าเทหนูนะ" ตัดเสียงร้อง) · รอ user เลือกช่วง |
+| @Audio1 | (อัปใหม่) | `SB04-29_music_5-19s.wav` 14 วิ ตัดจาก `SB04-29_music_user.wav` (155 วิ เพลง "อย่าเทหนูนะ" ตัดเสียงร้อง) ช่วง 5–19 วิ (ข้ามอินโทร) |
 
 ## PROMPT
 ```
 STYLE
-A short, wordless montage in the style of Shunji Iwai: soft handheld camera, warm golden backlight with gentle lens flare, pastel colour, the feeling of a happy memory. Live action, real people, natural skin. 16:9, 14 seconds. The director chooses the shots and the cuts freely.
+A short, wordless montage in the style of Shunji Iwai: soft handheld camera, warm golden backlight with gentle lens flare, pastel colour, the feeling of a happy memory. Live action, real people, natural skin. 16:9, 14 seconds. The director chooses the shots and the cuts freely, moving between the two of them on the motorcycle and beautiful shots of the motorcycle riding through the city: wide streets, the elevated train line, the golden light.
 
 SOUND
-No dialogue and no sound effects; the picture is cut to music added afterwards.
+No dialogue. The only sound is the music of @Audio1.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Outside the glass office building, Aoy found Win waiting on his motorcycle, put on her white helmet and climbed on behind him.
@@ -41,6 +41,7 @@ WHO AND WHAT
 @Image10 — THE AVENUE UNDER THE ELEVATED TRAIN LINE: THE PLACE OF THE RIDE.
 @Image11 — THE SAME AVENUE FROM ANOTHER ANGLE.
 @Image12 — THE FRONT OF AOY'S DORM AT SUNSET: THE PLACE AND THE SKY OF THE LAST SHOT.
+@Audio1 — THE MUSIC OF THIS MONTAGE.
 
 THE LAST FRAME
 In front of the dorm of @Image12, under the orange and pink sky, the motorcycle stopped at the kerb, Win and Aoy on it, Aoy still laughing.
@@ -53,3 +54,4 @@ In front of the dorm of @Image12, under the orange and pink sky, the motorcycle 
 - ผมเติม: กรุงเทพ · มอไซค์เก่า · มือวาดเรื่องกลางอากาศ · วินพยักหน้าเป็นระยะ (จากบท 3-13)
 - A21 เติม BEFORE THIS VIDEO
 - ด่านยกเว้น: A16 บรรทัดเรฟเดิม + บรรทัดฉากใหม่ · A25 ไม่มีหัว Shot (user ให้ผกก.เลือกช็อตเอง) วินกับอลิซอยู่ตลอดคลิป
+- user "ข. ลองดูว่า โมเดลมันฉลาดมั้ย อินโทรน่าจะขึ้นก่อนเริ่มมอนทาจ ไม่ต้องไปกำหนดอะไรกับโมเดล · ระวังอย่าให้ออกมาเป็น หน้าอลิซคุยทั้งหมดนะ สลับภาพรถมอไซค์วิ่งไปในเมืองสวยๆ" → ส่งเพลงเป็น @Audio1 · ตัดช่วง 5–19 วิ (ผมเลือก: ข้ามอินโทรเบา) · STYLE เติมสลับภาพมอไซค์ในเมือง · โหมด Happy Wan = references (รูปได้ 50 เสียงได้ 10)
