@@ -84,10 +84,11 @@ Each person 100% matches their own reference for the face, the hair, the body an
 ## v7 · user "รถไม่ขนานฟุตบาท ถ้าขนาน อลิซจะนั่งหันหน้ามา 3/4 ซ้ายได้" → เขียนรถขนานให้ชัด · อลิซนั่งข้าง ขาห้อยฝั่งฟุตบาท ตัว+หน้าหัน 3/4 ซ้าย
 ```
 A still frame from a live-action Thai drama, 16:9. Exactly the place, the camera position, the framing and the orange-pink dusk light of image 1.
-Change only how the motorcycle of image 1 is parked: right against the kerb of the footpath, its whole length running straight along the kerb line, exactly parallel to it, its front wheel pointing toward the foreground, aimed just past the camera on the right side of the frame, standing on its kickstand. The motorcycle itself stays exactly as in image 1.
+Change only where and how the motorcycle of image 1 is parked: closer to the camera, right in front of the dorm's glass entrance, right against the kerb of the footpath, its whole length running straight along the kerb line, exactly parallel to it, its front wheel pointing toward the foreground, aimed just past the camera on the right side of the frame, standing on its kickstand. The motorcycle itself stays exactly as in image 1.
 - Aoy (image 2, image 3, image 4): sitting sideways on the seat of the motorcycle, both legs together hanging down on the footpath side, so her body and her face turn three-quarters to the left, toward Win.
-- Win (image 5, image 6): standing on the footpath beside the motorcycle, in profile to the camera, looking to the right at Aoy.
+- Win (image 5, image 6): standing on the footpath right in front of the dorm's glass entrance, beside the motorcycle, in profile to the camera, looking to the right at Aoy.
 Both of them have taken their helmets off: Aoy's glossy white open-face helmet with a chrome rim hangs on the handlebar, and Win's matte black open-face helmet with a clear visor lies on the seat in front of Aoy.
 Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 4. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 ```
 - v7 user "ล้อไม่ได้ชี้มาทางกล้อง แต่เฉียดกล้องทางขวาเฟรม" → ล้อหน้าชี้มาหน้าฉาก เฉียดกล้องไปทางขวาเฟรม
+- v7 user "เลื่อนทั้งรถและคนเข้ามาใกล้กล้อง ให้วินยืนตรงหน้าประตูเข้าหอพัก" → รถจอดใกล้กล้องขึ้น หน้าประตูกระจกหอ · วินยืนบนฟุตบาทตรงหน้าประตูกระจก
