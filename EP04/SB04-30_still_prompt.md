@@ -58,3 +58,13 @@ Both of them have taken their helmets off: Aoy's white helmet (image 8) hangs on
 Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 4. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 ```
 - ผมเติม: นั่งข้าง ขาไปฝั่งฟุตบาท (ต่อจากบรีฟเดิม "นั่งข้างแบบไทย") · หมวกตามที่ user สั่งรอบก่อน (ขาวแขวนแฮนด์ ดำวางเบาะหน้าอลิซ)
+
+## v5 · user "ตัดหมวกออก เขียนเป็นพร้อมป์เอา" → ตัดเรฟหมวก 2 รูป บรรยายหมวกเป็นคำ (จากรูปเรฟหมวก) · เรฟ 7 รูป: 1 ภาพรถ user · 2/3/4 อลิซ · 5/6 วิน · 7 มอไซค์
+```
+A still frame from a live-action Thai drama, 16:9. Exactly the place, the camera position, the framing and the orange-pink dusk light of image 1.
+Change the motorcycle (image 7): it is parked parallel to the kerb of the footpath, its front facing toward the camera, standing on its kickstand.
+- Aoy (image 2, image 3, image 4): sitting side-saddle on the seat of the motorcycle, both legs together on the footpath side, her face turned three-quarters to the left, toward Win.
+- Win (image 5, image 6): standing on the footpath beside the motorcycle, in profile to the camera, looking to the right at Aoy.
+Both of them have taken their helmets off: Aoy's glossy white open-face helmet with a chrome rim hangs on the handlebar, and Win's matte black open-face helmet with a clear visor sits on the seat in front of Aoy.
+Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 4. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
+```
