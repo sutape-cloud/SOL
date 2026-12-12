@@ -118,3 +118,4 @@ A still frame from a live-action Thai drama, 16:9. Exactly image 1: the same pla
 Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 4. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 ```
 - ผมเติม: มุมกำแพงขาว = มุมขวาของกำแพงขาวที่ติดฟุตบาท (ขวาของตู้จดหมาย) · ประตูกระจกใน v7 มี 2 ชุดอยู่แล้ว ภาพนี้จะติดมาด้วย
+- v9 ยิง · 3.3 แต้ม · run 8dae0050 · asset b64f4bc7 · `EP04/refs/SB04-30_still_v9.png`
