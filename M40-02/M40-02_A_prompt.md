@@ -10,7 +10,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. It is a working day in a smart office. Aoy has come round the corner at the far end of the corridor of @Image7 and is walking toward the camera.
 
 SCENE
-Aoy tells the men in their forties who are watching how fast the years before retirement go. As she walks down the office corridor, Win's working life passes in front of her: first Win at 40, hurrying with files while his work is going well; then Win at 50, stressed by papers and a phone call; then Win at 60, whose heart gives out.
+Aoy tells the men in their forties who are watching how fast the years before retirement go. As she walks down the office corridor, Win's working life passes in front of her: first Win at 40, hurrying with files while his work is going well; then Win at 50, stressed by papers and a phone call; then Win at 60, happy with good news on his phone, whose heart gives out.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today.
@@ -24,7 +24,7 @@ ACTIVE REFERENCES
 @Audio1 — AOY'S VOICE.
 
 WHERE EVERYONE IS
-Aoy walks down the middle of the corridor of @Image7 toward the camera. The camera moves backward ahead of her at her walking pace, at eye level, looking down the corridor, so the glass wall of the office is on the left of the frame and the walnut wall is on the right; behind the glass, people work at their desks. Aoy stays a little way from the camera the whole time, from her knees up to her full length in the frame. Each time Win crosses, he walks across the corridor between the camera and Aoy, closer to the camera than she is, looking ahead where he is going.
+Aoy walks down the middle of the corridor of @Image7 toward the camera. The camera moves backward ahead of her at her walking pace, at eye level, looking down the corridor, so the glass wall of the office is on the left of the frame and the walnut wall is on the right; behind the glass, people work at their desks. Aoy stays a little way from the camera the whole time, from her knees up to her full length in the frame. At 40 and at 50, Win walks across the corridor between the camera and Aoy, closer to the camera than she is, looking ahead where he is going. At 60, Win stands still in the corridor and Aoy walks past him.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–26.0 s — THE YEARS GO BY · Aoy, Win
@@ -48,18 +48,19 @@ Picture, in this order:
 - 5. 16.7–22.15 s: Aoy says her fourth line to the lens, walking on.
   - Aoy, to the camera: "พอมองย้อนกลับไป สิ่งที่คนเสียดาย สามในสี่คือเรื่องที่ไม่ได้ลงมือทำค่ะ"
   - Aoy, emotion: 轻声感慨，真诚自然.
-  - From 19.4 s, when she says "สามในสี่": Win at 60 comes in slowly from the left side of the frame, between the camera and Aoy, worn out. At 60 his hair is grey all over his head and his face is older, with deep lines. He wears a light grey suit, the same cut as @Image6.
-  - Win at 60, emotion: 疲惫.
+  - From 16.7 s, when she says "พอมองย้อนกลับไป": Win at 60 steps out through the glass door of the office on the left of the frame, a few steps in front of Aoy, and stops by the glass wall, looking at his phone, delighted by good news on it, paying no attention to Aoy. At 60 his hair is grey all over his head and his face is older, with deep lines. He wears a light grey suit, the same cut as @Image6.
+  - Win at 60, emotion: 喜出望外.
+  - At 19.4 s, when she says "สามในสี่", Aoy walks past him on his right, still talking to the lens; from then on he is behind her, on the left of the frame, still smiling at his phone.
 - 6. 22.44–24.94 s: Aoy says her last line to the lens, walking on.
   - Aoy, to the camera: "เช่นการวางแผนอนาคตที่ผัดมาเรื่อยๆ"
   - Aoy, emotion: 温柔恳切.
-  - From 22.5 s, Win's heart gives out: he stops, presses a hand to his chest and collapses, and as he falls he drops out of the bottom of the frame by 25.0 s.
+  - From 22.5 s, behind Aoy, Win's heart gives out: his smile goes, he presses a hand to his chest and collapses onto the marble floor, where he lies still by 24.9 s. Aoy walks on, facing the lens.
   - Win at 60, emotion: 痛苦.
-- 7. 24.94–26.0 s: Aoy walks on toward the camera, facing the lens, in the corridor.
+- 7. 24.94–26.0 s: Aoy walks on toward the camera, facing the lens; behind her, Win lies on the floor by the glass wall.
 Camera: one continuous shot, eye level, moving backward ahead of Aoy at her walking pace, looking down the corridor of @Image7; Aoy from her knees up to her full length the whole time.
 
 THE LAST FRAME
-The corridor of @Image7, the glass wall of the office on the left of the frame: Aoy walking toward the camera in the middle of the corridor, seen from her knees up, facing the lens.
+The corridor of @Image7, the glass wall of the office on the left of the frame: Aoy walking toward the camera in the middle of the corridor, seen from her knees up, facing the lens; behind her, on the left of the frame, Win at 60 lying on the marble floor.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, AOY, to the camera: "ผู้ชายสี่สิบกว่า ช่วงที่งานกำลังไปได้ดี พี่อาจลืมไปว่าเวลาถึงเกษียณเหลือไม่มากแล้วนะคะ"
@@ -81,7 +82,7 @@ DIALOGUE, IN THIS ORDER
 | `温柔恳切` | อ่อนโยน จริงใจ | ย่อจากแท็กเสียง Gemini ที่ user ส่ง `温柔恳切，轻声请求` (22.5–30.65) · ตัด 轻声请求 เพราะท่อนนี้ยังไม่ใช่ท่อนขอร้อง |
 | `干劲十足` | ไฟแรง กระตือรือร้น (วิน 40) | เราเสนอ จากบท "ช่วงที่งานกำลังไปได้ดี" + user "หอบแฟ้มงานผ่านไป" |
 | `焦虑紧绷` | กังวล ตึงเครียด (วิน 50) | user 2026-12-12 *"ท่าทางเครียดกับเอกสารในมือและคุยมือถือ"* |
-| `疲惫` | เหนื่อยล้า อิดโรย (วิน 60) | เราเสนอ (วัย 60 ก่อนหัวใจวาย) |
+| `喜出望外` | ดีใจเกินคาด (วิน 60 เห็นข่าวดีในมือถือ) | user 2026-12-12 *"วิน60 ตอนแรกดีใจกับข่าวดีที่เห็นข่าวในมือถือ (ไม่สนใจอลิซ)"* |
 | `痛苦` | เจ็บปวด (วิน 60 ตอนหัวใจวาย) | user *"หัวใจวายล้มออกเฟรมไป"* |
 
 ก๊อปจาก `M40-01_solution_prompt.md`
@@ -97,3 +98,4 @@ DIALOGUE, IN THIS ORDER
 - วิธีให้หน้าไม่เพี้ยน (จาก SB04-29 ที่ผ่าน V3): เรฟหน้าอยู่บนสุดพร้อมบรรทัดบอกหน้าที่ · ไม่บรรยายหน้าเป็นคำ (บอกเฉพาะผม/ริ้วรอยที่ต่างตามวัย) · หน้ารูปชุดปิดฟ้า · บอกชัดว่าวิน 3 วัยเป็นคนเดียวกัน
 - ด่านยกเว้น: A1 "her lips moving small and soft; she seldom pushes her lips forward or rounds them" = PROMPT_RULES ข้อ 22 · ผม/ผิว/ริ้วรอย/มือกดอก ของวิน = user สั่งเรื่องอายุและ "หัวใจวาย"
 - ด่านยกเว้น: A20 วินเดินตัดระหว่างกล้องกับอลิซ · อลิซเข่าขึ้นไปถึงเต็มตัว · ซ้าย/ขวาเฟรมของทางเดิน = user *"ผ่านหน้า อลิซต้องอย่าใกล้กล้อง ประมาณ เข่า หรือ FS"* + ทิศเดินที่ user สั่ง *"จากซ้ายไปขวา"* *"จากขวาไปซ้าย"*
+- v1b · user *"หรือแก้ให้ อลิซเดินผ่าน วิน60 ตอนแรกดีใจกับข่าวดีที่เห็นข่าวในมือถือ (ไม่สนใจอลิซ) แล้วค่อยหัวใจวาย ก่อนล้มลง"* → วิน 60 ไม่เดินตัดหน้าแล้ว: 16.7 วิ ("พอมองย้อนกลับไป") ก้าวออกจากประตูกระจกออฟฟิศ ยืนข้างผนังกระจก ดูมือถือ ดีใจ ไม่สนอลิซ · 19.4 วิ ("สามในสี่") อลิซเดินผ่านทางขวาของเขา → เขาอยู่ข้างหลังเธอ ซ้ายเฟรม · 22.5 วิ ยิ้มหาย กุมอก ล้มลงพื้นหินอ่อนข้างหลังอลิซ นอนนิ่งภายใน 24.9 · อลิซเดินพูดต่อ · เฟรมสุดท้ายเห็นวินนอนอยู่ข้างหลัง · แท็ก 疲惫 → 喜出望外 · ไม่ระบุว่าข่าวอะไร (กันโมเดลเขียนตัวหนังสือบนจอมือถือ)
