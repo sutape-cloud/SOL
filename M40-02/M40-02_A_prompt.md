@@ -40,7 +40,7 @@ Picture, in this order:
 - 3. 6.35–11.55 s: Aoy says her second line to the lens, walking on.
   - Aoy, to the camera: "จากสี่สิบห้าถึงหกสิบ เหลือแค่ร้อยแปดสิบเดือน และมันจะผ่านไปเร็วกว่าที่พี่คิดค่ะ"
   - Aoy, emotion: 语速平稳，略带认真.
-  - From 6.4 s, when she says "จากสี่สิบห้าถึงหกสิบ": the camera passes Win at 50, who stands by the glass wall of the office on the left of the frame with his phone at his ear, being told off by the person on the line, his face tight with stress. At 50 the grey at his temples is thicker, and the lines on his face are exactly as in @Image4. He wears the dark grey suit of @Image6. Around 8.8 s Aoy walks past him; still listening, head down, he turns his back to the camera and walks away down the corridor, the way Aoy came, growing small in the distance, and turns the corner at the far end by 11.5 s.
+  - From 6.4 s, when she says "จากสี่สิบห้าถึงหกสิบ": the camera passes Win at 50, who stands by the glass wall of the office on the left of the frame with his phone at his ear, being told off by the person on the line, his face tight with stress. At 50 his hair and the lines on his face are exactly as in @Image4. He wears the dark grey suit of @Image6. Around 8.8 s Aoy walks past him; still listening, head down, he turns his back to the camera and walks away down the corridor, the way Aoy came, growing small in the distance, and turns the corner at the far end by 11.5 s.
   - Win at 50, emotion: 压抑焦虑.
   - From 9.6 s, when she says "และมันจะผ่านไปเร็วกว่าที่พี่คิด": the camera passes Win at 60, who stands by the walnut wall on the right of the frame with his phone at his ear, listening. At 60 his hair is grey all over his head and his face is older, with deep lines. He wears a light grey suit, the same cut as @Image6.
 - 4. 11.55–11.8 s: In the short pause after her second line, Aoy walks past Win: she glances at him for a moment, then looks back at the lens. Win keeps his eyes down on the call the whole time. From then on he is behind her, on the right of the frame.
@@ -105,3 +105,5 @@ DIALOGUE, IN THIS ORDER
 - ราคา 2026-12-12 · Happy Wan 720p 18 วิ = 73.2 แต้ม (quote af59d6a9 · key m40-02-a-v3c-hw-720-q1) · เรฟ workspace: 8c623569, 956557d2, 7e907b23, 09c1b13b, 101e6ead, 325b2c90, 9002e6f8 · เสียง 1bafd695 · ยังไม่ยิง
 - v3d · user *"40 ริ้วรอยน้อยกว่าเรฟ / 50 ริ้วรอยตามเรฟหน้า cu"* → วิน 40 "fewer lines on his face than in @Image4" · วิน 50 "the lines on his face are exactly as in @Image4" (เดิม deeper) · ราคา v3c ใช้ไม่ได้แล้ว ต้องขอใหม่
 - ราคา v3d · 720p 18 วิ = 73.2 แต้ม (quote 3ead6de9 · key m40-02-a-v3d-hw-720-q1 · หมดอายุ 14:41Z) · ยังไม่ยิง
+- v3e · user *"50 ผมหงอกตามเรฟไง บอกไปแล้ว"* → วิน 50 "his hair and the lines on his face are exactly as in @Image4" (ตัด "grey at his temples is thicker") · ขอราคา 480p
+- ราคา v3e · 480p 18 วิ = 36.6 แต้ม (quote fd205fa4 · key m40-02-a-v3e-hw-480-q1 · หมดอายุ 14:46Z) · ยังไม่ยิง
