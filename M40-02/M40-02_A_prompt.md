@@ -1,5 +1,5 @@
 GLOBAL STYLE
-Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 26 seconds, at real-time speed. A beautiful, polished film look: the soft natural light of @Image7, gentle depth of field, a smooth gliding camera.
+Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 18 seconds, at real-time speed. A beautiful, polished film look: the soft natural light of @Image7, gentle depth of field, a smooth gliding camera.
 All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and natural, her lips moving small and soft; she seldom pushes her lips forward or rounds them. Whenever Aoy smiles, it is a closed-lip smile. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
 Win appears three times in this video, at three ages of his life: 40, 50 and 60. It is always the same man, Win: his face always comes from @Image4 and @Image5, and only his hair, his skin and his clothes change with his age.
 
@@ -27,7 +27,7 @@ WHERE EVERYONE IS
 Aoy walks down the middle of the corridor of @Image7 toward the camera. The camera moves backward ahead of her at her walking pace, at eye level, looking down the corridor, so the glass wall of the office is on the left of the frame and the walnut wall is on the right; behind the glass, people work at their desks. Aoy stays a little way from the camera the whole time, from her knees up to her full length in the frame. At 40 and at 50, Win walks across the corridor between the camera and Aoy, closer to the camera than she is, looking ahead where he is going. At 60, Win crosses in front of Aoy too, but stops in the corridor and stays in the frame, and Aoy walks past him.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–26.0 s — THE YEARS GO BY · Aoy, Win
+Shot 1 — 0.0–18.0 s — THE YEARS GO BY · Aoy, Win
 THE BACKGROUND IN SHOT 1 IS @Image7.
 Picture, in this order:
 - 1. 0.0–0.15 s: Aoy walks toward the camera, facing the lens, seen from her knees up.
@@ -40,23 +40,17 @@ Picture, in this order:
 - 3. 6.35–11.55 s: Aoy says her second line to the lens, walking on.
   - Aoy, to the camera: "จากสี่สิบห้าถึงหกสิบ เหลือแค่ร้อยแปดสิบเดือน และมันจะผ่านไปเร็วกว่าที่พี่คิดค่ะ"
   - Aoy, emotion: 语速平稳，略带认真.
-  - From 9.6 s, when she says "ผ่านไปเร็วกว่าที่พี่คิด": Win at 50 comes in from the right side of the frame and walks across the corridor between the camera and Aoy, reading a document in one hand with his phone pressed to his ear in the other, stressed by both, and goes out of the left side of the frame by 12.0 s, toward the office door. At 50 the grey at his temples is thicker and the lines on his face are deeper. He wears the dark grey suit of @Image6.
+  - From 6.4 s, when she says "จากสี่สิบห้าถึงหกสิบ": Win at 50 comes in from the right side of the frame and walks across the corridor between the camera and Aoy, reading a document in one hand with his phone pressed to his ear in the other, stressed by both, and goes out of the left side of the frame by 8.8 s, toward the office door. At 50 the grey at his temples is thicker and the lines on his face are deeper. He wears the dark grey suit of @Image6.
   - Win at 50, emotion: 焦虑紧绷.
-- 4. 11.8–16.4 s: Aoy says her third line to the lens, walking on.
+  - From 9.6 s, when she says "และมันจะผ่านไปเร็วกว่าที่พี่คิด": Win at 60 comes out through the glass door of the office on the left of the frame and walks across the corridor between the camera and Aoy, a few steps in front of her, looking at his phone, then stops near the walnut wall on the right of the frame by 11.0 s, still in the frame, delighted by good news on his phone and paying no attention to Aoy. At 60 his hair is grey all over his head and his face is older, with deep lines. He wears a light grey suit, the same cut as @Image6.
+  - Win at 60, emotion: 喜出望外.
+- 4. 11.55–11.8 s: In the short pause after her second line, Aoy walks past Win: she glances at him for a moment, then looks back at the lens. Win keeps his eyes on his phone the whole time. From then on he is behind her, on the right of the frame, still smiling at his phone.
+- 5. 11.8–16.4 s: Aoy says her third line to the lens, walking on.
   - Aoy, to the camera: "งานวิจัยพบว่ายิ่งอายุมาก คนเรายิ่งรู้สึกว่าสิบปีที่ผ่านมาหายไปเร็ว"
   - Aoy, emotion: 平实叙述，清晰稳重.
-- 5. 16.7–22.15 s: Aoy says her fourth line to the lens, walking on.
-  - Aoy, to the camera: "พอมองย้อนกลับไป สิ่งที่คนเสียดาย สามในสี่คือเรื่องที่ไม่ได้ลงมือทำค่ะ"
-  - Aoy, emotion: 轻声感慨，真诚自然.
-  - From 16.7 s, when she says "พอมองย้อนกลับไป": Win at 60 comes out through the glass door of the office on the left of the frame and walks across the corridor between the camera and Aoy, a few steps in front of her, looking at his phone, then stops near the walnut wall on the right of the frame, still in the frame, delighted by good news on his phone and paying no attention to Aoy. At 60 his hair is grey all over his head and his face is older, with deep lines. He wears a light grey suit, the same cut as @Image6.
-  - Win at 60, emotion: 喜出望外.
-  - Around 19.3 s, in the short pause before "สามในสี่", Aoy walks past him: she glances at him for a moment, then looks back at the lens and goes on talking. Win keeps his eyes on his phone the whole time. From then on he is behind her, on the right of the frame, still smiling at his phone.
-- 6. 22.44–24.94 s: Aoy says her last line to the lens, walking on.
-  - Aoy, to the camera: "เช่นการวางแผนอนาคตที่ผัดมาเรื่อยๆ"
-  - Aoy, emotion: 温柔恳切.
-  - From 22.5 s, behind Aoy, Win's heart gives out: his smile goes, he presses a hand to his chest and collapses onto the marble floor, where he lies still by 24.9 s. Aoy walks on, facing the lens.
+  - From 15.0 s, when she says "สิบปีที่ผ่านมาหายไปเร็ว", behind Aoy, Win's heart gives out: his smile goes, he presses a hand to his chest and collapses onto the marble floor, where he lies still by 16.6 s. Aoy walks on, facing the lens.
   - Win at 60, emotion: 痛苦.
-- 7. 24.94–26.0 s: Aoy walks on toward the camera, facing the lens; behind her, Win lies on the floor by the walnut wall.
+- 6. 16.4–18.0 s: Aoy walks on toward the camera, facing the lens; behind her, Win lies on the floor by the walnut wall.
 Camera: one continuous shot, eye level, moving backward ahead of Aoy at her walking pace, looking down the corridor of @Image7; Aoy from her knees up to her full length the whole time.
 
 THE LAST FRAME
@@ -66,8 +60,6 @@ DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, AOY, to the camera: "ผู้ชายสี่สิบกว่า ช่วงที่งานกำลังไปได้ดี พี่อาจลืมไปว่าเวลาถึงเกษียณเหลือไม่มากแล้วนะคะ"
 2. Shot 1, @Audio1, AOY, to the camera: "จากสี่สิบห้าถึงหกสิบ เหลือแค่ร้อยแปดสิบเดือน และมันจะผ่านไปเร็วกว่าที่พี่คิดค่ะ"
 3. Shot 1, @Audio1, AOY, to the camera: "งานวิจัยพบว่ายิ่งอายุมาก คนเรายิ่งรู้สึกว่าสิบปีที่ผ่านมาหายไปเร็ว"
-4. Shot 1, @Audio1, AOY, to the camera: "พอมองย้อนกลับไป สิ่งที่คนเสียดาย สามในสี่คือเรื่องที่ไม่ได้ลงมือทำค่ะ"
-5. Shot 1, @Audio1, AOY, to the camera: "เช่นการวางแผนอนาคตที่ผัดมาเรื่อยๆ"
 
 ---
 
@@ -78,8 +70,6 @@ DIALOGUE, IN THIS ORDER
 | `语气温和，自然提醒` | น้ำเสียงนุ่มนวล เตือนสติอย่างเป็นธรรมชาติ | แท็กเสียง Gemini ที่ user ส่ง 2026-12-12 (ประโยค 0.15–6.05) |
 | `语速平稳，略带认真` | จังหวะสม่ำเสมอ จริงจังเล็กน้อย | แท็กเสียง Gemini ที่ user ส่ง (6.35–11.55) |
 | `平实叙述，清晰稳重` | เล่าเรียบง่าย ชัดเจน สุขุม | แท็กเสียง Gemini ที่ user ส่ง (11.8–16.4) |
-| `轻声感慨，真诚自然` | รำพึงเบาๆ จริงใจ เป็นธรรมชาติ | แท็กเสียง Gemini ที่ user ส่ง (16.7–22.15) |
-| `温柔恳切` | อ่อนโยน จริงใจ | ย่อจากแท็กเสียง Gemini ที่ user ส่ง `温柔恳切，轻声请求` (22.5–30.65) · ตัด 轻声请求 เพราะท่อนนี้ยังไม่ใช่ท่อนขอร้อง |
 | `干劲十足` | ไฟแรง กระตือรือร้น (วิน 40) | เราเสนอ จากบท "ช่วงที่งานกำลังไปได้ดี" + user "หอบแฟ้มงานผ่านไป" |
 | `焦虑紧绷` | กังวล ตึงเครียด (วิน 50) | user 2026-12-12 *"ท่าทางเครียดกับเอกสารในมือและคุยมือถือ"* |
 | `喜出望外` | ดีใจเกินคาด (วิน 60 เห็นข่าวดีในมือถือ) | user 2026-12-12 *"วิน60 ตอนแรกดีใจกับข่าวดีที่เห็นข่าวในมือถือ (ไม่สนใจอลิซ)"* |
@@ -102,3 +92,5 @@ DIALOGUE, IN THIS ORDER
 - v1c · user *"วิน60 ตัดหน้าแต่ไม่ออกเฟรม ยืนดีใจอยู่ตอนอลิซเดินผ่านมา อลิซมองหน่อยนึง แต่วิน 60 ไม่สนใจเธอ"* → 16.7 วิ วิน 60 ออกจากประตูกระจกซ้ายเฟรม เดินตัดหน้าอลิซ ดูมือถือ แล้วหยุดข้างผนังไม้ขวาเฟรม (ไม่ออกเฟรม) · ~19.3 วิ (ช่องเงียบ 19.24–19.43 ก่อน "สามในสี่") อลิซเดินผ่าน เหลือบมองเขาแวบเดียวแล้วกลับมามองกล้อง · วินไม่เงยจากมือถือ · หลังจากนั้นวินอยู่ข้างหลังอลิซ ขวาเฟรม · ล้มข้างผนังไม้ · เฟรมสุดท้ายวินนอนขวาเฟรม
 - ด่านยกเว้น: A4 "she glances at him for a moment" = user สั่ง *"อลิซมองหน่อยนึง"*
   - A8 "does not look up" → เขียนใหม่ "keeps his eyes on his phone the whole time"
+- v2 · user *""พอมองย้อนกลับไป" น่าจะอยู่หัวของ B มากกว่ามั้ย? ทั้ง 3 วัยที่เดิมตัดหน้าต้องอยู่ใน A"* → จุดตัด A/B ย้ายจาก 25.0 เป็น 16.55 วิ (ช่องเงียบ 16.4–16.64 ก่อน "พอมองย้อนกลับไป") · ตัดเสียงใหม่ `DRV_M40-02_A.wav` 0–16.55 · คลิป A 26 → 18 วิ
+  - วิน 40 เดิม (1.4–4.0) · วิน 50 ย้ายมา 6.4–8.8 ตอน "จากสี่สิบห้าถึงหกสิบ" · วิน 60 เข้า 9.6 ตอน "ผ่านไปเร็วกว่าที่พี่คิด" หยุดขวาเฟรม 11.0 · อลิซเดินผ่าน+เหลือบมองในช่องเงียบ 11.55–11.8 · หัวใจวาย 15.0 ตอน "สิบปีที่ผ่านมาหายไปเร็ว" นอนนิ่ง 16.6 · ท่อน "พอมองย้อนกลับไป…" และ "เช่นการวางแผน…" ย้ายไป B
