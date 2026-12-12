@@ -47,13 +47,13 @@ Picture, in this order:
 - 5. 11.8–16.4 s: Aoy says her third line to the lens, walking on.
   - Aoy, to the camera: "งานวิจัยพบว่ายิ่งอายุมาก คนเรายิ่งรู้สึกว่าสิบปีที่ผ่านมาหายไปเร็ว"
   - Aoy, emotion: 平实叙述，清晰稳重.
-  - From 13.5 s, behind Aoy, Win hears on the phone that all the money he invested is gone: he lowers the phone, his legs give way, and he sinks down to sit on the marble floor against the walnut wall, where he cries quietly by 16.4 s. Aoy walks on, facing the lens.
-  - Win at 60, emotion: 默默流泪.
-- 6. 16.4–18.0 s: Aoy walks on toward the camera, facing the lens; behind her, Win sits on the floor against the walnut wall, crying quietly.
+  - From 13.5 s, behind Aoy, Win hears on the phone that all the money he invested is gone: he lowers the phone, his legs give way, and he sinks down to sit on the marble floor against the walnut wall by 16.4 s, his face sad, his eyes dry. Aoy walks on, facing the lens.
+  - Win at 60, emotion: 黯然神伤.
+- 6. 16.4–18.0 s: Aoy walks on toward the camera, facing the lens; behind her, Win sits on the floor against the walnut wall, still, with a sad face.
 Camera: one continuous shot, eye level, moving backward ahead of Aoy at her walking pace, looking down the corridor of @Image7; Aoy from her knees up to her full length the whole time.
 
 THE LAST FRAME
-The corridor of @Image7, the glass wall of the office on the left of the frame: Aoy walking toward the camera in the middle of the corridor, seen from her knees up, facing the lens; behind her, on the right of the frame, Win at 60 sitting on the marble floor against the walnut wall.
+The corridor of @Image7, the glass wall of the office on the left of the frame: Aoy walking toward the camera in the middle of the corridor, seen from her knees up, facing the lens; behind her, on the right of the frame, Win at 60 sitting on the marble floor against the walnut wall, his face sad.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, AOY, to the camera: "ผู้ชายสี่สิบกว่า ช่วงที่งานกำลังไปได้ดี พี่อาจลืมไปว่าเวลาถึงเกษียณเหลือไม่มากแล้วนะคะ"
@@ -71,7 +71,7 @@ DIALOGUE, IN THIS ORDER
 | `平实叙述，清晰稳重` | เล่าเรียบง่าย ชัดเจน สุขุม | แท็กเสียง Gemini ที่ user ส่ง (11.8–16.4) |
 | `坚定` | แน่วแน่ มุ่งมั่น (วิน 40 รับคำสั่ง) | user 2026-12-12 *"คนแรกเหมือนได้รับคำสั่ง พยักหน้ารับอย่างมุ่งมั่น"* |
 | `压抑焦虑` | เครียด กลั้นไว้ (วิน 50 โดนต่อว่า) | user *"คนสองโดนต่อว่ามา สีหน้าเครียด"* |
-| `默默流泪` | ร้องไห้เงียบๆ (วิน 60) | user *"ทรุดนั่งลงกะพื้น ร้องไห้ อย่าแอคเว่อนะ"* |
+| `黯然神伤` | เศร้าหมอง ซึมลงเงียบๆ (วิน 60 · ไม่มีน้ำตา) | user *"ร้องไห้ไม่เอาน้ำตานะ แค่หน้าเศร้าพอ"* |
 
 ก๊อปจาก `M40-01_solution_prompt.md`
 
@@ -98,4 +98,5 @@ DIALOGUE, IN THIS ORDER
   - ข่าวร้ายเราเลือก "เงินที่ลงทุนไว้หมด" (ตัวเลือกของ user · เข้ากับบทเรื่องวางแผนอนาคต) · ไม่มีตัวหนังสือบนจอมือถือ
   - ⭐ ต่อยอด: วิน 40 กับ 50 คุยจบแล้วเดินเข้าประตูกระจกออฟฟิศ (ข้างหลังอลิซ) กันวินหลายวัยค้างอยู่ในเฟรมพร้อมกัน
   - คงไว้จาก v1c: อลิซเหลือบมองวิน 60 แวบเดียวตอนเดินผ่าน (user *"อลิซมองหน่อยนึง"*)
-- ด่านยกเว้น: A23 tears/cries = user สั่ง *"ร้องไห้"* · เขียนเป็น "cries quietly" ตาม *"อย่าแอคเว่อนะ"*
+- v3b · user *"ร้องไห้ไม่เอาน้ำตานะ แค่หน้าเศร้าพอ"* → ตัด "cries quietly" / "crying quietly" ออก · วิน 60 ทรุดนั่ง "his face sad, his eyes dry" · ฉากท้าย+เฟรมสุดท้าย "with a sad face" · แท็ก 默默流泪 → 黯然神伤 · เลิกใช้ด่านยกเว้น A23 (ไม่มีคำร้องไห้แล้ว)
+- ด่านยกเว้น: A23 "sad" / "with a sad face" = user สั่ง *"แค่หน้าเศร้าพอ"* · แท็ก 黯然神伤 อยู่ในตาราง
