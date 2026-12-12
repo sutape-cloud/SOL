@@ -145,3 +145,4 @@ Each person 100% matches their own reference for the face, the hair, the body an
 - v10b ราคา 4.0 (quote 2e049ac1 · key sb04-30-still-v10b-seedream · หมดอายุ 04:05Z) · รอ "ยิง"
 - v10b ยิง · 4.0 แต้ม · run a84b92e3 · asset 9f3e9143 · `EP04/refs/SB04-30_still_v10b.png`
 - v10b user "ถ้าครอปรูปนี้เอาประตูที่ผิดออกไป แล้วใช้เป็นเรฟ เจน บ็อกต่อไปเลยจะได้มั้ย? หน้าอลิซก็ยังเพี้ยนนะ ถมหน้า?" → ครอปตัดซ้าย (x≥894) `refs/SB04-30_still_v10b_crop.jpg` 1921×1584 · ถมหน้าอลิซสีฟ้า `refs/SB04-30_still_v10b_crop_mask.jpg`
+- user เลือกภาพ `refs/SB04-30_pose_redface_user.jpg` (1400×788 · 16:9 · ครอปตัดประตู + ถมหน้าอลิซสีแดง) เป็นเรฟคลิป SB04-30
