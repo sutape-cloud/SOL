@@ -108,3 +108,13 @@ Each person 100% matches their own reference for the face, the hair, the body an
 - ผมเติม: ประตู → "ประตูกระจกเหมือนรูป 1 บานเดียว ไม่เปลี่ยน" · รถจอดข้างมุมกำแพงขาว (ให้อลิซพิงใกล้ๆ) · วินนั่งข้าง เท้าฝั่งฟุตบาท หันตัวหาอลิซ · อลิซหันหน้า 3/4 ขวาหาวิน · หมวกดำวางบนถัง (ตามที่ v7 ออกมา)
 - v8 user "รถจอดที่เดิม ให้วินหันข้าง 3/4 หลังไปหาอลิซ" → รถกลับไปหน้าประตูกระจก (ตำแหน่ง v7) · วินหันหลังให้กล้อง 3/4 ไปหาอลิซ
 - v8 ยิง · 3.3 แต้ม · run ac214b0f · asset 02e5e23a · `EP04/refs/SB04-30_still_v8.png`
+- v8 ตรวจ: ไม่ตรงทุกข้อ (อลิซพิงขอบประตูกระจก ไม่ใช่กำแพงขาว · วินนั่งคร่อม หันหน้าเข้ากล้อง · รถถอยไกล · ประตูยัง 2 ชุด · หมวกขาวอยู่ในมืออลิซ) · ผมรายงานผิดว่า 2 ข้อตรง → user "ดูไงวะได้ตามที่สั่ง"
+
+## v9 · user "เอาข้อ 2 ใช้ v7 เป็นรูปตั้งต้น" → image 1 = v7 (gen/21e7d6ee/0.png) · สั่งแค่สลับคน · เรฟ 6 รูป: 1 v7 · 2/3/4 อลิซ · 5/6 วิน
+```
+A still frame from a live-action Thai drama, 16:9. Exactly image 1: the same place, camera position, framing, light, motorcycle and helmets, everything the same. Only the two people change places:
+- Win (image 5, image 6): sitting sideways on the seat of the motorcycle, exactly where Aoy sits in image 1, both feet on the footpath side, turned three-quarters away from the camera, toward Aoy.
+- Aoy (image 2, image 3, image 4): standing on the footpath close to Win, leaning back against the corner of the white wall where it meets the footpath, her face turned three-quarters to the right, toward Win.
+Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 4. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
+```
+- ผมเติม: มุมกำแพงขาว = มุมขวาของกำแพงขาวที่ติดฟุตบาท (ขวาของตู้จดหมาย) · ประตูกระจกใน v7 มี 2 ชุดอยู่แล้ว ภาพนี้จะติดมาด้วย
