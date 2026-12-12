@@ -1,0 +1,73 @@
+GLOBAL STYLE
+Live-action short video, vertical 9:16. Real people, a real place, natural skin. One continuous shot, 8 seconds, at real-time speed. A beautiful, polished film look: the soft natural light of @Image7, gentle depth of field, a smooth gliding camera.
+All the acting is natural and real, at the size of real life: small and natural. When Aoy speaks, she speaks the way Thai people speak in everyday life: plain and natural, her lips moving small and soft; she seldom pushes her lips forward or rounds them. Whenever Aoy smiles, it is a closed-lip smile. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct. The camera keeps one fixed focal length.
+
+LIP SYNC
+One voice file, @Audio1, played exactly once from 0.0 s: Aoy's voice only. Aoy's lips are synced to it; Win's lips stay closed. Otherwise only the real sound of a busy office: keyboards, low voices behind the glass, footsteps on the marble floor.
+
+BEFORE THIS VIDEO
+All of this has already happened before the first frame. It is a working day in a smart office. Aoy has come round the corner at the far end of the corridor of @Image7 and is walking toward the camera.
+
+SCENE
+Aoy tells the men in their forties who are watching to start planning their life today, and this time Win does it: he leaves the office and walks beside her, at ease, instead of rushing past.
+
+ACTIVE REFERENCES
+@Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today.
+@Image2 — HER FACE FROM THREE-QUARTER VIEW. 100% matches the reference for her face.
+@Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES ONLY FROM @Image1 AND @Image2.
+@Image4 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image6 is the authority for what he is wearing today.
+@Image5 — HIS FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for his face.
+@Image6 — HIS FULL BODY. 100% matches the reference for his clothes.
+@Image4 and @Image5 carry his face only, and his clothes come from @Image6.
+@Image7 — THE OFFICE CORRIDOR. THE GLASS WALL OF THE OPEN-PLAN OFFICE, THE WALNUT WALL, THE MARBLE FLOOR AND THE TURN AT THE FAR END. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE AND THE LIGHT AND IS THE BACKGROUND FOR THE WHOLE VIDEO. IT IS A WIDE PICTURE; THE VIDEO IS VERTICAL, LOOKING DOWN THE SAME CORRIDOR TOWARD THE FAR END.
+@Audio1 — AOY'S VOICE.
+
+WHERE EVERYONE IS
+Aoy walks down the middle of the corridor of @Image7 toward the camera. The camera moves backward ahead of her at her walking pace, at eye level, looking down the corridor, so the glass wall of the office is on the left of the frame and the walnut wall is on the right; behind the glass, people work at their desks. Aoy stays a little way from the camera the whole time, from her knees up to her full length in the frame.
+
+SHOT-BY-SHOT
+Shot 1 — 0.0–8.0 s — START TODAY · Aoy, Win
+THE BACKGROUND IN SHOT 1 IS @Image7.
+Picture, in this order:
+- 1. 0.0–0.14 s: Aoy walks toward the camera, facing the lens, seen from her knees up.
+  - Aoy, emotion: 温柔恳切.
+- 2. 0.14–2.98 s: Aoy says the first part of her line to the lens, walking on. Meanwhile Win comes out through the glass door of the office on the left of the frame, unhurried, and falls into step beside her, on the left of the frame, by 1.5 s; from then on they walk toward the camera side by side, Win on the left of the frame and Aoy on the right.
+  - Aoy, to the camera: "เรื่องที่พี่คิดว่าเอาไว้ก่อน เพราะมันอีกนานแสนนาน"
+  - Aoy, emotion: 温柔恳切.
+  - Win, emotion: 轻松.
+- 3. 3.16–5.68 s: Aoy says the end of her line to the lens, walking beside Win.
+  - Aoy, to the camera: "ต้องเริ่มวางแผนวันนี้เลยนะคะ หนูขอ"
+  - Aoy, emotion: 温柔恳切，轻声请求.
+- 4. 5.68–8.0 s: Once Aoy has said "หนูขอ", she and Win turn to each other and smile, walking on side by side.
+  - Aoy, emotion: 温柔微笑.
+  - Win, emotion: 微笑.
+Camera: one continuous shot, eye level, moving backward ahead of them at their walking pace, looking down the corridor of @Image7; from 1.5 s a two-shot of Win and Aoy from their knees up to their full length.
+
+THE LAST FRAME
+The corridor of @Image7: Win on the left of the frame and Aoy on the right, walking toward the camera side by side, seen from their knees up, smiling at each other.
+
+DIALOGUE, IN THIS ORDER
+1. Shot 1, @Audio1, AOY, to the camera: "เรื่องที่พี่คิดว่าเอาไว้ก่อน เพราะมันอีกนานแสนนาน ต้องเริ่มวางแผนวันนี้เลยนะคะ หนูขอ"
+
+---
+
+## แท็กจีน — แปลไทย — ที่มา
+
+| แท็ก | แปลไทย | ที่มา |
+|---|---|---|
+| `温柔恳切` | อ่อนโยน จริงใจ | ย่อจากแท็กเสียง Gemini ที่ user ส่ง `温柔恳切，轻声请求` (22.5–30.65) |
+| `温柔恳切，轻声请求` | อ่อนโยนจริงใจ เอ่ยขอร้องเสียงนุ่ม | แท็กเสียง Gemini ที่ user ส่ง 2026-12-12 |
+| `轻松` | สบายๆ ผ่อนคลาย (วิน) | เราเสนอ · ตรงข้ามกับวิน 3 วัยที่รีบ/เครียด/เหนื่อยในวิดีโอ A |
+| `温柔微笑` | ยิ้มอย่างอ่อนโยน (อลิซ) | user 2026-12-12 *"อลิซพูดจบแล้วหันไปยิ้มกัน"* |
+| `微笑` | ยิ้ม (วิน) | user *"หันไปยิ้มกัน"* |
+
+ก๊อปจาก `M40-02_A_prompt.md`
+
+## CHANGE LOG
+- v1 · คลิป 2/12 · วิดีโอ B (ทางออก หลังกรอภาพถอยหลังในตัดต่อ) · ก๊อปจาก `M40-02_A_prompt.md` · เริ่มที่จุดเดียวกับเฟรมแรกของวิดีโอ A (ทางเดิน H01 อลิซเดินเข้าหากล้อง)
+- บรีฟ user: *"ภาพย้อนกลับไปเริ่มใหม่ อลิซพูดต่อ แต่คราวนี้วินในชุดส้มเดินมาเคียงคู่ อลิซพูดจบแล้วหันไปยิ้มกัน"* · ชุดส้ม = `WIN_orangejkt_FS_user` (Mix Stage `0efee61e`)
+- เสียง `refs/DRV_M40-02_B.wav` = `EP02_aliz_หนูขอ.wav` 25.0–30.73 วิ (5.73 วิ) · ช่วงพูด 0.16–1.50 · 1.63–2.99 · 3.18–5.68
+- ความยาว 8 วิ = พูดจบ 5.68 + หันยิ้มกันราว 2 วิ
+- ⭐ ต่อยอด: วินเดินออกมาจากประตูกระจกออฟฟิศ (ที่เดียวกับวิน 40 ในวิดีโอ A) แต่ครั้งนี้ไม่รีบ แล้วเดินเคียงอลิซ · วินซ้ายเฟรม อลิซขวาเฟรม (เข้ามาจากฝั่งออฟฟิศ ไม่ต้องตัดหน้าอลิซ)
+- ด่านยกเว้น: A1 "her lips moving small and soft; she seldom pushes her lips forward or rounds them" = PROMPT_RULES ข้อ 22
+- ด่านยกเว้น: A20 วินซ้ายเฟรม อลิซขวาเฟรม · อลิซเข่าขึ้นไปถึงเต็มตัว = user *"อลิซต้องอย่าใกล้กล้อง ประมาณ เข่า หรือ FS"*
