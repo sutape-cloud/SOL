@@ -119,3 +119,16 @@ Each person 100% matches their own reference for the face, the hair, the body an
 ```
 - ผมเติม: มุมกำแพงขาว = มุมขวาของกำแพงขาวที่ติดฟุตบาท (ขวาของตู้จดหมาย) · ประตูกระจกใน v7 มี 2 ชุดอยู่แล้ว ภาพนี้จะติดมาด้วย
 - v9 ยิง · 3.3 แต้ม · run 8dae0050 · asset b64f4bc7 · `EP04/refs/SB04-30_still_v9.png`
+- v9 ตรวจ: วินหันข้างเต็ม (ไม่ใช่หลัง 3/4) · อลิซยืนหน้าตู้จดหมาย ไม่ได้พิงมุมกำแพง · ประตู 2 ชุด (ติดจาก v7)
+
+## v10 · user ส่งรูประบายแดง `refs/SB04-30_pose_masked_user.jpg` *"ใช้รูปนี้เจนอีกที ได้มั้ย? เอาเป็นเรฟpose"*
+รูป: อลิซนั่งพิงเบาะรถด้านข้าง ขาลงฝั่งฟุตบาท · วินยืนฝั่งถนน ข้างหัวรถ หันหลัง 3/4 ให้กล้อง หันหาอลิซ · หมวกขาวแขวนแฮนด์ หมวกดำบนถัง · แท่งแดงใหญ่ปิดช่วงประตูกระจก + แดงปิดหน้า/ตัว
+image 1 = v7 (ฉาก/แสง) · image 2 = รูปโพส user (ยังไม่อัป) · 3/4/5 อลิซ · 6/7 วิน
+```
+A still frame from a live-action Thai drama, 16:9. The place, the camera position, the framing and the orange-pink dusk light of image 1.
+Image 2 is the pose reference: the motorcycle, the two helmets and the two people are placed and posed exactly as in image 2. The red patches in image 2 are only masks; the faces, the clothes and the place come from the other references.
+- Aoy (image 3, image 4, image 5): half-sitting sideways on the seat of the motorcycle, leaning back on it, both legs on the footpath side, looking at Win, exactly as the woman in image 2.
+- Win (image 6, image 7): standing on the road beside the front of the motorcycle, turned three-quarters away from the camera, toward Aoy, exactly as the man in image 2.
+Aoy's glossy white open-face helmet with a chrome rim hangs on the handlebar, and Win's matte black open-face helmet with a clear visor rests on the fuel tank, as in image 2.
+Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 5. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
+```
