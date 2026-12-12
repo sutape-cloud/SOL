@@ -8,7 +8,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image4 / 5 | `2aec936c` / `b0b68bd1` | วิน หน้า / เต็มตัวแจ็คเก็ตเขียว |
 | @Image6 | `f03072d5` | user `refs/SB04-31_frame_101.jpg` · MCU อลิซ ผ่านไหล่วิน |
 | @Image7 | `061680af` | user `refs/SB04-31_frame_102.jpg` · MCU วิน ผ่านไหล่อลิซ |
-| @Audio1 | (อัปใหม่) | user `SB04-31b_audio1_yaphut_user.wav` 6.31 วิ · อลิซ 0.08–3.30 · เงียบ 0.73 · วิน 4.03–4.38 · เงียบ 0.58 · อลิซ "คะ" 4.96–6.31 (ผมวัด −45 dB) |
+| @Audio1 | `dd5377c3` | `SB04-31b_audio1_yaphut_8s.wav` 8.00 วิ (ต้นฉบับ user `SB04-31b_audio1_yaphut_user.wav` 6.31 วิ + เงียบท้าย 1.69) · อลิซ 0.08–3.30 · เงียบ 0.73 · วิน 4.03–4.38 · เงียบ 0.58 · อลิซ "คะ" 4.96–6.31 (ผมวัด −45 dB) |
 
 ## PROMPT
 ```
@@ -16,7 +16,7 @@ GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. Three shots, 8 seconds, at real-time speed. Every reaction is small, real, at the size of real life. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street, a little distant traffic.
+One voice file, 8 seconds long, the same length as the video. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length, to the end of the video. After Aoy's last word, the rest of @Audio1 is silence: that silence is her waiting. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street, a little distant traffic.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of Aoy's dorm at dusk, Aoy sits on the seat of Win's parked motorcycle and Win stands beside it. She believes Win is a motorcycle-taxi rider; in truth he is something else, and she has misunderstood this all along. He has just told her that once she starts at W-Group tomorrow, she may not want to ride this motorcycle any more.
@@ -76,3 +76,5 @@ DIALOGUE, IN THIS ORDER
 - เวลาคัท (ผมตั้งจากช่วงเสียง): อลิซ 0.08–3.30 → ตัด 3.4 · วิน 4.03–4.38 → ตัด 4.8 · อลิซ 4.96–6.31 → รอถึง 8.0
 - ด่านยกเว้น: A16 บรรทัดเรฟอลิซ/วินเดิม (SB04-28c/30/31) · A20 ผ่านไหล่ = คำ user
 - user "เทคที่แล้ว อลิซ รอ ด้วยรอยยิ้ม ซึ่งไม่น่าใช่" + "ใช้อธิบายว่า เธอสังเกตได้ว่าเขากำลังจะบอกอะไรบางอย่าง และเรียกชื่อเธอ (ครั้งแรกในเรื่อง) จึงรอฟังอย่างใจจดใจจ่อ" → ตัด "full of hope" ทุกที่ · แท็ก 满怀期待 → 专注倾听
+- user "เติมเงียบท้ายไฟล์ให้ยาว 8 วิ แล้วขอราคามา" → ทำ `SB04-31b_audio1_yaphut_8s.wav` (apad) · LIP SYNC เติม "8 seconds long, the same length as the video … that silence is her waiting" (ผมเติม)
+- อัปเสียง 8 วิ → asset 369edfec · Mix Stage `dd5377c3` · roles 8 ตัว (รูปเดิม 7 + เสียงใหม่) · quote V1 = 71.0 pts · quote_id 354d0160 · key sb04-31b-v1-q1-20261212 · หมดอายุ 18:15Z · รอ "ยิง"
