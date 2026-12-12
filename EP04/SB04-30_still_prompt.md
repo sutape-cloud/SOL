@@ -143,3 +143,4 @@ The motorcycle 100% matches image 8. Aoy's glossy white open-face helmet with a 
 Each person 100% matches their own reference for the face, the hair, the body and the clothes; Aoy's opaque jet-black tights exactly as in image 5. Real people, natural skin, natural light. Every person has two arms and two legs, natural and correct.
 ```
 - v10b ราคา 4.0 (quote 2e049ac1 · key sb04-30-still-v10b-seedream · หมดอายุ 04:05Z) · รอ "ยิง"
+- v10b ยิง · 4.0 แต้ม · run a84b92e3 · asset 9f3e9143 · `EP04/refs/SB04-30_still_v10b.png`
