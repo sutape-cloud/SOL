@@ -109,3 +109,4 @@ DIALOGUE, IN THIS ORDER
 - user "ผ่าน ขอราคามา" (v1 ตัวเพิ่มเสียง 2) → เสียง 2 asset 51b6fb48 → Mix Stage 34fa9476 · roles @Image1–9 + @Audio1 + @Audio2 · quote e94166a7 = 186.3 pts · 21 วิ · key sb04-30-v1-q2-20261212 (หมดอายุ 04:36Z) · รอ "ยิง"
 - ยิง V1 · run 04ec0d67 · 186.3 แต้ม
 - V1 เสร็จ → EP04/SB04-30_V1.mp4 (21.06 วิ · asset b7d65e5c · insert a718826d)
+- V1 **ผ่าน** (user: "ผ่านแล้ว ใช้ภาพ flashback ตอนนั้นมาทับเอา") · บทเรียน: วินคัท 2 ออกมาตุ้งติ้ง (ผมเขียน "imitating the stranger" + 语气模仿) · user "ต่อไปคงต้องกรองแอคติ้งในแท็กจีนว่าอย่าเว่อ"
