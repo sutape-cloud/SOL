@@ -22,7 +22,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of Aoy's dorm at dusk, Aoy sits on the seat of Win's parked motorcycle and Win stands beside it. She has just asked him whether he remembers when she asked him to be her own personal rider. She believes Win is a motorcycle-taxi rider; in truth he is something else, and she has misunderstood this all along.
 
 SCENE
-Win remembers his promise: to make it a long-term thing. Aoy says yes, she is still waiting for his answer. Win suggests just tomorrow for now: once she starts at W-Group, she may not want to ride this motorcycle any more. Aoy tells him, earnest, to take that back: to her he is much more than a rider. Win goes quiet, deciding whether to tell her now the truth about who he really is, which she has misunderstood all along. He says her name. She answers softly.
+Win remembers his promise: to make it a long-term thing. Aoy says yes, she is still waiting for his answer. Win suggests just tomorrow for now: once she starts at W-Group, she may not want to ride this motorcycle any more. Aoy tells him, earnest, to take that back: to her he is much more than a rider. Win goes quiet, deciding whether to tell her now the truth about who he really is, which she has misunderstood all along. He says her name. She answers softly and waits, full of hope.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -73,12 +73,12 @@ A close-up of Win; the camera pushes in on him slowly.
 
 Shot 8 — 18.7–21.0 s — CLOSE-UP · Aoy
 A close-up of Aoy.
-- 8. Aoy answers softly, listening.
+- 8. Aoy answers softly, then waits for what he will say, full of hope.
   - Aoy: "คะ"
   - Aoy, emotion: 轻声回应，语气温柔.
 
 THE LAST FRAME
-A close-up of Aoy, under the orange and pink dusk light, softly waiting for what he will say.
+A close-up of Aoy, under the orange and pink dusk light, waiting for what he will say, full of hope.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, WIN, to Aoy: "จำได้ครับ ที่เราบอกว่าให้เป็นแบบยาวๆ ไปเลย"
@@ -114,3 +114,4 @@ DIALOGUE, IN THIS ORDER
 - ผมเติม: ความยาว 21 วิ · @Image6/7 เป็นเรฟเฟรม+แสง · BEFORE THIS VIDEO (เล่าคำถามท้าย SB04-30) · "she has misunderstood this all along" · ไม่ใส่เรฟรถ/หมวก (ไม่เห็นในเฟรมผ่านไหล่)
 - ด่านยกเว้น: A1/A4 ไม่มี · A16 บรรทัดเรฟอลิซ/วินเดิม (SB04-28c/30) · A20 ผ่านไหล่ / CU / ซูม = คำ user
 - A8 → เขียนเชิงบวก: "the truth about who he really is, which she has misunderstood all along" (แทน "he is not a motorcycle-taxi rider") · "to her he is much more than a rider"
+- user "อลิซ คะ แล้วรอวินตอบอย่างมีความหวัง" → คัท 8 + SCENE + เฟรมสุดท้าย: "waits for what he will say, full of hope"
