@@ -1,5 +1,5 @@
 # SB04-30 · ซีน 3-14 หน้าหอพัก เย็น · "เรื่องสุดท้าย…" → "เดี๋ยว" · 2 shot → MCU วิน ผ่านไหล่อลิซ → MCU อลิซ
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 15 วิ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 21 วิ
 
 ## REFS
 | ref | Mix Stage | อะไร |
@@ -10,21 +10,22 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image7 | `caed6777` | หมวกขาวอลิซ (แขวนแฮนด์) |
 | @Image8 | `59aa7c25` | มอไซค์วิน |
 | @Image9 | `c1d50858` | user `refs/SB04-30_pose_redface_user.jpg` · ภาพนิ่งคัท 1: ฉาก แสง ตำแหน่ง ท่า · หน้าอลิซถมแดง |
+| @Audio2 | (อัปใหม่) | `SB04-30_audio2_rider_user.wav` 5.58 วิ · อลิซ "ลุง ที่หนูเคยชวนมาเป็นไรเดอร์ประจำตัวอะ จำได้ด้วยมั้ย" (บทจากสคริปต์ 3-14 · ยังไม่ได้ฟัง) |
 | @Audio1 | `752d52c8` | `SB04-30_audio1_lastStory_user.wav` 13.45 วิ · บท 1–5 ครบ (user) · ช่วงเสียง: 0.28–3.16 · 3.56–4.42 · 4.74–6.66 · 7.06–11.96 · 12.22–13.26 (แบ่งบทจากช่วงเงียบ ผมเดา ยังไม่ได้ฟัง) |
 
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. Three shots, 15 seconds, at real-time speed. A light, warm comedy: every reaction is small, real, at the size of real life; nobody overacts. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Three shots, 21 seconds, at real-time speed. A light, warm comedy: every reaction is small, real, at the size of real life; nobody overacts. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street, a little distant traffic.
+Two voice files. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses. @Audio2 starts once Aoy's shy laugh has ended and she has looked up into his eyes, and plays exactly once at its own original speed, word for word. The speed of the speech stays exactly as in @Audio1 and @Audio2 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street, a little distant traffic.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. Win has driven Aoy home on his motorcycle and parked it at the kerb in front of her dorm. Both have taken their helmets off. Aoy has been telling him her news the whole way, and she is still telling it.
 
 SCENE
-In front of Aoy's dorm at dusk, Aoy tells Win the last of her news: today she saw someone in an orange jacket exactly like his. Win asks, "Really?". She remembers the day they met, right here. He imitates, joking, the stranger who appeared that day and said "Siam, quick". Aoy laughs, shy, on her own; Win smiles.
+In front of Aoy's dorm at dusk, Aoy tells Win the last of her news: today she saw someone in an orange jacket exactly like his. Win asks, "Really?". She remembers the day they met, right here. He imitates, joking, the stranger who appeared that day and said "Siam, quick". Aoy laughs, shy, on her own; Win smiles. Then she looks him in the eyes and starts the important question: does he remember when she asked him to be her own personal rider?
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -36,7 +37,8 @@ ACTIVE REFERENCES
 @Image7 — AOY'S WHITE HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. IT HANGS FROM THE HANDLEBAR.
 @Image8 — THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF.
 @Image9 — THE PLACE, THE LIGHT, WHERE EVERYONE IS AND HOW THEY STAND IN SHOT 1. THE RED PATCH OVER AOY'S FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
-@Audio1 — THE VOICES OF THIS VIDEO: AOY, THEN WIN, THEN AOY, THEN WIN, THEN AOY AND HER LAUGH.
+@Audio1 — THE VOICES OF THE FIRST PART: AOY, THEN WIN, THEN AOY, THEN WIN, THEN AOY AND HER LAUGH.
+@Audio2 — AOY'S VOICE: HER LAST LINE, THE IMPORTANT QUESTION.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–7.0 s — TWO-SHOT · Aoy, Win
@@ -57,14 +59,17 @@ Over Aoy's shoulder, her hair and the shoulder of her yellow top soft in the for
   - Win, to Aoy: "ใช่ ใครก็ไม่รู้โผล่มาแล้วบอกว่าไปสยาม ด่วน"
   - Win, emotion from the script: 语气模仿、带点幽默.
 
-Shot 3 — 12.0–15.0 s — MEDIUM CLOSE-UP · Aoy
+Shot 3 — 12.0–21.0 s — MEDIUM CLOSE-UP · Aoy
 Aoy in a medium close-up on the motorcycle seat, looking at the man in front of her, just past the camera.
 - 5. She speaks, then laughs on her own, shy.
   - Aoy: "เดี๋ยว"
   - Aoy, emotion from the script and the director: 忍俊不禁、轻笑、害羞.
+- 6. When her shy laugh has ended, she looks up into the eyes of the man in front of her and asks the important question.
+  - Aoy: "ลุง ที่หนูเคยชวนมาเป็นไรเดอร์ประจำตัวอะ จำได้ด้วยมั้ย"
+  - Aoy, emotion from the script: 语气试探、带点期待.
 
 THE LAST FRAME
-Aoy in a medium close-up on the motorcycle seat, laughing softly, shy, under the orange and pink dusk light.
+Aoy in a medium close-up on the motorcycle seat, looking straight into the eyes of the man in front of her, waiting for his answer, under the orange and pink dusk light.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, AOY, to Win: "เรื่องสุดท้าย วันนี้หนูเห็นคนใส่แจ็คเก็ตสีส้มเหมือนของลุงเป๊ะเลย"
@@ -72,6 +77,7 @@ DIALOGUE, IN THIS ORDER
 3. @Audio1, AOY, to Win: "เลยนึกถึงวันนั้น ที่ตรงนี้เลยใช่มั้ย"
 4. @Audio1, WIN, to Aoy: "ใช่ ใครก็ไม่รู้โผล่มาแล้วบอกว่าไปสยาม ด่วน"
 5. @Audio1, AOY, to Win: "เดี๋ยว", then her short shy laugh.
+6. @Audio2, AOY, to Win: "ลุง ที่หนูเคยชวนมาเป็นไรเดอร์ประจำตัวอะ จำได้ด้วยมั้ย"
 ```
 
 ---
@@ -83,6 +89,7 @@ DIALOGUE, IN THIS ORDER
 | `语气怀念、带笑意` | น้ำเสียงหวนนึกถึงความหลัง ปนรอยยิ้ม | บท 3-14 อลิซ "เลยนึกถึงวันนั้น…" |
 | `语气模仿、带点幽默` | น้ำเสียงเลียนแบบ ติดตลกเล็กน้อย | บท 3-14 วิน "ใช่ ใครก็ไม่รู้…" |
 | `忍俊不禁、轻笑` | กลั้นขำ หัวเราะเบาๆ | บท 3-14 อลิซ "เดี๋ยว" |
+| `语气试探、带点期待` | น้ำเสียงหยั่งเชิง ปนคาดหวัง | บท 3-14 อลิซ "ลุง ที่หนูเคยชวน…" |
 | `忍俊不禁、轻笑、害羞` | กลั้นขำ หัวเราะเบาๆ + เขิน | บท 3-14 อลิซ "เดี๋ยว" + user "พูดแล้วหัวเราะ เขิน" (害羞 = เขิน) |
 
 ก๊อปจาก `SB04-28c_prompt.md`
@@ -95,3 +102,5 @@ DIALOGUE, IN THIS ORDER
 - user "\"วินนิ่งไปครู่หนึ่ง\" วินตอบทันที ไม่ได้นิ่งนานเลยนะ" → ตัด "นิ่งไปนิดหนึ่ง" (จากบท) ออก · วินตอบทันที (SCENE + คัท 1 ข้อ 2)
 - user "วินตอบแบบปกติ ไม่ได้นิ่งไป" → SCENE "Win asks, \"Really?\"" · คัท 1 "Win answers her." (เอา "right away" ออกด้วย ให้เป็นจังหวะปกติ)
 - user "ผ่าน ขอราคามา" → อัป รูป asset 6f71dcdf → Mix Stage c1d50858 · เสียง asset 4a169dfd → Mix Stage 752d52c8 · แนบช็อต + roles @Image1–9 + @Audio1 · quote 06b4f44b = 133.1 pts · 15 วิ · key sb04-30-v1-q1-20261212 (หมดอายุ 04:29Z) · รอ "ยิง"
+- user ส่งเสียงใหม่ `CH3_S11_14_….wav` → `SB04-30_audio2_rider_user.wav` 5.58 วิ · "เพิ่มอีกไลน์ คัทเดิม พอหัวเราะ+เขินจบ อลิซสบตาวินแล้วพูดไลน์ต่อไป เริ่มคำถามสำคัญ จบบ็อก" → @Audio2 แยกไฟล์ · คัท 3 ยาวเป็น 12–21 วิ · รวม 21 วิ · บท 6 + แท็กจากสคริปต์ · เฟรมสุดท้าย = สบตารอคำตอบ · quote 06b4f44b ใช้ไม่ได้แล้ว
+- ผมเติม: คัท 3 เขียน "the man in front of her" แทนชื่อวิน (ด่าน A27) · ความยาว 21 วิ (15 + เสียง 5.6)
