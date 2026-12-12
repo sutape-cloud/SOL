@@ -6,9 +6,9 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 |---|---|---|
 | @Image1 / 2 / 3 | `703403cb` / `be938093` / `d0240777` | อลิซ ชุดเหลือง หน้าตรง / 3/4 / เต็มตัว |
 | @Image4 / 5 | `2aec936c` / `b0b68bd1` | วิน หน้า / เต็มตัวแจ็คเก็ตเขียว |
-| @Image6 | (อัปใหม่) | user `refs/SB04-31_frame_101.jpg` · เฟรมจาก SB04-30 V1: MCU อลิซ ผ่านไหล่วิน |
-| @Image7 | (อัปใหม่) | user `refs/SB04-31_frame_102.jpg` · เฟรมจาก SB04-30 V1: MCU วิน ผ่านไหล่อลิซ |
-| @Audio1 | (อัปใหม่) | `SB04-31_audio1_jumdai_v2_user.wav` 20.37 วิ · 8 บรรทัด (TC จาก Gemini + ผมวัด −45 dB) |
+| @Image6 | `f03072d5` | user `refs/SB04-31_frame_101.jpg` · เฟรมจาก SB04-30 V1: MCU อลิซ ผ่านไหล่วิน |
+| @Image7 | `061680af` | user `refs/SB04-31_frame_102.jpg` · เฟรมจาก SB04-30 V1: MCU วิน ผ่านไหล่อลิซ |
+| @Audio1 | `c83d83d0` | `SB04-31_audio1_jumdai_v2_user.wav` 20.37 วิ · 8 บรรทัด (TC จาก Gemini + ผมวัด −45 dB) |
 
 ## PROMPT
 ```
@@ -115,3 +115,5 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A1/A4 ไม่มี · A16 บรรทัดเรฟอลิซ/วินเดิม (SB04-28c/30) · A20 ผ่านไหล่ / CU / ซูม = คำ user
 - A8 → เขียนเชิงบวก: "the truth about who he really is, which she has misunderstood all along" (แทน "he is not a motorcycle-taxi rider") · "to her he is much more than a rider"
 - user "อลิซ คะ แล้วรอวินตอบอย่างมีความหวัง" → คัท 8 + SCENE + เฟรมสุดท้าย: "waits for what he will say, full of hope"
+- อัปเรฟใหม่ → Mix Stage @Image6 `f03072d5` · @Image7 `061680af` · @Audio1 `c83d83d0` · ตั้ง roles 8 ตัว (รูปก่อน เสียงท้าย)
+- user "ผ่าน ขอราคามา" → quote V1 = 186.3 pts (seedance-2-5 · 21 วิ · 720p · full · insert) · quote_id e88226b9 · key sb04-31-v1-q1-20261212 · หมดอายุ 17:36Z · รอ "ยิง"
