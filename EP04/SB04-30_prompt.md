@@ -59,17 +59,17 @@ Over Aoy's shoulder, her hair and the shoulder of her yellow top soft in the for
   - Win, to Aoy: "ใช่ ใครก็ไม่รู้โผล่มาแล้วบอกว่าไปสยาม ด่วน"
   - Win, emotion from the script: 语气模仿、带点幽默.
 
-Shot 3 — 12.0–21.0 s — MEDIUM CLOSE-UP · Aoy
-Aoy in a medium close-up on the motorcycle seat, looking at the man in front of her, just past the camera.
+Shot 3 — 12.0–21.0 s — MEDIUM CLOSE-UP OVER HIS SHOULDER, SLIGHTLY HIGH ANGLE · Aoy, Win
+Over Win's shoulder, the shoulder of his green jacket soft in the foreground, the camera a little above her eye line: Aoy in a medium close-up on the motorcycle seat, looking up at Win.
 - 5. She speaks, then laughs on her own, shy.
-  - Aoy: "เดี๋ยว"
+  - Aoy, to Win: "เดี๋ยว"
   - Aoy, emotion from the script and the director: 忍俊不禁、轻笑、害羞.
-- 6. When her shy laugh has ended, she looks up into the eyes of the man in front of her and asks the important question.
-  - Aoy: "ลุง ที่หนูเคยชวนมาเป็นไรเดอร์ประจำตัวอะ จำได้ด้วยมั้ย"
+- 6. When her shy laugh has ended, she looks up into Win's eyes and asks the important question.
+  - Aoy, to Win: "ลุง ที่หนูเคยชวนมาเป็นไรเดอร์ประจำตัวอะ จำได้ด้วยมั้ย"
   - Aoy, emotion from the script: 语气试探、带点期待.
 
 THE LAST FRAME
-Aoy in a medium close-up on the motorcycle seat, looking straight into the eyes of the man in front of her, waiting for his answer, under the orange and pink dusk light.
+Over Win's shoulder, from slightly above: Aoy in a medium close-up on the motorcycle seat, looking straight up into Win's eyes, waiting for his answer, under the orange and pink dusk light.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, AOY, to Win: "เรื่องสุดท้าย วันนี้หนูเห็นคนใส่แจ็คเก็ตสีส้มเหมือนของลุงเป๊ะเลย"
@@ -105,3 +105,4 @@ DIALOGUE, IN THIS ORDER
 - user ส่งเสียงใหม่ `CH3_S11_14_….wav` → `SB04-30_audio2_rider_user.wav` 5.58 วิ · "เพิ่มอีกไลน์ คัทเดิม พอหัวเราะ+เขินจบ อลิซสบตาวินแล้วพูดไลน์ต่อไป เริ่มคำถามสำคัญ จบบ็อก" → @Audio2 แยกไฟล์ · คัท 3 ยาวเป็น 12–21 วิ · รวม 21 วิ · บท 6 + แท็กจากสคริปต์ · เฟรมสุดท้าย = สบตารอคำตอบ · quote 06b4f44b ใช้ไม่ได้แล้ว
 - ผมเติม: คัท 3 เขียน "the man in front of her" แทนชื่อวิน (ด่าน A27) · ความยาว 21 วิ (15 + เสียง 5.6)
 - ด่านยกเว้น: A1 + A4 "looks up into the eyes" = คำ user "สบตาวิน"
+- user "หรือ คัท 3 ผ่านไหล่วิน? กล้องมุมสูงนิดๆ" → คัท 3 = MCU อลิซ ผ่านไหล่วิน มุมสูงนิดๆ · วินอยู่ในเฟรม (ไหล่) เลยเอ่ยชื่อวินได้ · บท 5/6 + เฟรมสุดท้ายเปลี่ยนเป็น "Win"
