@@ -50,7 +50,7 @@ Picture, in this order:
   - Aoy, emotion: 轻声感慨，真诚自然.
   - From 16.7 s, when she says "พอมองย้อนกลับไป": Win at 60 comes out through the glass door of the office on the left of the frame and walks across the corridor between the camera and Aoy, a few steps in front of her, looking at his phone, then stops near the walnut wall on the right of the frame, still in the frame, delighted by good news on his phone and paying no attention to Aoy. At 60 his hair is grey all over his head and his face is older, with deep lines. He wears a light grey suit, the same cut as @Image6.
   - Win at 60, emotion: 喜出望外.
-  - Around 19.3 s, in the short pause before "สามในสี่", Aoy walks past him: she glances at him for a moment, then looks back at the lens and goes on talking. Win does not look up from his phone. From then on he is behind her, on the right of the frame, still smiling at his phone.
+  - Around 19.3 s, in the short pause before "สามในสี่", Aoy walks past him: she glances at him for a moment, then looks back at the lens and goes on talking. Win keeps his eyes on his phone the whole time. From then on he is behind her, on the right of the frame, still smiling at his phone.
 - 6. 22.44–24.94 s: Aoy says her last line to the lens, walking on.
   - Aoy, to the camera: "เช่นการวางแผนอนาคตที่ผัดมาเรื่อยๆ"
   - Aoy, emotion: 温柔恳切.
@@ -101,3 +101,4 @@ DIALOGUE, IN THIS ORDER
 - v1b · user *"หรือแก้ให้ อลิซเดินผ่าน วิน60 ตอนแรกดีใจกับข่าวดีที่เห็นข่าวในมือถือ (ไม่สนใจอลิซ) แล้วค่อยหัวใจวาย ก่อนล้มลง"* → วิน 60 ไม่เดินตัดหน้าแล้ว: 16.7 วิ ("พอมองย้อนกลับไป") ก้าวออกจากประตูกระจกออฟฟิศ ยืนข้างผนังกระจก ดูมือถือ ดีใจ ไม่สนอลิซ · 19.4 วิ ("สามในสี่") อลิซเดินผ่านทางขวาของเขา → เขาอยู่ข้างหลังเธอ ซ้ายเฟรม · 22.5 วิ ยิ้มหาย กุมอก ล้มลงพื้นหินอ่อนข้างหลังอลิซ นอนนิ่งภายใน 24.9 · อลิซเดินพูดต่อ · เฟรมสุดท้ายเห็นวินนอนอยู่ข้างหลัง · แท็ก 疲惫 → 喜出望外 · ไม่ระบุว่าข่าวอะไร (กันโมเดลเขียนตัวหนังสือบนจอมือถือ)
 - v1c · user *"วิน60 ตัดหน้าแต่ไม่ออกเฟรม ยืนดีใจอยู่ตอนอลิซเดินผ่านมา อลิซมองหน่อยนึง แต่วิน 60 ไม่สนใจเธอ"* → 16.7 วิ วิน 60 ออกจากประตูกระจกซ้ายเฟรม เดินตัดหน้าอลิซ ดูมือถือ แล้วหยุดข้างผนังไม้ขวาเฟรม (ไม่ออกเฟรม) · ~19.3 วิ (ช่องเงียบ 19.24–19.43 ก่อน "สามในสี่") อลิซเดินผ่าน เหลือบมองเขาแวบเดียวแล้วกลับมามองกล้อง · วินไม่เงยจากมือถือ · หลังจากนั้นวินอยู่ข้างหลังอลิซ ขวาเฟรม · ล้มข้างผนังไม้ · เฟรมสุดท้ายวินนอนขวาเฟรม
 - ด่านยกเว้น: A4 "she glances at him for a moment" = user สั่ง *"อลิซมองหน่อยนึง"*
+  - A8 "does not look up" → เขียนใหม่ "keeps his eyes on his phone the whole time"
