@@ -118,3 +118,4 @@ DIALOGUE, IN THIS ORDER
 - อัปเรฟใหม่ → Mix Stage @Image6 `f03072d5` · @Image7 `061680af` · @Audio1 `c83d83d0` · ตั้ง roles 8 ตัว (รูปก่อน เสียงท้าย)
 - user "ผ่าน ขอราคามา" → quote V1 = 186.3 pts (seedance-2-5 · 21 วิ · 720p · full · insert) · quote_id e88226b9 · key sb04-31-v1-q1-20261212 · หมดอายุ 17:36Z · รอ "ยิง"
 - user "ยิง" → V1 ยิงแล้ว · run 17b1fe9c · 186.3 pts
+- V1 เสร็จ · asset 3a789b20 · insert b1e2a87c · 21.06 วิ · `EP04/SB04-31_V1.mp4` · รอ user ดู
