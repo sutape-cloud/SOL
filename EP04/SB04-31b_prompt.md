@@ -78,3 +78,4 @@ DIALOGUE, IN THIS ORDER
 - user "เทคที่แล้ว อลิซ รอ ด้วยรอยยิ้ม ซึ่งไม่น่าใช่" + "ใช้อธิบายว่า เธอสังเกตได้ว่าเขากำลังจะบอกอะไรบางอย่าง และเรียกชื่อเธอ (ครั้งแรกในเรื่อง) จึงรอฟังอย่างใจจดใจจ่อ" → ตัด "full of hope" ทุกที่ · แท็ก 满怀期待 → 专注倾听
 - user "เติมเงียบท้ายไฟล์ให้ยาว 8 วิ แล้วขอราคามา" → ทำ `SB04-31b_audio1_yaphut_8s.wav` (apad) · LIP SYNC เติม "8 seconds long, the same length as the video … that silence is her waiting" (ผมเติม)
 - อัปเสียง 8 วิ → asset 369edfec · Mix Stage `dd5377c3` · roles 8 ตัว (รูปเดิม 7 + เสียงใหม่) · quote V1 = 71.0 pts · quote_id 354d0160 · key sb04-31b-v1-q1-20261212 · หมดอายุ 18:15Z · รอ "ยิง"
+- user "ยิง" → V1 ยิงแล้ว · run 04214ceb · 71.0 pts
