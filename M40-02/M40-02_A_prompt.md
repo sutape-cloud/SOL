@@ -104,3 +104,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A1 "turns his back to the camera" (วิน 40/50) = user สั่ง *"หันหลังเดินห่างไปจากกล้อง"*
 - ราคา 2026-12-12 · Happy Wan 720p 18 วิ = 73.2 แต้ม (quote af59d6a9 · key m40-02-a-v3c-hw-720-q1) · เรฟ workspace: 8c623569, 956557d2, 7e907b23, 09c1b13b, 101e6ead, 325b2c90, 9002e6f8 · เสียง 1bafd695 · ยังไม่ยิง
 - v3d · user *"40 ริ้วรอยน้อยกว่าเรฟ / 50 ริ้วรอยตามเรฟหน้า cu"* → วิน 40 "fewer lines on his face than in @Image4" · วิน 50 "the lines on his face are exactly as in @Image4" (เดิม deeper) · ราคา v3c ใช้ไม่ได้แล้ว ต้องขอใหม่
+- ราคา v3d · 720p 18 วิ = 73.2 แต้ม (quote 3ead6de9 · key m40-02-a-v3d-hw-720-q1 · หมดอายุ 14:41Z) · ยังไม่ยิง
