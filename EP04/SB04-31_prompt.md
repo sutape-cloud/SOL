@@ -117,3 +117,4 @@ DIALOGUE, IN THIS ORDER
 - user "อลิซ คะ แล้วรอวินตอบอย่างมีความหวัง" → คัท 8 + SCENE + เฟรมสุดท้าย: "waits for what he will say, full of hope"
 - อัปเรฟใหม่ → Mix Stage @Image6 `f03072d5` · @Image7 `061680af` · @Audio1 `c83d83d0` · ตั้ง roles 8 ตัว (รูปก่อน เสียงท้าย)
 - user "ผ่าน ขอราคามา" → quote V1 = 186.3 pts (seedance-2-5 · 21 วิ · 720p · full · insert) · quote_id e88226b9 · key sb04-31-v1-q1-20261212 · หมดอายุ 17:36Z · รอ "ยิง"
+- user "ยิง" → V1 ยิงแล้ว · run 17b1fe9c · 186.3 pts
