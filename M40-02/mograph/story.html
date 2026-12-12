@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>โมชันทั้งเรื่อง คลิป 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a gentle warning about time running out — kinetic type that pops on each spoken phrase, same family as clip 1.
+   IDEA: a broadcast lower-third that replaces subtitles; 15 calendar sheets = the 180 months to 60, then they vanish faster and faster; "เอาไว้ก่อน" is struck out and becomes "วันนี้".
+   PICTURE: the 9:16 stage, timed to the edit (take A 0–17.5 s, clock 17.5–20.95 s, take B from 20.42 s), keyable on green.
+   COLOUR and TYPE: white type with a black edge, warning yellow #ffd400, alarm red #ff3b30 — no green anywhere, it is keyed out; Kanit 900/700.
+   LAYOUT: stage left, controls right; text band in the lower half like subtitles. */
+:root{color-scheme:light dark;--bg:light-dark(#f2f2f0,#141414);--ink:light-dark(#141414,#f2f2f0);--line:light-dark(#d6d6d2,#2c2c2c);--panel:light-dark(#fff,#1d1d1d)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Kanit,system-ui,sans-serif;overflow-x:clip}
+.wrap{display:grid;grid-template-columns:auto minmax(260px,340px);gap:28px;padding:20px max(3vw,16px);align-items:start;justify-content:center;min-height:100vh}
+.holder{position:relative;width:calc(1080px*var(--k,.4));height:calc(1920px*var(--k,.4))}
+#stage{position:absolute;left:var(--ox,0px);top:var(--oy,0px);width:1080px;height:1920px;transform:scale(var(--k,.4));transform-origin:0 0;overflow:hidden;background:#00b140}
+#stage.bg-black{background:#000}#stage.bg-video{background:#000}
+#layer{position:absolute;inset:0}
+#vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+#stage.bg-video #vid{display:block}
+.g{position:absolute;left:0;right:0;opacity:0;will-change:transform,opacity;text-align:center;font-family:Kanit,sans-serif;line-height:1.05;color:#fff;
+  -webkit-text-stroke:18px #111;paint-order:stroke fill;text-shadow:0 10px 0 rgba(0,0,0,.28)}
+.y{color:#ffd400}.r{color:#ff3b30}.gr{color:#a9a9a9}
+.w9{font-weight:900}.w7{font-weight:700}
+.chip{display:inline-block;-webkit-text-stroke:0;text-shadow:none;background:#111;color:#fff;border-radius:18px;padding:6px 34px 14px}
+.chip.y{background:#ffd400;color:#111}.chip.r{background:#ff3b30;color:#fff}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:16px;position:sticky;top:20px}
+aside h1{font-size:22px;line-height:1.15;margin:0;font-weight:700}
+.note{font-size:14px;opacity:.75;margin:0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,select{font:inherit;font-size:16px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.main{background:#ffd400;color:#111;border-color:#e0bb00;font-weight:700}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ff3b30;outline-offset:2px}
+input[type=range]{width:100%;accent-color:#ff3b30;height:44px}
+.time{font-variant-numeric:tabular-nums;font-size:15px;white-space:nowrap}
+label{font-size:14px;display:flex;gap:8px;align-items:center;min-height:44px}
+table{border-collapse:collapse;font-size:13px;width:100%}td{padding:3px 6px;border-top:1px solid var(--line);vertical-align:top}td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+#holder:fullscreen{background:#000}
+body.clean aside{display:none}body.clean .wrap{grid-template-columns:auto}
+@media(max-width:760px){.wrap{grid-template-columns:1fr;justify-items:center}aside{position:static;width:100%}}
+
+.ico{position:absolute;opacity:0;will-change:transform,opacity}
+.cal{position:absolute;width:96px;height:96px}
+.cal svg{display:block;width:100%;height:100%;filter:drop-shadow(0 8px 0 rgba(0,0,0,.28))}
+.fill{fill:#fff;stroke:#111;stroke-width:7;stroke-linejoin:round}
+.head{fill:#ff3b30;stroke:#111;stroke-width:7;stroke-linejoin:round}
+.ring{fill:#111}
+.week{display:flex;gap:26px}
+.week .sq{flex:0 0 130px;height:130px;border-radius:20px;background:#fff;border:10px solid #111;box-sizing:border-box;box-shadow:0 8px 0 rgba(0,0,0,.28)}
+.week .sq.yel{background:#ffd400}
+.strike{position:absolute;left:250px;width:580px;height:26px;border-radius:13px;background:#ff3b30;border:7px solid #111;box-sizing:content-box;opacity:0;transform-origin:0 50%}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="holder" id="holder">
+    <div id="stage">
+      <video id="vid" src="preview_story.mp4" muted playsinline preload="auto"></video>
+      <div id="layer">
+      <!-- ประโยค 1 -->
+      <div class="g w7" data-in="0.30" data-out="1.45" data-fx="up" style="top:1200px;font-size:110px">ผู้ชาย</div>
+      <div class="g w9 y" data-in="0.95" data-out="1.45" data-fx="pop" style="top:1310px;font-size:240px">40+</div>
+      <div class="g w7" data-in="1.54" data-out="3.10" data-fx="up" style="top:1220px;font-size:110px">ช่วงที่งาน</div>
+      <div class="g w9" data-in="2.10" data-out="3.10" data-fx="pop" style="top:1360px;font-size:130px;white-space:nowrap"><span class="chip y">กำลังไปได้ดี ▲</span></div>
+      <div class="g w7" data-in="3.26" data-out="6.10" data-fx="up" style="top:1100px;font-size:96px">พี่อาจลืมไปว่า</div>
+      <div class="g w9" data-in="4.13" data-out="6.10" data-fx="pop" style="top:1220px;font-size:135px;white-space:nowrap">เวลาถึง<span class="y">เกษียณ</span></div>
+      <div class="g w9" data-in="5.00" data-out="6.10" data-fx="slam" style="top:1395px;font-size:112px;white-space:nowrap"><span class="chip r">เหลือไม่มากแล้วนะคะ</span></div>
+      <!-- ประโยค 2 -->
+      <div class="g w9" data-in="6.76" data-out="8.30" data-fx="pop" style="top:1250px;font-size:150px;white-space:nowrap"><span class="w7" style="font-size:.6em">จาก </span><span class="y">45</span> <span class="w7" style="font-size:.6em">ถึง </span><span class="y">60</span></div>
+      <!-- 📅 15 ใบ ใบละ 1 ปี · เลขวิ่งทีละ 12 ถึง 180 · แล้วหายทีละใบ เร็วขึ้นเรื่อยๆ -->
+      <div class="g w9" id="cnt" data-in="8.45" data-out="17.45" data-fx="up" style="top:1010px;font-size:120px;white-space:nowrap"></div>
+      <div class="ico" id="cal" data-in="8.45" data-out="17.45" data-fx="none" style="left:264px;top:1170px;width:552px;height:324px"></div>
+      <div class="g w7" data-in="10.03" data-out="10.88" data-fx="up" style="top:1515px;font-size:92px;white-space:nowrap">และมันจะผ่านไป</div>
+      <div class="g w9 r" data-in="10.91" data-out="12.10" data-fx="jit" style="top:1505px;font-size:105px;white-space:nowrap">เร็วกว่าที่พี่คิด</div>
+      <!-- ประโยค 3 -->
+      <div class="g w7" data-in="12.69" data-out="13.26" data-fx="up" style="top:1515px;font-size:92px;white-space:nowrap">งานวิจัยพบว่า</div>
+      <div class="g w9" data-in="13.29" data-out="13.90" data-fx="pop" style="top:1505px;font-size:105px;white-space:nowrap">ยิ่ง<span class="y">อายุมาก</span></div>
+      <div class="g w7" data-in="14.03" data-out="14.95" data-fx="up" style="top:1515px;font-size:92px;white-space:nowrap">คนเรายิ่งรู้สึกว่า</div>
+      <div class="g w9" data-in="15.03" data-out="16.02" data-fx="pop" style="top:1505px;font-size:105px;white-space:nowrap"><span class="y">10 ปี</span>ที่ผ่านมา</div>
+      <div class="g w9 r" data-in="16.07" data-out="17.45" data-fx="slam" style="top:1500px;font-size:115px;white-space:nowrap">หายไปเร็ว</div>
+      <!-- ประโยค 4 (B เริ่มที่ 20.42) -->
+      <div class="g w9" data-in="20.97" data-out="22.55" data-fx="up" style="top:1280px;font-size:125px;white-space:nowrap">พอมองย้อนกลับไป</div>
+      <div class="g w7" data-in="22.63" data-out="26.40" data-fx="up" style="top:1050px;font-size:100px;white-space:nowrap">สิ่งที่คน<span class="y">เสียดาย</span></div>
+      <div class="ico week" data-in="22.85" data-out="26.40" data-fx="pop" style="left:241px;top:1200px;width:598px"><i class="sq"></i><i class="sq"></i><i class="sq"></i><i class="sq"></i></div>
+      <div class="g w9 y" data-in="24.52" data-out="26.40" data-fx="pop" style="top:1365px;font-size:130px;white-space:nowrap">3 ใน 4</div>
+      <div class="g w9" data-in="25.43" data-out="26.40" data-fx="slam" style="top:1525px;font-size:100px;white-space:nowrap"><span class="chip r">ไม่ได้ลงมือทำ</span></div>
+      <!-- ประโยค 5 + ทางออก -->
+      <div class="g w7" data-in="26.69" data-out="29.20" data-fx="up" style="top:1200px;font-size:100px;white-space:nowrap">เช่น การวางแผนอนาคต</div>
+      <div class="g w9 y" data-in="28.09" data-out="29.20" data-fx="drift" style="top:1350px;font-size:120px;white-space:nowrap">ที่ผัดมาเรื่อยๆ</div>
+      <div class="g w7" data-in="29.43" data-out="32.60" data-fx="up" style="top:1060px;font-size:96px;white-space:nowrap">เรื่องที่พี่คิดว่า</div>
+      <div class="g w9" id="later" data-in="30.32" data-out="36.00" data-fx="pop" data-dim="33.30" style="top:1200px;font-size:140px;white-space:nowrap">เอาไว้ก่อน</div>
+      <div class="strike" data-in="33.30" data-out="36.00" data-fx="strike" style="top:1262px"></div>
+      <div class="g w7" data-in="30.94" data-out="32.60" data-fx="up" style="top:1380px;font-size:92px;white-space:nowrap">เพราะมัน<span class="y">อีกนานแสนนาน</span></div>
+      <div class="g w7" data-in="32.71" data-out="36.00" data-fx="up" style="top:1060px;font-size:100px;white-space:nowrap">ต้องเริ่มวางแผน</div>
+      <div class="g w9 y" data-in="33.44" data-out="36.00" data-fx="slam" style="top:1370px;font-size:140px;white-space:nowrap">วันนี้เลยนะคะ</div>
+      <div class="g w9" data-in="34.42" data-out="36.00" data-fx="pop" style="top:1540px;font-size:120px"><span class="chip y">หนูขอ</span></div>
+      </div>
+    </div>
+  </div>
+  <aside>
+    <h1>โมชันกราฟิกทั้งเรื่อง · คลิป 2 (ใช้แทนซับ)</h1>
+    <p class="note">จังหวะตามตัดต่อของพี่: เทค A 0–17.5 วิ · เสียงนาฬิกา 17.5–20.95 · เทค B วางที่ 20.42 วิ · จบ 36.97 · เสียงในหน้านี้ประกอบจากเทค A/B (ไม่มีเสียงนาฬิกากับมอเตอร์ไซค์)</p>
+    <div class="row">
+      <button class="main" id="play">▶ เล่น</button>
+      <button id="restart">เริ่มใหม่</button>
+      <span class="time" id="tm">0.00 / 36.97</span>
+    </div>
+    <input type="range" id="scrub" min="0" max="36.97" step="0.01" value="0" aria-label="ตำแหน่งเวลา">
+    <div class="row">
+      <select id="bg" aria-label="พื้นหลัง">
+        <option value="green">พื้นเขียว (คีย์ออก)</option>
+        <option value="black">พื้นดำ</option>
+        <option value="video">ดูบนวิดีโอ (A + B)</option>
+      </select>
+    </div>
+    <div class="row">
+      <label><input type="checkbox" id="snd" checked> เสียงพูด</label>
+      <label><input type="checkbox" id="loop"> วนซ้ำ</label>
+    </div>
+    <div class="row">
+      <button id="full">เต็มจอ (เฉพาะเฟรม)</button>
+      <button id="clean">ซ่อนแผงนี้</button>
+    </div>
+    <p class="note">ปุ่มลัด: Space เล่น/หยุด · R เริ่มใหม่ · H ซ่อน/โชว์แผง</p>
+    <table><tbody id="cues"></tbody></table>
+  </aside>
+</div>
+<audio id="aud" src="voice_story.mp3" preload="auto"></audio>
+<script>
+{
+const START=0,END=36.97;
+const stage=document.getElementById('stage'),holder=document.getElementById('holder');
+const aud=document.getElementById('aud'),vid=document.getElementById('vid');
+/* 📅 15 sheets: 5 × 3 grid, appear 8.45 → 9.57 (counter +12 each), vanish 10.03 → 16.6, gaps shrinking */
+const cal=document.getElementById('cal'),cnt=document.getElementById('cnt');
+const CAL_SVG='<svg viewBox="0 0 100 100"><rect class="fill" x="6" y="12" width="88" height="82" rx="10"/><path class="head" d="M6 40V22a10 10 0 0 1 10-10h68a10 10 0 0 1 10 10v18z"/><rect class="ring" x="26" y="3" width="10" height="20" rx="5"/><rect class="ring" x="64" y="3" width="10" height="20" rx="5"/></svg>';
+const sheets=[];
+for(let k=0;k<15;k++){const d=document.createElement('div');d.className='cal';d.innerHTML=CAL_SVG;d.style.left=(k%5)*114+'px';d.style.top=Math.floor(k/5)*114+'px';cal.appendChild(d);
+  const n=15-k,r0=Math.sqrt(1/15); /* n-th to vanish: last sheet first; gaps shrink from ~0.9 s to ~0.3 s */
+  sheets.push({el:d,a:8.45+k*0.08,v:10.10+6.5*(Math.sqrt(n/15)-r0)/(1-r0)});}
+const els=[...stage.querySelectorAll('[data-in]')].map(el=>({el,a:+el.dataset.in,b:+el.dataset.out,fx:el.dataset.fx,dim:el.dataset.dim?+el.dataset.dim:null}));
+const cues=[['0.30','ผู้ชาย 40+'],['1.54','ช่วงที่งาน · กำลังไปได้ดี ▲'],['3.26','พี่อาจลืมไปว่า · เวลาถึงเกษียณ · เหลือไม่มากแล้วนะคะ'],['6.76','จาก 45 ถึง 60'],['8.45','เหลือแค่ 📅×15 · เลขวิ่ง 12→180 เดือน'],['10.03','และมันจะผ่านไป · เร็วกว่าที่พี่คิด · 📅 เริ่มหาย'],['12.69','งานวิจัยพบว่า ยิ่งอายุมาก'],['14.03','คนเรายิ่งรู้สึกว่า · 10 ปีที่ผ่านมา'],['16.07','หายไปเร็ว · 📅 ใบสุดท้ายหาย → 0 เดือน'],['17.50','เสียงนาฬิกา (ไม่มีกราฟิก)'],['20.97','พอมองย้อนกลับไป'],['22.63','สิ่งที่คนเสียดาย ■■■■'],['24.52','3 ใน 4 (เหลือง 3 ช่อง) · ไม่ได้ลงมือทำ'],['26.69','เช่น การวางแผนอนาคต · ที่ผัดมาเรื่อยๆ'],['29.43','เรื่องที่พี่คิดว่า · เอาไว้ก่อน · เพราะมันอีกนานแสนนาน'],['32.71','ต้องเริ่มวางแผน · ขีดฆ่า "เอาไว้ก่อน" 33.30'],['33.44','วันนี้เลยนะคะ'],['34.42','หนูขอ (หน้าเดียว ค้างถึง 36.0)'],['35.05','เสียงมอเตอร์ไซค์']];
+document.getElementById('cues').innerHTML=cues.map(c=>`<tr><td>${c[0]}</td><td>${c[1]}</td></tr>`).join('');
+const cl=x=>Math.max(0,Math.min(1,x));
+const eo=x=>1-Math.pow(1-x,3);
+const back=x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const weeks=[...stage.querySelectorAll('.week')];const layer=document.getElementById('layer');
+let lastCnt='';
+function render(t){
+  let shake=0;
+  for(const o of els){
+    const s=o.el.style;
+    if(t<o.a||t>o.b+0.22){s.opacity=0;continue}
+    const p=cl((t-o.a)/0.3),e=eo(p),q=cl((t-o.b)/0.22);
+    let op=e*(1-q),tf='',clip='none';
+    if(o.fx==='up')tf=`translateY(${(1-e)*50-q*30}px)`;
+    else if(o.fx==='pop')tf=`scale(${0.55+0.45*back(p)})`;
+    else if(o.fx==='slam'){tf=`scale(${1.3-0.3*eo(cl((t-o.a)/0.18))})`;op=cl((t-o.a)/0.08)*(1-q);if(t-o.a<0.25)shake=Math.max(shake,1-(t-o.a)/0.25)}
+    else if(o.fx==='jit'){const k=(1-q)*7;tf=`translateY(${(1-e)*50}px) translate(${Math.sin(t*61)*k}px,${Math.cos(t*47)*k}px)`}
+    else if(o.fx==='drift'){tf=`translate(${(1-e)*-60+(t-o.a)*45}px,0)`}
+    else if(o.fx==='strike'){op=1-q;tf=`scaleX(${eo(cl((t-o.a)/0.25))})`}
+    if(o.dim!==null)o.el.classList.toggle('gr',t>=o.dim);
+    if(window.__key)op=(t>=o.a&&t<=o.b)?1:0;
+    s.opacity=op;s.transform=tf;s.clipPath=clip;
+  }
+  /* calendars + counter */
+  let shown=0;
+  for(const s of sheets){
+    let sc=0;
+    if(t>=s.a&&t<s.v){sc=0.55+0.45*back(cl((t-s.a)/0.25));shown++}
+    else if(t>=s.v&&t<s.v+0.16){sc=1-eo(cl((t-s.v)/0.16))}
+    s.el.style.transform=`scale(${sc})`;s.el.style.visibility=sc>0.001?'visible':'hidden';
+  }
+  const n=shown*12;
+  const html=(t<10.03?'<span class="w7" style="font-size:.7em">เหลือแค่ </span>':'')+`<span class="${n===0&&t>10?'r':'y'}">${n}</span> <span class="w7" style="font-size:.7em">เดือน</span>`;
+  if(html!==lastCnt){cnt.innerHTML=html;lastCnt=html}
+  for(const w of weeks){w.querySelectorAll('.sq').forEach((q,k)=>{q.classList.toggle('yel',k<3&&t>=24.52+k*0.12)})}
+  layer.style.translate=shake?`${Math.sin(t*90)*14*shake}px ${Math.cos(t*80)*10*shake}px`:'';
+}
+let t=START,playing=false,t0=0,c0=0;
+const tm=document.getElementById('tm'),scrub=document.getElementById('scrub'),playB=document.getElementById('play');
+const snd=document.getElementById('snd'),loop=document.getElementById('loop');
+function show(){render(t);tm.textContent=t.toFixed(2)+' / '+END.toFixed(2);scrub.value=t}
+function seek(x){t=Math.max(START,Math.min(END,x));try{aud.currentTime=t}catch(e){}try{vid.currentTime=t}catch(e){}c0=t;t0=performance.now();show()}
+function play(){
+  if(t>=END)seek(START);
+  playing=true;playB.textContent='❚❚ หยุด';c0=t;t0=performance.now();
+  if(snd.checked){aud.currentTime=t;aud.play().catch(()=>{})}
+  if(stage.classList.contains('bg-video')){vid.currentTime=t;vid.play().catch(()=>{})}
+  requestAnimationFrame(tick);
+}
+function pause(){playing=false;playB.textContent='▶ เล่น';aud.pause();vid.pause()}
+function tick(){
+  if(!playing)return;
+  t=(snd.checked&&!aud.paused)?aud.currentTime:c0+(performance.now()-t0)/1000;
+  if(t>=END){if(loop.checked){seek(START);play();return}t=END;show();pause();return}
+  show();requestAnimationFrame(tick);
+}
+playB.addEventListener('click',()=>playing?pause():play());
+document.getElementById('restart').addEventListener('click',()=>{pause();seek(START);play()});
+scrub.addEventListener('input',()=>{pause();seek(+scrub.value)});
+document.getElementById('bg').addEventListener('change',e=>{stage.className='bg-'+e.target.value;vid.currentTime=t;if(playing&&e.target.value==='video')vid.play().catch(()=>{});show()});
+snd.addEventListener('change',()=>{if(!snd.checked)aud.pause();else if(playing){aud.currentTime=t;aud.play().catch(()=>{})}});
+function fit(){
+  const clean=document.body.classList.contains('clean')||innerWidth<=760;
+  const aw=clean?innerWidth-32:innerWidth-420,ah=innerHeight-40;
+  const k=Math.max(0.12,Math.min(aw/1080,ah/1920));
+  document.documentElement.style.setProperty('--k',k);
+}
+const toggleClean=()=>{document.body.classList.toggle('clean');fit()};
+document.getElementById('clean').addEventListener('click',toggleClean);
+document.getElementById('full').addEventListener('click',()=>{
+  const r=holder.requestFullscreen?holder.requestFullscreen():null;
+  if(r&&r.catch)r.catch(()=>{document.body.classList.add('clean');fit()});else if(!r){document.body.classList.add('clean');fit()}
+});
+document.addEventListener('fullscreenchange',()=>{
+  const R=document.documentElement.style;if(document.fullscreenElement){const W=innerWidth,H=innerHeight,k=Math.min(W/1080,H/1920);R.setProperty('--k',k);R.setProperty('--ox',(W-1080*k)/2+'px');R.setProperty('--oy',(H-1920*k)/2+'px')}else{R.setProperty('--ox','0px');R.setProperty('--oy','0px');fit()}
+});
+addEventListener('keydown',e=>{
+  if(e.target.tagName==='SELECT'||e.target.tagName==='INPUT'&&e.target.type!=='range')return;
+  if(e.code==='Space'){e.preventDefault();playing?pause():play()}
+  else if(e.key==='r'||e.key==='R'){pause();seek(START);play()}
+  else if(e.key==='h'||e.key==='H')toggleClean();
+});
+const ro=new ResizeObserver(fit);ro.observe(document.body);
+fit();seek(START);
+window.__frame=x=>{t=x;render(t)};
+}
+</script>
+</body>
+</html>
