@@ -108,3 +108,4 @@ DIALOGUE, IN THIS ORDER
 - v3e · user *"50 ผมหงอกตามเรฟไง บอกไปแล้ว"* → วิน 50 "his hair and the lines on his face are exactly as in @Image4" (ตัด "grey at his temples is thicker") · ขอราคา 480p
 - ราคา v3e · 480p 18 วิ = 36.6 แต้ม (quote fd205fa4 · key m40-02-a-v3e-hw-480-q1 · หมดอายุ 14:46Z) · ยังไม่ยิง
 - 🔥 ยิง 2026-12-12 user *"ยิง 480"* · run d4853eef-1d12-4b4d-8828-75cdadef95c0 · 36.6 แต้ม
+- ✅ V1 เสร็จ 14:52Z · asset 2558c82b-5df9-5dbb-b194-9d756bfb7b15 · 18.04 วิ 480×854 · ไฟล์ `M40-02/M40-02_A_V1_480.mp4` · รอ user ดู
