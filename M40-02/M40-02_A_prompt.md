@@ -24,7 +24,7 @@ ACTIVE REFERENCES
 @Audio1 — AOY'S VOICE.
 
 WHERE EVERYONE IS
-Aoy walks down the middle of the corridor of @Image7 toward the camera. The camera moves backward ahead of her at her walking pace, at eye level, looking down the corridor, so the glass wall of the office is on the left of the frame and the walnut wall is on the right; behind the glass, people work at their desks. Aoy stays a little way from the camera the whole time, from her knees up to her full length in the frame. At 40 and at 50, Win walks across the corridor between the camera and Aoy, closer to the camera than she is, looking ahead where he is going. At 60, Win stands still in the corridor and Aoy walks past him.
+Aoy walks down the middle of the corridor of @Image7 toward the camera. The camera moves backward ahead of her at her walking pace, at eye level, looking down the corridor, so the glass wall of the office is on the left of the frame and the walnut wall is on the right; behind the glass, people work at their desks. Aoy stays a little way from the camera the whole time, from her knees up to her full length in the frame. At 40 and at 50, Win walks across the corridor between the camera and Aoy, closer to the camera than she is, looking ahead where he is going. At 60, Win crosses in front of Aoy too, but stops in the corridor and stays in the frame, and Aoy walks past him.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–26.0 s — THE YEARS GO BY · Aoy, Win
@@ -48,19 +48,19 @@ Picture, in this order:
 - 5. 16.7–22.15 s: Aoy says her fourth line to the lens, walking on.
   - Aoy, to the camera: "พอมองย้อนกลับไป สิ่งที่คนเสียดาย สามในสี่คือเรื่องที่ไม่ได้ลงมือทำค่ะ"
   - Aoy, emotion: 轻声感慨，真诚自然.
-  - From 16.7 s, when she says "พอมองย้อนกลับไป": Win at 60 steps out through the glass door of the office on the left of the frame, a few steps in front of Aoy, and stops by the glass wall, looking at his phone, delighted by good news on it, paying no attention to Aoy. At 60 his hair is grey all over his head and his face is older, with deep lines. He wears a light grey suit, the same cut as @Image6.
+  - From 16.7 s, when she says "พอมองย้อนกลับไป": Win at 60 comes out through the glass door of the office on the left of the frame and walks across the corridor between the camera and Aoy, a few steps in front of her, looking at his phone, then stops near the walnut wall on the right of the frame, still in the frame, delighted by good news on his phone and paying no attention to Aoy. At 60 his hair is grey all over his head and his face is older, with deep lines. He wears a light grey suit, the same cut as @Image6.
   - Win at 60, emotion: 喜出望外.
-  - At 19.4 s, when she says "สามในสี่", Aoy walks past him on his right, still talking to the lens; from then on he is behind her, on the left of the frame, still smiling at his phone.
+  - Around 19.3 s, in the short pause before "สามในสี่", Aoy walks past him: she glances at him for a moment, then looks back at the lens and goes on talking. Win does not look up from his phone. From then on he is behind her, on the right of the frame, still smiling at his phone.
 - 6. 22.44–24.94 s: Aoy says her last line to the lens, walking on.
   - Aoy, to the camera: "เช่นการวางแผนอนาคตที่ผัดมาเรื่อยๆ"
   - Aoy, emotion: 温柔恳切.
   - From 22.5 s, behind Aoy, Win's heart gives out: his smile goes, he presses a hand to his chest and collapses onto the marble floor, where he lies still by 24.9 s. Aoy walks on, facing the lens.
   - Win at 60, emotion: 痛苦.
-- 7. 24.94–26.0 s: Aoy walks on toward the camera, facing the lens; behind her, Win lies on the floor by the glass wall.
+- 7. 24.94–26.0 s: Aoy walks on toward the camera, facing the lens; behind her, Win lies on the floor by the walnut wall.
 Camera: one continuous shot, eye level, moving backward ahead of Aoy at her walking pace, looking down the corridor of @Image7; Aoy from her knees up to her full length the whole time.
 
 THE LAST FRAME
-The corridor of @Image7, the glass wall of the office on the left of the frame: Aoy walking toward the camera in the middle of the corridor, seen from her knees up, facing the lens; behind her, on the left of the frame, Win at 60 lying on the marble floor.
+The corridor of @Image7, the glass wall of the office on the left of the frame: Aoy walking toward the camera in the middle of the corridor, seen from her knees up, facing the lens; behind her, on the right of the frame, Win at 60 lying on the marble floor.
 
 DIALOGUE, IN THIS ORDER
 1. Shot 1, @Audio1, AOY, to the camera: "ผู้ชายสี่สิบกว่า ช่วงที่งานกำลังไปได้ดี พี่อาจลืมไปว่าเวลาถึงเกษียณเหลือไม่มากแล้วนะคะ"
@@ -99,3 +99,5 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A1 "her lips moving small and soft; she seldom pushes her lips forward or rounds them" = PROMPT_RULES ข้อ 22 · ผม/ผิว/ริ้วรอย/มือกดอก ของวิน = user สั่งเรื่องอายุและ "หัวใจวาย"
 - ด่านยกเว้น: A20 วินเดินตัดระหว่างกล้องกับอลิซ · อลิซเข่าขึ้นไปถึงเต็มตัว · ซ้าย/ขวาเฟรมของทางเดิน = user *"ผ่านหน้า อลิซต้องอย่าใกล้กล้อง ประมาณ เข่า หรือ FS"* + ทิศเดินที่ user สั่ง *"จากซ้ายไปขวา"* *"จากขวาไปซ้าย"*
 - v1b · user *"หรือแก้ให้ อลิซเดินผ่าน วิน60 ตอนแรกดีใจกับข่าวดีที่เห็นข่าวในมือถือ (ไม่สนใจอลิซ) แล้วค่อยหัวใจวาย ก่อนล้มลง"* → วิน 60 ไม่เดินตัดหน้าแล้ว: 16.7 วิ ("พอมองย้อนกลับไป") ก้าวออกจากประตูกระจกออฟฟิศ ยืนข้างผนังกระจก ดูมือถือ ดีใจ ไม่สนอลิซ · 19.4 วิ ("สามในสี่") อลิซเดินผ่านทางขวาของเขา → เขาอยู่ข้างหลังเธอ ซ้ายเฟรม · 22.5 วิ ยิ้มหาย กุมอก ล้มลงพื้นหินอ่อนข้างหลังอลิซ นอนนิ่งภายใน 24.9 · อลิซเดินพูดต่อ · เฟรมสุดท้ายเห็นวินนอนอยู่ข้างหลัง · แท็ก 疲惫 → 喜出望外 · ไม่ระบุว่าข่าวอะไร (กันโมเดลเขียนตัวหนังสือบนจอมือถือ)
+- v1c · user *"วิน60 ตัดหน้าแต่ไม่ออกเฟรม ยืนดีใจอยู่ตอนอลิซเดินผ่านมา อลิซมองหน่อยนึง แต่วิน 60 ไม่สนใจเธอ"* → 16.7 วิ วิน 60 ออกจากประตูกระจกซ้ายเฟรม เดินตัดหน้าอลิซ ดูมือถือ แล้วหยุดข้างผนังไม้ขวาเฟรม (ไม่ออกเฟรม) · ~19.3 วิ (ช่องเงียบ 19.24–19.43 ก่อน "สามในสี่") อลิซเดินผ่าน เหลือบมองเขาแวบเดียวแล้วกลับมามองกล้อง · วินไม่เงยจากมือถือ · หลังจากนั้นวินอยู่ข้างหลังอลิซ ขวาเฟรม · ล้มข้างผนังไม้ · เฟรมสุดท้ายวินนอนขวาเฟรม
+- ด่านยกเว้น: A4 "she glances at him for a moment" = user สั่ง *"อลิซมองหน่อยนึง"*
