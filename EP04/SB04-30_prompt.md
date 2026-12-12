@@ -74,6 +74,7 @@ DIALOGUE, IN THIS ORDER
 5. @Audio1, AOY, to Win: "เดี๋ยว", then her short shy laugh.
 ```
 
+---
 ## แท็กจีน — แปลไทย — ที่มา
 | แท็ก | แปล | ที่มา |
 |---|---|---|
