@@ -107,3 +107,4 @@ DIALOGUE, IN THIS ORDER
 - ราคา v3d · 720p 18 วิ = 73.2 แต้ม (quote 3ead6de9 · key m40-02-a-v3d-hw-720-q1 · หมดอายุ 14:41Z) · ยังไม่ยิง
 - v3e · user *"50 ผมหงอกตามเรฟไง บอกไปแล้ว"* → วิน 50 "his hair and the lines on his face are exactly as in @Image4" (ตัด "grey at his temples is thicker") · ขอราคา 480p
 - ราคา v3e · 480p 18 วิ = 36.6 แต้ม (quote fd205fa4 · key m40-02-a-v3e-hw-480-q1 · หมดอายุ 14:46Z) · ยังไม่ยิง
+- 🔥 ยิง 2026-12-12 user *"ยิง 480"* · run d4853eef-1d12-4b4d-8828-75cdadef95c0 · 36.6 แต้ม
