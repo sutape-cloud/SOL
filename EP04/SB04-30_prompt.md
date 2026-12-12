@@ -24,7 +24,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. Win has driven Aoy home on his motorcycle and parked it at the kerb in front of her dorm. Both have taken their helmets off. Aoy has been telling him her news the whole way, and she is still telling it.
 
 SCENE
-In front of Aoy's dorm at dusk, Aoy tells Win the last of her news: today she saw someone in an orange jacket exactly like his. Win goes still for a moment, then asks "Really?". She remembers the day they met, right here. He imitates, joking, the stranger who appeared that day and said "Siam, quick". Aoy laughs, shy, on her own; Win smiles.
+In front of Aoy's dorm at dusk, Aoy tells Win the last of her news: today she saw someone in an orange jacket exactly like his. Win asks right away, "Really?". She remembers the day they met, right here. He imitates, joking, the stranger who appeared that day and said "Siam, quick". Aoy laughs, shy, on her own; Win smiles.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -44,7 +44,7 @@ Framed exactly as @Image9: Aoy half-sitting sideways on the seat of the motorcyc
 - 1. Aoy tells him the last of her news, relaxed and a little excited.
   - Aoy, to Win: "เรื่องสุดท้าย วันนี้หนูเห็นคนใส่แจ็คเก็ตสีส้มเหมือนของลุงเป๊ะเลย"
   - Aoy, emotion from the script: 语气轻松、带点兴奋.
-- 2. Win goes still for a moment, then answers.
+- 2. Win answers her right away.
   - Win, to Aoy: "เหรอครับ"
   - Win, emotion from the script: 语气平稳、略带好奇.
 - 3. Aoy remembers, smiling.
@@ -92,3 +92,4 @@ DIALOGUE, IN THIS ORDER
 - กลับมาใช้ Seedance 2.5 (user "ไม่ใช้ hw แล้วนะ กลับไปใช้ SD")
 - ผมเติม: เวลาคัท 0–7 / 7–12 / 12–15 (ประมาณจากช่วงเสียง) · ความยาว 15 วิ (เสียง 13.45 + ท้ายหัวเราะ) · ฉากหลังไหล่อลิซในคัท 2 · คัท 3 มองไปที่ผู้ชายข้างหน้า เลยกล้องไปนิด (ไม่เอ่ยชื่อวินตามด่าน A27) · วินยิ้ม (user) ใส่ใน SCENE เพราะคัท 3 ไม่มีวินในเฟรม · ไม่ใส่เรฟวินใส่หมวก (ถอดหมวกแล้ว)
 - ด่านยกเว้น: A8 "nobody overacts" บรรทัดเดิม (SB04-28c) · A16 บรรทัดเรฟอลิซ/วินเดิม (SB04-28c) · A20 ผ่านไหล่อลิซ/MCU = คำ user
+- user "\"วินนิ่งไปครู่หนึ่ง\" วินตอบทันที ไม่ได้นิ่งนานเลยนะ" → ตัด "นิ่งไปนิดหนึ่ง" (จากบท) ออก · วินตอบทันที (SCENE + คัท 1 ข้อ 2)
