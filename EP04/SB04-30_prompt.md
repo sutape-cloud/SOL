@@ -1,0 +1,93 @@
+# SB04-30 · ซีน 3-14 หน้าหอพัก เย็น · "เรื่องสุดท้าย…" → "เดี๋ยว" · 2 shot → MCU วิน ผ่านไหล่อลิซ → MCU อลิซ
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 15 วิ
+
+## REFS
+| ref | Mix Stage | อะไร |
+|---|---|---|
+| @Image1 / 2 / 3 | `703403cb` / `be938093` / `d0240777` | อลิซ ชุดเหลือง หน้าตรง / 3/4 / เต็มตัว |
+| @Image4 / 5 | `2aec936c` / `b0b68bd1` | วิน หน้า / เต็มตัวแจ็คเก็ตเขียว |
+| @Image6 | `c89ed1da` | หมวกดำวิน (วางบนถัง) |
+| @Image7 | `caed6777` | หมวกขาวอลิซ (แขวนแฮนด์) |
+| @Image8 | `59aa7c25` | มอไซค์วิน |
+| @Image9 | (อัปใหม่) | user `refs/SB04-30_pose_redface_user.jpg` · ภาพนิ่งคัท 1: ฉาก แสง ตำแหน่ง ท่า · หน้าอลิซถมแดง |
+| @Audio1 | (อัปใหม่) | `SB04-30_audio1_lastStory_user.wav` 13.45 วิ · บท 1–5 ครบ (user) · ช่วงเสียง: 0.28–3.16 · 3.56–4.42 · 4.74–6.66 · 7.06–11.96 · 12.22–13.26 (แบ่งบทจากช่วงเงียบ ผมเดา ยังไม่ได้ฟัง) |
+
+## PROMPT
+```
+GLOBAL STYLE
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Three shots, 15 seconds, at real-time speed. A light, warm comedy: every reaction is small, real, at the size of real life; nobody overacts. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+
+LIP SYNC AND SOUND
+One voice file. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street, a little distant traffic.
+
+BEFORE THIS VIDEO
+All of this has already happened before the first frame. Win has driven Aoy home on his motorcycle and parked it at the kerb in front of her dorm. Both have taken their helmets off. Aoy has been telling him her news the whole way, and she is still telling it.
+
+SCENE
+In front of Aoy's dorm at dusk, Aoy tells Win the last of her news: today she saw someone in an orange jacket exactly like his. Win goes still for a moment, then asks "Really?". She remembers the day they met, right here. He imitates, joking, the stranger who appeared that day and said "Siam, quick". Aoy laughs, shy, on her own; Win smiles.
+
+ACTIVE REFERENCES
+@Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
+@Image2 — HER FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for her face.
+@Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
+@Image4 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image5 is the authority for what he is wearing today. HIS FACE.
+@Image5 — HIS FULL BODY: THE GREEN JACKET HE WEARS TODAY. 100% matches the reference for his clothes.
+@Image6 — WIN'S BLACK HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. IT RESTS ON THE FUEL TANK.
+@Image7 — AOY'S WHITE HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. IT HANGS FROM THE HANDLEBAR.
+@Image8 — THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF.
+@Image9 — THE PLACE, THE LIGHT, WHERE EVERYONE IS AND HOW THEY STAND IN SHOT 1. THE RED PATCH OVER AOY'S FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
+@Audio1 — THE VOICES OF THIS VIDEO: AOY, THEN WIN, THEN AOY, THEN WIN, THEN AOY AND HER LAUGH.
+
+SHOT-BY-SHOT
+Shot 1 — 0.0–7.0 s — TWO-SHOT · Aoy, Win
+Framed exactly as @Image9: Aoy half-sitting sideways on the seat of the motorcycle on the left, Win standing on the road beside the front of the motorcycle, turned three-quarters away from the camera, toward her.
+- 1. Aoy tells him the last of her news, relaxed and a little excited.
+  - Aoy, to Win: "เรื่องสุดท้าย วันนี้หนูเห็นคนใส่แจ็คเก็ตสีส้มเหมือนของลุงเป๊ะเลย"
+  - Aoy, emotion from the script: 语气轻松、带点兴奋.
+- 2. Win goes still for a moment, then answers.
+  - Win, to Aoy: "เหรอครับ"
+  - Win, emotion from the script: 语气平稳、略带好奇.
+- 3. Aoy remembers, smiling.
+  - Aoy, to Win: "เลยนึกถึงวันนั้น ที่ตรงนี้เลยใช่มั้ย"
+  - Aoy, emotion from the script: 语气怀念、带笑意.
+
+Shot 2 — 7.0–12.0 s — MEDIUM CLOSE-UP OVER HER SHOULDER · Win, Aoy
+Over Aoy's shoulder, her hair and the shoulder of her yellow top soft in the foreground: Win in a medium close-up.
+- 4. Win answers her, imitating the stranger of that day, joking.
+  - Win, to Aoy: "ใช่ ใครก็ไม่รู้โผล่มาแล้วบอกว่าไปสยาม ด่วน"
+  - Win, emotion from the script: 语气模仿、带点幽默.
+
+Shot 3 — 12.0–15.0 s — MEDIUM CLOSE-UP · Aoy
+Aoy in a medium close-up on the motorcycle seat, looking at the man in front of her, just past the camera.
+- 5. She speaks, then laughs on her own, shy.
+  - Aoy: "เดี๋ยว"
+  - Aoy, emotion from the script and the director: 忍俊不禁、轻笑、害羞.
+
+THE LAST FRAME
+Aoy in a medium close-up on the motorcycle seat, laughing softly, shy, under the orange and pink dusk light.
+
+DIALOGUE, IN THIS ORDER
+1. @Audio1, AOY, to Win: "เรื่องสุดท้าย วันนี้หนูเห็นคนใส่แจ็คเก็ตสีส้มเหมือนของลุงเป๊ะเลย"
+2. @Audio1, WIN, to Aoy: "เหรอครับ"
+3. @Audio1, AOY, to Win: "เลยนึกถึงวันนั้น ที่ตรงนี้เลยใช่มั้ย"
+4. @Audio1, WIN, to Aoy: "ใช่ ใครก็ไม่รู้โผล่มาแล้วบอกว่าไปสยาม ด่วน"
+5. @Audio1, AOY, to Win: "เดี๋ยว", then her short shy laugh.
+```
+
+## แท็กจีน — แปลไทย — ที่มา
+| แท็ก | แปล | ที่มา |
+|---|---|---|
+| `语气轻松、带点兴奋` | น้ำเสียงผ่อนคลาย ปนตื่นเต้นเล็กน้อย | บท 3-14 อลิซ "เรื่องสุดท้าย…" |
+| `语气平稳、略带好奇` | น้ำเสียงเรียบนิ่ง ติดสงสัยเล็กน้อย | บท 3-14 วิน "เหรอครับ" |
+| `语气怀念、带笑意` | น้ำเสียงหวนนึกถึงความหลัง ปนรอยยิ้ม | บท 3-14 อลิซ "เลยนึกถึงวันนั้น…" |
+| `语气模仿、带点幽默` | น้ำเสียงเลียนแบบ ติดตลกเล็กน้อย | บท 3-14 วิน "ใช่ ใครก็ไม่รู้…" |
+| `忍俊不禁、轻笑` | กลั้นขำ หัวเราะเบาๆ | บท 3-14 อลิซ "เดี๋ยว" |
+| `忍俊不禁、轻笑、害羞` | กลั้นขำ หัวเราะเบาๆ + เขิน | บท 3-14 อลิซ "เดี๋ยว" + user "พูดแล้วหัวเราะ เขิน" (害羞 = เขิน) |
+
+ก๊อปจาก `SB04-28c_prompt.md`
+
+## CHANGE LOG
+- v1 · user "ไฟล์มีบท 1 ถึง 5 ครบ อลิซหัวเราะคนเดียว วินยิ้ม · 1-3 ให้ภาพ 2 shot · 4 คัทไปรับ MCU วิน ผ่านไหล่อลิซ · 5 คัทไป MCU อลิซ พูดแล้วหัวเราะ เขิน" · ภาพนิ่ง `refs/SB04-30_pose_redface_user.jpg` (user เลือก)
+- กลับมาใช้ Seedance 2.5 (user "ไม่ใช้ hw แล้วนะ กลับไปใช้ SD")
+- ผมเติม: เวลาคัท 0–7 / 7–12 / 12–15 (ประมาณจากช่วงเสียง) · ความยาว 15 วิ (เสียง 13.45 + ท้ายหัวเราะ) · ฉากหลังไหล่อลิซในคัท 2 · คัท 3 มองไปที่ผู้ชายข้างหน้า เลยกล้องไปนิด (ไม่เอ่ยชื่อวินตามด่าน A27) · วินยิ้ม (user) ใส่ใน SCENE เพราะคัท 3 ไม่มีวินในเฟรม · ไม่ใส่เรฟวินใส่หมวก (ถอดหมวกแล้ว)
+- ด่านยกเว้น: A8 "nobody overacts" บรรทัดเดิม (SB04-28c) · A16 บรรทัดเรฟอลิซ/วินเดิม (SB04-28c) · A20 ผ่านไหล่อลิซ/MCU = คำ user
