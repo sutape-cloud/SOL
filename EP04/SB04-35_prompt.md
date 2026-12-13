@@ -8,8 +8,8 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image4 | `57331f90` | user `refs/PA_JUANG_sheet_user.jpg` · ป้าจวง 4 มุม |
 | @Image5 | `5dccabc4` | user `refs/PROP_yaam_sheet_user.jpg` · ย่ามป้าจวง |
 | @Image6 | `a2167781` | หมวกไหมพรมชมพูป้าจวง (อลิซถือ → ยื่นคืน) |
-| @Image7 | (รออัป) | user `refs/SB04-35_dorm_door_street_user.jpg` · หน้าหอเย็น ประตูกระจก + ผนังตู้จดหมายซ้ายเฟรม · ฟุตบาท · ถนนทอดไปขวา |
-| @Audio1 | (รออัป) | ต้นฉบับ user `SB04-35_audio1_anniepao_v2_user.wav` 20.08 วิ · ไม่เติมเงียบ · เริ่มเมื่ออลิซยื่นหมวก |
+| @Image7 | `a7cca3be` | user `refs/SB04-35_dorm_door_street_user.jpg` · หน้าหอเย็น ประตูกระจก + ผนังตู้จดหมายซ้ายเฟรม · ฟุตบาท · ถนนทอดไปขวา |
+| @Audio1 | `06c640d0` | ต้นฉบับ user `SB04-35_audio1_anniepao_v2_user.wav` 20.08 วิ · ไม่เติมเงียบ · เริ่มเมื่ออลิซยื่นหมวก |
 
 ## ไลน์ (TC Gemini ในไฟล์ต้นฉบับ → ในไฟล์ 25 วิ)
 | ใคร | ต้นฉบับ | (+4 เดิม · ยกเลิก) | ไลน์ |
@@ -111,3 +111,4 @@ DIALOGUE, IN THIS ORDER
 - user "ไม่สวมดีกว่า เสียเวลา" → ป้าถือหมวกในมือ (ข้อ 5 · SCENE · @Image6 · เฟรมท้าย) · ตัด "glances down the street" (ด่าน A4 หาย)
 - user "ไม่ต้องเติมเงียบ บอกกี่ทีแล้ว ให้แอคชันกำหนดเริ่มพูด" → ใช้ไฟล์ต้นฉบับ 20.08 วิ · @Audio1 เริ่มเมื่ออลิซยื่นหมวกให้ป้า · ลบไฟล์เติมเงียบ · ตารางไลน์ใช้คอลัมน์ต้นฉบับ
 - user "กล้อง truck ดีกว่า แพน จะได้เห็น bg เป็นถนน ถ้าแพนเดี๋ยวไปกลายเป็น กำแพงตันๆ" → หัวคัท + ข้อ 2: กล้อง truck ซ้ายไปกับอลิซ · ผมเติม "keeping the street behind her in the background"
+- user "ผ่าน ขอราคามา" → อัป: ฉาก asset 1c817644 → `a7cca3be` (@Image7) · เสียง 20.08 วิ asset 62a0f225 → `06c640d0` (@Audio1) · roles 8 ตัว (รูป 7 + เสียง 1) · quote V1 = 221.8 pts · quote_id 049bf5ee · key sb04-35-v1-q1-20261213 · หมดอายุ 19:00Z · รอ "ยิง"
