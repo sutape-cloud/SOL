@@ -51,11 +51,11 @@ Outside, in front of the dorm, as in @Image10, the motorcycle parked parallel to
 - 2. Aoy steps back from him. Win turns to her and gives her a gentle, tender smile.
 
 Shot 2 — 4.5–8.0 s — FULL SHOT FROM INSIDE THE LOBBY · Aoy, Win
-Inside the lobby in @Image11, looking out through the glass door. Outside: Win on the motorcycle at the kerb, its nose toward the right of frame, its side stand up; Aoy standing on her feet on the road just behind the motorcycle, the pink beanie in her hand.
+Inside the lobby in @Image11, looking out through the glass door. Outside: Win on the motorcycle at the kerb, its nose toward the right of frame, its side stand up; Aoy standing on her feet on the pavement beside the motorcycle, the pink beanie in her hand.
 - 3. From the first frame, the motorcycle is already pulling away. Win rides away along the road and out of frame on the right. Aoy stays where she is and watches him go.
 
 THE LAST FRAME
-Inside the lobby, looking out through the glass door: Aoy alone on the road at dusk, the pink beanie in her hand, watching the way Win has gone, under the orange and pink sky.
+Inside the lobby, looking out through the glass door: Aoy alone on the pavement at dusk, the pink beanie in her hand, watching the way Win has gone, under the orange and pink sky.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, AOY, to Win: "ขอบคุณนะคะ"
@@ -76,3 +76,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A23 "gentle, tender smile" = คำ user "ยิ้มอ่อนโยน" · A24 "out of frame on the right" = คำ user "ออกขวาเฟรม" · A16 บรรทัดเรฟเดิม (SB04-34)
 - user "คัท 2 อลิซอยู่ซ้ายนะ ทำไมไปขวาได้ไง" (V1 คัท 2 อลิซไปอยู่ขวา/หลังวิน) → คัท 2: "Aoy is on the left of frame" + "on the left of frame, for the whole shot" · ผมเติม "Win on the right of frame" (สองช็อต อลิซซ้าย วินจึงขวา)
 - ผมเปิดดู @Image10: ซ้ายเฟรม = ฟุตบาท · ขวาเฟรม = ถนน → "on the road" ที่ผมเติมในคัท 2 ดึงอลิซไปขวา → ตัดออก เหลือ "beside the motorcycle, on the left of frame"
+- user "บนฟุตบาท รถจะบังอลิซได้ไงวะ" → ผมพูดผิด (มองจากล็อบบี้ ฟุตบาทอยู่หน้ารถ) · คัท 3 + เฟรมท้าย: อลิซยืนบนฟุตบาทข้างรถ (ต่อเนื่องคัท 2)
