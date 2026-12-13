@@ -59,3 +59,4 @@ Inside the lobby, looking out through the glass door: Aoy alone on the road by t
 - user ส่งเฟรมแรกล็อบบี้ฟ้าเย็น มีวินบนรถ ถมแดง 2 จุด "ที่ถมแดงคือ อลิซ ที่ควรยืนอยู่ตรงนั้น แต่มันเจนมาเป็นนั่งซ้อนท้าย แล้วอีกจุดคือ ขาตั้งที่ลงพื้น รถจะออก ดันไม่เก็บขาตั้ง" → @Image10 = `refs/SB04-34b_firstframe_redmask_user.jpg` แทนรูปล็อบบี้เปล่า · อลิซยืน (on her feet) ตรงจุดแดงสูง หลังรถ · วินเตะเก็บขาตั้งก่อนรถเคลื่อน · ตัด "past Aoy" / "closer to the glass door" ของผม
 - user ส่งรูปใหม่ ครอปใกล้ขึ้น "เป็นรูปนี้ดีกว่า" → @Image10 = `refs/SB04-34b_firstframe_redmask_v2_user.jpg` (ถมแดง 2 จุดเหมือนเดิม · พรอมป์ไม่เปลี่ยน)
 - user "ผ่าน ขอราคามา" → อัป asset 9c3b51be → Mix Stage `e088df1e` (@Image10) · roles 10 รูป ไม่มีเสียง · quote V1 = 44.4 pts · quote_id b848ca0d · key sb04-34b-v1-q1-20261213 · หมดอายุ 17:56Z · รอ "ยิง"
+- user "ยิง" → V1 ยิงแล้ว · run 4e13b234 · 44.4 pts
