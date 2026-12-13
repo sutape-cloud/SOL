@@ -12,7 +12,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image9 | `a2167781` | หมวกไหมพรมชมพู (อลิซถือ) |
 | @Image10 | `12839590` | user `refs/SB04-34_shot2_bg_redmask_user.jpg` · หน้าหอเย็น รถขนานฟุตบาท · วินถมแดง (คัท 2) |
 | @Image11 | `2b801555` | user `refs/SB04-34_lobby_dusk_user.jpg` · ล็อบบี้เปิดไฟ มองออกประตูกระจก ข้างนอกฟ้าเย็นส้มชมพู ไม่มีคน (คัท 3) |
-| @Audio1 | (รออัป) | `SB04-34c_audio1_khobkhun_pre1p76_8s.wav` 8.00 วิ = เงียบหน้า 1.76 + ต้นฉบับ user `SB04-34_audio1_khobkhun_user.wav` 1.39 + เงียบท้าย · "ขอบคุณนะคะ" 2.00–2.97 |
+| @Audio1 | `a9623b28` | `SB04-34c_audio1_khobkhun_pre1p76_8s.wav` 8.00 วิ = เงียบหน้า 1.76 + ต้นฉบับ user `SB04-34_audio1_khobkhun_user.wav` 1.39 + เงียบท้าย · "ขอบคุณนะคะ" 2.00–2.97 |
 
 ## PROMPT
 ```
@@ -77,3 +77,4 @@ DIALOGUE, IN THIS ORDER
 - user "คัท 2 อลิซอยู่ซ้ายนะ ทำไมไปขวาได้ไง" (V1 คัท 2 อลิซไปอยู่ขวา/หลังวิน) → คัท 2: "Aoy is on the left of frame" + "on the left of frame, for the whole shot" · ผมเติม "Win on the right of frame" (สองช็อต อลิซซ้าย วินจึงขวา)
 - ผมเปิดดู @Image10: ซ้ายเฟรม = ฟุตบาท · ขวาเฟรม = ถนน → "on the road" ที่ผมเติมในคัท 2 ดึงอลิซไปขวา → ตัดออก เหลือ "beside the motorcycle, on the left of frame"
 - user "บนฟุตบาท รถจะบังอลิซได้ไงวะ" → ผมพูดผิด (มองจากล็อบบี้ ฟุตบาทอยู่หน้ารถ) · คัท 3 + เฟรมท้าย: อลิซยืนบนฟุตบาทข้างรถ (ต่อเนื่องคัท 2)
+- user "ผ่าน ขอราคามา" → อัปเสียง 8 วิ asset 9cc2a977 → Mix Stage `a9623b28` (@Audio1) · roles 12 ตัว (รูป 11 + เสียง 1) · quote V1 = 71 pts · quote_id 28e5049e · key sb04-34c-v1-q1-20261213 · หมดอายุ 18:17Z · รอ "ยิง"
