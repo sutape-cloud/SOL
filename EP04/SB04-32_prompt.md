@@ -10,7 +10,8 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image7 | `caed6777` | หมวกขาวอลิซ (แขวนแฮนด์) |
 | @Image8 | `59aa7c25` | มอไซค์วิน |
 | @Image9 | `c1d50858` | user `refs/SB04-30_pose_redface_user.jpg` · ภาพนิ่งคัท 1 SB04-30 · ฉาก แสง ตำแหน่ง |
-| @Image10 | ❓ ยังไม่มี | ป้าจวง หน้า+ชุด (ในโปรเจกต์นี้มีแค่ชีทผ้ากันเปื้อน `7f8afc84` / ชีทหมวก `a2167781` / ห้องพัก `28bfab31` · ไม่มีรูปตัวป้า) |
+| @Image10 | (อัปใหม่) | user `refs/PA_JUANG_sheet_user.jpg` · ป้าจวง 4 มุม หน้า+ชุด (เสื้อโปโลครีม ผ้ากันเปื้อนฟ้าลายดอก กางเกงน้ำตาล รองเท้าแตะ) |
+| @Image11 | (รอ user เจน) | ย่ามป้าจวง |
 | @Audio1 | (อัปใหม่) | user `SB04-32_audio1_manhaipai_user.wav` 8.70 วิ · ช่วงเสียง (ผมวัด −45 dB · แบ่งบทเอง ยังไม่ได้ฟัง): 0.42–2.33 · 2.69–3.96 · 4.20–7.88 · 8.10–8.70 |
 
 ## PROMPT
@@ -25,7 +26,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of Aoy's dorm at dusk, Aoy sits on the seat of Win's parked motorcycle and Win stands beside it. Win was just about to tell her something important. Earlier today, Win quietly borrowed the knitted pink beanie of Pa Juang, the housekeeper of the dorm; it is now hidden in his jacket pocket.
 
 SCENE
-Pa Juang, the housekeeper, comes hurrying back to the dorm, half walking, half running, a cloth shoulder bag in her hand. She looks left and right along the wall beside the door, searching for her lost beanie, grumbling to herself. Win and Aoy turn to look at her. Aoy gets up and goes to ask her what she is looking for. Pa Juang tells her, then goes in through the dorm door. Aoy turns back to Win and smiles at him, as if to say, "So it was you who took her beanie."
+Pa Juang, the housekeeper, comes hurrying back to the dorm, half walking, half running, a cloth shoulder bag over her shoulder. She looks left and right along the wall beside the door, searching for her lost beanie, grumbling to herself. Win and Aoy turn to look at her. Aoy gets up and goes to ask her what she is looking for. Pa Juang tells her, then goes in through the dorm door. Aoy turns back to Win and smiles at him, as if to say, "So it was you who took her beanie."
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -41,12 +42,12 @@ ACTIVE REFERENCES
 @Audio1 — THE VOICES OF THIS VIDEO: PA JUANG, AOY, PA JUANG.
 
 PROPS
-PA JUANG'S SHOULDER BAG: a Thai woven cotton shoulder bag, faded indigo with thin red and cream stripes, a long flat strap, soft and a little worn, full of her small things. She carries it in her hand.
+PA JUANG'S SHOULDER BAG: a Thai woven cotton shoulder bag, faded indigo with thin red and cream stripes, a long flat strap, soft and a little worn, full of her small things. It hangs from her shoulder.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–13.0 s — WIDE SHOT · Pa Juang, Aoy, Win
 A wide shot of the same place as @Image9, a little wider than @Image9: the glass dorm door and the wall on the left, the motorcycle at the kerb, Aoy on its seat, Win standing beside it. The camera stays still.
-- 1. Pa Juang comes into the frame from the left, from behind the camera, half walking, half running, her shoulder bag in her hand. She looks left and right along the wall beside the door, rummaging in her bag, grumbling to herself.
+- 1. Pa Juang comes into the frame from the left, from behind the camera, half walking, half running, her shoulder bag over her shoulder. She looks left and right along the wall beside the door, rummaging in her bag, grumbling to herself.
   - Pa Juang, to herself: "เฮ้อ มันหายไปได้ไงเนี่ย"
   - Pa Juang, emotion from the script: 叹了口气，怪自己，可怜.
 - 2. Win and Aoy turn to look at her. Aoy gets up from the seat and goes over to her.
@@ -81,3 +82,4 @@ DIALOGUE, IN THIS ORDER
 - บท 3 บรรทัด + แท็ก จากสคริปต์ 3-14 บรรทัด 612–618 · ป้าแม่บ้าน = ป้าจวง (สคริปต์)
 - ผมเติม: ความยาว 13 วิ + เติมเงียบท้ายไฟล์เสียงให้ยาว 13 วิ (ตามที่ทำ SB04-31b) · ใช้ @Image9 (เฟรมนิ่งคัท 1 SB04-30) แทนเฟรมแรก V1 · ดีไซน์ย่าม (ผ้าทอฝ้ายครามซีด ลายทางแดง-ครีม สายยาวแบน) · "rummaging in her bag" (สคริปต์ "ก้มหน้าคุ้ยถุงผ้า") · BEFORE THIS VIDEO เรื่องวินยืมหมวกป้า · ประตูกระจกปิดในเฟรมท้าย · เสียงฝีเท้าป้า · The camera stays still
 - ด่านยกเว้น: A4 หันไปมอง / มองซ้ายขวา = คำ user · สำนวน "half walking, half running" / "as if to say" = คำ user · A16 บรรทัดเรฟอลิซ/วิน/หมวก/รถ/@Image9 เดิม (SB04-30) · PA JUANG = ทะเบียน REF_LINES
+- user ส่งรูปป้าจวง 4 มุม → `refs/PA_JUANG_sheet_user.jpg` · "เขียนพร้อมป์ย่ามสะพาย มีของใช้นิดหน่อยมา" → ย่ามเปลี่ยนจาก "ถือในมือ" เป็น "สะพายไหล่" · เขียนพรอมป์ภาพพร็อพให้ user เจนเอง
