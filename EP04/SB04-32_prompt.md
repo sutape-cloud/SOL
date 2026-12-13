@@ -99,3 +99,4 @@ DIALOGUE, IN THIS ORDER
 - อัป: ป้าจวง asset 09f39f91 → Mix Stage `57331f90` · ย่าม 20e9de1c → `5dccabc4` · เสียง1 20 วิ cf773957 → `cc4c33b5` · เสียง2 1.76 วิ → `946b9e0d` (ไม่ใช้) · ขอราคาครั้งแรก error attachment_duration_too_short (Seedance 2.5 เสียงต่ำสุด 2 วิ/ไฟล์) → ผมเติมเงียบท้ายเสียง2 เป็น 2.20 วิ → asset ab1d16ab → `91019b4b`
 - roles 14 ตัว (รูป 12 + เสียง 2) · quote V1 = 177.4 pts · quote_id c9eb652a · key sb04-32-v1-q2-20261213 · หมดอายุ 04:41Z · รอ "ยิง"
 - user "ยิง" → V1 ยิงแล้ว · run 994d7472 · 177.4 pts
+- V1 ล้ม · reference_content_rejected · เสียงอ้างอิงลำดับ 2/2 (`91019b4b` ฝากคืน 2.2 วิ) ไม่ผ่านตรวจเนื้อหา · คืนแต้ม 177.4 ครบ · ref อื่นอาจยังไม่ได้ตรวจ
