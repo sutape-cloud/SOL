@@ -10,7 +10,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image7 | `caed6777` | หมวกขาว (แขวนแฮนด์ ไปกับรถ) |
 | @Image8 | `59aa7c25` | มอไซค์วิน |
 | @Image9 | `a2167781` | หมวกไหมพรมชมพู (อลิซถือ) |
-| @Image10 | (อัปใหม่) | user `refs/SB04-34_lobby_dusk_user.jpg` · ล็อบบี้เปิดไฟ ข้างนอกฟ้าเย็นส้มชมพู (user แก้จาก EP08 S4 lobby night) |
+| @Image10 | `2b801555` | user `refs/SB04-34_lobby_dusk_user.jpg` · ล็อบบี้เปิดไฟ ข้างนอกฟ้าเย็นส้มชมพู (user แก้จาก EP08 S4 lobby night) |
 
 ## PROMPT
 ```
@@ -21,7 +21,7 @@ SOUND
 This video is wordless. Only the real sound of the place: the motorcycle engine pulling away and fading down the street, the quiet lobby.
 
 BEFORE THIS VIDEO
-All of this has already happened before the first frame. In front of the dorm at dusk, Aoy has just hugged Win to thank him, and he has smiled at her. Win sits on his motorcycle at the kerb outside the glass dorm door, his black helmet on with the visor up, the engine running, a white helmet hanging from the handlebar. Aoy stands on the pavement beside the motorcycle, holding a pink knitted beanie.
+All of this has already happened before the first frame. In front of the dorm at dusk, Aoy has just hugged Win to thank him, and he has smiled at her. Win sits on his motorcycle at the kerb outside the glass dorm door, his black helmet on with the visor up, the engine running, a white helmet hanging from the handlebar. Aoy stands on the road beside the motorcycle, holding a pink knitted beanie.
 
 SCENE
 Win rides away. Aoy watches him go.
@@ -40,12 +40,12 @@ ACTIVE REFERENCES
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–5.0 s — FULL SHOT FROM INSIDE THE LOBBY · Aoy, Win
-Inside the lobby in @Image10, looking out through the glass door. Outside, at the kerb: Win on the motorcycle, its nose toward the right of frame. Aoy stands on the pavement to the right of Win in frame, a little closer to the glass door than the motorcycle, in full view.
+Inside the lobby in @Image10, looking out through the glass door. Outside, at the kerb: Win on the motorcycle, its nose toward the right of frame. Aoy stands on the road beside the kerb, to the right of Win in frame, a little closer to the glass door than the motorcycle, in full view.
 - 1. The motorcycle starts to move. Win rides away along the road, past Aoy, and out of frame on the right.
-- 2. Aoy stays on the pavement, the pink beanie in her hand, and watches him go.
+- 2. Aoy stays where she is on the road by the kerb, the pink beanie in her hand, and watches him go.
 
 THE LAST FRAME
-Inside the lobby, looking out through the glass door: Aoy alone on the pavement at dusk, the pink beanie in her hand, watching the way Win has gone, under the orange and pink sky.
+Inside the lobby, looking out through the glass door: Aoy alone on the road by the kerb at dusk, the pink beanie in her hand, watching the way Win has gone, under the orange and pink sky.
 ```
 
 ก๊อปจาก `SB04-34_prompt.md` (คัท 3 + บรรทัดเรฟ)
@@ -55,3 +55,4 @@ Inside the lobby, looking out through the glass door: Aoy alone on the pavement 
 - ผมเติม: ความยาว 5 วิ (ขี่ออก ~2.6 วิ + อลิซมองตาม) · ไม่มีเสียงพูด ไม่ส่งไฟล์เสียง · generate_audio เปิด (เสียงเครื่องยนต์) · BEFORE THIS VIDEO เล่าคัท 2 · อลิซยืนฝั่งซ้ายของรถ (ตาม V1)
 - ด่านยกเว้น: A24 "out of frame on the right" = คำ user "ออกขวาเฟรม" · A16 บรรทัดเรฟเดิม (SB04-34)
 - user ส่งเฟรมแรก V1 คัท 3 + "เฟรมแรก อลิซน่าจะอยู่ทางขวาของวิน ไม่ใช่โดนบัง" → อลิซยืนบนฟุตบาทขวาของวินในเฟรม ใกล้ประตูกระจกกว่ารถ เห็นเต็มตัว · วินขี่ผ่านหลังอลิซ (ฝั่งถนน) ออกขวาเฟรม (ผมเติม "past Aoy" / "a little closer to the glass door")
+- user "อลิซยืนอยู่บนถนน? ไม่ใช่บนฟุตบาท" → อลิซยืนบนถนนข้างขอบฟุตบาท (คัท 1 ข้อ 2 · BEFORE · เฟรมสุดท้าย)
