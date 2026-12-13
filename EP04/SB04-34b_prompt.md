@@ -40,8 +40,8 @@ ACTIVE REFERENCES
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–5.0 s — FULL SHOT FROM INSIDE THE LOBBY · Aoy, Win
-Inside the lobby in @Image10, looking out through the glass door. Outside, at the kerb: Win on the motorcycle, its nose toward the right of frame; Aoy on the pavement beside it, on its left.
-- 1. The motorcycle starts to move. Win rides away and out of frame on the right.
+Inside the lobby in @Image10, looking out through the glass door. Outside, at the kerb: Win on the motorcycle, its nose toward the right of frame. Aoy stands on the pavement to the right of Win in frame, a little closer to the glass door than the motorcycle, in full view.
+- 1. The motorcycle starts to move. Win rides away along the road, past Aoy, and out of frame on the right.
 - 2. Aoy stays on the pavement, the pink beanie in her hand, and watches him go.
 
 THE LAST FRAME
@@ -54,3 +54,4 @@ Inside the lobby, looking out through the glass door: Aoy alone on the pavement 
 - v1 · user ส่งรูปล็อบบี้ฟ้าเย็น + "เจนใหม่เฉพาะคัท 3 แกไล่เฟรมดู ให้เริ่มตอนที่รถเริ่มเคลื่อนออกไป ไม่ต้องยาวแบบเดิมไม่ได้ใช้" → ผมไล่เฟรม SB04-34 V1: รถเริ่มเคลื่อนราว 9.7 วิ · ออกเฟรมราว 12.3 วิ → เปิดที่รถเริ่มเคลื่อน
 - ผมเติม: ความยาว 5 วิ (ขี่ออก ~2.6 วิ + อลิซมองตาม) · ไม่มีเสียงพูด ไม่ส่งไฟล์เสียง · generate_audio เปิด (เสียงเครื่องยนต์) · BEFORE THIS VIDEO เล่าคัท 2 · อลิซยืนฝั่งซ้ายของรถ (ตาม V1)
 - ด่านยกเว้น: A24 "out of frame on the right" = คำ user "ออกขวาเฟรม" · A16 บรรทัดเรฟเดิม (SB04-34)
+- user ส่งเฟรมแรก V1 คัท 3 + "เฟรมแรก อลิซน่าจะอยู่ทางขวาของวิน ไม่ใช่โดนบัง" → อลิซยืนบนฟุตบาทขวาของวินในเฟรม ใกล้ประตูกระจกกว่ารถ เห็นเต็มตัว · วินขี่ผ่านหลังอลิซ (ฝั่งถนน) ออกขวาเฟรม (ผมเติม "past Aoy" / "a little closer to the glass door")
