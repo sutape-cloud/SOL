@@ -46,8 +46,8 @@ ACTIVE REFERENCES
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–4.0 s — BIG CLOSE-UP · Win's hand
-A big close-up of the right handlebar of the motorcycle in @Image8.
-- 1. Win's hand turns the key, then his thumb presses the start button on the right handlebar. The engine starts.
+A big close-up of the right handlebar switch of the motorcycle in @Image8, a classic British-style parallel-twin roadster in the style of a Triumph Bonneville.
+- 1. Win's thumb presses the start button on the right handlebar switch. The engine starts.
 
 Shot 2 — 4.0–8.0 s — TWO-SHOT, MEDIUM CLOSE-UP · Aoy, Win
 Outside, in front of the dorm, as in @Image12, the motorcycle parked parallel to the kerb. Win sits astride the motorcycle, ready to ride: one leg on each side, both hands on the handlebars, facing forward along the motorcycle, his black helmet on with the visor up, the engine idling. Aoy is on the left.
@@ -90,3 +90,4 @@ DIALOGUE, IN THIS ORDER
 - quote ใหม่หลังแก้ = 124.2 pts เท่าเดิม · quote_id 964f7390 · key sb04-34-v1-q2-20261213 · หมดอายุ 16:52Z · รอ "ยิง"
 - user "คัท 2 เป็น MCU 2 shot วินยิ้มอ่อนโยนนะ ไม่ฉีกยิ้ม" → คัท 2 = TWO-SHOT, MEDIUM CLOSE-UP · "gives her a gentle, tender smile" (คัท 2 + คัท 3 + SCENE) · quote 964f7390 ใช้ไม่ได้แล้ว
 - user ถามคัท 1 กุญแจกับปุ่มคนละที่ → รอเลือก
+- user "ใช้ BCU กดปุ่มสตาร์ทอย่างเดียว บอกรุ่นรถให้ SD ด้วย" → คัท 1 ตัดบิดกุญแจ เหลือนิ้วโป้งกดปุ่มสตาร์ทที่ประกับแฮนด์ขวา · รุ่นรถ: ในโปรเจกต์ไม่มีบันทึกรุ่น · ผมดูจากเรฟ = คลาสสิกทวินสไตล์อังกฤษ → เขียน "in the style of a Triumph Bonneville" (ผมเดาจากหน้าตา รอ user ยืนยัน)
