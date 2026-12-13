@@ -28,7 +28,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of Aoy's dorm at dusk, Aoy sits on the seat of Win's parked motorcycle and Win stands beside it. Win was just about to tell her something important. Earlier today, Win quietly borrowed the knitted pink beanie of Pa Juang, the housekeeper of the dorm; it is now hidden in his jacket pocket.
 
 SCENE
-Pa Juang, the housekeeper, comes hurrying back to the dorm, half walking, half running, a cloth shoulder bag over her shoulder. She reaches the door, turns side-on to look along its edge, searching for her lost beanie, and grumbles to herself. Win and Aoy turn to look at her. Aoy asks her what she is looking for as she gets up and walks over to her. Pa Juang tells her, then goes in through the dorm door. Aoy turns back to Win, smiles and points at him, as if to say, "It was you who took her beanie, wasn't it?" Win smiles, a little embarrassed, takes Pa Juang's beanie out from inside his jacket, holds it out to Aoy and asks her to give it back to Pa Juang for him.
+Pa Juang, the housekeeper, comes hurrying back to the dorm, half walking, half running, a cloth shoulder bag over her shoulder. She reaches the door, turns side-on to look along its edge, searching for her lost beanie, and grumbles to herself. Win and Aoy turn to look at her. Aoy asks her what she is looking for as she gets up and walks over to her. Pa Juang tells her, then goes in through the dorm door. Aoy turns back to Win, smiles and points at him, teasing him playfully, as if to say, "It was you who took her beanie, wasn't it?" Win smiles, a little embarrassed, takes Pa Juang's beanie out from inside his jacket, holds it out to Aoy and asks her to give it back to Pa Juang for him.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -58,7 +58,7 @@ A wide shot of the same place as @Image9, a little wider than @Image9: the glass
 - 3. Pa Juang tells her, still looking around.
   - Pa Juang, to Aoy: "หมวกป้าหายไปได้ไงก็ไม่รู้ เมื่อเช้าก็ใส่มา เฮ้อ"
   - Pa Juang, emotion: 无奈嘟囔，略带惋惜叹气.
-- 4. Pa Juang goes in through the glass dorm door. Aoy turns back to Win, smiles and points at him, as if to say, "It was you who took her beanie, wasn't it?"
+- 4. Pa Juang goes in through the glass dorm door. Aoy turns back to Win, smiles and points at him, teasing him playfully, as if to say, "It was you who took her beanie, wasn't it?"
 - 5. Win smiles, a little embarrassed, takes Pa Juang's beanie out from inside his jacket and holds it out to Aoy, and as he holds it out he speaks.
   - Win, to Aoy: "ฝากคืนป้าเขาทีนะครับ"
   - Win, emotion: 语气温和，自然嘱托.
@@ -95,3 +95,4 @@ DIALOGUE, IN THIS ORDER
 - ผมเติม: เติมเงียบหน้าไฟล์ 2.00 วิ ให้ป้ามีเวลาเดินเข้ามาก่อนพูด + เงียบท้ายจนยาว 15 วิ (`SB04-32_audio1_manhaipai_pre2s_15s.wav`) · ความยาว 13 → 15 วิ · วินกับอลิซหันไปมองตอนป้าเดินเข้ามา
 - user + เสียง `CH3_S11_14_ฝากคืน.wav`: "อลิซหันกลับไปหาวิน ยิ้ม+ชี้ไปที่วินแล้วทำท่าแบบว่า เธอใช่มั้ยที่เอาหมวกของป้าไป · วินยิ้มแบบเขิน(?) แล้วหยิบหมวกของป้าจากในเสื้อแจ็คเก็ต ออกมายื่นให้อลิซพร้อมพูด" + บท/TC/แท็ก Gemini → คัท 1 ข้อ 4–5 · @Audio2 แยกไฟล์ · @Image12 หมวก `a2167781`
 - ผมเติม: ความยาว 15 → 20 วิ · @Audio1 เติมเงียบท้ายจนยาว 20 (`SB04-32_audio1_manhaipai_pre2s_20s.wav` แทนไฟล์ 15 วิ) · @Audio2 เริ่มตอนวินยื่นหมวก · "a little embarrassed" (user ใส่ ? ไว้) · เฟรมสุดท้ายวินยื่นหมวกให้อลิซ
+- user "อลิซชี้วินแบบล้อๆนะ ไม่ได้จริงจัง" → "teasing him playfully" (SCENE + ข้อ 4)
