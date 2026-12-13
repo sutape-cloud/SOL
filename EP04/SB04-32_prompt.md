@@ -14,7 +14,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image11 | `5dccabc4` | user `refs/PROP_yaam_sheet_user.jpg` · ย่ามป้าจวง ชีท 3 มุม + ของข้างใน |
 | @Image12 | `a2167781` | ชีทหมวกไหมพรมชมพูป้าจวง (อยู่ในกระเป๋าแจ็คเก็ตวิน) |
 | @Audio1 | `cc4c33b5` | `SB04-32_audio1_manhaipai_pre2s_20s.wav` 20.00 วิ = เงียบหน้า 2.00 + ต้นฉบับ user `SB04-32_audio1_manhaipai_user.wav` 8.70 (TC Gemini: ป้า 0.40–2.35 · อลิซ 2.70–3.95 · ป้า 4.20–8.70) + เงียบท้าย · ในไฟล์ใหม่: ป้า 2.40–4.35 · อลิซ 4.70–5.95 · ป้า 6.20–10.70 |
-| @Audio2 | `91019b4b` | `SB04-32_audio2_fakkhuen_2p2s.wav` 2.20 วิ (ต้นฉบับ user `SB04-32_audio2_fakkhuen_user.wav` 1.76 + เงียบท้าย 0.44) · วิน "ฝากคืนป้าเขาทีนะครับ" (TC Gemini 0.35–1.756) |
+| @Audio2 | `207db919` | user `SB04-32_audio2_fakkhuen_v2_user.wav` 2.09 วิ · วิน "ฝากคืนป้าเขาทีนะครับ" (ผมวัด 0.38–1.90) · แทนไฟล์เดิมที่ไม่ผ่านตรวจเนื้อหา |
 
 ## PROMPT
 ```
@@ -100,3 +100,4 @@ DIALOGUE, IN THIS ORDER
 - roles 14 ตัว (รูป 12 + เสียง 2) · quote V1 = 177.4 pts · quote_id c9eb652a · key sb04-32-v1-q2-20261213 · หมดอายุ 04:41Z · รอ "ยิง"
 - user "ยิง" → V1 ยิงแล้ว · run 994d7472 · 177.4 pts
 - V1 ล้ม · reference_content_rejected · เสียงอ้างอิงลำดับ 2/2 (`91019b4b` ฝากคืน 2.2 วิ) ไม่ผ่านตรวจเนื้อหา · คืนแต้ม 177.4 ครบ · ref อื่นอาจยังไม่ได้ตรวจ
+- user ส่งเสียงวินใหม่ "ลองอันนี้" → `SB04-32_audio2_fakkhuen_v2_user.wav` 2.09 วิ (ไม่ต้องเติมเงียบ) · asset 5222f977 → Mix Stage `207db919` · roles 14 ตัวเดิม แทนเสียง2 · พรอมป์ไม่เปลี่ยน · quote V2 = 177.4 pts · quote_id 779ca378 · key sb04-32-v2-q1-20261213 · หมดอายุ 06:40Z · รอ "ยิง"
