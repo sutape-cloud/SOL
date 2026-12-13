@@ -44,7 +44,7 @@ ACTIVE REFERENCES
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–4.5 s — TWO-SHOT, MEDIUM CLOSE-UP · Aoy, Win
-Outside, in front of the dorm, as in @Image10, the motorcycle parked parallel to the kerb. Win sits astride the motorcycle, ready to ride: one leg on each side, both hands on the handlebars, facing forward along the motorcycle, his black helmet on with the visor up, the engine idling. Aoy stands on her feet on the road beside the motorcycle, on the left.
+Outside, in front of the dorm, as in @Image10, the motorcycle parked parallel to the kerb. Win sits astride the motorcycle, ready to ride: one leg on each side, both hands on the handlebars, facing forward along the motorcycle, his black helmet on with the visor up, the engine idling. Aoy is on the left of frame, Win on the right of frame. Aoy stands on her feet beside the motorcycle, on the left of frame, for the whole shot.
 - 1. Aoy steps over to Win and hugs him to thank him, the pink beanie in her hand. As she hugs him, she says it.
   - Aoy, to Win: "ขอบคุณนะคะ"
   - Aoy, emotion: 轻声道谢，真诚温柔.
@@ -74,3 +74,5 @@ DIALOGUE, IN THIS ORDER
 - ผมเติม: ความยาว 8 วิ (คัท 2 = 4.5 · คัท 3 = 3.5) · ตัด @Image10 หน้าหอว่าง (เรฟล็อบบี้ใหม่มีฟ้าเย็นแล้ว) → เรียงเลขใหม่ bg ถมแดง = @Image10 · ล็อบบี้เย็น = @Image11 · เสียงใหม่เงียบหน้า 1.76 ให้ "ขอบคุณนะคะ" ตก 2.0 (ตำแหน่งในคัทเท่าเดิม) + เงียบท้ายจน 8 วิ · BEFORE เติมว่าเครื่องติดแล้ว (คัท 1 อยู่อีกไฟล์)
 - ผมเติม (กันพังซ้ำจาก V1): คัท 2 "Aoy stands on her feet on the road beside the motorcycle" (V1 อลิซดูเหมือนซ้อนท้าย) · คัท 3 "its side stand up" (SB04-34b user ทักขาตั้งไม่เก็บ) · อลิซยืนบนถนนหลังรถ (ตามจุดแดง user ใน SB04-34b)
 - ด่านยกเว้น: A23 "gentle, tender smile" = คำ user "ยิ้มอ่อนโยน" · A24 "out of frame on the right" = คำ user "ออกขวาเฟรม" · A16 บรรทัดเรฟเดิม (SB04-34)
+- user "คัท 2 อลิซอยู่ซ้ายนะ ทำไมไปขวาได้ไง" (V1 คัท 2 อลิซไปอยู่ขวา/หลังวิน) → คัท 2: "Aoy is on the left of frame" + "on the left of frame, for the whole shot" · ผมเติม "Win on the right of frame" (สองช็อต อลิซซ้าย วินจึงขวา)
+- ผมเปิดดู @Image10: ซ้ายเฟรม = ฟุตบาท · ขวาเฟรม = ถนน → "on the road" ที่ผมเติมในคัท 2 ดึงอลิซไปขวา → ตัดออก เหลือ "beside the motorcycle, on the left of frame"
