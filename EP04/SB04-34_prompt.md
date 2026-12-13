@@ -27,7 +27,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of the dorm at dusk, Win is about to ride home. His motorcycle is parked at the kerb in front of the glass dorm door, a white helmet hanging from its handlebar.
 
 SCENE
-Win, on his motorcycle with his black helmet on and the visor up, starts the engine. Aoy steps over and hugs him to thank him, and says thank you. Then she steps back, and Win rides away. Aoy watches him go.
+Win starts his motorcycle. Aoy steps over and hugs him to thank him, and says thank you. Then she steps back, and Win rides away. Aoy watches him go.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -80,3 +80,5 @@ DIALOGUE, IN THIS ORDER
 - A25 → BEFORE THIS VIDEO ตัดอลิซ/ป้าจวง (คัท 1 มีแค่วิน) · @Image9 ตัดชื่อป้าจวง (A27)
 - ด่านยกเว้น: A24 "out of frame on the right" = คำ user "ออกขวาเฟรม" · A16 บรรทัดเรฟเดิม (SB04-30/32/33 · SB02-48)
 - user "คัท 1 BCU สิวะ เก็ทมั้ยอะ?" → คัท 1 = BCU มือวินที่แฮนด์ขวา บิดกุญแจ กดปุ่มสตาร์ท เครื่องติด (ท่าใส่หมวกตัด เพราะ BCU ไม่เห็น · หมวกใส่แล้วตอนคัท 2) · user "คัท 2 ต้องเอาฉากเรฟที่เจน รถจอดขนานฟุตบาทใส่ลงไปด้วย ไม่งั้น bg มั่วแน่ๆ" → @Image12 = `refs/SB04-30_bike_plate_user.jpg` (ผมเลือกรูปนี้: หน้าหอไม่มีคน รถขนานฟุตบาท)
+- user "ในพรอมป์ผมเขียนไว้ว่าวินใส่หมวกเปิดกระจกอยู่แล้วตอนสตาร์ท … จะเขียนเพื่อ?" → ตัดออกจาก SCENE (คัท 2 เขียนหมวกไว้แล้ว ซ้ำเปล่าๆ)
+- user "กูจะเห็นรูปมั้ย? รถมันจอดขนานฟุตบาทมั้ย?" → ผมเปิดดูแล้ว bike_plate รถจอดเฉียง **ไม่ขนาน** · ผมพูดผิด · ส่งรูปให้ user ดูคู่กับ pose_redface (รถขนาน)
