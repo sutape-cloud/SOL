@@ -11,6 +11,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image8 | `59aa7c25` | มอไซค์วิน |
 | @Image9 | `a2167781` | หมวกไหมพรมชมพูป้าจวง (อลิซถือ) |
 | @Image10 | `932b2a5b` | เฟรมท้าย SB04-32 V2: หน้าหอ แสงเย็น ตำแหน่งรถ/คน |
+| @Image12 | (อัปใหม่) | user `refs/SB04-30_bike_plate_user.jpg` · หน้าหอเย็น ไม่มีคน รถจอดขนานขอบฟุตบาทหน้าประตูกระจก (ภาพที่ user เจนเอง) |
 | @Image11 | `bc2843b8` | "EP08 S4 lobby night" · ล็อบบี้มองออกประตูกระจก เปิดไฟ (เรฟที่ใช้ใน C2-4 clip11 · SB02-48) · ในเรฟเป็นกลางคืน พื้นเปียก → สั่งข้างนอกเป็นเย็นส้มชมพู พื้นแห้ง |
 | @Audio1 | (อัปใหม่) | `SB04-34_audio1_khobkhun_pre5p76_14s.wav` 14.00 วิ = เงียบหน้า 5.76 + ต้นฉบับ user `SB04-34_audio1_khobkhun_user.wav` 1.39 + เงียบท้าย · อลิซ "ขอบคุณนะคะ" 6.00–6.80 |
 
@@ -26,7 +27,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of the dorm at dusk, Win is about to ride home. His motorcycle is parked at the kerb in front of the glass dorm door, a white helmet hanging from its handlebar.
 
 SCENE
-Win gets on his motorcycle, puts on his black helmet with the visor up, and starts the engine. Aoy steps over and hugs him to thank him, and says thank you. Then she steps back, and Win rides away. Aoy watches him go.
+Win, on his motorcycle with his black helmet on and the visor up, starts the engine. Aoy steps over and hugs him to thank him, and says thank you. Then she steps back, and Win rides away. Aoy watches him go.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -40,15 +41,16 @@ ACTIVE REFERENCES
 @Image9 — THE PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. AOY HOLDS IT IN HER HAND FOR THE WHOLE VIDEO.
 @Image10 — THE PLACE OUTSIDE, THE DUSK LIGHT, AND WHERE THE MOTORCYCLE IS PARKED: AT THE KERB IN FRONT OF THE GLASS DORM DOOR.
 @Image11 — THE DORM LOBBY FROM THE INSIDE, LOOKING OUT THROUGH THE GLASS DOOR, ITS LIGHTS ON. THIS REFERENCE IS THE AUTHORITY FOR THE ROOM ITSELF AND FOR THE CLEAR GLASS DOOR WITH ITS LONG STRAIGHT HANDLES. OUTSIDE THE GLASS IT IS DUSK UNDER THE ORANGE AND PINK SKY, AS IN @Image10, AND THE PAVING OUTSIDE IS DRY.
+@Image12 — THE PLACE OUTSIDE IN SHOT 2: THE FRONT OF THE DORM AT DUSK WITH THE MOTORCYCLE PARKED PARALLEL TO THE KERB IN FRONT OF THE GLASS DOOR. THIS REFERENCE IS THE AUTHORITY FOR THE BACKGROUND AND FOR WHERE AND HOW THE MOTORCYCLE IS PARKED.
 @Audio1 — AOY'S VOICE: "ขอบคุณนะคะ".
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–4.0 s — MEDIUM SHOT · Win
-Outside, in front of the dorm, as in @Image10.
-- 1. Win sits on his motorcycle, puts on his black helmet and leaves the visor up. He turns the key and presses the start button on the right handlebar with his thumb. The engine starts.
+Shot 1 — 0.0–4.0 s — BIG CLOSE-UP · Win's hand
+A big close-up of the right handlebar of the motorcycle in @Image8.
+- 1. Win's hand turns the key, then his thumb presses the start button on the right handlebar. The engine starts.
 
 Shot 2 — 4.0–8.0 s — TWO-SHOT, MEDIUM SHOT · Aoy, Win
-Outside, in front of the dorm, as in @Image10. Win sits on the motorcycle, helmet on, visor up, the engine idling. Aoy is on the left.
+Outside, in front of the dorm, as in @Image12, the motorcycle parked parallel to the kerb. Win sits on the motorcycle, helmet on, visor up, the engine idling. Aoy is on the left.
 - 2. Aoy steps over to Win and hugs him to thank him, the pink beanie in her hand. As she hugs him, she says it.
   - Aoy, to Win: "ขอบคุณนะคะ"
   - Aoy, emotion: 轻声道谢，真诚温柔.
@@ -77,3 +79,4 @@ DIALOGUE, IN THIS ORDER
 - ผมเติม: ความยาว 14 วิ · เวลาคัท 0–4 / 4–8 / 8–14 · คัท 1 "MEDIUM SHOT" (user ไม่ได้ระบุขนาด) · สตาร์ท = บิดกุญแจ + กดปุ่มสตาร์ทแฮนด์ขวา (ผมเสนอ) · เติมเงียบหน้าเสียง 5.76 วิ ให้ "ขอบคุณนะคะ" ตก 6.0 (กลางคัท 2) + เงียบท้ายจน 14 วิ (ต้นฉบับ 1.39 วิ ต่ำกว่าขั้นต่ำ 2 วิ) · แท็ก 轻声道谢，真诚温柔 · @Image10 เฟรมท้าย SB04-32 เป็นเรฟข้างนอก · @Image9 หมวกป้าในมืออลิซ · สั่งข้างนอกล็อบบี้เป็นเย็น พื้นแห้ง (เรฟเป็นกลางคืนฝนตก) · หัวรถไปขวาเฟรมจากมุมล็อบบี้ (ผมเช็คทิศจาก SB04-32)
 - A25 → BEFORE THIS VIDEO ตัดอลิซ/ป้าจวง (คัท 1 มีแค่วิน) · @Image9 ตัดชื่อป้าจวง (A27)
 - ด่านยกเว้น: A24 "out of frame on the right" = คำ user "ออกขวาเฟรม" · A16 บรรทัดเรฟเดิม (SB04-30/32/33 · SB02-48)
+- user "คัท 1 BCU สิวะ เก็ทมั้ยอะ?" → คัท 1 = BCU มือวินที่แฮนด์ขวา บิดกุญแจ กดปุ่มสตาร์ท เครื่องติด (ท่าใส่หมวกตัด เพราะ BCU ไม่เห็น · หมวกใส่แล้วตอนคัท 2) · user "คัท 2 ต้องเอาฉากเรฟที่เจน รถจอดขนานฟุตบาทใส่ลงไปด้วย ไม่งั้น bg มั่วแน่ๆ" → @Image12 = `refs/SB04-30_bike_plate_user.jpg` (ผมเลือกรูปนี้: หน้าหอไม่มีคน รถขนานฟุตบาท)
