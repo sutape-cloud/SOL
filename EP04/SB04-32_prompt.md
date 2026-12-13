@@ -1,5 +1,5 @@
-# SB04-32 · ซีน 3-14 หน้าหอ เย็น · ป้าจวงหาหมวก · "เฮ้อ มันหายไปได้ไงเนี่ย" → ป้าเข้าหอ → อลิซยิ้มให้วิน · ภาพกว้างช็อตเดียว
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 15 วิ (เสนอ)
+# SB04-32 · ซีน 3-14 หน้าหอ เย็น · ป้าจวงหาหมวก · "เฮ้อ มันหายไปได้ไงเนี่ย" → ป้าเข้าหอ → อลิซชี้วิน → วินยื่นหมวก "ฝากคืนป้าเขาทีนะครับ" · ภาพกว้างช็อตเดียว
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 20 วิ (เสนอ)
 
 ## REFS
 | ref | Mix Stage | อะไร |
@@ -12,21 +12,23 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image9 | `c1d50858` | user `refs/SB04-30_pose_redface_user.jpg` · ภาพนิ่งคัท 1 SB04-30 · ฉาก แสง ตำแหน่ง |
 | @Image10 | (อัปใหม่) | user `refs/PA_JUANG_sheet_user.jpg` · ป้าจวง 4 มุม หน้า+ชุด (เสื้อโปโลครีม ผ้ากันเปื้อนฟ้าลายดอก กางเกงน้ำตาล รองเท้าแตะ) |
 | @Image11 | (อัปใหม่) | user `refs/PROP_yaam_sheet_user.webp` · ย่ามป้าจวง ชีท 3 มุม + ของข้างใน |
-| @Audio1 | (อัปใหม่) | `SB04-32_audio1_manhaipai_pre2s_15s.wav` 15.00 วิ = เงียบหน้า 2.00 + ต้นฉบับ user `SB04-32_audio1_manhaipai_user.wav` 8.70 (TC Gemini: ป้า 0.40–2.35 · อลิซ 2.70–3.95 · ป้า 4.20–8.70) + เงียบท้าย · ในไฟล์ใหม่: ป้า 2.40–4.35 · อลิซ 4.70–5.95 · ป้า 6.20–10.70 |
+| @Image12 | `a2167781` | ชีทหมวกไหมพรมชมพูป้าจวง (อยู่ในกระเป๋าแจ็คเก็ตวิน) |
+| @Audio1 | (อัปใหม่) | `SB04-32_audio1_manhaipai_pre2s_20s.wav` 20.00 วิ = เงียบหน้า 2.00 + ต้นฉบับ user `SB04-32_audio1_manhaipai_user.wav` 8.70 (TC Gemini: ป้า 0.40–2.35 · อลิซ 2.70–3.95 · ป้า 4.20–8.70) + เงียบท้าย · ในไฟล์ใหม่: ป้า 2.40–4.35 · อลิซ 4.70–5.95 · ป้า 6.20–10.70 |
+| @Audio2 | (อัปใหม่) | user `SB04-32_audio2_fakkhuen_user.wav` 1.76 วิ · วิน "ฝากคืนป้าเขาทีนะครับ" (TC Gemini 0.35–1.756) |
 
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. One shot, 15 seconds, at real-time speed. A light, warm comedy: every reaction is small, real, at the size of real life. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. One shot, 20 seconds, at real-time speed. A light, warm comedy: every reaction is small, real, at the size of real life. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file, 15 seconds long, the same length as the video. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length, to the end of the video. It opens with silence while Pa Juang walks in; after her last sigh, the rest of @Audio1 is silence. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street, a little distant traffic, Pa Juang's quick footsteps.
+Two voice files. @Audio1 is 20 seconds long, the same length as the video. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length, to the end of the video. It opens with silence while Pa Juang walks in; after her last sigh, the rest of @Audio1 is silence. @Audio2 starts as Win holds the beanie out to Aoy, and plays exactly once at its own original speed, word for word. The speed of the speech stays exactly as in @Audio1 and @Audio2 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street, a little distant traffic, Pa Juang's quick footsteps.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of Aoy's dorm at dusk, Aoy sits on the seat of Win's parked motorcycle and Win stands beside it. Win was just about to tell her something important. Earlier today, Win quietly borrowed the knitted pink beanie of Pa Juang, the housekeeper of the dorm; it is now hidden in his jacket pocket.
 
 SCENE
-Pa Juang, the housekeeper, comes hurrying back to the dorm, half walking, half running, a cloth shoulder bag over her shoulder. She reaches the door, turns side-on to look along its edge, searching for her lost beanie, and grumbles to herself. Win and Aoy turn to look at her. Aoy asks her what she is looking for as she gets up and walks over to her. Pa Juang tells her, then goes in through the dorm door. Aoy turns back to Win and smiles at him, as if to say, "So it was you who took her beanie."
+Pa Juang, the housekeeper, comes hurrying back to the dorm, half walking, half running, a cloth shoulder bag over her shoulder. She reaches the door, turns side-on to look along its edge, searching for her lost beanie, and grumbles to herself. Win and Aoy turn to look at her. Aoy asks her what she is looking for as she gets up and walks over to her. Pa Juang tells her, then goes in through the dorm door. Aoy turns back to Win, smiles and points at him, as if to say, "It was you who took her beanie, wasn't it?" Win smiles, a little embarrassed, takes Pa Juang's beanie out from inside his jacket, holds it out to Aoy and asks her to give it back to Pa Juang for him.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -40,10 +42,12 @@ ACTIVE REFERENCES
 @Image9 — THE PLACE, THE LIGHT, AND WHERE AOY, WIN AND THE MOTORCYCLE ARE. THE RED PATCH OVER AOY'S FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
 @Image10 — PA JUANG: a Thai woman in her fifties, the housekeeper of the building. THIS REFERENCE CARRIES HER FACE AND HER CLOTHES. It is photographed as a set of studio turnaround views against a plain grey sweep, so where she is and what she is doing come from this video instead. 100% matches the reference for her.
 @Image11 — PA JUANG'S SHOULDER BAG. THIS REFERENCE IS THE AUTHORITY FOR THE BAG ITSELF AND THE FEW THINGS INSIDE IT. IT HANGS FROM HER SHOULDER.
-@Audio1 — THE VOICES OF THIS VIDEO: PA JUANG, AOY, PA JUANG.
+@Image12 — PA JUANG'S PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. IT IS INSIDE WIN'S JACKET UNTIL HE TAKES IT OUT.
+@Audio1 — THE VOICES OF THE FIRST PART: PA JUANG, AOY, PA JUANG.
+@Audio2 — WIN'S VOICE: HIS LINE AT THE END.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–15.0 s — WIDE SHOT · Pa Juang, Aoy, Win
+Shot 1 — 0.0–20.0 s — WIDE SHOT · Pa Juang, Aoy, Win
 A wide shot of the same place as @Image9, a little wider than @Image9: the glass dorm door and the wall on the left, the motorcycle at the kerb, Aoy on its seat, Win standing beside it. The camera stays still.
 - 1. Pa Juang comes into the frame from the left, from behind the camera, half walking, half running, her shoulder bag over her shoulder, and Win and Aoy turn to look at her. She reaches the door, turns side-on to look along its edge, and only then grumbles to herself.
   - Pa Juang, to herself: "เฮ้อ มันหายไปได้ไงเนี่ย"
@@ -54,15 +58,19 @@ A wide shot of the same place as @Image9, a little wider than @Image9: the glass
 - 3. Pa Juang tells her, still looking around.
   - Pa Juang, to Aoy: "หมวกป้าหายไปได้ไงก็ไม่รู้ เมื่อเช้าก็ใส่มา เฮ้อ"
   - Pa Juang, emotion: 无奈嘟囔，略带惋惜叹气.
-- 4. Pa Juang goes in through the glass dorm door. Aoy turns back to Win and smiles at him, as if to say, "So it was you who took her beanie."
+- 4. Pa Juang goes in through the glass dorm door. Aoy turns back to Win, smiles and points at him, as if to say, "It was you who took her beanie, wasn't it?"
+- 5. Win smiles, a little embarrassed, takes Pa Juang's beanie out from inside his jacket and holds it out to Aoy, and as he holds it out he speaks.
+  - Win, to Aoy: "ฝากคืนป้าเขาทีนะครับ"
+  - Win, emotion: 语气温和，自然嘱托.
 
 THE LAST FRAME
-The same wide shot: the glass dorm door closed behind Pa Juang, Aoy standing near the door turned toward Win, smiling at him, Win beside the motorcycle, under the orange and pink dusk light.
+The same wide shot: the glass dorm door closed behind Pa Juang, Win holding Pa Juang's pink beanie out to Aoy, Aoy facing him, under the orange and pink dusk light.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, PA JUANG, to herself: "เฮ้อ มันหายไปได้ไงเนี่ย"
 2. @Audio1, AOY, to Pa Juang: "หาอะไรเหรอคะป้า"
 3. @Audio1, PA JUANG, to Aoy: "หมวกป้าหายไปได้ไงก็ไม่รู้ เมื่อเช้าก็ใส่มา เฮ้อ"
+4. @Audio2, WIN, to Aoy: "ฝากคืนป้าเขาทีนะครับ"
 ```
 
 ---
@@ -72,6 +80,7 @@ DIALOGUE, IN THIS ORDER
 | `轻声叹气，困惑嘀咕` | ถอนหายใจเบาๆ บ่นพึมพำด้วยความสงสัย | Gemini (ถอดจากเสียงจริง) |
 | `语气温和，自然询问` | นุ่มนวล ถามอย่างเป็นธรรมชาติ | Gemini |
 | `无奈嘟囔，略带惋惜叹气` | บ่นพึมพำอย่างจนใจ เสียดายเล็กน้อยแล้วถอนหายใจ | Gemini |
+| `语气温和，自然嘱托` | นุ่มนวล ฝากฝังอย่างเป็นธรรมชาติ | Gemini |
 
 ก๊อปจาก `SB04-30_prompt.md` (โครงเรฟ+ฉาก) และ `SB04-31b_prompt.md` (ส่วนเสียง)
 
@@ -84,3 +93,5 @@ DIALOGUE, IN THIS ORDER
 - user ส่งชีทย่าม → `refs/PROP_yaam_sheet_user.webp` (@Image11 · ตัดบล็อก PROPS ที่ผมเขียนออก ให้เรฟคุม) · บท+TC+แท็กจาก Gemini (แทนแท็กสคริปต์) · "หาอะไรเหรอคะป้า" ตาม Gemini
 - user "ให้แกเดินมาถึงหันข้างมองขอบประตูค่อยบ่นกับตัวเอง อลิซพูดพร้อมกับลุกเดินมาหา" → คัท 1–2 แก้ตาม
 - ผมเติม: เติมเงียบหน้าไฟล์ 2.00 วิ ให้ป้ามีเวลาเดินเข้ามาก่อนพูด + เงียบท้ายจนยาว 15 วิ (`SB04-32_audio1_manhaipai_pre2s_15s.wav`) · ความยาว 13 → 15 วิ · วินกับอลิซหันไปมองตอนป้าเดินเข้ามา
+- user + เสียง `CH3_S11_14_ฝากคืน.wav`: "อลิซหันกลับไปหาวิน ยิ้ม+ชี้ไปที่วินแล้วทำท่าแบบว่า เธอใช่มั้ยที่เอาหมวกของป้าไป · วินยิ้มแบบเขิน(?) แล้วหยิบหมวกของป้าจากในเสื้อแจ็คเก็ต ออกมายื่นให้อลิซพร้อมพูด" + บท/TC/แท็ก Gemini → คัท 1 ข้อ 4–5 · @Audio2 แยกไฟล์ · @Image12 หมวก `a2167781`
+- ผมเติม: ความยาว 15 → 20 วิ · @Audio1 เติมเงียบท้ายจนยาว 20 (`SB04-32_audio1_manhaipai_pre2s_20s.wav` แทนไฟล์ 15 วิ) · @Audio2 เริ่มตอนวินยื่นหมวก · "a little embarrassed" (user ใส่ ? ไว้) · เฟรมสุดท้ายวินยื่นหมวกให้อลิซ
