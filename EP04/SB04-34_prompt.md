@@ -11,7 +11,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image8 | `59aa7c25` | มอไซค์วิน |
 | @Image9 | `a2167781` | หมวกไหมพรมชมพูป้าจวง (อลิซถือ) |
 | @Image10 | `932b2a5b` | เฟรมท้าย SB04-32 V2: หน้าหอ แสงเย็น ตำแหน่งรถ/คน |
-| @Image12 | (อัปใหม่) | user `refs/SB04-34_shot2_bg_user.jpg` · หน้าหอเย็น รถขนานฟุตบาท หัวรถชี้มากล้อง วินนั่งข้างบนรถ (นั่งเล่น) · หมวกดำบนถัง หมวกขาวแขวนแฮนด์ |
+| @Image12 | (อัปใหม่) | user `refs/SB04-34_shot2_bg_redmask_user.jpg` · หน้าหอเย็น รถขนานฟุตบาท หัวรถชี้มากล้อง · วินถมแดง (หัว + ตัว + ขา) · หมวกดำบนถัง หมวกขาวแขวนแฮนด์ |
 | @Image11 | `bc2843b8` | "EP08 S4 lobby night" · ล็อบบี้มองออกประตูกระจก เปิดไฟ (เรฟที่ใช้ใน C2-4 clip11 · SB02-48) · ในเรฟเป็นกลางคืน พื้นเปียก → สั่งข้างนอกเป็นเย็นส้มชมพู พื้นแห้ง |
 | @Audio1 | (อัปใหม่) | `SB04-34_audio1_khobkhun_pre5p76_14s.wav` 14.00 วิ = เงียบหน้า 5.76 + ต้นฉบับ user `SB04-34_audio1_khobkhun_user.wav` 1.39 + เงียบท้าย · อลิซ "ขอบคุณนะคะ" 6.00–6.80 |
 
@@ -41,7 +41,7 @@ ACTIVE REFERENCES
 @Image9 — THE PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. AOY HOLDS IT IN HER HAND FOR THE WHOLE VIDEO.
 @Image10 — THE PLACE OUTSIDE, THE DUSK LIGHT, AND WHERE THE MOTORCYCLE IS PARKED: AT THE KERB IN FRONT OF THE GLASS DORM DOOR.
 @Image11 — THE DORM LOBBY FROM THE INSIDE, LOOKING OUT THROUGH THE GLASS DOOR, ITS LIGHTS ON. THIS REFERENCE IS THE AUTHORITY FOR THE ROOM ITSELF AND FOR THE CLEAR GLASS DOOR WITH ITS LONG STRAIGHT HANDLES. OUTSIDE THE GLASS IT IS DUSK UNDER THE ORANGE AND PINK SKY, AS IN @Image10, AND THE PAVING OUTSIDE IS DRY.
-@Image12 — THE PLACE OUTSIDE IN SHOT 2: THE FRONT OF THE DORM AT DUSK WITH THE MOTORCYCLE PARKED PARALLEL TO THE KERB. THIS REFERENCE IS THE AUTHORITY FOR THE BACKGROUND, THE LIGHT AND WHERE AND HOW THE MOTORCYCLE IS PARKED. HOW WIN SITS ON IT COMES FROM THIS VIDEO INSTEAD.
+@Image12 — THE PLACE OUTSIDE IN SHOT 2: THE FRONT OF THE DORM AT DUSK WITH THE MOTORCYCLE PARKED PARALLEL TO THE KERB. THIS REFERENCE IS THE AUTHORITY FOR THE BACKGROUND, THE LIGHT AND WHERE AND HOW THE MOTORCYCLE IS PARKED. THE RED PATCHES ARE ONLY A MASK OVER A PERSON: HOW WIN SITS ON THE MOTORCYCLE COMES FROM THIS VIDEO, AND HIS FACE AND CLOTHES COME FROM @Image4 AND @Image5.
 @Audio1 — AOY'S VOICE: "ขอบคุณนะคะ".
 
 SHOT-BY-SHOT
@@ -83,3 +83,4 @@ DIALOGUE, IN THIS ORDER
 - user "ในพรอมป์ผมเขียนไว้ว่าวินใส่หมวกเปิดกระจกอยู่แล้วตอนสตาร์ท … จะเขียนเพื่อ?" → ตัดออกจาก SCENE (คัท 2 เขียนหมวกไว้แล้ว ซ้ำเปล่าๆ)
 - user "กูจะเห็นรูปมั้ย? รถมันจอดขนานฟุตบาทมั้ย?" → ผมเปิดดูแล้ว bike_plate รถจอดเฉียง **ไม่ขนาน** · ผมพูดผิด · ส่งรูปให้ user ดูคู่กับ pose_redface (รถขนาน)
 - user ส่งรูปใหม่ "ใช้นี้ แล้วพร้อมป์ให้วินนั่งขี่ ไม่ใช่นั่งเล่น" → @Image12 = `refs/SB04-34_shot2_bg_user.jpg` · บรรทัดเรฟ: ท่านั่งวินมาจากวิดีโอนี้ · คัท 2: วินนั่งคร่อมพร้อมขี่ ขาข้างละฝั่ง สองมือจับแฮนด์ หันหน้าไปทางหัวรถ
+- user ส่งรูปถมแดงทับวิน (หัว ตัว ขา) "อันนี้เซฟกว่า?" → ใช่ · @Image12 = `refs/SB04-34_shot2_bg_redmask_user.jpg` · บรรทัดเรฟเติม "THE RED PATCHES ARE ONLY A MASK OVER A PERSON" (แบบเดียวกับหน้าอลิซถมแดง SB04-30)
