@@ -6,9 +6,8 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 |---|---|---|
 | @Image1 / 2 / 3 | `703403cb` / `be938093` / `d0240777` | อลิซ ชุดเหลือง หน้าตรง / 3/4 / เต็มตัว |
 | @Image4 / 5 | `2aec936c` / `b0b68bd1` | วิน หน้า / เต็มตัวแจ็คเก็ตเขียว |
-| @Image6 | `f03072d5` | user `refs/SB04-31_frame_101.jpg` · MCU อลิซ ผ่านไหล่วิน |
-| @Image7 | `061680af` | user `refs/SB04-31_frame_102.jpg` · MCU วิน ผ่านไหล่อลิซ |
-| @Image8 | `a2167781` | ชีทหมวกไหมพรมชมพูป้าจวง |
+| @Image6 | (อัปใหม่) | `refs/SB04-33_from_SB04-32_V2_last.jpg` · เฟรมสุดท้าย SB04-32 V2 (ภาพกว้าง): ฉาก แสง ตำแหน่ง · อลิซบนฟุตบาทหน้าประตูหอ · รถคั่นกลาง · วินบนถนนยื่นหมวก |
+| @Image7 | `a2167781` | ชีทหมวกไหมพรมชมพูป้าจวง |
 | @Audio1 | (อัปใหม่) | `SB04-33_audio1_takilung_pre1p5_13s.wav` 13.00 วิ = เงียบหน้า 1.50 + ต้นฉบับ user `SB04-33_audio1_takilung_user.wav` 11.16 + เงียบท้าย · ในไฟล์ใหม่ (ผมวัด): อลิซ 1.56–2.72 · วิน 3.18–5.38 · อลิซหึ 5.70–5.98 · วิน 6.34–8.96 · อลิซ 9.34–11.58 · วิน 11.84–12.46 |
 
 ## PROMPT
@@ -31,24 +30,25 @@ ACTIVE REFERENCES
 @Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
 @Image4 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image5 is the authority for what he is wearing today. HIS FACE.
 @Image5 — HIS FULL BODY: THE GREEN JACKET HE WEARS TODAY. 100% matches the reference for his clothes.
-@Image6 — THE FRAMING AND THE LIGHT OF EVERY SHOT ON AOY: A MEDIUM CLOSE-UP OF AOY OVER WIN'S SHOULDER.
-@Image7 — THE FRAMING AND THE LIGHT OF EVERY SHOT ON WIN: A MEDIUM CLOSE-UP OF WIN OVER AOY'S SHOULDER.
-@Image8 — PA JUANG'S PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. WIN HOLDS IT OUT AT THE START; AOY TAKES IT AND KEEPS IT IN HER HANDS.
+@Image6 — THE PLACE, THE LIGHT, AND WHERE EVERYONE IS: AOY ON THE PAVEMENT IN FRONT OF THE GLASS DORM DOOR, THE MOTORCYCLE AT THE KERB BETWEEN THEM, WIN ON THE ROAD HOLDING THE BEANIE OUT TO HER.
+@Image7 — PA JUANG'S PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. WIN HOLDS IT OUT AT THE START; AOY TAKES IT AND KEEPS IT IN HER HANDS.
 @Audio1 — THE VOICES OF THIS VIDEO: AOY, WIN, AOY'S SOFT LAUGH, WIN, AOY, WIN.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–3.0 s — MEDIUM CLOSE-UP OVER HIS SHOULDER, AS @Image6 · Aoy, Win
-- 1. Aoy steps forward and takes the beanie from Win's hand. Then she asks him, secretly hoping he will say he loves her.
+Shot 1 — 0.0–3.0 s — MEDIUM CLOSE-UP OVER HIS SHOULDER · Aoy, Win
+Over Win's shoulder, the shoulder of his green jacket soft in the foreground: Aoy in a medium close-up, the glass dorm door behind her.
+- 1. Aoy steps forward and takes the beanie from Win's hand. She pauses a moment, the beanie in her hands, and looks up at him. Then she asks him, secretly hoping he will say he loves her.
   - Aoy, to Win: "เมื่อกี้ลุงจะพูดอะไร"
   - Aoy, emotion: 语气温和，暗自期待.
 
-Shot 2 — 3.0–5.7 s — MEDIUM CLOSE-UP OVER HER SHOULDER, AS @Image7 · Win, Aoy
+Shot 2 — 3.0–5.7 s — MEDIUM CLOSE-UP OVER HER SHOULDER · Win, Aoy
+Over Aoy's shoulder, her hair and the shoulder of her yellow top soft in the foreground: Win in a medium close-up, the street behind him.
 - 2. Win answers her.
   - Win, to Aoy: "พรุ่งนี้นะครับ จะได้คุยกันยาวๆ ไปเลย"
   - Win, emotion: 语气轻松，微笑回应.
 
-Shot 3 — 5.7–13.0 s — MEDIUM CLOSE-UP OVER HIS SHOULDER, AS @Image6 · Aoy, Win
-The shot starts as Aoy laughs.
+Shot 3 — 5.7–13.0 s — MEDIUM CLOSE-UP OVER HIS SHOULDER · Aoy, Win
+The same framing as Shot 1. The shot starts as Aoy laughs.
 - 3. Aoy laughs softly.
   - Aoy: a short soft laugh.
   - Aoy, emotion: 轻笑一声，心情愉悦.
@@ -63,7 +63,7 @@ The shot starts as Aoy laughs.
   - Win, emotion: 干脆利落，温和答应.
 
 THE LAST FRAME
-Over Win's shoulder, as @Image6: Aoy in a medium close-up, Pa Juang's pink beanie in her hands, looking at Win, under the orange and pink dusk light.
+Over Win's shoulder: Aoy in a medium close-up, the glass dorm door behind her, Pa Juang's pink beanie in her hands, looking at Win, under the orange and pink dusk light.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, AOY, to Win: "เมื่อกี้ลุงจะพูดอะไร"
@@ -91,3 +91,5 @@ DIALOGUE, IN THIS ORDER
 - v1 · user "สลับ MCU ผ่านไหล่แบบ SB04-31 เริ่มที่อลิซก้าวมาหยิบหมวกไปแล้วพูดไลน์แรก แบบแอบหวังว่าเขาจะบอกรักเธอ · ช่วง อลิซหัวเราะ 4.20 ตัดมารับอลิซ ฟัง "รีบเอาหมวกไปคืนป้า..." แล้วพูด "โอเค..." ฟังวิน "ได้ครับ" จบที่คัทนี้เลย" + เสียง `CH3_S11_14_ตะกี้ลุง.wav` + บท/TC/แท็ก Gemini
 - ผมเติม: เงียบหน้าไฟล์ 1.50 วิ ให้อลิซก้าวมารับหมวกก่อนพูด + เงียบท้ายจนยาว 13 วิ · คัท 2 (วิน ผ่านไหล่อลิซ) สำหรับไลน์ "พรุ่งนี้นะครับ…" (user ไม่ได้ระบุ · สลับตาม SB04-31) · แท็กไลน์แรก 暗自期待 · BEFORE THIS VIDEO · เฟรมสุดท้าย
 - ด่านยกเว้น: A16 บรรทัดเรฟอลิซ/วิน/เฟรม/หมวกเดิม (SB04-31/32)
+- user "เฟรม 101 102 คืออะไร มันไม่เหมือนบ็อกก่อนนะ เพราะ อลิซเดินมาหน้าประตูหอพัก" → ตัด 101/102 (เป็นตอนอลิซนั่งบนรถ SB04-30) · ใช้เฟรมสุดท้าย SB04-32 V2 เป็น @Image6 (ฉาก แสง ตำแหน่ง) · หมวกเลื่อนเป็น @Image7 · บรรยายผ่านไหล่เป็นคำ (ก๊อปแบบ SB04-30 คัท 2–3)
+- user ถามคัท 1 พูดก่อน/ระหว่าง/หลังรับหมวก → ผมเสนอหลัง (หยุด เงยหน้า แล้วถาม) · user "แก้ตามนั้นเลย" · ไม่ส่งฉากหอว่าง (เฟรม SB04-32 มีทั้งประตูหอหลังอลิซ และถนนหลังวินแล้ว)
