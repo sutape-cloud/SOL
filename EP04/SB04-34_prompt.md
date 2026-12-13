@@ -1,0 +1,79 @@
+# SB04-34 · ซีน 3-14 หน้าหอ เย็น · วินใส่หมวก สตาร์ทรถ → อลิซกอด "ขอบคุณนะคะ" → วินขี่ออกไป (จากในล็อบบี้) · 3 คัท
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 14 วิ
+
+## REFS
+| ref | Mix Stage | อะไร |
+|---|---|---|
+| @Image1 / 2 / 3 | `703403cb` / `be938093` / `d0240777` | อลิซ ชุดเหลือง หน้าตรง / 3/4 / เต็มตัว |
+| @Image4 / 5 | `2aec936c` / `b0b68bd1` | วิน หน้า / เต็มตัวแจ็คเก็ตเขียว |
+| @Image6 | `c89ed1da` | หมวกดำวิน |
+| @Image7 | `caed6777` | หมวกขาวอลิซ (แขวนแฮนด์ ไปกับรถ) |
+| @Image8 | `59aa7c25` | มอไซค์วิน |
+| @Image9 | `a2167781` | หมวกไหมพรมชมพูป้าจวง (อลิซถือ) |
+| @Image10 | `932b2a5b` | เฟรมท้าย SB04-32 V2: หน้าหอ แสงเย็น ตำแหน่งรถ/คน |
+| @Image11 | `bc2843b8` | "EP08 S4 lobby night" · ล็อบบี้มองออกประตูกระจก เปิดไฟ (เรฟที่ใช้ใน C2-4 clip11 · SB02-48) · ในเรฟเป็นกลางคืน พื้นเปียก → สั่งข้างนอกเป็นเย็นส้มชมพู พื้นแห้ง |
+| @Audio1 | (อัปใหม่) | `SB04-34_audio1_khobkhun_pre5p76_14s.wav` 14.00 วิ = เงียบหน้า 5.76 + ต้นฉบับ user `SB04-34_audio1_khobkhun_user.wav` 1.39 + เงียบท้าย · อลิซ "ขอบคุณนะคะ" 6.00–6.80 |
+
+## PROMPT
+```
+GLOBAL STYLE
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Three shots, 14 seconds, at real-time speed. Every reaction is small, real, at the size of real life. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+
+LIP SYNC AND SOUND
+One voice file, 14 seconds long, the same length as the video. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length, to the end of the video. Most of @Audio1 is silence; its only words are Aoy's "ขอบคุณนะคะ", which she says as she hugs Win in Shot 2. The speed of the speech stays exactly as in @Audio1. Win's lips stay closed for the whole video. Otherwise only the real sound of the place: the motorcycle engine starting and idling, then pulling away, the quiet evening street.
+
+BEFORE THIS VIDEO
+All of this has already happened before the first frame. In front of the dorm at dusk, Win is about to ride home. His motorcycle is parked at the kerb in front of the glass dorm door, a white helmet hanging from its handlebar.
+
+SCENE
+Win gets on his motorcycle, puts on his black helmet with the visor up, and starts the engine. Aoy steps over and hugs him to thank him, and says thank you. Then she steps back, and Win rides away. Aoy watches him go.
+
+ACTIVE REFERENCES
+@Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
+@Image2 — HER FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for her face.
+@Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
+@Image4 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image5 is the authority for what he is wearing today. HIS FACE.
+@Image5 — HIS FULL BODY: THE GREEN JACKET HE WEARS TODAY. 100% matches the reference for his clothes.
+@Image6 — WIN'S BLACK HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. HE PUTS IT ON IN SHOT 1 AND WEARS IT WITH THE VISOR UP.
+@Image7 — AOY'S WHITE HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. IT HANGS FROM THE HANDLEBAR AND LEAVES WITH THE MOTORCYCLE.
+@Image8 — THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF.
+@Image9 — THE PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. AOY HOLDS IT IN HER HAND FOR THE WHOLE VIDEO.
+@Image10 — THE PLACE OUTSIDE, THE DUSK LIGHT, AND WHERE THE MOTORCYCLE IS PARKED: AT THE KERB IN FRONT OF THE GLASS DORM DOOR.
+@Image11 — THE DORM LOBBY FROM THE INSIDE, LOOKING OUT THROUGH THE GLASS DOOR, ITS LIGHTS ON. THIS REFERENCE IS THE AUTHORITY FOR THE ROOM ITSELF AND FOR THE CLEAR GLASS DOOR WITH ITS LONG STRAIGHT HANDLES. OUTSIDE THE GLASS IT IS DUSK UNDER THE ORANGE AND PINK SKY, AS IN @Image10, AND THE PAVING OUTSIDE IS DRY.
+@Audio1 — AOY'S VOICE: "ขอบคุณนะคะ".
+
+SHOT-BY-SHOT
+Shot 1 — 0.0–4.0 s — MEDIUM SHOT · Win
+Outside, in front of the dorm, as in @Image10.
+- 1. Win sits on his motorcycle, puts on his black helmet and leaves the visor up. He turns the key and presses the start button on the right handlebar with his thumb. The engine starts.
+
+Shot 2 — 4.0–8.0 s — TWO-SHOT, MEDIUM SHOT · Aoy, Win
+Outside, in front of the dorm, as in @Image10. Win sits on the motorcycle, helmet on, visor up, the engine idling. Aoy is on the left.
+- 2. Aoy steps over to Win and hugs him to thank him, the pink beanie in her hand. As she hugs him, she says it.
+  - Aoy, to Win: "ขอบคุณนะคะ"
+  - Aoy, emotion: 轻声道谢，真诚温柔.
+
+Shot 3 — 8.0–14.0 s — FULL SHOT FROM INSIDE THE LOBBY · Aoy, Win
+Inside the lobby in @Image11, looking out through the glass door. Outside: Aoy beside the motorcycle on the pavement, Win on it, the motorcycle's nose toward the right of frame.
+- 3. Continuing straight on from Shot 2: Aoy steps back from Win. Win rides away and out of frame on the right. Aoy stays on the pavement and watches him go.
+
+THE LAST FRAME
+Inside the lobby, looking out through the glass door: Aoy alone on the pavement at dusk, the pink beanie in her hand, watching the way Win has gone, under the orange and pink sky.
+
+DIALOGUE, IN THIS ORDER
+1. @Audio1, AOY, to Win: "ขอบคุณนะคะ"
+```
+
+---
+## แท็กจีน — แปลไทย — ที่มา
+| แท็ก | แปล | ที่มา |
+|---|---|---|
+| `轻声道谢，真诚温柔` | ขอบคุณเบาๆ จริงใจ อ่อนโยน | ผมเสนอ (ยังไม่มีบทถอด Gemini) · จาก user "เป็นการขอบคุณเขา" |
+
+ก๊อปจาก `SB04-33_prompt.md` (โครงเรฟ) และ `SB02-48_prompt.md` (บรรทัดเรฟล็อบบี้ @Image8 เดิม)
+
+## CHANGE LOG
+- v1 · user "เปิดที่ วินสตาร์ทรถ … คัท 2 shot MS วินนั่งขี่ ใส่หมวกแล้ว ยังไม่ปิดกระจกบังหน้า อลิซอยู่ซ้ายก้าวมากอดวิน? แล้วบอก "ขอบคุณนะคะ" · คัท 3 FS จากในล็อบบี้ ต่อเนื่อง อลิซถอยออกมา วินขี่รถจากไป ออกขวาเฟรม อลิซมองตาม" + "ใส่หมวกก่อนแล้วสตาร์ท หมวกขาวแขวนแฮนด์ไปกับรถ" + "ดูฉากนี้แทนดีกว่า เพราะข้างในน่าจะเปิดไฟแล้ว C2-4_clip11_v3_SB02-25" → เรฟล็อบบี้ = `bc2843b8` EP08 S4 lobby night (ตามที่ SB02-48 ใช้) + เสียง `ขอบคุณนะคะ.wav`
+- ผมเติม: ความยาว 14 วิ · เวลาคัท 0–4 / 4–8 / 8–14 · คัท 1 "MEDIUM SHOT" (user ไม่ได้ระบุขนาด) · สตาร์ท = บิดกุญแจ + กดปุ่มสตาร์ทแฮนด์ขวา (ผมเสนอ) · เติมเงียบหน้าเสียง 5.76 วิ ให้ "ขอบคุณนะคะ" ตก 6.0 (กลางคัท 2) + เงียบท้ายจน 14 วิ (ต้นฉบับ 1.39 วิ ต่ำกว่าขั้นต่ำ 2 วิ) · แท็ก 轻声道谢，真诚温柔 · @Image10 เฟรมท้าย SB04-32 เป็นเรฟข้างนอก · @Image9 หมวกป้าในมืออลิซ · สั่งข้างนอกล็อบบี้เป็นเย็น พื้นแห้ง (เรฟเป็นกลางคืนฝนตก) · หัวรถไปขวาเฟรมจากมุมล็อบบี้ (ผมเช็คทิศจาก SB04-32)
+- A25 → BEFORE THIS VIDEO ตัดอลิซ/ป้าจวง (คัท 1 มีแค่วิน) · @Image9 ตัดชื่อป้าจวง (A27)
+- ด่านยกเว้น: A24 "out of frame on the right" = คำ user "ออกขวาเฟรม" · A16 บรรทัดเรฟเดิม (SB04-30/32/33 · SB02-48)
