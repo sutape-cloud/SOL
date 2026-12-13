@@ -11,9 +11,9 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image8 | `59aa7c25` | มอไซค์วิน |
 | @Image9 | `a2167781` | หมวกไหมพรมชมพูป้าจวง (อลิซถือ) |
 | @Image10 | `932b2a5b` | เฟรมท้าย SB04-32 V2: หน้าหอ แสงเย็น ตำแหน่งรถ/คน |
-| @Image12 | (อัปใหม่) | user `refs/SB04-34_shot2_bg_redmask_user.jpg` · หน้าหอเย็น รถขนานฟุตบาท หัวรถชี้มากล้อง · วินถมแดง (หัว + ตัว + ขา) · หมวกดำบนถัง หมวกขาวแขวนแฮนด์ |
+| @Image12 | `12839590` | user `refs/SB04-34_shot2_bg_redmask_user.jpg` · หน้าหอเย็น รถขนานฟุตบาท หัวรถชี้มากล้อง · วินถมแดง (หัว + ตัว + ขา) · หมวกดำบนถัง หมวกขาวแขวนแฮนด์ |
 | @Image11 | `bc2843b8` | "EP08 S4 lobby night" · ล็อบบี้มองออกประตูกระจก เปิดไฟ (เรฟที่ใช้ใน C2-4 clip11 · SB02-48) · ในเรฟเป็นกลางคืน พื้นเปียก → สั่งข้างนอกเป็นเย็นส้มชมพู พื้นแห้ง |
-| @Audio1 | (อัปใหม่) | `SB04-34_audio1_khobkhun_pre5p76_14s.wav` 14.00 วิ = เงียบหน้า 5.76 + ต้นฉบับ user `SB04-34_audio1_khobkhun_user.wav` 1.39 + เงียบท้าย · อลิซ "ขอบคุณนะคะ" 6.00–6.80 |
+| @Audio1 | `3d99455d` | `SB04-34_audio1_khobkhun_pre5p76_14s.wav` 14.00 วิ = เงียบหน้า 5.76 + ต้นฉบับ user `SB04-34_audio1_khobkhun_user.wav` 1.39 + เงียบท้าย · อลิซ "ขอบคุณนะคะ" 6.00–6.80 |
 
 ## PROMPT
 ```
@@ -35,7 +35,7 @@ ACTIVE REFERENCES
 @Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
 @Image4 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image5 is the authority for what he is wearing today. HIS FACE.
 @Image5 — HIS FULL BODY: THE GREEN JACKET HE WEARS TODAY. 100% matches the reference for his clothes.
-@Image6 — WIN'S BLACK HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. HE PUTS IT ON IN SHOT 1 AND WEARS IT WITH THE VISOR UP.
+@Image6 — WIN'S BLACK HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. HE WEARS IT WITH THE VISOR UP.
 @Image7 — AOY'S WHITE HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. IT HANGS FROM THE HANDLEBAR AND LEAVES WITH THE MOTORCYCLE.
 @Image8 — THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF.
 @Image9 — THE PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. AOY HOLDS IT IN HER HAND FOR THE WHOLE VIDEO.
@@ -84,3 +84,4 @@ DIALOGUE, IN THIS ORDER
 - user "กูจะเห็นรูปมั้ย? รถมันจอดขนานฟุตบาทมั้ย?" → ผมเปิดดูแล้ว bike_plate รถจอดเฉียง **ไม่ขนาน** · ผมพูดผิด · ส่งรูปให้ user ดูคู่กับ pose_redface (รถขนาน)
 - user ส่งรูปใหม่ "ใช้นี้ แล้วพร้อมป์ให้วินนั่งขี่ ไม่ใช่นั่งเล่น" → @Image12 = `refs/SB04-34_shot2_bg_user.jpg` · บรรทัดเรฟ: ท่านั่งวินมาจากวิดีโอนี้ · คัท 2: วินนั่งคร่อมพร้อมขี่ ขาข้างละฝั่ง สองมือจับแฮนด์ หันหน้าไปทางหัวรถ
 - user ส่งรูปถมแดงทับวิน (หัว ตัว ขา) "อันนี้เซฟกว่า?" → ใช่ · @Image12 = `refs/SB04-34_shot2_bg_redmask_user.jpg` · บรรทัดเรฟเติม "THE RED PATCHES ARE ONLY A MASK OVER A PERSON" (แบบเดียวกับหน้าอลิซถมแดง SB04-30)
+- user "ผ่าน ขอราคามา" → @Image6 บรรทัดหมวก "HE PUTS IT ON IN SHOT 1" → "HE WEARS IT WITH THE VISOR UP" (คัท 1 เป็น BCU แล้ว) · อัป: bg ถมแดง asset e4fd5940 → `12839590` · เสียง 14 วิ e43d3e71 → `3d99455d` · roles 13 ตัว (รูป 12 + เสียง 1) · quote V1 = 124.2 pts · quote_id 1f1d0e14 · key sb04-34-v1-q1-20261213 · หมดอายุ 16:48Z · รอ "ยิง"
