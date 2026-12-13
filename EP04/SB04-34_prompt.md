@@ -27,7 +27,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of the dorm at dusk, Win is about to ride home. His motorcycle is parked at the kerb in front of the glass dorm door, a white helmet hanging from its handlebar.
 
 SCENE
-Win starts his motorcycle. Aoy steps over and hugs him to thank him, and says thank you. Then she steps back, and Win rides away. Aoy watches him go.
+Win starts his motorcycle. Aoy steps over and hugs him to thank him, and says thank you. Then she steps back, Win turns to her and smiles at her, and then he rides away. Aoy watches him go.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -54,10 +54,11 @@ Outside, in front of the dorm, as in @Image12, the motorcycle parked parallel to
 - 2. Aoy steps over to Win and hugs him to thank him, the pink beanie in her hand. As she hugs him, she says it.
   - Aoy, to Win: "ขอบคุณนะคะ"
   - Aoy, emotion: 轻声道谢，真诚温柔.
+- 3. Aoy steps back from him. Win turns to her and smiles at her.
 
 Shot 3 — 8.0–14.0 s — FULL SHOT FROM INSIDE THE LOBBY · Aoy, Win
 Inside the lobby in @Image11, looking out through the glass door. Outside: Aoy beside the motorcycle on the pavement, Win on it, the motorcycle's nose toward the right of frame.
-- 3. Continuing straight on from Shot 2: Aoy steps back from Win. Win rides away and out of frame on the right. Aoy stays on the pavement and watches him go.
+- 4. Continuing straight on from Shot 2: Win is still smiling at Aoy. Then he rides away and out of frame on the right. Aoy stays on the pavement and watches him go.
 
 THE LAST FRAME
 Inside the lobby, looking out through the glass door: Aoy alone on the pavement at dusk, the pink beanie in her hand, watching the way Win has gone, under the orange and pink sky.
@@ -85,3 +86,5 @@ DIALOGUE, IN THIS ORDER
 - user ส่งรูปใหม่ "ใช้นี้ แล้วพร้อมป์ให้วินนั่งขี่ ไม่ใช่นั่งเล่น" → @Image12 = `refs/SB04-34_shot2_bg_user.jpg` · บรรทัดเรฟ: ท่านั่งวินมาจากวิดีโอนี้ · คัท 2: วินนั่งคร่อมพร้อมขี่ ขาข้างละฝั่ง สองมือจับแฮนด์ หันหน้าไปทางหัวรถ
 - user ส่งรูปถมแดงทับวิน (หัว ตัว ขา) "อันนี้เซฟกว่า?" → ใช่ · @Image12 = `refs/SB04-34_shot2_bg_redmask_user.jpg` · บรรทัดเรฟเติม "THE RED PATCHES ARE ONLY A MASK OVER A PERSON" (แบบเดียวกับหน้าอลิซถมแดง SB04-30)
 - user "ผ่าน ขอราคามา" → @Image6 บรรทัดหมวก "HE PUTS IT ON IN SHOT 1" → "HE WEARS IT WITH THE VISOR UP" (คัท 1 เป็น BCU แล้ว) · อัป: bg ถมแดง asset e4fd5940 → `12839590` · เสียง 14 วิ e43d3e71 → `3d99455d` · roles 13 ตัว (รูป 12 + เสียง 1) · quote V1 = 124.2 pts · quote_id 1f1d0e14 · key sb04-34-v1-q1-20261213 · หมดอายุ 16:48Z · รอ "ยิง"
+- user "ท้ายคัท 2 cont. หัวคัท 3 วินหันมายิ้มให้อลิซนะ แล้วค่อยขับรถจากไป" → คัท 2 ข้อ 3: อลิซถอยออก วินหันมายิ้มให้ · คัท 3 ข้อ 4: วินยังยิ้มให้อลิซ แล้วค่อยขี่ออก · SCENE ตาม · quote 124.2 เดิมใช้ไม่ได้ (พรอมป์เปลี่ยน)
+- quote ใหม่หลังแก้ = 124.2 pts เท่าเดิม · quote_id 964f7390 · key sb04-34-v1-q2-20261213 · หมดอายุ 16:52Z · รอ "ยิง"
