@@ -1,0 +1,93 @@
+# SB04-33 · ซีน 3-14 หน้าหอ เย็น · อลิซรับหมวก "เมื่อกี้ลุงจะพูดอะไร" → "ได้ครับ" · สลับ MCU ผ่านไหล่ 3 คัท
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 13 วิ
+
+## REFS
+| ref | Mix Stage | อะไร |
+|---|---|---|
+| @Image1 / 2 / 3 | `703403cb` / `be938093` / `d0240777` | อลิซ ชุดเหลือง หน้าตรง / 3/4 / เต็มตัว |
+| @Image4 / 5 | `2aec936c` / `b0b68bd1` | วิน หน้า / เต็มตัวแจ็คเก็ตเขียว |
+| @Image6 | `f03072d5` | user `refs/SB04-31_frame_101.jpg` · MCU อลิซ ผ่านไหล่วิน |
+| @Image7 | `061680af` | user `refs/SB04-31_frame_102.jpg` · MCU วิน ผ่านไหล่อลิซ |
+| @Image8 | `a2167781` | ชีทหมวกไหมพรมชมพูป้าจวง |
+| @Audio1 | (อัปใหม่) | `SB04-33_audio1_takilung_pre1p5_13s.wav` 13.00 วิ = เงียบหน้า 1.50 + ต้นฉบับ user `SB04-33_audio1_takilung_user.wav` 11.16 + เงียบท้าย · ในไฟล์ใหม่ (ผมวัด): อลิซ 1.56–2.72 · วิน 3.18–5.38 · อลิซหึ 5.70–5.98 · วิน 6.34–8.96 · อลิซ 9.34–11.58 · วิน 11.84–12.46 |
+
+## PROMPT
+```
+GLOBAL STYLE
+Live-action microdrama, 16:9. Real people, a real place, natural skin. Three shots, 13 seconds, at real-time speed. Every reaction is small, real, at the size of real life. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+
+LIP SYNC AND SOUND
+One voice file, 13 seconds long, the same length as the video. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length, to the end of the video. It opens with silence while Aoy steps forward and takes the beanie; after Win's last word, the rest of @Audio1 is silence. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street, a little distant traffic.
+
+BEFORE THIS VIDEO
+All of this has already happened before the first frame. In front of Aoy's dorm at dusk, Aoy stands on the pavement and Win stands on the road beside his parked motorcycle, between them. Win has just taken the pink knitted beanie of Pa Juang, the housekeeper, out of his jacket and is holding it out to Aoy, asking her to give it back to Pa Juang for him. A moment before, he was about to tell her something important.
+
+SCENE
+Aoy steps forward and takes the beanie from him, then asks what he was about to say, secretly hoping he will say he loves her. Win tells her: tomorrow, so they can talk for a long time. She laughs softly. He reminds her to hurry and give the beanie back to Pa Juang first, since it is probably important to her. Aoy agrees and sets the same time tomorrow. Win says yes.
+
+ACTIVE REFERENCES
+@Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
+@Image2 — HER FACE FROM A THREE-QUARTER ANGLE. 100% matches the reference for her face.
+@Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
+@Image4 — WIN: 45, Thai, thick black swept-back hair with a light scatter of grey at the temples. 100% matches the reference, and @Image5 is the authority for what he is wearing today. HIS FACE.
+@Image5 — HIS FULL BODY: THE GREEN JACKET HE WEARS TODAY. 100% matches the reference for his clothes.
+@Image6 — THE FRAMING AND THE LIGHT OF EVERY SHOT ON AOY: A MEDIUM CLOSE-UP OF AOY OVER WIN'S SHOULDER.
+@Image7 — THE FRAMING AND THE LIGHT OF EVERY SHOT ON WIN: A MEDIUM CLOSE-UP OF WIN OVER AOY'S SHOULDER.
+@Image8 — PA JUANG'S PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. WIN HOLDS IT OUT AT THE START; AOY TAKES IT AND KEEPS IT IN HER HANDS.
+@Audio1 — THE VOICES OF THIS VIDEO: AOY, WIN, AOY'S SOFT LAUGH, WIN, AOY, WIN.
+
+SHOT-BY-SHOT
+Shot 1 — 0.0–3.0 s — MEDIUM CLOSE-UP OVER HIS SHOULDER, AS @Image6 · Aoy, Win
+- 1. Aoy steps forward and takes the beanie from Win's hand. Then she asks him, secretly hoping he will say he loves her.
+  - Aoy, to Win: "เมื่อกี้ลุงจะพูดอะไร"
+  - Aoy, emotion: 语气温和，暗自期待.
+
+Shot 2 — 3.0–5.7 s — MEDIUM CLOSE-UP OVER HER SHOULDER, AS @Image7 · Win, Aoy
+- 2. Win answers her.
+  - Win, to Aoy: "พรุ่งนี้นะครับ จะได้คุยกันยาวๆ ไปเลย"
+  - Win, emotion: 语气轻松，微笑回应.
+
+Shot 3 — 5.7–13.0 s — MEDIUM CLOSE-UP OVER HIS SHOULDER, AS @Image6 · Aoy, Win
+The shot starts as Aoy laughs.
+- 3. Aoy laughs softly.
+  - Aoy: a short soft laugh.
+  - Aoy, emotion: 轻笑一声，心情愉悦.
+- 4. Aoy listens to Win, the beanie in her hands.
+  - Win, to Aoy: "รีบเอาหมวกไปคืนป้าแกก่อน น่าจะเป็นของสำคัญ"
+  - Win, emotion: 语气温和，体贴提醒.
+- 5. Aoy agrees.
+  - Aoy, to Win: "โอเค พรุ่งนี้เวลาเดิมนะ"
+  - Aoy, emotion: 语气轻快，爽快约定.
+- 6. Aoy listens to Win's answer.
+  - Win, to Aoy: "ได้ครับ"
+  - Win, emotion: 干脆利落，温和答应.
+
+THE LAST FRAME
+Over Win's shoulder, as @Image6: Aoy in a medium close-up, Pa Juang's pink beanie in her hands, looking at Win, under the orange and pink dusk light.
+
+DIALOGUE, IN THIS ORDER
+1. @Audio1, AOY, to Win: "เมื่อกี้ลุงจะพูดอะไร"
+2. @Audio1, WIN, to Aoy: "พรุ่งนี้นะครับ จะได้คุยกันยาวๆ ไปเลย"
+3. @Audio1, AOY: her short soft laugh.
+4. @Audio1, WIN, to Aoy: "รีบเอาหมวกไปคืนป้าแกก่อน น่าจะเป็นของสำคัญ"
+5. @Audio1, AOY, to Win: "โอเค พรุ่งนี้เวลาเดิมนะ"
+6. @Audio1, WIN, to Aoy: "ได้ครับ"
+```
+
+---
+## แท็กจีน — แปลไทย — ที่มา
+| แท็ก | แปล | ที่มา |
+|---|---|---|
+| `语气温和，暗自期待` | นุ่มนวล แอบหวังอยู่ในใจ | Gemini 语气温和 + user "แอบหวังว่าเขาจะบอกรักเธอ" (แทน 自然追问) |
+| `语气轻松，微笑回应` | สบายๆ ยิ้มตอบ | Gemini |
+| `轻笑一声，心情愉悦` | ขำเบาๆ อารมณ์ดี | Gemini |
+| `语气温和，体贴提醒` | นุ่มนวล เตือนด้วยความใส่ใจ | Gemini |
+| `语气轻快，爽快约定` | สดใส ตกลงนัดอย่างกระฉับกระเฉง | Gemini |
+| `干脆利落，温和答应` | ตอบสั้นๆ สุภาพ เต็มใจ | Gemini |
+
+ก๊อปจาก `SB04-31_prompt.md` (โครงเรฟ + ผ่านไหล่) และ `SB04-32_prompt.md` (หมวก + ส่วนเสียง)
+
+## CHANGE LOG
+- v1 · user "สลับ MCU ผ่านไหล่แบบ SB04-31 เริ่มที่อลิซก้าวมาหยิบหมวกไปแล้วพูดไลน์แรก แบบแอบหวังว่าเขาจะบอกรักเธอ · ช่วง อลิซหัวเราะ 4.20 ตัดมารับอลิซ ฟัง "รีบเอาหมวกไปคืนป้า..." แล้วพูด "โอเค..." ฟังวิน "ได้ครับ" จบที่คัทนี้เลย" + เสียง `CH3_S11_14_ตะกี้ลุง.wav` + บท/TC/แท็ก Gemini
+- ผมเติม: เงียบหน้าไฟล์ 1.50 วิ ให้อลิซก้าวมารับหมวกก่อนพูด + เงียบท้ายจนยาว 13 วิ · คัท 2 (วิน ผ่านไหล่อลิซ) สำหรับไลน์ "พรุ่งนี้นะครับ…" (user ไม่ได้ระบุ · สลับตาม SB04-31) · แท็กไลน์แรก 暗自期待 · BEFORE THIS VIDEO · เฟรมสุดท้าย
+- ด่านยกเว้น: A16 บรรทัดเรฟอลิซ/วิน/เฟรม/หมวกเดิม (SB04-31/32)
