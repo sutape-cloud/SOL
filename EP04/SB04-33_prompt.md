@@ -37,7 +37,7 @@ ACTIVE REFERENCES
 SHOT-BY-SHOT
 Shot 1 — 0.0–3.0 s — MEDIUM CLOSE-UP OVER HIS SHOULDER · Aoy, Win
 Over Win's shoulder, the shoulder of his green jacket soft in the foreground: Aoy in a medium close-up, the glass dorm door behind her.
-- 1. Aoy steps forward and takes the beanie from Win's hand. She pauses a moment, the beanie in her hands, and looks up at him. Then she asks him, secretly hoping he will say he loves her.
+- 1. Aoy steps forward and takes the beanie from Win's hand. She is thinking that what he was about to tell her a moment ago might be that he loves her, and she secretly hopes it is. With that in her mind, she asks him.
   - Aoy, to Win: "เมื่อกี้ลุงจะพูดอะไร"
   - Aoy, emotion: 语气温和，暗自期待.
 
@@ -90,6 +90,7 @@ DIALOGUE, IN THIS ORDER
 ## CHANGE LOG
 - v1 · user "สลับ MCU ผ่านไหล่แบบ SB04-31 เริ่มที่อลิซก้าวมาหยิบหมวกไปแล้วพูดไลน์แรก แบบแอบหวังว่าเขาจะบอกรักเธอ · ช่วง อลิซหัวเราะ 4.20 ตัดมารับอลิซ ฟัง "รีบเอาหมวกไปคืนป้า..." แล้วพูด "โอเค..." ฟังวิน "ได้ครับ" จบที่คัทนี้เลย" + เสียง `CH3_S11_14_ตะกี้ลุง.wav` + บท/TC/แท็ก Gemini
 - ผมเติม: เงียบหน้าไฟล์ 1.50 วิ ให้อลิซก้าวมารับหมวกก่อนพูด + เงียบท้ายจนยาว 13 วิ · คัท 2 (วิน ผ่านไหล่อลิซ) สำหรับไลน์ "พรุ่งนี้นะครับ…" (user ไม่ได้ระบุ · สลับตาม SB04-31) · แท็กไลน์แรก 暗自期待 · BEFORE THIS VIDEO · เฟรมสุดท้าย
-- ด่านยกเว้น: A4 "looks up at him" = ผมเสนอ user "แก้ตามนั้นเลย" · A20 ผ่านไหล่ = คำ user ("สลับ MCU ผ่านไหล่") · A16 บรรทัดเรฟอลิซ/วิน/หมวกเดิม (SB04-31/32)
+- ด่านยกเว้น: A20 ผ่านไหล่ = คำ user ("สลับ MCU ผ่านไหล่") · A16 บรรทัดเรฟอลิซ/วิน/หมวกเดิม (SB04-31/32)
 - user "เฟรม 101 102 คืออะไร มันไม่เหมือนบ็อกก่อนนะ เพราะ อลิซเดินมาหน้าประตูหอพัก" → ตัด 101/102 (เป็นตอนอลิซนั่งบนรถ SB04-30) · ใช้เฟรมสุดท้าย SB04-32 V2 เป็น @Image6 (ฉาก แสง ตำแหน่ง) · หมวกเลื่อนเป็น @Image7 · บรรยายผ่านไหล่เป็นคำ (ก๊อปแบบ SB04-30 คัท 2–3)
 - user ถามคัท 1 พูดก่อน/ระหว่าง/หลังรับหมวก → ผมเสนอหลัง (หยุด เงยหน้า แล้วถาม) · user "แก้ตามนั้นเลย" · ไม่ส่งฉากหอว่าง (เฟรม SB04-32 มีทั้งประตูหอหลังอลิซ และถนนหลังวินแล้ว)
+- user "มองหมวก แล้วเงยหน้าหรอ จำเป็นต้องบอก SD มั้ย? บอกว่านางคิดอะไรอยู่ดีกว่ามั้ย?" → ตัด "pauses … looks up at him" · เขียนสิ่งที่อลิซคิดแทน: คิดว่าเมื่อกี้เขาอาจจะบอกรัก และแอบหวังว่าใช่
