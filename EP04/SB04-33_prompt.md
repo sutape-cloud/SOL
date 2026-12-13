@@ -8,6 +8,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image4 / 5 | `2aec936c` / `b0b68bd1` | วิน หน้า / เต็มตัวแจ็คเก็ตเขียว |
 | @Image6 | `932b2a5b` | `refs/SB04-33_from_SB04-32_V2_last.jpg` · เฟรมสุดท้าย SB04-32 V2 (ภาพกว้าง): ฉาก แสง ตำแหน่ง · อลิซบนฟุตบาทหน้าประตูหอ · รถคั่นกลาง · วินบนถนนยื่นหมวก |
 | @Image7 | `a2167781` | ชีทหมวกไหมพรมชมพูป้าจวง |
+| @Image8 | (อัปใหม่ V2) | user `refs/SB04-30_dorm_user.jpg` · หน้าหอกว้าง ไม่มีคน: หอฝั่งซ้าย ถนน · ฝั่งตรงข้าม = กำแพงรั้วต้นไม้ บ้าน ซุ้มขาว |
 | @Audio1 | `3e36c8b5` | `SB04-33_audio1_takilung_pre1p5_13s.wav` 13.00 วิ = เงียบหน้า 1.50 + ต้นฉบับ user `SB04-33_audio1_takilung_user.wav` 11.16 + เงียบท้าย · ในไฟล์ใหม่ (ผมวัด): อลิซ 1.56–2.72 · วิน 3.18–5.38 · อลิซหึ 5.70–5.98 · วิน 6.34–8.96 · อลิซ 9.34–11.58 · วิน 11.84–12.46 |
 
 ## PROMPT
@@ -32,6 +33,7 @@ ACTIVE REFERENCES
 @Image5 — HIS FULL BODY: THE GREEN JACKET HE WEARS TODAY. 100% matches the reference for his clothes.
 @Image6 — THE PLACE, THE LIGHT, AND WHERE EVERYONE IS: AOY ON THE PAVEMENT IN FRONT OF THE GLASS DORM DOOR, THE MOTORCYCLE AT THE KERB BETWEEN THEM, WIN ON THE ROAD HOLDING THE BEANIE OUT TO HER.
 @Image7 — PA JUANG'S PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. WIN HOLDS IT OUT AT THE START; AOY TAKES IT AND KEEPS IT IN HER HANDS.
+@Image8 — THE WHOLE STREET IN FRONT OF THE DORM, EMPTY: THE DORM AND ITS GLASS DOOR ON ONE SIDE OF THE ROAD; ACROSS THE ROAD, THE TALL GREEN HEDGE WALL WITH THE HOUSES BEHIND IT AND THE SMALL WHITE KIOSK. THIS IS THE AUTHORITY FOR EVERY BACKGROUND IN THIS VIDEO.
 @Audio1 — THE VOICES OF THIS VIDEO: AOY, WIN, AOY'S SOFT LAUGH, WIN, AOY, WIN.
 
 SHOT-BY-SHOT
@@ -42,7 +44,7 @@ Over Win's shoulder, the shoulder of his green jacket soft in the foreground: Ao
   - Aoy, emotion: 语气温和，暗自期待.
 
 Shot 2 — 3.0–5.7 s — MEDIUM CLOSE-UP OVER HER SHOULDER · Win, Aoy
-Over Aoy's shoulder, her hair and the shoulder of her yellow top soft in the foreground: Win in a medium close-up, the street behind him.
+Over Aoy's shoulder, her hair and the shoulder of her yellow top soft in the foreground: Win in a medium close-up. Behind him, across the road, as in @Image8: the tall green hedge wall with the houses behind it.
 - 2. Win answers her.
   - Win, to Aoy: "พรุ่งนี้นะครับ จะได้คุยกันยาวๆ ไปเลย"
   - Win, emotion: 语气轻松，微笑回应.
@@ -100,3 +102,4 @@ DIALOGUE, IN THIS ORDER
 - V1 เสร็จ · asset d5a9445f · insert 295f5abc · 13.06 วิ · `EP04/SB04-33_V1.mp4`
 - ผมดู V1: 3 คัทตามสั่ง · ตัดที่ 2.88 / 5.96 (ตั้งไว้ 3.0 / 5.7) · คัท 1 อลิซรับหมวกจากมือวิน หน้าประตูหอ ✓ · คัท 2 วินผ่านไหล่อลิซ ✓ · คัท 3 เริ่มก่อนเสียงขำ 0.24 วิ · อลิซยิ้ม ถือหมวกดอกไม้ ✓
 - เสียง: อลิซไลน์ 1 ตรง (+0.07) · วินไลน์ 2 +0.33 · ขำ +0.45 · วิน "รีบเอาหมวก…" +1.1 · อลิซ "โอเค…" ดูสั้นลง (2.24 → ~1.8 วิ) · วิน "ได้ครับ" 12.46–12.98 คลิปจบหลังคำสุดท้าย 0.08 วิ
+- user ดู V1: "bg วิน ผิด ว่าแล้วไม่ส่งฉากกว้างไป" (V1 หลังวิน = ตึกสูง + รั้วต้นไม้ · ที่ถูก = ฝั่งตรงข้ามหอ: รั้วต้นไม้สูง บ้าน ซุ้มขาว ตาม `refs/SB04-30_dorm_user.jpg`) · ผมพลาด: ตอบไปว่าไม่ต้องส่งฉากกว้าง → V2 เพิ่ม @Image8 หน้าหอกว้าง + คัท 2 เขียนว่าหลังวินคือรั้วต้นไม้กับบ้านฝั่งตรงข้ามตาม @Image8
