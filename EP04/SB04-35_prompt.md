@@ -9,10 +9,10 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image5 | `5dccabc4` | user `refs/PROP_yaam_sheet_user.jpg` · ย่ามป้าจวง |
 | @Image6 | `a2167781` | หมวกไหมพรมชมพูป้าจวง (อลิซถือ → ยื่นคืน) |
 | @Image7 | (รออัป) | user `refs/SB04-35_dorm_door_street_user.jpg` · หน้าหอเย็น ประตูกระจก + ผนังตู้จดหมายซ้ายเฟรม · ฟุตบาท · ถนนทอดไปขวา |
-| @Audio1 | (รออัป) | `SB04-35_audio1_anniepao_pre4_25s.wav` 25.00 วิ = เงียบหน้า 4.00 + ต้นฉบับ user `SB04-35_audio1_anniepao_v2_user.wav` 20.08 + เงียบท้าย · TC Gemini +4.00 ตามตารางไลน์ข้างล่าง |
+| @Audio1 | (รออัป) | ต้นฉบับ user `SB04-35_audio1_anniepao_v2_user.wav` 20.08 วิ · ไม่เติมเงียบ · เริ่มเมื่ออลิซยื่นหมวก |
 
 ## ไลน์ (TC Gemini ในไฟล์ต้นฉบับ → ในไฟล์ 25 วิ)
-| ใคร | ต้นฉบับ | ในไฟล์ใหม่ | ไลน์ |
+| ใคร | ต้นฉบับ | (+4 เดิม · ยกเลิก) | ไลน์ |
 |---|---|---|---|
 | อลิซ | 0.10–2.75 | 4.10–6.75 | หมวกนี้เปล่าคะ หนูเห็นตกอยู่ในล็อบบี้เมื่อเช้า |
 | ป้า | 3.00–4.45 | 7.00–8.45 | โอ๊ย ขอบใจนะลูก |
@@ -29,13 +29,13 @@ GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. One continuous shot, 25 seconds, at real-time speed. Every reaction is small, real, at the size of real life. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file, 25 seconds long, the same length as the video. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length, to the end of the video. It opens with 4 seconds of silence, then Aoy and Pa Juang talk, in the order under DIALOGUE. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street, the glass dorm door opening, footsteps on the paving.
+One voice file. @Audio1 starts as Aoy holds the beanie out to Pa Juang, and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length. Aoy and Pa Juang talk, in the order under DIALOGUE. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street, the glass dorm door opening, footsteps on the paving.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of the dorm at dusk, a man has just ridden away on his motorcycle down the street. Aoy stands on the pavement in front of the dorm, the pink knitted beanie in her hand.
 
 SCENE
-Aoy watches the street where he has gone. The glass dorm door opens; Pa Juang comes out and stands in front of it, searching through her shoulder bag for her beanie. Aoy walks over and asks if this is her beanie. Pa Juang is delighted, thanks her and puts it on, and asks whether her boyfriend has gone. Aoy, a little shy, says yes. Pa Juang praises him; Aoy laughs softly and says he isn't rich, but he is kind. Pa Juang tells her how, the other day, her legs hurt and she waved him down to bring her here. Aoy says she remembers.
+Aoy watches the street where he has gone. The glass dorm door opens; Pa Juang comes out and stands in front of it, searching through her shoulder bag for her beanie. Aoy walks over and asks if this is her beanie. Pa Juang is delighted, thanks her, and asks whether her boyfriend has gone. Aoy, a little shy, says yes. Pa Juang praises him; Aoy laughs softly and says he isn't rich, but he is kind. Pa Juang tells her how, the other day, her legs hurt and she waved him down to bring her here. Aoy says she remembers.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -43,7 +43,7 @@ ACTIVE REFERENCES
 @Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
 @Image4 — PA JUANG: a Thai woman in her fifties, the housekeeper of the building. THIS REFERENCE CARRIES HER FACE AND HER CLOTHES. It is photographed as a set of studio turnaround views against a plain grey sweep, so where she is and what she is doing come from this video instead. 100% matches the reference for her.
 @Image5 — PA JUANG'S SHOULDER BAG. THIS REFERENCE IS THE AUTHORITY FOR THE BAG ITSELF AND THE FEW THINGS INSIDE IT. IT HANGS FROM HER SHOULDER.
-@Image6 — PA JUANG'S PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. AOY HOLDS IT IN HER HAND UNTIL SHE GIVES IT TO PA JUANG, WHO THEN WEARS IT.
+@Image6 — PA JUANG'S PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. AOY HOLDS IT IN HER HAND UNTIL SHE GIVES IT TO PA JUANG, WHO THEN HOLDS IT IN HER HAND.
 @Image7 — THE PLACE: THE FRONT OF THE DORM AT DUSK, THE GLASS DORM DOOR AND THE WALL WITH THE MAILBOXES ON THE LEFT, THE PAVEMENT AND THE STREET RUNNING AWAY TO THE RIGHT. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE AND THE LIGHT.
 @Audio1 — THE VOICES OF AOY AND PA JUANG, IN THE ORDER UNDER DIALOGUE.
 
@@ -58,7 +58,7 @@ In front of the dorm in @Image7. The shot opens as a medium close-up of Aoy on t
 - 4. Pa Juang turns to her, sees the beanie and takes it.
   - Pa Juang, to Aoy: "โอ๊ย ขอบใจนะลูก"
   - Pa Juang, emotion: 语气欣喜，慈祥道谢.
-- 5. Pa Juang puts the beanie on and glances down the street.
+- 5. Pa Juang holds the beanie in her hand.
   - Pa Juang, to Aoy: "แฟนหนูเค้าไปแล้วเหรอ"
   - Pa Juang, emotion: 语气温和，随口询问.
   - Aoy, to Pa Juang: "เอ่อ อ๋อ"
@@ -75,7 +75,7 @@ In front of the dorm in @Image7. The shot opens as a medium close-up of Aoy on t
   - Aoy, emotion: 点头会意，温和应答.
 
 THE LAST FRAME
-A two-shot in front of the glass dorm door at dusk: Pa Juang in her pink beanie, her bag on her shoulder, and Aoy facing her, under the orange and pink sky.
+A two-shot in front of the glass dorm door at dusk: Pa Juang with the pink beanie in her hand, her bag on her shoulder, and Aoy facing her, under the orange and pink sky.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, AOY, to Pa Juang: "หมวกนี้เปล่าคะ หนูเห็นตกอยู่ในล็อบบี้เมื่อเช้า"
@@ -108,3 +108,5 @@ DIALOGUE, IN THIS ORDER
 - ผมเติม: 25 วิ · เงียบหน้า 4.00 (มองส่ง + ประตูเปิด + เดิน + แพน) + เงียบท้ายจน 25 · แพนไปซ้าย (ประตูซ้ายเฟรมในรูป) · "still smiling a little" (บท "ยังยิ้มอยู่") · ป้าสวมหมวก + มองไปทางถนน (บท "สวมหมวก มองไปทางปากซอย") · BEFORE ไม่เอ่ยชื่อวิน (A27 ไม่อยู่ในคัท) → "a man"
 - ไลน์ 3: Gemini ได้ยิน "แฟนหนูเข้าไปแล้วเหรอ" · ผมเขียนตามบท "แฟนหนูเค้าไปแล้วเหรอ" (เข้า/เค้า เสียงใกล้กัน · รอ user เคาะ)
 - ด่านยกเว้น: A4 "glances down the street" = บท "มองไปทางปากซอย" · A24 "looking down the street" = user "มองส่งวิน" (ไม่เอ่ยชื่อ) · ตัด "Pa Juang is outside the frame at first" → "The frame holds Aoy alone" · A16 บรรทัดเรฟเดิม (SB04-32/34) · @Image7 บรรทัดฉากใหม่
+- user "ไม่สวมดีกว่า เสียเวลา" → ป้าถือหมวกในมือ (ข้อ 5 · SCENE · @Image6 · เฟรมท้าย) · ตัด "glances down the street" (ด่าน A4 หาย)
+- user "ไม่ต้องเติมเงียบ บอกกี่ทีแล้ว ให้แอคชันกำหนดเริ่มพูด" → ใช้ไฟล์ต้นฉบับ 20.08 วิ · @Audio1 เริ่มเมื่ออลิซยื่นหมวกให้ป้า · ลบไฟล์เติมเงียบ · ตารางไลน์ใช้คอลัมน์ต้นฉบับ
