@@ -10,7 +10,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image7 | `caed6777` | หมวกขาวอลิซ (แขวนแฮนด์ ไปกับรถ) |
 | @Image8 | `59aa7c25` | มอไซค์วิน |
 | @Image9 | `a2167781` | หมวกไหมพรมชมพูป้าจวง (อลิซถือ) |
-| @Image10 | `932b2a5b` | เฟรมท้าย SB04-32 V2: หน้าหอ แสงเย็น ตำแหน่งรถ/คน |
+| @Image10 | (อัปใหม่) | user `refs/SB04-30_dorm_user.jpg` · หน้าหอกว้าง เย็น ไม่มีคน ไม่มีรถ |
 | @Image12 | `12839590` | user `refs/SB04-34_shot2_bg_redmask_user.jpg` · หน้าหอเย็น รถขนานฟุตบาท หัวรถชี้มากล้อง · วินถมแดง (หัว + ตัว + ขา) · หมวกดำบนถัง หมวกขาวแขวนแฮนด์ |
 | @Image11 | `bc2843b8` | "EP08 S4 lobby night" · ล็อบบี้มองออกประตูกระจก เปิดไฟ (เรฟที่ใช้ใน C2-4 clip11 · SB02-48) · ในเรฟเป็นกลางคืน พื้นเปียก → สั่งข้างนอกเป็นเย็นส้มชมพู พื้นแห้ง |
 | @Audio1 | `3d99455d` | `SB04-34_audio1_khobkhun_pre5p76_14s.wav` 14.00 วิ = เงียบหน้า 5.76 + ต้นฉบับ user `SB04-34_audio1_khobkhun_user.wav` 1.39 + เงียบท้าย · อลิซ "ขอบคุณนะคะ" 6.00–6.80 |
@@ -39,7 +39,7 @@ ACTIVE REFERENCES
 @Image7 — AOY'S WHITE HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. IT HANGS FROM THE HANDLEBAR AND LEAVES WITH THE MOTORCYCLE.
 @Image8 — THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF.
 @Image9 — THE PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. AOY HOLDS IT IN HER HAND FOR THE WHOLE VIDEO.
-@Image10 — THE PLACE OUTSIDE, THE DUSK LIGHT, AND WHERE THE MOTORCYCLE IS PARKED: AT THE KERB IN FRONT OF THE GLASS DORM DOOR.
+@Image10 — THE PLACE OUTSIDE: THE FRONT OF THE DORM AND THE STREET AT DUSK, EMPTY. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE AND THE DUSK LIGHT OUTSIDE.
 @Image11 — THE DORM LOBBY FROM THE INSIDE, LOOKING OUT THROUGH THE GLASS DOOR, ITS LIGHTS ON. THIS REFERENCE IS THE AUTHORITY FOR THE ROOM ITSELF AND FOR THE CLEAR GLASS DOOR WITH ITS LONG STRAIGHT HANDLES. OUTSIDE THE GLASS IT IS DUSK UNDER THE ORANGE AND PINK SKY, AS IN @Image10, AND THE PAVING OUTSIDE IS DRY.
 @Image12 — THE PLACE OUTSIDE IN SHOT 2: THE FRONT OF THE DORM AT DUSK WITH THE MOTORCYCLE PARKED PARALLEL TO THE KERB. THIS REFERENCE IS THE AUTHORITY FOR THE BACKGROUND, THE LIGHT AND WHERE AND HOW THE MOTORCYCLE IS PARKED. THE RED PATCHES ARE ONLY A MASK OVER A PERSON: HOW WIN SITS ON THE MOTORCYCLE COMES FROM THIS VIDEO, AND HIS FACE AND CLOTHES COME FROM @Image4 AND @Image5.
 @Audio1 — AOY'S VOICE: "ขอบคุณนะคะ".
@@ -91,3 +91,4 @@ DIALOGUE, IN THIS ORDER
 - user "คัท 2 เป็น MCU 2 shot วินยิ้มอ่อนโยนนะ ไม่ฉีกยิ้ม" → คัท 2 = TWO-SHOT, MEDIUM CLOSE-UP · "gives her a gentle, tender smile" (คัท 2 + คัท 3 + SCENE) · quote 964f7390 ใช้ไม่ได้แล้ว
 - user ถามคัท 1 กุญแจกับปุ่มคนละที่ → รอเลือก
 - user "ใช้ BCU กดปุ่มสตาร์ทอย่างเดียว บอกรุ่นรถให้ SD ด้วย" → คัท 1 ตัดบิดกุญแจ เหลือนิ้วโป้งกดปุ่มสตาร์ทที่ประกับแฮนด์ขวา · รุ่นรถ: ในโปรเจกต์ไม่มีบันทึกรุ่น · ผมดูจากเรฟ = คลาสสิกทวินสไตล์อังกฤษ → เขียน "in the style of a Triumph Bonneville" (ผมเดาจากหน้าตา รอ user ยืนยัน)
+- user "image10 จะส่งไปทำไม ส่งภาพฉากหน้าหอ ที่ไม่มีคนสิ" → @Image10 = `refs/SB04-30_dorm_user.jpg` (หน้าหอกว้าง ไม่มีคน) แทนเฟรมท้าย SB04-32 · บรรทัดเรฟ: เป็นหลักของฉากและแสงเย็นข้างนอก
