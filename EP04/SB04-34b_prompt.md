@@ -10,7 +10,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image7 | `caed6777` | หมวกขาว (แขวนแฮนด์ ไปกับรถ) |
 | @Image8 | `59aa7c25` | มอไซค์วิน |
 | @Image9 | `a2167781` | หมวกไหมพรมชมพู (อลิซถือ) |
-| @Image10 | `2b801555` | user `refs/SB04-34_lobby_dusk_user.jpg` · ล็อบบี้เปิดไฟ ข้างนอกฟ้าเย็นส้มชมพู (user แก้จาก EP08 S4 lobby night) |
+| @Image10 | (อัปใหม่) | user `refs/SB04-34b_firstframe_redmask_user.jpg` · ล็อบบี้ฟ้าเย็น + วินบนรถ ตำแหน่งเฟรมแรก · ถมแดงสูง = ที่อลิซยืน · ถมแดงเล็กที่พื้น = ขาตั้ง (ต้องเก็บก่อนออก) |
 
 ## PROMPT
 ```
@@ -21,7 +21,7 @@ SOUND
 This video is wordless. Only the real sound of the place: the motorcycle engine pulling away and fading down the street, the quiet lobby.
 
 BEFORE THIS VIDEO
-All of this has already happened before the first frame. In front of the dorm at dusk, Aoy has just hugged Win to thank him, and he has smiled at her. Win sits on his motorcycle at the kerb outside the glass dorm door, his black helmet on with the visor up, the engine running, a white helmet hanging from the handlebar. Aoy stands on the road beside the motorcycle, holding a pink knitted beanie.
+All of this has already happened before the first frame. In front of the dorm at dusk, Aoy has just hugged Win to thank him, and he has smiled at her. Win sits on his motorcycle at the kerb outside the glass dorm door, his black helmet on with the visor up, the engine running, a white helmet hanging from the handlebar. Aoy stands on the road just behind the motorcycle, holding a pink knitted beanie.
 
 SCENE
 Win rides away. Aoy watches him go.
@@ -36,13 +36,13 @@ ACTIVE REFERENCES
 @Image7 — THE WHITE HELMET. THIS REFERENCE IS THE AUTHORITY FOR THIS HELMET ITSELF. IT HANGS FROM THE HANDLEBAR AND LEAVES WITH THE MOTORCYCLE.
 @Image8 — THE MOTORCYCLE. THIS REFERENCE IS THE AUTHORITY FOR THE MACHINE ITSELF.
 @Image9 — THE PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. AOY HOLDS IT IN HER HAND.
-@Image10 — THE DORM LOBBY FROM THE INSIDE, LOOKING OUT THROUGH THE GLASS DOOR, ITS LIGHTS ON, THE DUSK SKY OUTSIDE. THIS REFERENCE IS THE AUTHORITY FOR THE ROOM, THE GLASS DOOR, THE PLACE OUTSIDE AND THE LIGHT.
+@Image10 — THE FIRST FRAME: THE DORM LOBBY FROM THE INSIDE, LOOKING OUT THROUGH THE GLASS DOOR, ITS LIGHTS ON, THE DUSK SKY OUTSIDE, WIN ON THE MOTORCYCLE AT THE KERB. THIS REFERENCE IS THE AUTHORITY FOR THE ROOM, THE GLASS DOOR, THE PLACE OUTSIDE, THE LIGHT, AND WHERE WIN AND THE MOTORCYCLE ARE. THE TALL RED PATCH MARKS WHERE AOY STANDS: SHE STANDS THERE ON HER FEET, AND HER FACE AND CLOTHES COME FROM @Image1, @Image2 AND @Image3. THE SMALL RED PATCH NEAR THE GROUND MARKS THE SIDE STAND OF THE MOTORCYCLE.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–5.0 s — FULL SHOT FROM INSIDE THE LOBBY · Aoy, Win
-Inside the lobby in @Image10, looking out through the glass door. Outside, at the kerb: Win on the motorcycle, its nose toward the right of frame. Aoy stands on the road beside the kerb, to the right of Win in frame, a little closer to the glass door than the motorcycle, in full view.
-- 1. The motorcycle starts to move. Win rides away along the road, past Aoy, and out of frame on the right.
-- 2. Aoy stays where she is on the road by the kerb, the pink beanie in her hand, and watches him go.
+Inside the lobby in @Image10, looking out through the glass door, exactly as in @Image10: Win on the motorcycle at the kerb, its nose toward the right of frame. Aoy stands on her feet on the road where the tall red patch is in @Image10, just behind the motorcycle, the pink beanie in her hand.
+- 1. Win kicks the side stand up with his foot, and the motorcycle starts to move. Win rides away along the road and out of frame on the right.
+- 2. Aoy stays where she is, the pink beanie in her hand, and watches him go.
 
 THE LAST FRAME
 Inside the lobby, looking out through the glass door: Aoy alone on the road by the kerb at dusk, the pink beanie in her hand, watching the way Win has gone, under the orange and pink sky.
@@ -56,3 +56,4 @@ Inside the lobby, looking out through the glass door: Aoy alone on the road by t
 - ด่านยกเว้น: A24 "out of frame on the right" = คำ user "ออกขวาเฟรม" · A16 บรรทัดเรฟเดิม (SB04-34)
 - user ส่งเฟรมแรก V1 คัท 3 + "เฟรมแรก อลิซน่าจะอยู่ทางขวาของวิน ไม่ใช่โดนบัง" → อลิซยืนบนฟุตบาทขวาของวินในเฟรม ใกล้ประตูกระจกกว่ารถ เห็นเต็มตัว · วินขี่ผ่านหลังอลิซ (ฝั่งถนน) ออกขวาเฟรม (ผมเติม "past Aoy" / "a little closer to the glass door")
 - user "อลิซยืนอยู่บนถนน? ไม่ใช่บนฟุตบาท" → อลิซยืนบนถนนข้างขอบฟุตบาท (คัท 1 ข้อ 2 · BEFORE · เฟรมสุดท้าย)
+- user ส่งเฟรมแรกล็อบบี้ฟ้าเย็น มีวินบนรถ ถมแดง 2 จุด "ที่ถมแดงคือ อลิซ ที่ควรยืนอยู่ตรงนั้น แต่มันเจนมาเป็นนั่งซ้อนท้าย แล้วอีกจุดคือ ขาตั้งที่ลงพื้น รถจะออก ดันไม่เก็บขาตั้ง" → @Image10 = `refs/SB04-34b_firstframe_redmask_user.jpg` แทนรูปล็อบบี้เปล่า · อลิซยืน (on her feet) ตรงจุดแดงสูง หลังรถ · วินเตะเก็บขาตั้งก่อนรถเคลื่อน · ตัด "past Aoy" / "closer to the glass door" ของผม
