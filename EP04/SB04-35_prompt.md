@@ -113,3 +113,4 @@ DIALOGUE, IN THIS ORDER
 - user "กล้อง truck ดีกว่า แพน จะได้เห็น bg เป็นถนน ถ้าแพนเดี๋ยวไปกลายเป็น กำแพงตันๆ" → หัวคัท + ข้อ 2: กล้อง truck ซ้ายไปกับอลิซ · ผมเติม "keeping the street behind her in the background"
 - user "ผ่าน ขอราคามา" → อัป: ฉาก asset 1c817644 → `a7cca3be` (@Image7) · เสียง 20.08 วิ asset 62a0f225 → `06c640d0` (@Audio1) · roles 8 ตัว (รูป 7 + เสียง 1) · quote V1 = 221.8 pts · quote_id 049bf5ee · key sb04-35-v1-q1-20261213 · หมดอายุ 19:00Z · รอ "ยิง"
 - user "ยิง" → V1 ยิงแล้ว · run c4faa1b5 · 221.8 pts
+- V1 เสร็จ · asset 752c0e23 · insert 8c532f86 · 25.06 วิ · `EP04/SB04-35_V1.mp4` · user ดูเอง
