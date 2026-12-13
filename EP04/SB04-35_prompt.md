@@ -48,10 +48,10 @@ ACTIVE REFERENCES
 @Audio1 — THE VOICES OF AOY AND PA JUANG, IN THE ORDER UNDER DIALOGUE.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–25.0 s — ONE CONTINUOUS SHOT: MEDIUM CLOSE-UP OF AOY, THE CAMERA PANS WITH HER TO A TWO-SHOT · Aoy, Pa Juang
+Shot 1 — 0.0–25.0 s — ONE CONTINUOUS SHOT: MEDIUM CLOSE-UP OF AOY, THE CAMERA TRUCKS LEFT WITH HER TO A TWO-SHOT · Aoy, Pa Juang
 In front of the dorm in @Image7. The shot opens as a medium close-up of Aoy on the pavement, the pink beanie in her hand, looking down the street. The frame holds Aoy alone.
 - 1. Aoy watches the street where he has gone, still smiling a little. The glass dorm door opens behind her.
-- 2. Aoy turns and walks toward the door; the camera pans left with her. Pa Juang comes into view, standing in front of the glass door, her bag open, searching through it for her beanie. The shot is now a two-shot of the two of them.
+- 2. Aoy turns and walks toward the door; the camera trucks left alongside her, keeping the street behind her in the background. Pa Juang comes into view, standing in front of the glass door, her bag open, searching through it for her beanie. The shot is now a two-shot of the two of them.
 - 3. Aoy holds the beanie out to her and asks.
   - Aoy, to Pa Juang: "หมวกนี้เปล่าคะ หนูเห็นตกอยู่ในล็อบบี้เมื่อเช้า"
   - Aoy, emotion: 语气温和，自然询问.
@@ -110,3 +110,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A4 "glances down the street" = บท "มองไปทางปากซอย" · A24 "looking down the street" = user "มองส่งวิน" (ไม่เอ่ยชื่อ) · ตัด "Pa Juang is outside the frame at first" → "The frame holds Aoy alone" · A16 บรรทัดเรฟเดิม (SB04-32/34) · @Image7 บรรทัดฉากใหม่
 - user "ไม่สวมดีกว่า เสียเวลา" → ป้าถือหมวกในมือ (ข้อ 5 · SCENE · @Image6 · เฟรมท้าย) · ตัด "glances down the street" (ด่าน A4 หาย)
 - user "ไม่ต้องเติมเงียบ บอกกี่ทีแล้ว ให้แอคชันกำหนดเริ่มพูด" → ใช้ไฟล์ต้นฉบับ 20.08 วิ · @Audio1 เริ่มเมื่ออลิซยื่นหมวกให้ป้า · ลบไฟล์เติมเงียบ · ตารางไลน์ใช้คอลัมน์ต้นฉบับ
+- user "กล้อง truck ดีกว่า แพน จะได้เห็น bg เป็นถนน ถ้าแพนเดี๋ยวไปกลายเป็น กำแพงตันๆ" → หัวคัท + ข้อ 2: กล้อง truck ซ้ายไปกับอลิซ · ผมเติม "keeping the street behind her in the background"
