@@ -10,7 +10,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image6 | `a2167781` | หมวกไหมพรมชมพู (ป้าถือ) |
 | @Image7 | `a7cca3be` | user `refs/SB04-35_dorm_door_street_user.jpg` · หน้าหอเย็น ประตู + ผนังตู้จดหมาย · ฟุตบาท · ถนน |
 | @Image8 | `8c225bd0` | user `refs/SB04-36_firstframe_v3_user.jpg` · เฟรมแรก: ป้าซ้าย ยิ้ม ถือหมวกชมพูสองมือ · อลิซขวา หัวเราะหลับตา · หลังเป็นผนังตู้จดหมาย |
-| @Audio1 | (รออัป v5) | user `SB04-36_audio1_v5_eryangngai_user.wav` 20.89 วิ (v3 `6ba1ac12` เลิกใช้) · ไม่เติมเงียบ · เริ่มพร้อมวิดีโอ |
+| @Audio1 | `8026459e` | user `SB04-36_audio1_v5_eryangngai_user.wav` 20.89 วิ (v3 `6ba1ac12` เลิกใช้) · ไม่เติมเงียบ · เริ่มพร้อมวิดีโอ |
 
 ## ไลน์ V3 (TC Gemini ที่ user ส่ง)
 | ใคร | เวลา | ไลน์ |
@@ -123,3 +123,4 @@ DIALOGUE, IN THIS ORDER
 - user "ยิง" → V4 HW ยิงแล้ว · run 0b312ebd · 101.6 pts
 - V4 HW เสร็จ · asset d9ac4af8 · 25.04 วิ · ใช้เวลาเจนราว 29 นาที · `EP04/SB04-36_V4_HW.mp4` · user ดูเอง
 - user ดู V4 HW: "เละ แกเขียนคำว่าออบิทแล้วมันเข้าใจไปอีกทาง กลับไป SD เหอะ · แก้คำสุดท้ายเป็น \"เอ่อ ได้ค่ะ เดี๋ยวหนูสอนให้\" ให้เหมือนพูดกับตัวเอง จะได้ไม่ต้องหันไปที่ป้าเลย" + ไฟล์เสียงใหม่ → V5 กลับ SD · เสียง v5 `SB04-36_audio1_v5_eryangngai_user.wav` 20.89 วิ (ไลน์สุดท้าย 18.56–20.66) · ตัดคำ orbit/arc ทั้งหมด → "moves in a slow curve round to the front of Aoy and closer to her" · ข้อ 3: อลิซพูดครึ่งกับตัวเอง ไม่หันไปไหน (ตัด "left of the lens, where Pa Juang now stands") · ข้อ 4 รวมเป็นกล้องอยู่ตรงหน้าแล้ว · ผมเติม: ยาว 25 → 22 วิ (เสียงสั้นลง 0.9 + ไม่มีช่วงหันกลับ) · แท็ก 回过神来，随口应付 คงไว้
+- user "ผ่าน ขอราคามา" → อัปเสียง v5 asset 9d14a576 → `8026459e` (@Audio1) · roles 9 ตัว (รูป 8 เดิม + เสียง v5) · quote V5 SD = 195.2 pts · quote_id 1801c01b · key sb04-36-v5-q1-20261214 · หมดอายุ 13:55Z · รอ "ยิง"
