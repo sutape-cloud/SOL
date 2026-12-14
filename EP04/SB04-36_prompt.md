@@ -52,7 +52,7 @@ The video opens exactly on @Image8.
   - Pa Juang, to Aoy: "ไปนึกว่าแกเป็นวิน"
   - Pa Juang, emotion: 语气轻松，微笑调侃.
   - Aoy, to Pa Juang: "หึ แล้ว..."
-  - Aoy, emotion: 轻笑后收起笑意，微露疑惑追问.
+  - Aoy, emotion: 干笑一声，语气疑惑.
 - 2. As Pa Juang talks, the camera moves very slowly in an arc around toward Aoy, from her profile to her face from the front, and Pa Juang slowly drifts out of the left of frame. Aoy listens, and it slowly dawns on her who he really is.
   - Pa Juang, to Aoy: "เพิ่งมารู้ว่าเป็นเจ้าของบ้านหลังใหญ่ๆ ที่อยู่ท้ายซอยโน่น แถมเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ยใช่ไหม"
   - Pa Juang, emotion: 语速自然，亲切闲聊.
@@ -76,7 +76,7 @@ DIALOGUE, IN THIS ORDER
 | แท็ก | แปล | ที่มา |
 |---|---|---|
 | `语气轻松，微笑调侃` | สบายๆ ยิ้มเล่าขำๆ | Gemini |
-| `轻笑后收起笑意，微露疑惑追问` | ขำเบาๆ แล้วหุบยิ้ม เริ่มเอะใจถามต่อ | Gemini |
+| `干笑一声，语气疑惑` | หัวเราะแห้งๆ หนึ่งที น้ำเสียงสงสัย | บท `干笑两声，语气疑惑` (สองที → หนึ่งที ตามเสียง) + user "ออกเสียง หึ แบบขำแห้ง" |
 | `语速自然，亲切闲聊` | จังหวะธรรมชาติ เล่าเป็นกันเอง | Gemini |
 | `语气赞叹，慈祥微笑` | ชื่นชม ยิ้มเอ็นดู | Gemini |
 | `渐渐恍然，又气又娇嗔` | ค่อยๆ ตาสว่าง ทั้งโกรธทั้งงอนน่ารัก | ผมแปลจาก user "ค่อยๆเริ่มตาสว่าง" + "ค่อยๆโกรธ+งอนน่ารัก" |
@@ -88,3 +88,4 @@ DIALOGUE, IN THIS ORDER
 - ผมเติม: 15 วิ (เสียง 10.43 + ปฏิกิริยา + ถอนหายใจ) · เสียงเริ่มพร้อมวิดีโอ (เฟรมแรกอยู่กลางบทสนทนา · ไม่เติมเงียบ) · BEFORE "Aoy has always believed he is a motorcycle-taxi rider" (บท: อลิซคิดว่าเป็นวิน) · ความคิดอลิซ "he has been hiding who he really is from her" (ตีความ "ตาสว่าง") · ป้าหลุดเฟรมทางซ้าย (ป้าอยู่ซ้ายในรูป) · ไม่เอ่ยชื่อวิน (A27) → "the man who gave Aoy a ride home" / "he"
 - ด่านยกเว้น: A16 บรรทัดเรฟเดิม (SB04-35) · @Image7 ฉากเดิม · @Image8 บรรทัดเฟรมแรกใหม่
 - user ส่งรูปใหม่ "เปลี่ยนรูปนี้ดีกว่านะ อลิซแค่ฟัง" → @Image8 = `refs/SB04-36_firstframe_v2_user.jpg` · บรรทัดเรฟ "PA JUANG TALKING AND AOY LISTENING" · ข้อ 1: ตัด "laughs" ของป้า/อลิซ → "Pa Juang tells it, and Aoy listens, then asks her to go on" (แท็ก Gemini คงเดิม)
+- user "เสียงไม่ได้ขำนะ ออกเสียง หึ แบบขำแห้ง" → แท็กอลิซไลน์ 2 = `干笑一声，语气疑惑` (จากแท็กบท 干笑两声，语气疑惑 · ผมแก้สองที→หนึ่งทีตามเสียง) แทนแท็ก Gemini
