@@ -9,8 +9,8 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image5 | `5dccabc4` | user `refs/PROP_yaam_sheet_user.jpg` · ย่ามป้าจวง |
 | @Image6 | `a2167781` | หมวกไหมพรมชมพู (ป้าถือ) |
 | @Image7 | `a7cca3be` | user `refs/SB04-35_dorm_door_street_user.jpg` · หน้าหอเย็น ประตู + ผนังตู้จดหมาย · ฟุตบาท · ถนน |
-| @Image8 | (รออัป) | user `refs/SB04-36_firstframe_v3_user.jpg` · เฟรมแรก: ป้าซ้าย ยิ้ม ถือหมวกชมพูสองมือ · อลิซขวา หัวเราะหลับตา · หลังเป็นผนังตู้จดหมาย |
-| @Audio1 | (รออัป) | user `SB04-36_audio1_v3_eryangngai_user.wav` 21.80 วิ · ไม่เติมเงียบ · เริ่มพร้อมวิดีโอ |
+| @Image8 | `8c225bd0` | user `refs/SB04-36_firstframe_v3_user.jpg` · เฟรมแรก: ป้าซ้าย ยิ้ม ถือหมวกชมพูสองมือ · อลิซขวา หัวเราะหลับตา · หลังเป็นผนังตู้จดหมาย |
+| @Audio1 | `6ba1ac12` | user `SB04-36_audio1_v3_eryangngai_user.wav` 21.80 วิ · ไม่เติมเงียบ · เริ่มพร้อมวิดีโอ |
 
 ## ไลน์ V3 (TC Gemini ที่ user ส่ง)
 | ใคร | เวลา | ไลน์ |
@@ -111,3 +111,4 @@ DIALOGUE, IN THIS ORDER
 - user "ไม่เอา BCU นะ เอา CU เห็นคออลิซ ย้ำว่า ดุดันแต่น่ารัก" → หัวคัท + ข้อ 4 + เฟรมท้าย: "framed from just above the top of her head to just below her neck, her whole head and her neck in frame" · dolly "in close" → "in" · ดุแต่น่ารัก → "really fierce and still cute" (ข้อ 4 + เฟรมท้าย)
 - ด่านยกเว้น: A20 "framed from just above the top of her head to just below her neck" = คำ user "เอา CU เห็นคออลิซ" · A16 บรรทัดเรฟเดิม
 - user "ต้องอธิบายมั้ยว่ากล้องต้อง orbit + dolly เพราะภาพแรกอลิซเป็นข้าง" → ข้อ 2 เติมเหตุ: "In the first frame Aoy is seen from the side, so to reach her face from the front, … orbits …"
+- user "ผ่าน ขอราคามา" + "ยิงเลย" → อัป: เฟรมแรก v3 asset 38ed7894 → `8c225bd0` (@Image8) · เสียง 21.80 วิ asset c1ae30e7 → `6ba1ac12` (@Audio1) · roles 9 ตัว · quote V3 = 221.8 pts · quote_id fdf42046 · key sb04-36-v3-q1-20261214 · ยิงแล้ว run d905e33e · 221.8 pts
