@@ -47,7 +47,7 @@ ACTIVE REFERENCES
 @Audio1 — THE VOICES OF AOY AND PA JUANG, IN THE ORDER UNDER DIALOGUE.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–25.0 s — ONE CONTINUOUS SHOT: OPENS ON THE TWO-SHOT IN @Image8, THE CAMERA SLOWLY ORBITS AROUND AOY AND DOLLIES IN, AND AT THE END OF THE SHOT IT HOLDS ON A FULL-FRONT CLOSE-UP OF AOY · Aoy, Pa Juang
+Shot 1 — 0.0–25.0 s — ONE CONTINUOUS SHOT: OPENS ON THE TWO-SHOT IN @Image8, THE CAMERA SLOWLY ORBITS AROUND AOY AND DOLLIES IN, AND AT THE END OF THE SHOT IT HOLDS ON A FULL-FRONT CLOSE-UP OF AOY, HER HEAD AND NECK IN FRAME · Aoy, Pa Juang
 The video opens exactly on @Image8.
 - 1. Aoy gives a short dry laugh along with Pa Juang, smiling; then in an instant she catches on to what Pa Juang has just said and her smile drops away all at once, a comic beat, and she asks.
   - Aoy, to Pa Juang: "เอ่อ ยังไงนะคะ"
@@ -62,11 +62,11 @@ The video opens exactly on @Image8.
 - 3. As Pa Juang says her last words, it all falls into place for Aoy: she understands what has been going on. Aoy comes to and turns her head toward just left of the lens to answer her briefly.
   - Aoy, to Pa Juang: "เอ่อ ได้เลยค่ะป้า เดี๋ยวหนูสอนให้"
   - Aoy, emotion: 回过神来，随口应付.
-- 4. Meanwhile the camera has orbited all the way round to stand directly in front of Aoy and dollied in close, and it holds still. Aoy turns back to the front, alone with her own thoughts: a full-front close-up of her face, both eyes and both cheeks equally in view, looking at a point just past the lens, Aoy alone in the frame. She thinks of how he has been hiding the truth from her all along. She is cross with him, fierce but cute, and she reins it in; she draws one quiet breath in, and her mind is made up: she is going to pay him back. The video ends on this one beat.
+- 4. Meanwhile the camera has orbited all the way round to stand directly in front of Aoy and dollied in, and it holds still. Aoy turns back to the front, alone with her own thoughts: a full-front close-up, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, both eyes and both cheeks equally in view, looking at a point just past the lens, Aoy alone in the frame. She thinks of how he has been hiding the truth from her all along. She is cross with him, really fierce and still cute, and she reins it in; she draws one quiet breath in, and her mind is made up: she is going to pay him back. The video ends on this one beat.
   - Aoy, emotion: 压住怒气，凶巴巴又可爱，暗下决心要报复他.
 
 THE LAST FRAME
-A full-front close-up of Aoy, the camera directly in front of her, both eyes and both cheeks equally in view, looking at a point just past the lens, alone in the frame in front of the dorm at dusk: holding her anger in, fierce but cute, her mind made up to pay him back.
+A full-front close-up of Aoy, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, the camera directly in front of her, both eyes and both cheeks equally in view, looking at a point just past the lens, alone in the frame in front of the dorm at dusk: holding her anger in, really fierce and still cute, her mind made up to pay him back.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, AOY, to Pa Juang: "เอ่อ ยังไงนะคะ"
@@ -108,3 +108,4 @@ DIALOGUE, IN THIS ORDER
 - user แนบไฟล์เสียง V3 `CH3_S11_14_เอ่อยังไงนะคะ.wav` → `SB04-36_audio1_v3_eryangngai_user.wav` 21.80 วิ (ผมวัดช่วงพูด 0.42–21.56 ตรง Gemini) · ด่าน: ตัด "as if" 2 จุด (→ "to herself" / "alone with her own thoughts") · ตัด "Pa Juang is now outside the frame" (A24) · ด่านยกเว้น A16 บรรทัดเรฟเดิม
 - user "ตลกจากหน้ายิ้ม เป็นหุบยิ้มทันที \"ยังไงนะคะ\"" → ข้อ 1 + SCENE: ยิ้มขำ แล้วหุบยิ้มทันทีตอนเอะใจ · แท็ก 干笑两声，笑容瞬间收住，疑惑追问
 - user "ตอนจบหลังอลิซพูด คือการมุ่งมั่นจะเอาคืนนะ หน้าตรง แต่ไม่ใช่มองกล้อง เป็น 1 บีท ก่อน cut to black เป็นการจบภาคนี้ เช่นสูดหายใจเข้า ระงับโกรธ ไม่แน่ใจว่าควรบอก SD มั้ย เทคที่แล้วให้ถอนหายใจแรงๆ ออกมาไม่ค่อยเข้า" → ข้อ 4 + เฟรมท้าย: "looking at a point just past the lens" · ระงับโกรธ "reins it in; she draws one quiet breath in" (หายใจเข้าเบาๆ 1 ที ไม่ใช่ถอนแรง) · "The video ends on this one beat" · ไม่เขียน cut to black (ตัดดำตอนตัดต่อ) · แท็ก 气呼呼的 → 压住怒气
+- user "ไม่เอา BCU นะ เอา CU เห็นคออลิซ ย้ำว่า ดุดันแต่น่ารัก" → หัวคัท + ข้อ 4 + เฟรมท้าย: "framed from just above the top of her head to just below her neck, her whole head and her neck in frame" · dolly "in close" → "in" · ดุแต่น่ารัก → "really fierce and still cute" (ข้อ 4 + เฟรมท้าย)
