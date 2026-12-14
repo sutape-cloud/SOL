@@ -112,3 +112,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A20 "framed from just above the top of her head to just below her neck" = คำ user "เอา CU เห็นคออลิซ" · A16 บรรทัดเรฟเดิม
 - user "ต้องอธิบายมั้ยว่ากล้องต้อง orbit + dolly เพราะภาพแรกอลิซเป็นข้าง" → ข้อ 2 เติมเหตุ: "In the first frame Aoy is seen from the side, so to reach her face from the front, … orbits …"
 - user "ผ่าน ขอราคามา" + "ยิงเลย" → อัป: เฟรมแรก v3 asset 38ed7894 → `8c225bd0` (@Image8) · เสียง 21.80 วิ asset c1ae30e7 → `6ba1ac12` (@Audio1) · roles 9 ตัว · quote V3 = 221.8 pts · quote_id fdf42046 · key sb04-36-v3-q1-20261214 · ยิงแล้ว run d905e33e · 221.8 pts
+- V3 เสร็จ · asset a0aef3a2 · insert 5e811e7e · 25.06 วิ · `EP04/SB04-36_V3.mp4` · user ดูเอง
