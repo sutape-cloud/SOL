@@ -52,7 +52,7 @@ The video opens exactly on @Image8.
 - 1. Aoy gives a short dry laugh along with Pa Juang, smiling; then in an instant she catches on to what Pa Juang has just said and her smile drops away all at once, a comic beat, and she asks.
   - Aoy, to Pa Juang: "เอ่อ ยังไงนะคะ"
   - Aoy, emotion: 干笑两声，笑容瞬间收住，疑惑追问.
-- 2. Pa Juang tells her. As she talks, the camera very slowly orbits around Aoy toward the front of her and dollies in closer to her at the same time, from her profile toward her face from the front, and Pa Juang slowly drifts out of the left of frame. Aoy listens, still working it all out in her head, putting together what Pa Juang is telling her with everything he has told her; her face stays calm and thoughtful.
+- 2. Pa Juang tells her. In the first frame Aoy is seen from the side, so to reach her face from the front, as she talks the camera very slowly orbits around Aoy toward the front of her and dollies in closer to her at the same time, from her profile toward her face from the front, and Pa Juang slowly drifts out of the left of frame. Aoy listens, still working it all out in her head, putting together what Pa Juang is telling her with everything he has told her; her face stays calm and thoughtful.
   - Pa Juang, to Aoy: "ป้าเพิ่งรู้นะเนี่ย ว่าแกเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ย"
   - Pa Juang, emotion: 语气惊讶，亲切闲聊.
   - Pa Juang, to Aoy: "แล้วที่เขาลือกันน่ะจริงเปล่า ว่าแกเป็นพ่อม่ายเนื้อหอม สาวน้อยสาวใหญ่แย่งกันจับให้วุ่นแกไม่สน"
@@ -110,3 +110,4 @@ DIALOGUE, IN THIS ORDER
 - user "ตอนจบหลังอลิซพูด คือการมุ่งมั่นจะเอาคืนนะ หน้าตรง แต่ไม่ใช่มองกล้อง เป็น 1 บีท ก่อน cut to black เป็นการจบภาคนี้ เช่นสูดหายใจเข้า ระงับโกรธ ไม่แน่ใจว่าควรบอก SD มั้ย เทคที่แล้วให้ถอนหายใจแรงๆ ออกมาไม่ค่อยเข้า" → ข้อ 4 + เฟรมท้าย: "looking at a point just past the lens" · ระงับโกรธ "reins it in; she draws one quiet breath in" (หายใจเข้าเบาๆ 1 ที ไม่ใช่ถอนแรง) · "The video ends on this one beat" · ไม่เขียน cut to black (ตัดดำตอนตัดต่อ) · แท็ก 气呼呼的 → 压住怒气
 - user "ไม่เอา BCU นะ เอา CU เห็นคออลิซ ย้ำว่า ดุดันแต่น่ารัก" → หัวคัท + ข้อ 4 + เฟรมท้าย: "framed from just above the top of her head to just below her neck, her whole head and her neck in frame" · dolly "in close" → "in" · ดุแต่น่ารัก → "really fierce and still cute" (ข้อ 4 + เฟรมท้าย)
 - ด่านยกเว้น: A20 "framed from just above the top of her head to just below her neck" = คำ user "เอา CU เห็นคออลิซ" · A16 บรรทัดเรฟเดิม
+- user "ต้องอธิบายมั้ยว่ากล้องต้อง orbit + dolly เพราะภาพแรกอลิซเป็นข้าง" → ข้อ 2 เติมเหตุ: "In the first frame Aoy is seen from the side, so to reach her face from the front, … orbits …"
