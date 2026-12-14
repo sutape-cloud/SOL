@@ -1,5 +1,5 @@
 # SB04-36 · ซีน 3-14 หน้าหอ เย็น · ป้าเล่าว่าวินเป็นประธาน+พ่อม่ายเนื้อหอม → อลิซตาสว่าง → ตอบป้า → CU อลิซโกรธดุแต่น่ารัก จะเอาคืน · จบภาค · คัทเดียว
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 25 วิ (V3)
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 22 วิ (V5)
 
 ## REFS (V3)
 | ref | Mix Stage | อะไร |
@@ -10,7 +10,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image6 | `a2167781` | หมวกไหมพรมชมพู (ป้าถือ) |
 | @Image7 | `a7cca3be` | user `refs/SB04-35_dorm_door_street_user.jpg` · หน้าหอเย็น ประตู + ผนังตู้จดหมาย · ฟุตบาท · ถนน |
 | @Image8 | `8c225bd0` | user `refs/SB04-36_firstframe_v3_user.jpg` · เฟรมแรก: ป้าซ้าย ยิ้ม ถือหมวกชมพูสองมือ · อลิซขวา หัวเราะหลับตา · หลังเป็นผนังตู้จดหมาย |
-| @Audio1 | `6ba1ac12` | user `SB04-36_audio1_v3_eryangngai_user.wav` 21.80 วิ · ไม่เติมเงียบ · เริ่มพร้อมวิดีโอ |
+| @Audio1 | (รออัป v5) | user `SB04-36_audio1_v5_eryangngai_user.wav` 20.89 วิ (v3 `6ba1ac12` เลิกใช้) · ไม่เติมเงียบ · เริ่มพร้อมวิดีโอ |
 
 ## ไลน์ V3 (TC Gemini ที่ user ส่ง)
 | ใคร | เวลา | ไลน์ |
@@ -19,21 +19,21 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | ป้า | 2.65–6.20 | ป้าเพิ่งรู้นะเนี่ย ว่าแกเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ย |
 | ป้า | 6.45–13.00 | แล้วที่เขาลือกันน่ะจริงเปล่า ว่าแกเป็นพ่อม่ายเนื้อหอม สาวน้อยสาวใหญ่แย่งกันจับให้วุ่นแกไม่สน |
 | ป้า | 13.45–18.45 | หนูนี่เก่งจริงๆ ไว้สอนลูกสาวป้ามั่งนะ ทำยังไงถึงจะได้มีแฟนรวยๆ แบบนี้ |
-| อลิซ | 18.70–21.60 | เอ่อ ได้เลยค่ะป้า เดี๋ยวหนูสอนให้ |
+| อลิซ | 18.56–20.66 (ไฟล์ v5) | เอ่อ ได้ค่ะ เดี๋ยวหนูสอนให้ (พูดกับตัวเอง) |
 
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. One continuous shot, 25 seconds, at real-time speed. Every reaction is small, real, at the size of real life. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. One continuous shot, 22 seconds, at real-time speed. Every reaction is small, real, at the size of real life. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length. Aoy and Pa Juang talk, in the order under DIALOGUE. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Once Pa Juang has left the frame, her voice carries on from just outside it. Aoy's last line, "เอ่อ ได้เลยค่ะป้า เดี๋ยวหนูสอนให้", she says out loud to Pa Juang, her lips moving with every word. Otherwise only the real sound of the place: the quiet evening street.
+One voice file. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length. Aoy and Pa Juang talk, in the order under DIALOGUE. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Once Pa Juang has left the frame, her voice carries on from just outside it. Aoy's last line, "เอ่อ ได้ค่ะ เดี๋ยวหนูสอนให้", she says half to herself, her lips moving with every word. Otherwise only the real sound of the place: the quiet evening street.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of the dorm at dusk, Aoy has just given Pa Juang back her pink beanie, and they are chatting about the man who gave Aoy a ride home. Pa Juang has just laughed that she took him for a motorcycle-taxi rider. Aoy has always believed he is a motorcycle-taxi rider.
 
 SCENE
-Aoy laughs along, then in an instant her smile drops as she catches on to what Pa Juang has just said, and she asks what she means. Pa Juang tells her he is the chairman of some company group, asks about the rumour that he is a sought-after widower who ignores all the women chasing him, and praises Aoy for landing a rich boyfriend. As she listens, Aoy is still putting the pieces together; only as Pa Juang is finishing does she understand that he has been hiding who he really is from her. She comes to, answers Pa Juang briefly, then, alone with her own thoughts: she feels let down by him, a little sulky, and she is going to get him back for it, a little.
+Aoy laughs along, then in an instant her smile drops as she catches on to what Pa Juang has just said, and she asks what she means. Pa Juang tells her he is the chairman of some company group, asks about the rumour that he is a sought-after widower who ignores all the women chasing him, and praises Aoy for landing a rich boyfriend. As she listens, Aoy is still putting the pieces together; only as Pa Juang is finishing does she understand that he has been hiding who he really is from her. She answers, half to herself, then, alone with her own thoughts: she feels let down by him, a little sulky, and she is going to get him back for it, a little.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -47,22 +47,22 @@ ACTIVE REFERENCES
 @Audio1 — THE VOICES OF AOY AND PA JUANG, IN THE ORDER UNDER DIALOGUE.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–25.0 s — ONE CONTINUOUS SHOT: OPENS ON THE TWO-SHOT IN @Image8, THE CAMERA SLOWLY ORBITS IN A WIDE ARC AROUND AOY TO HER FRONT AND DOLLIES IN, AND AT THE END OF THE SHOT IT HOLDS ON A FULL-FRONT CLOSE-UP OF AOY, HER HEAD AND NECK IN FRAME · Aoy, Pa Juang
+Shot 1 — 0.0–22.0 s — ONE CONTINUOUS SHOT: OPENS ON THE TWO-SHOT IN @Image8, THE CAMERA MOVES IN A SLOW CURVE ROUND TO THE FRONT OF AOY AND CLOSER TO HER, AND AT THE END OF THE SHOT IT HOLDS ON A FULL-FRONT CLOSE-UP OF AOY, HER HEAD AND NECK IN FRAME · Aoy, Pa Juang
 The video opens exactly on @Image8.
 - 1. Aoy gives a short dry laugh along with Pa Juang, smiling; then in an instant she catches on to what Pa Juang has just said and her smile drops away all at once, a comic beat, and she asks.
   - Aoy, to Pa Juang: "เอ่อ ยังไงนะคะ"
   - Aoy, emotion: 干笑两声，笑容瞬间收住，疑惑追问.
-- 2. Pa Juang tells her. Aoy stays where she is, facing Pa Juang the whole time; it is the camera that moves. In the first frame Aoy is seen from the side, so to reach her face from the front, as Pa Juang talks the camera travels very slowly in an arc around Aoy, round to the front of her, and dollies in closer to her at the same time. The camera starts this move as soon as Pa Juang begins her first line, so she drifts out of the left of frame early, while her first line is still going on; from then on her voice carries on from just outside the frame. What matters in this shot is Aoy's face as she listens, so the camera stays with Aoy. The background behind Aoy slides from the mailbox wall to the street and the houses across the road. Aoy listens, still working it all out in her head, putting together what Pa Juang is telling her with everything he has told her; her face stays calm and thoughtful.
+- 2. Pa Juang tells her. Aoy stays where she is, facing Pa Juang the whole time; it is the camera that moves. In the first frame Aoy is seen from the side, so to reach her face from the front, as Pa Juang talks the camera moves slowly along a curve round to the front of her, coming closer to her as it goes. The camera starts this move as soon as Pa Juang begins her first line, so she drifts out of the left of frame early, while her first line is still going on; from then on her voice carries on from just outside the frame. What matters in this shot is Aoy's face as she listens, so the camera stays with Aoy. The background behind Aoy slides from the mailbox wall to the street and the houses across the road. Aoy listens, still working it all out in her head, putting together what Pa Juang is telling her with everything he has told her; her face stays calm and thoughtful.
   - Pa Juang, to Aoy: "ป้าเพิ่งรู้นะเนี่ย ว่าแกเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ย"
   - Pa Juang, emotion: 语气惊讶，亲切闲聊.
   - Pa Juang, to Aoy: "แล้วที่เขาลือกันน่ะจริงเปล่า ว่าแกเป็นพ่อม่ายเนื้อหอม สาวน้อยสาวใหญ่แย่งกันจับให้วุ่นแกไม่สน"
   - Pa Juang, emotion: 压低声音，好奇打听.
   - Pa Juang, to Aoy: "หนูนี่เก่งจริงๆ ไว้สอนลูกสาวป้ามั่งนะ ทำยังไงถึงจะได้มีแฟนรวยๆ แบบนี้"
   - Pa Juang, emotion: 语气赞赏，微笑调侃.
-- 3. As Pa Juang says her last words, it all falls into place for Aoy: she understands what has been going on. Aoy comes to and answers her out loud, briefly, looking just to the left of the lens, where Pa Juang now stands.
-  - Aoy, to Pa Juang: "เอ่อ ได้เลยค่ะป้า เดี๋ยวหนูสอนให้"
+- 3. As Pa Juang says her last words, it all falls into place for Aoy: she understands what has been going on. By now the camera has come round to the front of her. Still lost in her own thoughts, she answers half to herself, staying just as she is.
+  - Aoy, half to herself: "เอ่อ ได้ค่ะ เดี๋ยวหนูสอนให้"
   - Aoy, emotion: 回过神来，随口应付.
-- 4. By now the camera has travelled all the way round to stand directly in front of Aoy and dollied in, and it holds still: a full-front close-up, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, both eyes and both cheeks equally in view, Aoy alone in the frame, looking at a point just past the lens, alone with her own thoughts. She thinks of how he has been hiding the truth from her all along, and she feels let down by him, a little hurt and a little sulky, the way a girl feels when the guy she likes has kept her in the dark. So she makes up her mind to get him back for it, a little. The video ends on this one beat.
+- 4. The camera is directly in front of Aoy, close to her, and it holds still: a full-front close-up, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, both eyes and both cheeks equally in view, Aoy alone in the frame, looking at a point just past the lens, alone with her own thoughts. She thinks of how he has been hiding the truth from her all along, and she feels let down by him, a little hurt and a little sulky, the way a girl feels when the guy she likes has kept her in the dark. So she makes up her mind to get him back for it, a little. The video ends on this one beat.
   - Aoy, emotion: 委屈又不服气，赌气地暗下决心要小小报复他一下.
 
 THE LAST FRAME
@@ -73,7 +73,7 @@ DIALOGUE, IN THIS ORDER
 2. @Audio1, PA JUANG, to Aoy: "ป้าเพิ่งรู้นะเนี่ย ว่าแกเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ย"
 3. @Audio1, PA JUANG, to Aoy: "แล้วที่เขาลือกันน่ะจริงเปล่า ว่าแกเป็นพ่อม่ายเนื้อหอม สาวน้อยสาวใหญ่แย่งกันจับให้วุ่นแกไม่สน"
 4. @Audio1, PA JUANG, to Aoy: "หนูนี่เก่งจริงๆ ไว้สอนลูกสาวป้ามั่งนะ ทำยังไงถึงจะได้มีแฟนรวยๆ แบบนี้"
-5. @Audio1, AOY, to Pa Juang: "เอ่อ ได้เลยค่ะป้า เดี๋ยวหนูสอนให้"
+5. @Audio1, AOY, half to herself: "เอ่อ ได้ค่ะ เดี๋ยวหนูสอนให้"
 ```
 
 ---
@@ -122,3 +122,4 @@ DIALOGUE, IN THIS ORDER
 - user "HW ขอราคามา" → Workspace Gen (โฟลเดอร์ Default · HW ใส่แท็กโปรเจกต์ไม่ได้) · happy-wan-1-0 · references · 25 วิ · 16:9 · 720p · generate_audio true · รูป 8: aoy_cu 0c0516af · aoy_3q 37a0520d · aoy_fs 9d6fd955 · ป้า 09f39f91 · ย่าม 20e9de1c · หมวกชมพู eb90a855 (อัปใหม่จาก EP03/PA_JUANG_beanie_sheet_sd55_v1.png) · ฉาก 1c817644 · เฟรมแรก 38ed7894 · เสียง c1ae30e7 · quote V4 HW = 101.6 pts · quote_id c0fc2aee · key sb04-36-v4b-happywan-ws-20261214 · หมดอายุ 13:07Z · รอ "ยิง"
 - user "ยิง" → V4 HW ยิงแล้ว · run 0b312ebd · 101.6 pts
 - V4 HW เสร็จ · asset d9ac4af8 · 25.04 วิ · ใช้เวลาเจนราว 29 นาที · `EP04/SB04-36_V4_HW.mp4` · user ดูเอง
+- user ดู V4 HW: "เละ แกเขียนคำว่าออบิทแล้วมันเข้าใจไปอีกทาง กลับไป SD เหอะ · แก้คำสุดท้ายเป็น \"เอ่อ ได้ค่ะ เดี๋ยวหนูสอนให้\" ให้เหมือนพูดกับตัวเอง จะได้ไม่ต้องหันไปที่ป้าเลย" + ไฟล์เสียงใหม่ → V5 กลับ SD · เสียง v5 `SB04-36_audio1_v5_eryangngai_user.wav` 20.89 วิ (ไลน์สุดท้าย 18.56–20.66) · ตัดคำ orbit/arc ทั้งหมด → "moves in a slow curve round to the front of Aoy and closer to her" · ข้อ 3: อลิซพูดครึ่งกับตัวเอง ไม่หันไปไหน (ตัด "left of the lens, where Pa Juang now stands") · ข้อ 4 รวมเป็นกล้องอยู่ตรงหน้าแล้ว · ผมเติม: ยาว 25 → 22 วิ (เสียงสั้นลง 0.9 + ไม่มีช่วงหันกลับ) · แท็ก 回过神来，随口应付 คงไว้
