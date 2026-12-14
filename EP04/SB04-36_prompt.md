@@ -1,7 +1,7 @@
-# SB04-36 · ซีน 3-14 หน้าหอ เย็น · ป้าเล่าว่าวินเป็นประธาน → อลิซตาสว่าง → CU อลิซโกรธ+งอน ถอนหายใจ · จบภาค · คัทเดียว
-host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 15 วิ
+# SB04-36 · ซีน 3-14 หน้าหอ เย็น · ป้าเล่าว่าวินเป็นประธาน+พ่อม่ายเนื้อหอม → อลิซตาสว่าง → ตอบป้า → CU อลิซโกรธดุแต่น่ารัก จะเอาคืน · จบภาค · คัทเดียว
+host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · references · 16:9 · 720p · 25 วิ (V3)
 
-## REFS
+## REFS (V3)
 | ref | Mix Stage | อะไร |
 |---|---|---|
 | @Image1 / 2 / 3 | `703403cb` / `be938093` / `d0240777` | อลิซ ชุดเหลือง หน้าตรง / 3/4 / เต็มตัว |
@@ -9,30 +9,31 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image5 | `5dccabc4` | user `refs/PROP_yaam_sheet_user.jpg` · ย่ามป้าจวง |
 | @Image6 | `a2167781` | หมวกไหมพรมชมพู (ป้าถือ) |
 | @Image7 | `a7cca3be` | user `refs/SB04-35_dorm_door_street_user.jpg` · หน้าหอเย็น ประตู + ผนังตู้จดหมาย · ฟุตบาท · ถนน |
-| @Image8 | `3e755421` | user `refs/SB04-36_firstframe_v2_user.jpg` · เฟรมแรก: ป้าซ้าย (ด้านข้าง กำลังพูด ถือหมวกชมพู) · อลิซขวา (ด้านข้าง ฟัง) · หลังเป็นผนังตู้จดหมาย |
-| @Audio1 | `aef195e1` | ต้นฉบับ user `SB04-36_audio1_nuekwawin_user.wav` 10.43 วิ · ไม่เติมเงียบ · เริ่มพร้อมวิดีโอ (ต่อจากบทสนทนาเดิม) |
+| @Image8 | (รออัป) | user `refs/SB04-36_firstframe_v3_user.jpg` · เฟรมแรก: ป้าซ้าย ยิ้ม ถือหมวกชมพูสองมือ · อลิซขวา หัวเราะหลับตา · หลังเป็นผนังตู้จดหมาย |
+| @Audio1 | (รออัป) | user `SB04-36_audio1_v3_eryangngai_user.wav` 21.80 วิ · ไม่เติมเงียบ · เริ่มพร้อมวิดีโอ |
 
-## ไลน์ (TC Gemini)
+## ไลน์ V3 (TC Gemini ที่ user ส่ง)
 | ใคร | เวลา | ไลน์ |
 |---|---|---|
-| ป้า | 0.00–1.35 | ไปนึกว่าแกเป็นวิน |
-| อลิซ | 1.30–2.35 | หึ หึ แล้ว... |
-| ป้า | 2.50–8.65 | เพิ่งมารู้ว่าเป็นเจ้าของบ้านหลังใหญ่ๆ ที่อยู่ท้ายซอยโน่น แถมเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ยใช่ไหม |
-| ป้า | 8.95–10.35 | หนูนี่โชคดีจริงๆ |
+| อลิซ | 0.40–2.35 | (หึ หึ ขำแห้ง แล้วสะดุดทันที) เอ่อ ยังไงนะคะ |
+| ป้า | 2.65–6.20 | ป้าเพิ่งรู้นะเนี่ย ว่าแกเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ย |
+| ป้า | 6.45–13.00 | แล้วที่เขาลือกันน่ะจริงเปล่า ว่าแกเป็นพ่อม่ายเนื้อหอม สาวน้อยสาวใหญ่แย่งกันจับให้วุ่นแกไม่สน |
+| ป้า | 13.45–18.45 | หนูนี่เก่งจริงๆ ไว้สอนลูกสาวป้ามั่งนะ ทำยังไงถึงจะได้มีแฟนรวยๆ แบบนี้ |
+| อลิซ | 18.70–21.60 | เอ่อ ได้เลยค่ะป้า เดี๋ยวหนูสอนให้ |
 
 ## PROMPT
 ```
 GLOBAL STYLE
-Live-action microdrama, 16:9. Real people, a real place, natural skin. One continuous shot, 15 seconds, at real-time speed. Every reaction is small, real, at the size of real life. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
+Live-action microdrama, 16:9. Real people, a real place, natural skin. One continuous shot, 25 seconds, at real-time speed. Every reaction is small, real, at the size of real life. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length. Pa Juang and Aoy talk, in the order under DIALOGUE. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street.
+One voice file. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length. Aoy and Pa Juang talk, in the order under DIALOGUE. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street.
 
 BEFORE THIS VIDEO
-All of this has already happened before the first frame. In front of the dorm at dusk, Aoy has just given Pa Juang back her pink beanie, and they are chatting about the man who gave Aoy a ride home. Aoy has always believed he is a motorcycle-taxi rider.
+All of this has already happened before the first frame. In front of the dorm at dusk, Aoy has just given Pa Juang back her pink beanie, and they are chatting about the man who gave Aoy a ride home. Pa Juang has just laughed that she took him for a motorcycle-taxi rider. Aoy has always believed he is a motorcycle-taxi rider.
 
 SCENE
-Pa Juang laughs that she took him for a motorcycle-taxi rider, then tells Aoy what she has just found out: he owns the big house at the end of the lane and is the chairman of some company group. As she listens, Aoy is still putting the pieces together; only as Pa Juang is finishing does she understand that he has been hiding who he really is from her. After that, Aoy is cross with him in a cute way, and she makes up her mind to pay him back a little for it.
+Aoy laughs along, then catches on to what Pa Juang has just said and asks what she means. Pa Juang tells her he is the chairman of some company group, asks about the rumour that he is a sought-after widower who ignores all the women chasing him, and praises Aoy for landing a rich boyfriend. As she listens, Aoy is still putting the pieces together; only as Pa Juang is finishing does she understand that he has been hiding who he really is from her. She comes to, answers Pa Juang briefly, then turns back and, to herself, thinks: she is cross with him, fierce but cute, and she is going to pay him back.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -40,46 +41,51 @@ ACTIVE REFERENCES
 @Image3 — HER FULL BODY. 100% matches the reference for her clothes. THE BLUE PATCH OVER THE FACE IS ONLY A MASK: HER FACE COMES FROM @Image1 AND @Image2.
 @Image4 — PA JUANG: a Thai woman in her fifties, the housekeeper of the building. THIS REFERENCE CARRIES HER FACE AND HER CLOTHES. It is photographed as a set of studio turnaround views against a plain grey sweep, so where she is and what she is doing come from this video instead. 100% matches the reference for her.
 @Image5 — PA JUANG'S SHOULDER BAG. THIS REFERENCE IS THE AUTHORITY FOR THE BAG ITSELF AND THE FEW THINGS INSIDE IT. IT HANGS FROM HER SHOULDER.
-@Image6 — PA JUANG'S PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. PA JUANG HOLDS IT IN HER HAND.
+@Image6 — PA JUANG'S PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. PA JUANG HOLDS IT IN HER HANDS.
 @Image7 — THE PLACE: THE FRONT OF THE DORM AT DUSK, THE GLASS DORM DOOR AND THE WALL WITH THE MAILBOXES, THE PAVEMENT AND THE STREET. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE AND THE LIGHT.
-@Image8 — THE FIRST FRAME OF THIS VIDEO: PA JUANG ON THE LEFT, AOY ON THE RIGHT, FACING EACH OTHER IN PROFILE IN FRONT OF THE MAILBOX WALL, PA JUANG TALKING AND AOY LISTENING. THIS REFERENCE IS THE AUTHORITY FOR THE OPENING FRAMING, WHERE THEY STAND AND THE LIGHT.
-@Audio1 — THE VOICES OF PA JUANG AND AOY, IN THE ORDER UNDER DIALOGUE.
+@Image8 — THE FIRST FRAME OF THIS VIDEO: PA JUANG ON THE LEFT, AOY ON THE RIGHT, FACING EACH OTHER IN FRONT OF THE MAILBOX WALL, BOTH LAUGHING. THIS REFERENCE IS THE AUTHORITY FOR THE OPENING FRAMING, WHERE THEY STAND AND THE LIGHT.
+@Audio1 — THE VOICES OF AOY AND PA JUANG, IN THE ORDER UNDER DIALOGUE.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–15.0 s — ONE CONTINUOUS SHOT: OPENS ON THE TWO-SHOT IN @Image8, THE CAMERA SLOWLY ORBITS AROUND AOY AND DOLLIES IN, AND AT THE END OF THE SHOT IT HOLDS ON A FULL-FRONT CLOSE-UP OF AOY · Pa Juang, Aoy
+Shot 1 — 0.0–25.0 s — ONE CONTINUOUS SHOT: OPENS ON THE TWO-SHOT IN @Image8, THE CAMERA SLOWLY ORBITS AROUND AOY AND DOLLIES IN, AND AT THE END OF THE SHOT IT HOLDS ON A FULL-FRONT CLOSE-UP OF AOY · Aoy, Pa Juang
 The video opens exactly on @Image8.
-- 1. Pa Juang tells it, and Aoy listens, then asks her to go on.
-  - Pa Juang, to Aoy: "ไปนึกว่าแกเป็นวิน"
-  - Pa Juang, emotion: 语气轻松，微笑调侃.
-  - Aoy, to Pa Juang: "หึ หึ แล้ว..."
-  - Aoy, emotion: 干笑两声，语气疑惑.
-- 2. As Pa Juang talks, the camera very slowly orbits around Aoy toward the front of her and dollies in closer to her at the same time, from her profile toward her face from the front, and Pa Juang slowly drifts out of the left of frame. Aoy listens, still working it all out in her head, putting together what Pa Juang is telling her with everything he has told her; her face stays calm and thoughtful.
-  - Pa Juang, to Aoy: "เพิ่งมารู้ว่าเป็นเจ้าของบ้านหลังใหญ่ๆ ที่อยู่ท้ายซอยโน่น แถมเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ยใช่ไหม"
-  - Pa Juang, emotion: 语速自然，亲切闲聊.
-  - Pa Juang, to Aoy: "หนูนี่โชคดีจริงๆ"
-  - Pa Juang, emotion: 语气赞叹，慈祥微笑.
-- 3. As Pa Juang says her last words, it all falls into place for Aoy: she understands what has been going on. Meanwhile the camera has orbited all the way round to stand directly in front of Aoy and dollied in close, and it holds still on a full-front close-up of her face, both eyes and both cheeks equally in view, Aoy alone in the frame. She thinks of how he has been hiding the truth from her all along, and only now, slowly, she becomes cross with him in a cute way. Then she makes up her mind: she is going to pay him back a little for this.
-  - Aoy, emotion: 气鼓鼓又可爱，心里盘算着要小小报复一下.
+- 1. Aoy gives a short dry laugh along with Pa Juang, then catches on to what Pa Juang has just said, a comic beat, and asks.
+  - Aoy, to Pa Juang: "เอ่อ ยังไงนะคะ"
+  - Aoy, emotion: 干笑两声，随即一愣，疑惑追问.
+- 2. Pa Juang tells her. As she talks, the camera very slowly orbits around Aoy toward the front of her and dollies in closer to her at the same time, from her profile toward her face from the front, and Pa Juang slowly drifts out of the left of frame. Aoy listens, still working it all out in her head, putting together what Pa Juang is telling her with everything he has told her; her face stays calm and thoughtful.
+  - Pa Juang, to Aoy: "ป้าเพิ่งรู้นะเนี่ย ว่าแกเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ย"
+  - Pa Juang, emotion: 语气惊讶，亲切闲聊.
+  - Pa Juang, to Aoy: "แล้วที่เขาลือกันน่ะจริงเปล่า ว่าแกเป็นพ่อม่ายเนื้อหอม สาวน้อยสาวใหญ่แย่งกันจับให้วุ่นแกไม่สน"
+  - Pa Juang, emotion: 压低声音，好奇打听.
+  - Pa Juang, to Aoy: "หนูนี่เก่งจริงๆ ไว้สอนลูกสาวป้ามั่งนะ ทำยังไงถึงจะได้มีแฟนรวยๆ แบบนี้"
+  - Pa Juang, emotion: 语气赞赏，微笑调侃.
+- 3. As Pa Juang says her last words, it all falls into place for Aoy: she understands what has been going on. Aoy comes to and turns her head toward just left of the lens to answer her briefly.
+  - Aoy, to Pa Juang: "เอ่อ ได้เลยค่ะป้า เดี๋ยวหนูสอนให้"
+  - Aoy, emotion: 回过神来，随口应付.
+- 4. Meanwhile the camera has orbited all the way round to stand directly in front of Aoy and dollied in close, and it holds still. Aoy turns back to the front, alone with her own thoughts: a full-front close-up of her face, both eyes and both cheeks equally in view, Aoy alone in the frame. She thinks of how he has been hiding the truth from her all along, and now she is cross with him, fierce but cute, and she makes up her mind: she is going to pay him back.
+  - Aoy, emotion: 气呼呼的，凶巴巴又可爱，暗下决心要报复他.
 
 THE LAST FRAME
-A full-front close-up of Aoy, the camera directly in front of her, both eyes and both cheeks equally in view, alone in the frame in front of the dorm at dusk: cross in a cute way, her mind made up to pay him back a little.
+A full-front close-up of Aoy, the camera directly in front of her, both eyes and both cheeks equally in view, alone in the frame in front of the dorm at dusk: cross, fierce but cute, her mind made up to pay him back.
 
 DIALOGUE, IN THIS ORDER
-1. @Audio1, PA JUANG, to Aoy: "ไปนึกว่าแกเป็นวิน"
-2. @Audio1, AOY, to Pa Juang: "หึ หึ แล้ว..."
-3. @Audio1, PA JUANG, to Aoy: "เพิ่งมารู้ว่าเป็นเจ้าของบ้านหลังใหญ่ๆ ที่อยู่ท้ายซอยโน่น แถมเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ยใช่ไหม"
-4. @Audio1, PA JUANG, to Aoy: "หนูนี่โชคดีจริงๆ"
+1. @Audio1, AOY, to Pa Juang: "เอ่อ ยังไงนะคะ"
+2. @Audio1, PA JUANG, to Aoy: "ป้าเพิ่งรู้นะเนี่ย ว่าแกเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ย"
+3. @Audio1, PA JUANG, to Aoy: "แล้วที่เขาลือกันน่ะจริงเปล่า ว่าแกเป็นพ่อม่ายเนื้อหอม สาวน้อยสาวใหญ่แย่งกันจับให้วุ่นแกไม่สน"
+4. @Audio1, PA JUANG, to Aoy: "หนูนี่เก่งจริงๆ ไว้สอนลูกสาวป้ามั่งนะ ทำยังไงถึงจะได้มีแฟนรวยๆ แบบนี้"
+5. @Audio1, AOY, to Pa Juang: "เอ่อ ได้เลยค่ะป้า เดี๋ยวหนูสอนให้"
 ```
 
 ---
-## แท็กจีน — แปลไทย — ที่มา
+## แท็กจีน — แปลไทย — ที่มา (V3)
 | แท็ก | แปล | ที่มา |
 |---|---|---|
-| `语气轻松，微笑调侃` | สบายๆ ยิ้มเล่าขำๆ | Gemini |
-| `干笑两声，语气疑惑` | หัวเราะแห้งๆ สองที น้ำเสียงสงสัย | บท (ตรงตัว) + user "ออกเสียง หึ หึ แบบขำแห้ง" |
-| `语速自然，亲切闲聊` | จังหวะธรรมชาติ เล่าเป็นกันเอง | Gemini |
-| `语气赞叹，慈祥微笑` | ชื่นชม ยิ้มเอ็นดู | Gemini |
-| `气鼓鼓又可爱，心里盘算着要小小报复一下` | โกรธแบบน่ารัก ในใจคิดว่าจะเอาคืนซะหน่อย | ผมแปลจาก user "โกรธแบบน่ารัก แล้วคิดว่าจะต้องเอาคืนซะหน่อย" (V2 · แทน 渐渐恍然，又气又娇嗔) |
+| `干笑两声，随即一愣，疑惑追问` | ขำแห้งหึหึ แล้วชะงักทันที ถามต่อด้วยความสงสัย | user "ขำหึหึแห้งๆก่อนจะเอะใจทันที" + Gemini 微微一愣，疑惑追问 |
+| `语气惊讶，亲切闲聊` | แปลกใจ เล่าเป็นกันเอง | Gemini |
+| `压低声音，好奇打听` | ลดเสียงลง ถามอยากรู้ | Gemini |
+| `语气赞赏，微笑调侃` | ชื่นชม ยิ้มแซวเอ็นดู | Gemini |
+| `回过神来，随口应付` | รู้สึกตัว ตอบส่งๆ สั้นๆ | ผมเสนอ จาก user "รู้สึกตัวแล้วหันไปบอกแกสั้นๆ" |
+| `气呼呼的，凶巴巴又可爱，暗下决心要报复他` | โกรธฟึดฟัด ดุแต่น่ารัก ตั้งใจจะเอาคืน | ผมเสนอ จาก user "โกรธแบบดุดันแต่น่ารัก" + "จะต้องเอาคืนวิน" |
 
 ก๊อปจาก `SB04-35_prompt.md` (เรฟอลิซ ป้าจวง ย่าม หมวก ฉาก · โครงเสียงสองคนไฟล์เดียว)
 
@@ -98,3 +104,5 @@ DIALOGUE, IN THIS ORDER
 - user "ผ่าน ขอราคามา" → เรฟ/roles เดิม 9 ตัว · quote V2 = 133.1 pts · quote_id 3aaf8123 · key sb04-36-v2-q1-20261214 · หมดอายุ 04:35Z · รอ "ยิง"
 - user "เทคก่อน หน้าโกรธมันขึ้นไวไป เพราะเธอกำลังประมวลเรื่องราว จนไปเข้าใจสิ่งที่เกิดขึ้นตอนป้าจะพูดจบ หน้าโกรธแบบน่ารักค่อยขึ้นมา" → SCENE + ข้อ 2: ระหว่างป้าเล่า อลิซยังปะติดปะต่อเรื่อง หน้านิ่งครุ่นคิด (ผมเติม "her face stays calm and thoughtful") · ข้อ 3: ตอนป้าพูดคำสุดท้าย อลิซเข้าใจ → หลังจากนั้นค่อยๆ โกรธน่ารัก ("only now, slowly") · quote V2 3aaf8123 ใช้ไม่ได้แล้ว
 - quote V2 ใหม่หลังแก้ = 133.1 pts · quote_id dffa47bf · key sb04-36-v2-q2-20261214 · หมดอายุ 04:38Z · รอ "ยิง"
+- user ส่งเฟรมแรกใหม่ + บทถอด Gemini ไฟล์เสียงใหม่ (ยังไม่แนบไฟล์) "แก้ให้เริ่มที่ อลิซหัวเราะ และสะดุดคำพูดของป้า … ระหว่างที่ป้าจวงพูดอลิซเหมือนเพิ่งเข้าใจเรื่องราว จนมารู้สึกตัวแล้วหันไปบอกแกสั้นๆ (ป้าอยู่นอกเฟรมไปแล้ว) และก็กลับมา เหมือนพูดกับตัวเอง ในทำนองว่าจะต้องเอาคืนวิน โกรธแบบดุดันแต่น่ารัก มีแท๊กนี้มั้ย?" → V3 เขียนใหม่ทั้งพรอมป์ · 25 วิ (ผมเติม: เสียง ~21.6 + หันกลับมาโกรธ ~3) · @Image8 = `refs/SB04-36_firstframe_v3_user.jpg` · ข้อ 3: อลิซหัน "toward just left of the lens" ตอบป้า · ข้อ 4: หันกลับหน้าตรง โกรธดุแต่น่ารัก จะเอาคืน · แท็กเสนอ 2 ตัว (ดูตาราง) · ไม่เอ่ยชื่อวิน (A27) · ไฟล์ V1/V2 เดิมเก็บใน git
+- user แนบไฟล์เสียง V3 `CH3_S11_14_เอ่อยังไงนะคะ.wav` → `SB04-36_audio1_v3_eryangngai_user.wav` 21.80 วิ (ผมวัดช่วงพูด 0.42–21.56 ตรง Gemini) · ด่าน: ตัด "as if" 2 จุด (→ "to herself" / "alone with her own thoughts") · ตัด "Pa Juang is now outside the frame" (A24) · ด่านยกเว้น A16 บรรทัดเรฟเดิม
