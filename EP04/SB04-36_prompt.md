@@ -33,7 +33,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of the dorm at dusk, Aoy has just given Pa Juang back her pink beanie, and they are chatting about the man who gave Aoy a ride home. Pa Juang has just laughed that she took him for a motorcycle-taxi rider. Aoy has always believed he is a motorcycle-taxi rider.
 
 SCENE
-Aoy laughs along, then catches on to what Pa Juang has just said and asks what she means. Pa Juang tells her he is the chairman of some company group, asks about the rumour that he is a sought-after widower who ignores all the women chasing him, and praises Aoy for landing a rich boyfriend. As she listens, Aoy is still putting the pieces together; only as Pa Juang is finishing does she understand that he has been hiding who he really is from her. She comes to, answers Pa Juang briefly, then turns back and, to herself, thinks: she is cross with him, fierce but cute, and she is going to pay him back.
+Aoy laughs along, then in an instant her smile drops as she catches on to what Pa Juang has just said, and she asks what she means. Pa Juang tells her he is the chairman of some company group, asks about the rumour that he is a sought-after widower who ignores all the women chasing him, and praises Aoy for landing a rich boyfriend. As she listens, Aoy is still putting the pieces together; only as Pa Juang is finishing does she understand that he has been hiding who he really is from her. She comes to, answers Pa Juang briefly, then turns back and, to herself, thinks: she is cross with him, fierce but cute, and she is going to pay him back.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -49,9 +49,9 @@ ACTIVE REFERENCES
 SHOT-BY-SHOT
 Shot 1 — 0.0–25.0 s — ONE CONTINUOUS SHOT: OPENS ON THE TWO-SHOT IN @Image8, THE CAMERA SLOWLY ORBITS AROUND AOY AND DOLLIES IN, AND AT THE END OF THE SHOT IT HOLDS ON A FULL-FRONT CLOSE-UP OF AOY · Aoy, Pa Juang
 The video opens exactly on @Image8.
-- 1. Aoy gives a short dry laugh along with Pa Juang, then catches on to what Pa Juang has just said, a comic beat, and asks.
+- 1. Aoy gives a short dry laugh along with Pa Juang, smiling; then in an instant she catches on to what Pa Juang has just said and her smile drops away all at once, a comic beat, and she asks.
   - Aoy, to Pa Juang: "เอ่อ ยังไงนะคะ"
-  - Aoy, emotion: 干笑两声，随即一愣，疑惑追问.
+  - Aoy, emotion: 干笑两声，笑容瞬间收住，疑惑追问.
 - 2. Pa Juang tells her. As she talks, the camera very slowly orbits around Aoy toward the front of her and dollies in closer to her at the same time, from her profile toward her face from the front, and Pa Juang slowly drifts out of the left of frame. Aoy listens, still working it all out in her head, putting together what Pa Juang is telling her with everything he has told her; her face stays calm and thoughtful.
   - Pa Juang, to Aoy: "ป้าเพิ่งรู้นะเนี่ย ว่าแกเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ย"
   - Pa Juang, emotion: 语气惊讶，亲切闲聊.
@@ -80,7 +80,7 @@ DIALOGUE, IN THIS ORDER
 ## แท็กจีน — แปลไทย — ที่มา (V3)
 | แท็ก | แปล | ที่มา |
 |---|---|---|
-| `干笑两声，随即一愣，疑惑追问` | ขำแห้งหึหึ แล้วชะงักทันที ถามต่อด้วยความสงสัย | user "ขำหึหึแห้งๆก่อนจะเอะใจทันที" + Gemini 微微一愣，疑惑追问 |
+| `干笑两声，笑容瞬间收住，疑惑追问` | ขำแห้งหึหึ แล้วหุบยิ้มทันที ถามด้วยความสงสัย | user "ขำหึหึแห้งๆก่อนจะเอะใจทันที" + "ตลกจากหน้ายิ้ม เป็นหุบยิ้มทันที" + Gemini 疑惑追问 |
 | `语气惊讶，亲切闲聊` | แปลกใจ เล่าเป็นกันเอง | Gemini |
 | `压低声音，好奇打听` | ลดเสียงลง ถามอยากรู้ | Gemini |
 | `语气赞赏，微笑调侃` | ชื่นชม ยิ้มแซวเอ็นดู | Gemini |
@@ -106,3 +106,4 @@ DIALOGUE, IN THIS ORDER
 - quote V2 ใหม่หลังแก้ = 133.1 pts · quote_id dffa47bf · key sb04-36-v2-q2-20261214 · หมดอายุ 04:38Z · รอ "ยิง"
 - user ส่งเฟรมแรกใหม่ + บทถอด Gemini ไฟล์เสียงใหม่ (ยังไม่แนบไฟล์) "แก้ให้เริ่มที่ อลิซหัวเราะ และสะดุดคำพูดของป้า … ระหว่างที่ป้าจวงพูดอลิซเหมือนเพิ่งเข้าใจเรื่องราว จนมารู้สึกตัวแล้วหันไปบอกแกสั้นๆ (ป้าอยู่นอกเฟรมไปแล้ว) และก็กลับมา เหมือนพูดกับตัวเอง ในทำนองว่าจะต้องเอาคืนวิน โกรธแบบดุดันแต่น่ารัก มีแท๊กนี้มั้ย?" → V3 เขียนใหม่ทั้งพรอมป์ · 25 วิ (ผมเติม: เสียง ~21.6 + หันกลับมาโกรธ ~3) · @Image8 = `refs/SB04-36_firstframe_v3_user.jpg` · ข้อ 3: อลิซหัน "toward just left of the lens" ตอบป้า · ข้อ 4: หันกลับหน้าตรง โกรธดุแต่น่ารัก จะเอาคืน · แท็กเสนอ 2 ตัว (ดูตาราง) · ไม่เอ่ยชื่อวิน (A27) · ไฟล์ V1/V2 เดิมเก็บใน git
 - user แนบไฟล์เสียง V3 `CH3_S11_14_เอ่อยังไงนะคะ.wav` → `SB04-36_audio1_v3_eryangngai_user.wav` 21.80 วิ (ผมวัดช่วงพูด 0.42–21.56 ตรง Gemini) · ด่าน: ตัด "as if" 2 จุด (→ "to herself" / "alone with her own thoughts") · ตัด "Pa Juang is now outside the frame" (A24) · ด่านยกเว้น A16 บรรทัดเรฟเดิม
+- user "ตลกจากหน้ายิ้ม เป็นหุบยิ้มทันที \"ยังไงนะคะ\"" → ข้อ 1 + SCENE: ยิ้มขำ แล้วหุบยิ้มทันทีตอนเอะใจ · แท็ก 干笑两声，笑容瞬间收住，疑惑追问
