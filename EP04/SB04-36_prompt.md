@@ -16,7 +16,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | ใคร | เวลา | ไลน์ |
 |---|---|---|
 | ป้า | 0.00–1.35 | ไปนึกว่าแกเป็นวิน |
-| อลิซ | 1.30–2.35 | หึ แล้ว... |
+| อลิซ | 1.30–2.35 | หึ หึ แล้ว... |
 | ป้า | 2.50–8.65 | เพิ่งมารู้ว่าเป็นเจ้าของบ้านหลังใหญ่ๆ ที่อยู่ท้ายซอยโน่น แถมเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ยใช่ไหม |
 | ป้า | 8.95–10.35 | หนูนี่โชคดีจริงๆ |
 
@@ -51,8 +51,8 @@ The video opens exactly on @Image8.
 - 1. Pa Juang tells it, and Aoy listens, then asks her to go on.
   - Pa Juang, to Aoy: "ไปนึกว่าแกเป็นวิน"
   - Pa Juang, emotion: 语气轻松，微笑调侃.
-  - Aoy, to Pa Juang: "หึ แล้ว..."
-  - Aoy, emotion: 干笑一声，语气疑惑.
+  - Aoy, to Pa Juang: "หึ หึ แล้ว..."
+  - Aoy, emotion: 干笑两声，语气疑惑.
 - 2. As Pa Juang talks, the camera moves very slowly in an arc around toward Aoy, from her profile to her face from the front, and Pa Juang slowly drifts out of the left of frame. Aoy listens, and it slowly dawns on her who he really is.
   - Pa Juang, to Aoy: "เพิ่งมารู้ว่าเป็นเจ้าของบ้านหลังใหญ่ๆ ที่อยู่ท้ายซอยโน่น แถมเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ยใช่ไหม"
   - Pa Juang, emotion: 语速自然，亲切闲聊.
@@ -66,7 +66,7 @@ A close-up of Aoy, her face from the front, alone in the frame in front of the d
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, PA JUANG, to Aoy: "ไปนึกว่าแกเป็นวิน"
-2. @Audio1, AOY, to Pa Juang: "หึ แล้ว..."
+2. @Audio1, AOY, to Pa Juang: "หึ หึ แล้ว..."
 3. @Audio1, PA JUANG, to Aoy: "เพิ่งมารู้ว่าเป็นเจ้าของบ้านหลังใหญ่ๆ ที่อยู่ท้ายซอยโน่น แถมเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ยใช่ไหม"
 4. @Audio1, PA JUANG, to Aoy: "หนูนี่โชคดีจริงๆ"
 ```
@@ -76,7 +76,7 @@ DIALOGUE, IN THIS ORDER
 | แท็ก | แปล | ที่มา |
 |---|---|---|
 | `语气轻松，微笑调侃` | สบายๆ ยิ้มเล่าขำๆ | Gemini |
-| `干笑一声，语气疑惑` | หัวเราะแห้งๆ หนึ่งที น้ำเสียงสงสัย | บท `干笑两声，语气疑惑` (สองที → หนึ่งที ตามเสียง) + user "ออกเสียง หึ แบบขำแห้ง" |
+| `干笑两声，语气疑惑` | หัวเราะแห้งๆ สองที น้ำเสียงสงสัย | บท (ตรงตัว) + user "ออกเสียง หึ หึ แบบขำแห้ง" |
 | `语速自然，亲切闲聊` | จังหวะธรรมชาติ เล่าเป็นกันเอง | Gemini |
 | `语气赞叹，慈祥微笑` | ชื่นชม ยิ้มเอ็นดู | Gemini |
 | `渐渐恍然，又气又娇嗔` | ค่อยๆ ตาสว่าง ทั้งโกรธทั้งงอนน่ารัก | ผมแปลจาก user "ค่อยๆเริ่มตาสว่าง" + "ค่อยๆโกรธ+งอนน่ารัก" |
@@ -89,3 +89,4 @@ DIALOGUE, IN THIS ORDER
 - ด่านยกเว้น: A16 บรรทัดเรฟเดิม (SB04-35) · @Image7 ฉากเดิม · @Image8 บรรทัดเฟรมแรกใหม่
 - user ส่งรูปใหม่ "เปลี่ยนรูปนี้ดีกว่านะ อลิซแค่ฟัง" → @Image8 = `refs/SB04-36_firstframe_v2_user.jpg` · บรรทัดเรฟ "PA JUANG TALKING AND AOY LISTENING" · ข้อ 1: ตัด "laughs" ของป้า/อลิซ → "Pa Juang tells it, and Aoy listens, then asks her to go on" (แท็ก Gemini คงเดิม)
 - user "เสียงไม่ได้ขำนะ ออกเสียง หึ แบบขำแห้ง" → แท็กอลิซไลน์ 2 = `干笑一声，语气疑惑` (จากแท็กบท 干笑两声，语气疑惑 · ผมแก้สองที→หนึ่งทีตามเสียง) แทนแท็ก Gemini
+- แก้ทับ commit 3f5bb21 (เขียน "หึ" ทีเดียว/一声) ให้ตรงคำ user จริง "เสียงไม่ได้ขำนะ ออกเสียง หึ หึ แบบขำแห้ง" → ไลน์อลิซ "หึ หึ แล้ว..." · แท็ก 干笑两声，语气疑惑 (ตรงบท)
