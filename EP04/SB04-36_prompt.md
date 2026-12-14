@@ -26,13 +26,13 @@ GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. One continuous shot, 15 seconds, at real-time speed. Every reaction is small, real, at the size of real life. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length. Pa Juang and Aoy talk, in the order under DIALOGUE. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. After Pa Juang's last words, Aoy gives one deep, audible sigh. Otherwise only the real sound of the place: the quiet evening street.
+One voice file. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length. Pa Juang and Aoy talk, in the order under DIALOGUE. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of the dorm at dusk, Aoy has just given Pa Juang back her pink beanie, and they are chatting about the man who gave Aoy a ride home. Aoy has always believed he is a motorcycle-taxi rider.
 
 SCENE
-Pa Juang laughs that she took him for a motorcycle-taxi rider, then tells Aoy what she has just found out: he owns the big house at the end of the lane and is the chairman of some company group. As she listens, it slowly dawns on Aoy that he has been hiding who he really is from her. When Pa Juang finishes, Aoy is quietly cross with him and sulking, in a cute way, and lets out one big sigh.
+Pa Juang laughs that she took him for a motorcycle-taxi rider, then tells Aoy what she has just found out: he owns the big house at the end of the lane and is the chairman of some company group. As she listens, it slowly dawns on Aoy that he has been hiding who he really is from her. When Pa Juang finishes, Aoy is cross with him in a cute way, and she makes up her mind to pay him back a little for it.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -46,7 +46,7 @@ ACTIVE REFERENCES
 @Audio1 — THE VOICES OF PA JUANG AND AOY, IN THE ORDER UNDER DIALOGUE.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–15.0 s — ONE CONTINUOUS SHOT: FROM THE TWO-SHOT IN @Image8, THE CAMERA ARCS SLOWLY AROUND TO A FRONTAL CLOSE-UP OF AOY · Pa Juang, Aoy
+Shot 1 — 0.0–15.0 s — ONE CONTINUOUS SHOT: FROM THE TWO-SHOT IN @Image8, THE CAMERA ARCS SLOWLY AROUND TO A FULL-FRONT CLOSE-UP OF AOY · Pa Juang, Aoy
 The video opens exactly on @Image8.
 - 1. Pa Juang tells it, and Aoy listens, then asks her to go on.
   - Pa Juang, to Aoy: "ไปนึกว่าแกเป็นวิน"
@@ -58,11 +58,11 @@ The video opens exactly on @Image8.
   - Pa Juang, emotion: 语速自然，亲切闲聊.
   - Pa Juang, to Aoy: "หนูนี่โชคดีจริงๆ"
   - Pa Juang, emotion: 语气赞叹，慈祥微笑.
-- 3. As Pa Juang finishes, the camera settles and holds still on a close-up of Aoy, her face from the front, Aoy alone in the frame. She thinks of how he has been hiding the truth from her all along, and she grows quietly cross with him and sulky, in a cute way. She lets out one big, deep sigh.
-  - Aoy, emotion: 渐渐恍然，又气又娇嗔.
+- 3. As Pa Juang finishes, the camera has come all the way round to stand directly in front of Aoy, and it holds still on a full-front close-up of her face, both eyes and both cheeks equally in view, Aoy alone in the frame. She thinks of how he has been hiding the truth from her all along, and she is cross with him in a cute way. Then she makes up her mind: she is going to pay him back a little for this.
+  - Aoy, emotion: 气鼓鼓又可爱，心里盘算着要小小报复一下.
 
 THE LAST FRAME
-A close-up of Aoy, her face from the front, alone in the frame in front of the dorm at dusk, cross and sulky in a cute way, just after her big sigh.
+A full-front close-up of Aoy, the camera directly in front of her, both eyes and both cheeks equally in view, alone in the frame in front of the dorm at dusk: cross in a cute way, her mind made up to pay him back a little.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, PA JUANG, to Aoy: "ไปนึกว่าแกเป็นวิน"
@@ -79,7 +79,7 @@ DIALOGUE, IN THIS ORDER
 | `干笑两声，语气疑惑` | หัวเราะแห้งๆ สองที น้ำเสียงสงสัย | บท (ตรงตัว) + user "ออกเสียง หึ หึ แบบขำแห้ง" |
 | `语速自然，亲切闲聊` | จังหวะธรรมชาติ เล่าเป็นกันเอง | Gemini |
 | `语气赞叹，慈祥微笑` | ชื่นชม ยิ้มเอ็นดู | Gemini |
-| `渐渐恍然，又气又娇嗔` | ค่อยๆ ตาสว่าง ทั้งโกรธทั้งงอนน่ารัก | ผมแปลจาก user "ค่อยๆเริ่มตาสว่าง" + "ค่อยๆโกรธ+งอนน่ารัก" |
+| `气鼓鼓又可爱，心里盘算着要小小报复一下` | โกรธแบบน่ารัก ในใจคิดว่าจะเอาคืนซะหน่อย | ผมแปลจาก user "โกรธแบบน่ารัก แล้วคิดว่าจะต้องเอาคืนซะหน่อย" (V2 · แทน 渐渐恍然，又气又娇嗔) |
 
 ก๊อปจาก `SB04-35_prompt.md` (เรฟอลิซ ป้าจวง ย่าม หมวก ฉาก · โครงเสียงสองคนไฟล์เดียว)
 
@@ -93,3 +93,4 @@ DIALOGUE, IN THIS ORDER
 - user "ผ่าน ขอราคามา" → อัป: เฟรมแรก v2 asset 739a67b8 → `3e755421` (@Image8) · เสียง 10.43 วิ asset 9a79d71a → `aef195e1` (@Audio1) · roles 9 ตัว (รูป 8 + เสียง 1) · quote V1 = 133.1 pts · quote_id 2a0b460f · key sb04-36-v1-q1-20261214 · หมดอายุ 04:10Z · รอ "ยิง"
 - user "ยิง" → V1 ยิงแล้ว · run 16fd0ff6 · 133.1 pts
 - V1 เสร็จ · asset 1822108e · insert 7060ab91 · 15.07 วิ · `EP04/SB04-36_V1.mp4` · user ดูเอง
+- user ดู V1: "เฟรมจบไม่ได้หน้าตรงอย่างที่อยากได้ ยิงใหม่ ตัดเรื่องถอนหายใจออกไป ให้ SD คิดเอง โกรธแบบน่ารัก แล้วคิดว่าจะต้องเอาคืนซะหน่อย เป็น cliff hanger อะ" → V2: ตัดถอนหายใจ (เสียง · SCENE · ข้อ 3 · เฟรมท้าย) · ข้อ 3 + เฟรมท้าย: กล้องอ้อมมาอยู่ตรงหน้าอลิซ "full-front close-up … both eyes and both cheeks equally in view" (ผมเติมคำบอกหน้าตรง) · ความคิด: โกรธน่ารัก + ตัดสินใจจะเอาคืนซะหน่อย · แท็กใหม่ 气鼓鼓又可爱，心里盘算着要小小报复一下
