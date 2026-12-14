@@ -9,7 +9,7 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image5 | `5dccabc4` | user `refs/PROP_yaam_sheet_user.jpg` · ย่ามป้าจวง |
 | @Image6 | `a2167781` | หมวกไหมพรมชมพู (ป้าถือ) |
 | @Image7 | `a7cca3be` | user `refs/SB04-35_dorm_door_street_user.jpg` · หน้าหอเย็น ประตู + ผนังตู้จดหมาย · ฟุตบาท · ถนน |
-| @Image8 | (รออัป) | user `refs/SB04-36_firstframe_user.jpg` · เฟรมแรก: ป้าซ้าย (ด้านข้าง ยิ้ม ถือหมวกชมพู) · อลิซขวา (ด้านข้าง) · หลังเป็นผนังตู้จดหมาย |
+| @Image8 | (รออัป) | user `refs/SB04-36_firstframe_v2_user.jpg` · เฟรมแรก: ป้าซ้าย (ด้านข้าง กำลังพูด ถือหมวกชมพู) · อลิซขวา (ด้านข้าง ฟัง) · หลังเป็นผนังตู้จดหมาย |
 | @Audio1 | (รออัป) | ต้นฉบับ user `SB04-36_audio1_nuekwawin_user.wav` 10.43 วิ · ไม่เติมเงียบ · เริ่มพร้อมวิดีโอ (ต่อจากบทสนทนาเดิม) |
 
 ## ไลน์ (TC Gemini)
@@ -42,13 +42,13 @@ ACTIVE REFERENCES
 @Image5 — PA JUANG'S SHOULDER BAG. THIS REFERENCE IS THE AUTHORITY FOR THE BAG ITSELF AND THE FEW THINGS INSIDE IT. IT HANGS FROM HER SHOULDER.
 @Image6 — PA JUANG'S PINK KNITTED BEANIE. THIS REFERENCE IS THE AUTHORITY FOR THE BEANIE ITSELF. PA JUANG HOLDS IT IN HER HAND.
 @Image7 — THE PLACE: THE FRONT OF THE DORM AT DUSK, THE GLASS DORM DOOR AND THE WALL WITH THE MAILBOXES, THE PAVEMENT AND THE STREET. THIS REFERENCE IS THE AUTHORITY FOR THE PLACE AND THE LIGHT.
-@Image8 — THE FIRST FRAME OF THIS VIDEO: PA JUANG ON THE LEFT, AOY ON THE RIGHT, FACING EACH OTHER IN PROFILE IN FRONT OF THE MAILBOX WALL. THIS REFERENCE IS THE AUTHORITY FOR THE OPENING FRAMING, WHERE THEY STAND AND THE LIGHT.
+@Image8 — THE FIRST FRAME OF THIS VIDEO: PA JUANG ON THE LEFT, AOY ON THE RIGHT, FACING EACH OTHER IN PROFILE IN FRONT OF THE MAILBOX WALL, PA JUANG TALKING AND AOY LISTENING. THIS REFERENCE IS THE AUTHORITY FOR THE OPENING FRAMING, WHERE THEY STAND AND THE LIGHT.
 @Audio1 — THE VOICES OF PA JUANG AND AOY, IN THE ORDER UNDER DIALOGUE.
 
 SHOT-BY-SHOT
 Shot 1 — 0.0–15.0 s — ONE CONTINUOUS SHOT: FROM THE TWO-SHOT IN @Image8, THE CAMERA ARCS SLOWLY AROUND TO A FRONTAL CLOSE-UP OF AOY · Pa Juang, Aoy
 The video opens exactly on @Image8.
-- 1. Pa Juang laughs as she tells it, and Aoy laughs softly with her, then asks her to go on.
+- 1. Pa Juang tells it, and Aoy listens, then asks her to go on.
   - Pa Juang, to Aoy: "ไปนึกว่าแกเป็นวิน"
   - Pa Juang, emotion: 语气轻松，微笑调侃.
   - Aoy, to Pa Juang: "หึ แล้ว..."
@@ -87,3 +87,4 @@ DIALOGUE, IN THIS ORDER
 - v1 · user ส่งเฟรมแรก + ไฟล์เสียง + บทถอด Gemini · "เริ่มที่เฟรมตามรูป กล้องค่อยๆ เคลื่อนช้าๆอ้อมเข้าไป หาอลิซ (จากด้านข้างไปเป็นหน้าตรง ปล่อยป้าหลุดเฟรมไปแบบช้าๆ) เวลานี้อลิซค่อยๆเริ่ม "ตาสว่าง" จากที่ฟังป้าเล่า พอป้าพูดจบ กล้องนิ่งที่ CU อลิซ (ไม่เห็นป้า) อลิซค่อยๆโกรธ+งอนน่ารัก ถอนหายใจแรงๆ 1 ที จบภาค"
 - ผมเติม: 15 วิ (เสียง 10.43 + ปฏิกิริยา + ถอนหายใจ) · เสียงเริ่มพร้อมวิดีโอ (เฟรมแรกอยู่กลางบทสนทนา · ไม่เติมเงียบ) · BEFORE "Aoy has always believed he is a motorcycle-taxi rider" (บท: อลิซคิดว่าเป็นวิน) · ความคิดอลิซ "he has been hiding who he really is from her" (ตีความ "ตาสว่าง") · ป้าหลุดเฟรมทางซ้าย (ป้าอยู่ซ้ายในรูป) · ไม่เอ่ยชื่อวิน (A27) → "the man who gave Aoy a ride home" / "he"
 - ด่านยกเว้น: A16 บรรทัดเรฟเดิม (SB04-35) · @Image7 ฉากเดิม · @Image8 บรรทัดเฟรมแรกใหม่
+- user ส่งรูปใหม่ "เปลี่ยนรูปนี้ดีกว่านะ อลิซแค่ฟัง" → @Image8 = `refs/SB04-36_firstframe_v2_user.jpg` · บรรทัดเรฟ "PA JUANG TALKING AND AOY LISTENING" · ข้อ 1: ตัด "laughs" ของป้า/อลิซ → "Pa Juang tells it, and Aoy listens, then asks her to go on" (แท็ก Gemini คงเดิม)
