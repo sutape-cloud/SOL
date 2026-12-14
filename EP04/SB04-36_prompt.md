@@ -33,7 +33,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of the dorm at dusk, Aoy has just given Pa Juang back her pink beanie, and they are chatting about the man who gave Aoy a ride home. Pa Juang has just laughed that she took him for a motorcycle-taxi rider. Aoy has always believed he is a motorcycle-taxi rider.
 
 SCENE
-Aoy laughs along, then in an instant her smile drops as she catches on to what Pa Juang has just said, and she asks what she means. Pa Juang tells her he is the chairman of some company group, asks about the rumour that he is a sought-after widower who ignores all the women chasing him, and praises Aoy for landing a rich boyfriend. As she listens, Aoy is still putting the pieces together; only as Pa Juang is finishing does she understand that he has been hiding who he really is from her. She comes to, answers Pa Juang briefly, then, alone with her own thoughts: she is cross with him, fierce but cute, and she is going to pay him back.
+Aoy laughs along, then in an instant her smile drops as she catches on to what Pa Juang has just said, and she asks what she means. Pa Juang tells her he is the chairman of some company group, asks about the rumour that he is a sought-after widower who ignores all the women chasing him, and praises Aoy for landing a rich boyfriend. As she listens, Aoy is still putting the pieces together; only as Pa Juang is finishing does she understand that he has been hiding who he really is from her. She comes to, answers Pa Juang briefly, then, alone with her own thoughts: she feels let down by him, a little sulky, and she is going to get him back for it, a little, in a playful way.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -62,11 +62,11 @@ The video opens exactly on @Image8.
 - 3. As Pa Juang says her last words, it all falls into place for Aoy: she understands what has been going on. Aoy comes to and answers her out loud, briefly, looking just to the left of the lens, where Pa Juang now stands.
   - Aoy, to Pa Juang: "เอ่อ ได้เลยค่ะป้า เดี๋ยวหนูสอนให้"
   - Aoy, emotion: 回过神来，随口应付.
-- 4. By now the camera has travelled all the way round to stand directly in front of Aoy and dollied in, and it holds still: a full-front close-up, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, both eyes and both cheeks equally in view, Aoy alone in the frame, looking at a point just past the lens, alone with her own thoughts. She thinks of how he has been hiding the truth from her all along, and she makes up her mind: she is going to pay him back. The video ends on this one beat.
-  - Aoy, emotion: 凶萌，暗下决心要报复他.
+- 4. By now the camera has travelled all the way round to stand directly in front of Aoy and dollied in, and it holds still: a full-front close-up, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, both eyes and both cheeks equally in view, Aoy alone in the frame, looking at a point just past the lens, alone with her own thoughts. She thinks of how he has been hiding the truth from her all along, and she feels let down by him, a little hurt and a little sulky, the way a girl feels when the guy she likes has kept her in the dark. So she makes up her mind to get him back for it, a little, in a playful way. The video ends on this one beat.
+  - Aoy, emotion: 委屈又不服气，赌气地暗下决心要小小报复他一下.
 
 THE LAST FRAME
-A full-front close-up of Aoy, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, the camera directly in front of her, both eyes and both cheeks equally in view, looking at a point just past the lens, alone in the frame in front of the dorm at dusk, her mind made up to pay him back.
+A full-front close-up of Aoy, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, the camera directly in front of her, both eyes and both cheeks equally in view, looking at a point just past the lens, alone in the frame in front of the dorm at dusk: feeling let down and a little sulky, her mind made up to get him back for it, a little, in a playful way.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, AOY, to Pa Juang: "เอ่อ ยังไงนะคะ"
@@ -85,7 +85,7 @@ DIALOGUE, IN THIS ORDER
 | `压低声音，好奇打听` | ลดเสียงลง ถามอยากรู้ | Gemini |
 | `语气赞赏，微笑调侃` | ชื่นชม ยิ้มแซวเอ็นดู | Gemini |
 | `回过神来，随口应付` | รู้สึกตัว ตอบส่งๆ สั้นๆ | ผมเสนอ จาก user "รู้สึกตัวแล้วหันไปบอกแกสั้นๆ" |
-| `凶萌，暗下决心要报复他` | ดุแต่น่ารัก (凶萌) ตั้งใจจะเอาคืน | ผมเสนอ จาก user "โกรธแบบดุดันแต่น่ารัก" + "จะต้องเอาคืนวิน" + "ระงับโกรธ" (気呼呼的 → 压住怒气) |
+| `委屈又不服气，赌气地暗下决心要小小报复他一下` | น้อยใจปนไม่ยอม งอนๆ ตั้งใจจะเอาคืนเขาสักหน่อย | ผมเสนอ จาก user "โกรธแบบดุดันแต่น่ารัก" + "จะต้องเอาคืนวิน" + "ระงับโกรธ" (気呼呼的 → 压住怒气) |
 
 ก๊อปจาก `SB04-35_prompt.md` (เรฟอลิซ ป้าจวง ย่าม หมวก ฉาก · โครงเสียงสองคนไฟล์เดียว)
 
@@ -116,3 +116,4 @@ DIALOGUE, IN THIS ORDER
 - user ดู V3 "ไม่ผ่านอะ ไม่มี ออบิทมาที่อลิซเลย" → ผมดูเฟรม: กล้องแค่ดอลลี่เข้า · อลิซหันหัวมาหากล้องเองตอนท้าย (SD โกงหน้าตรงด้วยการให้ตัวละครหัน) · V4: ข้อ 2 "Aoy stays where she is, facing Pa Juang the whole time; it is the camera that moves" · กล้องอ้อม "past Pa Juang's shoulder" · บอกฉากหลังที่ต้องเปลี่ยน (ตู้จดหมาย → ถนนกับบ้านฝั่งตรงข้าม) · ข้อ 3: ตอบป้า "looking just to the left of the lens, where Pa Juang now stands" (ตัด "turns her head") · ข้อ 4: ตัด "turns back to the front" · หัวคัท "ORBITS IN A WIDE ARC AROUND AOY TO HER FRONT" · SCENE ตัด "turns back"
 - user "\"เด๋วหนูสอนให้\" ไม่ขยับปากเลย · จะอ้อมมาผ่านไหล่ป้าได้ไง ยืนเป็น 2shot · หน้าโกรธ ไม่น่ารักเลย กูว่าสั่งท่าทางมากไป SD มันไม่เก็ทอะ" → LIP SYNC: เติมว่าไลน์สุดท้ายอลิซพูดออกเสียง ปากขยับทุกคำ · ข้อ 3 "answers her out loud" · ข้อ 2 ตัด "past Pa Juang's shoulder" / "wide" · ข้อ 4 + เฟรมท้าย ตัดท่าทาง (reins in / breath / really fierce) เหลือความคิด + ตัดสินใจเอาคืน · แท็ก → 凶萌，暗下决心要报复他 (ให้แท็กคุมดุแต่น่ารัก)
 - ด่านยกเว้น: A1 "her lips moving with every word" อยู่ในหมวด LIP SYNC (แก้ปัญหา user "ไม่ขยับปากเลย") · A20 / A16 ตามเดิม
+- user "เม้มปาก และตาโปน เหมือนจะฆ่ากัน มันต้องอารมณ์โดนเท เลยจะเอาคืน ไม่ใช่จะฆ่ากัน" → ข้อ 4 + เฟรมท้าย + SCENE: ความคิด = รู้สึกโดนเท/โดนปิดบัง น้อยใจ งอนนิดๆ เลยจะเอาคืนสักหน่อยแบบขี้เล่น ("feels let down … a little hurt and a little sulky … get him back for it, a little, in a playful way") · แท็ก → 委屈又不服气，赌气地暗下决心要小小报复他一下 (ผมแปลจาก user) · ตัด 凶萌
