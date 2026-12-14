@@ -32,7 +32,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of the dorm at dusk, Aoy has just given Pa Juang back her pink beanie, and they are chatting about the man who gave Aoy a ride home. Aoy has always believed he is a motorcycle-taxi rider.
 
 SCENE
-Pa Juang laughs that she took him for a motorcycle-taxi rider, then tells Aoy what she has just found out: he owns the big house at the end of the lane and is the chairman of some company group. As she listens, it slowly dawns on Aoy that he has been hiding who he really is from her. When Pa Juang finishes, Aoy is cross with him in a cute way, and she makes up her mind to pay him back a little for it.
+Pa Juang laughs that she took him for a motorcycle-taxi rider, then tells Aoy what she has just found out: he owns the big house at the end of the lane and is the chairman of some company group. As she listens, Aoy is still putting the pieces together; only as Pa Juang is finishing does she understand that he has been hiding who he really is from her. After that, Aoy is cross with him in a cute way, and she makes up her mind to pay him back a little for it.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -53,12 +53,12 @@ The video opens exactly on @Image8.
   - Pa Juang, emotion: 语气轻松，微笑调侃.
   - Aoy, to Pa Juang: "หึ หึ แล้ว..."
   - Aoy, emotion: 干笑两声，语气疑惑.
-- 2. As Pa Juang talks, the camera very slowly orbits around Aoy toward the front of her and dollies in closer to her at the same time, from her profile toward her face from the front, and Pa Juang slowly drifts out of the left of frame. Aoy listens, and it slowly dawns on her who he really is.
+- 2. As Pa Juang talks, the camera very slowly orbits around Aoy toward the front of her and dollies in closer to her at the same time, from her profile toward her face from the front, and Pa Juang slowly drifts out of the left of frame. Aoy listens, still working it all out in her head, putting together what Pa Juang is telling her with everything he has told her; her face stays calm and thoughtful.
   - Pa Juang, to Aoy: "เพิ่งมารู้ว่าเป็นเจ้าของบ้านหลังใหญ่ๆ ที่อยู่ท้ายซอยโน่น แถมเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ยใช่ไหม"
   - Pa Juang, emotion: 语速自然，亲切闲聊.
   - Pa Juang, to Aoy: "หนูนี่โชคดีจริงๆ"
   - Pa Juang, emotion: 语气赞叹，慈祥微笑.
-- 3. As Pa Juang finishes, the camera has orbited all the way round to stand directly in front of Aoy and dollied in close, and it holds still on a full-front close-up of her face, both eyes and both cheeks equally in view, Aoy alone in the frame. She thinks of how he has been hiding the truth from her all along, and she is cross with him in a cute way. Then she makes up her mind: she is going to pay him back a little for this.
+- 3. As Pa Juang says her last words, it all falls into place for Aoy: she understands what has been going on. Meanwhile the camera has orbited all the way round to stand directly in front of Aoy and dollied in close, and it holds still on a full-front close-up of her face, both eyes and both cheeks equally in view, Aoy alone in the frame. She thinks of how he has been hiding the truth from her all along, and only now, slowly, she becomes cross with him in a cute way. Then she makes up her mind: she is going to pay him back a little for this.
   - Aoy, emotion: 气鼓鼓又可爱，心里盘算着要小小报复一下.
 
 THE LAST FRAME
@@ -96,3 +96,4 @@ DIALOGUE, IN THIS ORDER
 - user ดู V1: "เฟรมจบไม่ได้หน้าตรงอย่างที่อยากได้ ยิงใหม่ ตัดเรื่องถอนหายใจออกไป ให้ SD คิดเอง โกรธแบบน่ารัก แล้วคิดว่าจะต้องเอาคืนซะหน่อย เป็น cliff hanger อะ" → V2: ตัดถอนหายใจ (เสียง · SCENE · ข้อ 3 · เฟรมท้าย) · ข้อ 3 + เฟรมท้าย: กล้องอ้อมมาอยู่ตรงหน้าอลิซ "full-front close-up … both eyes and both cheeks equally in view" (ผมเติมคำบอกหน้าตรง) · ความคิด: โกรธน่ารัก + ตัดสินใจจะเอาคืนซะหน่อย · แท็กใหม่ 气鼓鼓又可爱，心里盘算着要小小报复一下
 - user "ท้ายคัทสิ ไม่ใช่หัว · คำว่า กล้องอ้อม มันเหมือน orbit มาหน้าอลิซ+ดอลลี่ อะ" → หัวคัท: "OPENS ON THE TWO-SHOT … ORBITS AROUND AOY AND DOLLIES IN, AND AT THE END OF THE SHOT IT HOLDS ON A FULL-FRONT CLOSE-UP" · ข้อ 2: "orbits around Aoy toward the front of her and dollies in closer" · ข้อ 3: "orbited all the way round … and dollied in close"
 - user "ผ่าน ขอราคามา" → เรฟ/roles เดิม 9 ตัว · quote V2 = 133.1 pts · quote_id 3aaf8123 · key sb04-36-v2-q1-20261214 · หมดอายุ 04:35Z · รอ "ยิง"
+- user "เทคก่อน หน้าโกรธมันขึ้นไวไป เพราะเธอกำลังประมวลเรื่องราว จนไปเข้าใจสิ่งที่เกิดขึ้นตอนป้าจะพูดจบ หน้าโกรธแบบน่ารักค่อยขึ้นมา" → SCENE + ข้อ 2: ระหว่างป้าเล่า อลิซยังปะติดปะต่อเรื่อง หน้านิ่งครุ่นคิด (ผมเติม "her face stays calm and thoughtful") · ข้อ 3: ตอนป้าพูดคำสุดท้าย อลิซเข้าใจ → หลังจากนั้นค่อยๆ โกรธน่ารัก ("only now, slowly") · quote V2 3aaf8123 ใช้ไม่ได้แล้ว
