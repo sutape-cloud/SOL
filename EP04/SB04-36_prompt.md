@@ -9,8 +9,8 @@ host shot `cf0238e3-3151-4570-95bd-fc5bf8e39bd2` (insert) · seedance-2-5 · ref
 | @Image5 | `5dccabc4` | user `refs/PROP_yaam_sheet_user.jpg` · ย่ามป้าจวง |
 | @Image6 | `a2167781` | หมวกไหมพรมชมพู (ป้าถือ) |
 | @Image7 | `a7cca3be` | user `refs/SB04-35_dorm_door_street_user.jpg` · หน้าหอเย็น ประตู + ผนังตู้จดหมาย · ฟุตบาท · ถนน |
-| @Image8 | (รออัป) | user `refs/SB04-36_firstframe_v2_user.jpg` · เฟรมแรก: ป้าซ้าย (ด้านข้าง กำลังพูด ถือหมวกชมพู) · อลิซขวา (ด้านข้าง ฟัง) · หลังเป็นผนังตู้จดหมาย |
-| @Audio1 | (รออัป) | ต้นฉบับ user `SB04-36_audio1_nuekwawin_user.wav` 10.43 วิ · ไม่เติมเงียบ · เริ่มพร้อมวิดีโอ (ต่อจากบทสนทนาเดิม) |
+| @Image8 | `3e755421` | user `refs/SB04-36_firstframe_v2_user.jpg` · เฟรมแรก: ป้าซ้าย (ด้านข้าง กำลังพูด ถือหมวกชมพู) · อลิซขวา (ด้านข้าง ฟัง) · หลังเป็นผนังตู้จดหมาย |
+| @Audio1 | `aef195e1` | ต้นฉบับ user `SB04-36_audio1_nuekwawin_user.wav` 10.43 วิ · ไม่เติมเงียบ · เริ่มพร้อมวิดีโอ (ต่อจากบทสนทนาเดิม) |
 
 ## ไลน์ (TC Gemini)
 | ใคร | เวลา | ไลน์ |
@@ -90,3 +90,4 @@ DIALOGUE, IN THIS ORDER
 - user ส่งรูปใหม่ "เปลี่ยนรูปนี้ดีกว่านะ อลิซแค่ฟัง" → @Image8 = `refs/SB04-36_firstframe_v2_user.jpg` · บรรทัดเรฟ "PA JUANG TALKING AND AOY LISTENING" · ข้อ 1: ตัด "laughs" ของป้า/อลิซ → "Pa Juang tells it, and Aoy listens, then asks her to go on" (แท็ก Gemini คงเดิม)
 - user "เสียงไม่ได้ขำนะ ออกเสียง หึ แบบขำแห้ง" → แท็กอลิซไลน์ 2 = `干笑一声，语气疑惑` (จากแท็กบท 干笑两声，语气疑惑 · ผมแก้สองที→หนึ่งทีตามเสียง) แทนแท็ก Gemini
 - แก้ทับ commit 3f5bb21 (เขียน "หึ" ทีเดียว/一声) ให้ตรงคำ user จริง "เสียงไม่ได้ขำนะ ออกเสียง หึ หึ แบบขำแห้ง" → ไลน์อลิซ "หึ หึ แล้ว..." · แท็ก 干笑两声，语气疑惑 (ตรงบท)
+- user "ผ่าน ขอราคามา" → อัป: เฟรมแรก v2 asset 739a67b8 → `3e755421` (@Image8) · เสียง 10.43 วิ asset 9a79d71a → `aef195e1` (@Audio1) · roles 9 ตัว (รูป 8 + เสียง 1) · quote V1 = 133.1 pts · quote_id 2a0b460f · key sb04-36-v1-q1-20261214 · หมดอายุ 04:10Z · รอ "ยิง"
