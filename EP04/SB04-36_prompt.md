@@ -62,11 +62,11 @@ The video opens exactly on @Image8.
 - 3. As Pa Juang says her last words, it all falls into place for Aoy: she understands what has been going on. Aoy comes to and turns her head toward just left of the lens to answer her briefly.
   - Aoy, to Pa Juang: "เอ่อ ได้เลยค่ะป้า เดี๋ยวหนูสอนให้"
   - Aoy, emotion: 回过神来，随口应付.
-- 4. Meanwhile the camera has orbited all the way round to stand directly in front of Aoy and dollied in close, and it holds still. Aoy turns back to the front, alone with her own thoughts: a full-front close-up of her face, both eyes and both cheeks equally in view, Aoy alone in the frame. She thinks of how he has been hiding the truth from her all along, and now she is cross with him, fierce but cute, and she makes up her mind: she is going to pay him back.
-  - Aoy, emotion: 气呼呼的，凶巴巴又可爱，暗下决心要报复他.
+- 4. Meanwhile the camera has orbited all the way round to stand directly in front of Aoy and dollied in close, and it holds still. Aoy turns back to the front, alone with her own thoughts: a full-front close-up of her face, both eyes and both cheeks equally in view, her eyes on a point just past the lens, Aoy alone in the frame. She thinks of how he has been hiding the truth from her all along. She is cross with him, fierce but cute, and she reins it in; she draws one quiet breath in, and her mind is made up: she is going to pay him back. The video ends on this one beat.
+  - Aoy, emotion: 压住怒气，凶巴巴又可爱，暗下决心要报复他.
 
 THE LAST FRAME
-A full-front close-up of Aoy, the camera directly in front of her, both eyes and both cheeks equally in view, alone in the frame in front of the dorm at dusk: cross, fierce but cute, her mind made up to pay him back.
+A full-front close-up of Aoy, the camera directly in front of her, both eyes and both cheeks equally in view, her eyes on a point just past the lens, alone in the frame in front of the dorm at dusk: holding her anger in, fierce but cute, her mind made up to pay him back.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, AOY, to Pa Juang: "เอ่อ ยังไงนะคะ"
@@ -85,7 +85,7 @@ DIALOGUE, IN THIS ORDER
 | `压低声音，好奇打听` | ลดเสียงลง ถามอยากรู้ | Gemini |
 | `语气赞赏，微笑调侃` | ชื่นชม ยิ้มแซวเอ็นดู | Gemini |
 | `回过神来，随口应付` | รู้สึกตัว ตอบส่งๆ สั้นๆ | ผมเสนอ จาก user "รู้สึกตัวแล้วหันไปบอกแกสั้นๆ" |
-| `气呼呼的，凶巴巴又可爱，暗下决心要报复他` | โกรธฟึดฟัด ดุแต่น่ารัก ตั้งใจจะเอาคืน | ผมเสนอ จาก user "โกรธแบบดุดันแต่น่ารัก" + "จะต้องเอาคืนวิน" |
+| `压住怒气，凶巴巴又可爱，暗下决心要报复他` | ระงับโกรธ ดุแต่น่ารัก ตั้งใจจะเอาคืน | ผมเสนอ จาก user "โกรธแบบดุดันแต่น่ารัก" + "จะต้องเอาคืนวิน" + "ระงับโกรธ" (気呼呼的 → 压住怒气) |
 
 ก๊อปจาก `SB04-35_prompt.md` (เรฟอลิซ ป้าจวง ย่าม หมวก ฉาก · โครงเสียงสองคนไฟล์เดียว)
 
@@ -107,3 +107,4 @@ DIALOGUE, IN THIS ORDER
 - user ส่งเฟรมแรกใหม่ + บทถอด Gemini ไฟล์เสียงใหม่ (ยังไม่แนบไฟล์) "แก้ให้เริ่มที่ อลิซหัวเราะ และสะดุดคำพูดของป้า … ระหว่างที่ป้าจวงพูดอลิซเหมือนเพิ่งเข้าใจเรื่องราว จนมารู้สึกตัวแล้วหันไปบอกแกสั้นๆ (ป้าอยู่นอกเฟรมไปแล้ว) และก็กลับมา เหมือนพูดกับตัวเอง ในทำนองว่าจะต้องเอาคืนวิน โกรธแบบดุดันแต่น่ารัก มีแท๊กนี้มั้ย?" → V3 เขียนใหม่ทั้งพรอมป์ · 25 วิ (ผมเติม: เสียง ~21.6 + หันกลับมาโกรธ ~3) · @Image8 = `refs/SB04-36_firstframe_v3_user.jpg` · ข้อ 3: อลิซหัน "toward just left of the lens" ตอบป้า · ข้อ 4: หันกลับหน้าตรง โกรธดุแต่น่ารัก จะเอาคืน · แท็กเสนอ 2 ตัว (ดูตาราง) · ไม่เอ่ยชื่อวิน (A27) · ไฟล์ V1/V2 เดิมเก็บใน git
 - user แนบไฟล์เสียง V3 `CH3_S11_14_เอ่อยังไงนะคะ.wav` → `SB04-36_audio1_v3_eryangngai_user.wav` 21.80 วิ (ผมวัดช่วงพูด 0.42–21.56 ตรง Gemini) · ด่าน: ตัด "as if" 2 จุด (→ "to herself" / "alone with her own thoughts") · ตัด "Pa Juang is now outside the frame" (A24) · ด่านยกเว้น A16 บรรทัดเรฟเดิม
 - user "ตลกจากหน้ายิ้ม เป็นหุบยิ้มทันที \"ยังไงนะคะ\"" → ข้อ 1 + SCENE: ยิ้มขำ แล้วหุบยิ้มทันทีตอนเอะใจ · แท็ก 干笑两声，笑容瞬间收住，疑惑追问
+- user "ตอนจบหลังอลิซพูด คือการมุ่งมั่นจะเอาคืนนะ หน้าตรง แต่ไม่ใช่มองกล้อง เป็น 1 บีท ก่อน cut to black เป็นการจบภาคนี้ เช่นสูดหายใจเข้า ระงับโกรธ ไม่แน่ใจว่าควรบอก SD มั้ย เทคที่แล้วให้ถอนหายใจแรงๆ ออกมาไม่ค่อยเข้า" → ข้อ 4 + เฟรมท้าย: "her eyes on a point just past the lens" · ระงับโกรธ "reins it in; she draws one quiet breath in" (หายใจเข้าเบาๆ 1 ที ไม่ใช่ถอนแรง) · "The video ends on this one beat" · ไม่เขียน cut to black (ตัดดำตอนตัดต่อ) · แท็ก 气呼呼的 → 压住怒气
