@@ -27,7 +27,7 @@ GLOBAL STYLE
 Live-action microdrama, 16:9. Real people, a real place, natural skin. One continuous shot, 25 seconds, at real-time speed. Every reaction is small, real, at the size of real life. Dusk under an orange and pink sky, soft warm orange-pink light, natural shadows, natural colour. Every face keeps its natural skin tone. Every person has two arms and two legs, natural and correct.
 
 LIP SYNC AND SOUND
-One voice file. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length. Aoy and Pa Juang talk, in the order under DIALOGUE. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Otherwise only the real sound of the place: the quiet evening street.
+One voice file. @Audio1 starts as the video begins and plays exactly once at its own original speed, word for word, with all of its own pauses at their full length. Aoy and Pa Juang talk, in the order under DIALOGUE. The speed of the speech stays exactly as in @Audio1 from start to end. Each speaker's lips follow their own words at that same natural pace; the listener's lips stay closed. Aoy's last line, "เอ่อ ได้เลยค่ะป้า เดี๋ยวหนูสอนให้", she says out loud to Pa Juang, her lips moving with every word. Otherwise only the real sound of the place: the quiet evening street.
 
 BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of the dorm at dusk, Aoy has just given Pa Juang back her pink beanie, and they are chatting about the man who gave Aoy a ride home. Pa Juang has just laughed that she took him for a motorcycle-taxi rider. Aoy has always believed he is a motorcycle-taxi rider.
@@ -52,21 +52,21 @@ The video opens exactly on @Image8.
 - 1. Aoy gives a short dry laugh along with Pa Juang, smiling; then in an instant she catches on to what Pa Juang has just said and her smile drops away all at once, a comic beat, and she asks.
   - Aoy, to Pa Juang: "เอ่อ ยังไงนะคะ"
   - Aoy, emotion: 干笑两声，笑容瞬间收住，疑惑追问.
-- 2. Pa Juang tells her. Aoy stays where she is, facing Pa Juang the whole time; it is the camera that moves. In the first frame Aoy is seen from the side, so to reach her face from the front, as Pa Juang talks the camera travels very slowly in a wide arc around Aoy, past Pa Juang's shoulder, round to the front of Aoy, and dollies in closer to her at the same time. Pa Juang slowly drifts out of the left of frame as the camera passes her, and the background behind Aoy slides from the mailbox wall to the street and the houses across the road. Aoy listens, still working it all out in her head, putting together what Pa Juang is telling her with everything he has told her; her face stays calm and thoughtful.
+- 2. Pa Juang tells her. Aoy stays where she is, facing Pa Juang the whole time; it is the camera that moves. In the first frame Aoy is seen from the side, so to reach her face from the front, as Pa Juang talks the camera travels very slowly in an arc around Aoy, round to the front of her, and dollies in closer to her at the same time. Pa Juang slowly drifts out of the left of frame, and the background behind Aoy slides from the mailbox wall to the street and the houses across the road. Aoy listens, still working it all out in her head, putting together what Pa Juang is telling her with everything he has told her; her face stays calm and thoughtful.
   - Pa Juang, to Aoy: "ป้าเพิ่งรู้นะเนี่ย ว่าแกเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ย"
   - Pa Juang, emotion: 语气惊讶，亲切闲聊.
   - Pa Juang, to Aoy: "แล้วที่เขาลือกันน่ะจริงเปล่า ว่าแกเป็นพ่อม่ายเนื้อหอม สาวน้อยสาวใหญ่แย่งกันจับให้วุ่นแกไม่สน"
   - Pa Juang, emotion: 压低声音，好奇打听.
   - Pa Juang, to Aoy: "หนูนี่เก่งจริงๆ ไว้สอนลูกสาวป้ามั่งนะ ทำยังไงถึงจะได้มีแฟนรวยๆ แบบนี้"
   - Pa Juang, emotion: 语气赞赏，微笑调侃.
-- 3. As Pa Juang says her last words, it all falls into place for Aoy: she understands what has been going on. Aoy comes to and answers her briefly, looking just to the left of the lens, where Pa Juang now stands.
+- 3. As Pa Juang says her last words, it all falls into place for Aoy: she understands what has been going on. Aoy comes to and answers her out loud, briefly, looking just to the left of the lens, where Pa Juang now stands.
   - Aoy, to Pa Juang: "เอ่อ ได้เลยค่ะป้า เดี๋ยวหนูสอนให้"
   - Aoy, emotion: 回过神来，随口应付.
-- 4. By now the camera has travelled all the way round to stand directly in front of Aoy and dollied in, and it holds still: a full-front close-up, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, both eyes and both cheeks equally in view, Aoy alone in the frame, looking at a point just past the lens, alone with her own thoughts. She thinks of how he has been hiding the truth from her all along. She is cross with him, really fierce and still cute, and she reins it in; she draws one quiet breath in, and her mind is made up: she is going to pay him back. The video ends on this one beat.
-  - Aoy, emotion: 压住怒气，凶巴巴又可爱，暗下决心要报复他.
+- 4. By now the camera has travelled all the way round to stand directly in front of Aoy and dollied in, and it holds still: a full-front close-up, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, both eyes and both cheeks equally in view, Aoy alone in the frame, looking at a point just past the lens, alone with her own thoughts. She thinks of how he has been hiding the truth from her all along, and she makes up her mind: she is going to pay him back. The video ends on this one beat.
+  - Aoy, emotion: 凶萌，暗下决心要报复他.
 
 THE LAST FRAME
-A full-front close-up of Aoy, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, the camera directly in front of her, both eyes and both cheeks equally in view, looking at a point just past the lens, alone in the frame in front of the dorm at dusk: holding her anger in, really fierce and still cute, her mind made up to pay him back.
+A full-front close-up of Aoy, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, the camera directly in front of her, both eyes and both cheeks equally in view, looking at a point just past the lens, alone in the frame in front of the dorm at dusk, her mind made up to pay him back.
 
 DIALOGUE, IN THIS ORDER
 1. @Audio1, AOY, to Pa Juang: "เอ่อ ยังไงนะคะ"
@@ -85,7 +85,7 @@ DIALOGUE, IN THIS ORDER
 | `压低声音，好奇打听` | ลดเสียงลง ถามอยากรู้ | Gemini |
 | `语气赞赏，微笑调侃` | ชื่นชม ยิ้มแซวเอ็นดู | Gemini |
 | `回过神来，随口应付` | รู้สึกตัว ตอบส่งๆ สั้นๆ | ผมเสนอ จาก user "รู้สึกตัวแล้วหันไปบอกแกสั้นๆ" |
-| `压住怒气，凶巴巴又可爱，暗下决心要报复他` | ระงับโกรธ ดุแต่น่ารัก ตั้งใจจะเอาคืน | ผมเสนอ จาก user "โกรธแบบดุดันแต่น่ารัก" + "จะต้องเอาคืนวิน" + "ระงับโกรธ" (気呼呼的 → 压住怒气) |
+| `凶萌，暗下决心要报复他` | ดุแต่น่ารัก (凶萌) ตั้งใจจะเอาคืน | ผมเสนอ จาก user "โกรธแบบดุดันแต่น่ารัก" + "จะต้องเอาคืนวิน" + "ระงับโกรธ" (気呼呼的 → 压住怒气) |
 
 ก๊อปจาก `SB04-35_prompt.md` (เรฟอลิซ ป้าจวง ย่าม หมวก ฉาก · โครงเสียงสองคนไฟล์เดียว)
 
@@ -114,3 +114,4 @@ DIALOGUE, IN THIS ORDER
 - user "ผ่าน ขอราคามา" + "ยิงเลย" → อัป: เฟรมแรก v3 asset 38ed7894 → `8c225bd0` (@Image8) · เสียง 21.80 วิ asset c1ae30e7 → `6ba1ac12` (@Audio1) · roles 9 ตัว · quote V3 = 221.8 pts · quote_id fdf42046 · key sb04-36-v3-q1-20261214 · ยิงแล้ว run d905e33e · 221.8 pts
 - V3 เสร็จ · asset a0aef3a2 · insert 5e811e7e · 25.06 วิ · `EP04/SB04-36_V3.mp4` · user ดูเอง
 - user ดู V3 "ไม่ผ่านอะ ไม่มี ออบิทมาที่อลิซเลย" → ผมดูเฟรม: กล้องแค่ดอลลี่เข้า · อลิซหันหัวมาหากล้องเองตอนท้าย (SD โกงหน้าตรงด้วยการให้ตัวละครหัน) · V4: ข้อ 2 "Aoy stays where she is, facing Pa Juang the whole time; it is the camera that moves" · กล้องอ้อม "past Pa Juang's shoulder" · บอกฉากหลังที่ต้องเปลี่ยน (ตู้จดหมาย → ถนนกับบ้านฝั่งตรงข้าม) · ข้อ 3: ตอบป้า "looking just to the left of the lens, where Pa Juang now stands" (ตัด "turns her head") · ข้อ 4: ตัด "turns back to the front" · หัวคัท "ORBITS IN A WIDE ARC AROUND AOY TO HER FRONT" · SCENE ตัด "turns back"
+- user "\"เด๋วหนูสอนให้\" ไม่ขยับปากเลย · จะอ้อมมาผ่านไหล่ป้าได้ไง ยืนเป็น 2shot · หน้าโกรธ ไม่น่ารักเลย กูว่าสั่งท่าทางมากไป SD มันไม่เก็ทอะ" → LIP SYNC: เติมว่าไลน์สุดท้ายอลิซพูดออกเสียง ปากขยับทุกคำ · ข้อ 3 "answers her out loud" · ข้อ 2 ตัด "past Pa Juang's shoulder" / "wide" · ข้อ 4 + เฟรมท้าย ตัดท่าทาง (reins in / breath / really fierce) เหลือความคิด + ตัดสินใจเอาคืน · แท็ก → 凶萌，暗下决心要报复他 (ให้แท็กคุมดุแต่น่ารัก)
