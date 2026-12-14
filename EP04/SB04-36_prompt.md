@@ -33,7 +33,7 @@ BEFORE THIS VIDEO
 All of this has already happened before the first frame. In front of the dorm at dusk, Aoy has just given Pa Juang back her pink beanie, and they are chatting about the man who gave Aoy a ride home. Pa Juang has just laughed that she took him for a motorcycle-taxi rider. Aoy has always believed he is a motorcycle-taxi rider.
 
 SCENE
-Aoy laughs along, then in an instant her smile drops as she catches on to what Pa Juang has just said, and she asks what she means. Pa Juang tells her he is the chairman of some company group, asks about the rumour that he is a sought-after widower who ignores all the women chasing him, and praises Aoy for landing a rich boyfriend. As she listens, Aoy is still putting the pieces together; only as Pa Juang is finishing does she understand that he has been hiding who he really is from her. She comes to, answers Pa Juang briefly, then turns back and, to herself, thinks: she is cross with him, fierce but cute, and she is going to pay him back.
+Aoy laughs along, then in an instant her smile drops as she catches on to what Pa Juang has just said, and she asks what she means. Pa Juang tells her he is the chairman of some company group, asks about the rumour that he is a sought-after widower who ignores all the women chasing him, and praises Aoy for landing a rich boyfriend. As she listens, Aoy is still putting the pieces together; only as Pa Juang is finishing does she understand that he has been hiding who he really is from her. She comes to, answers Pa Juang briefly, then, alone with her own thoughts: she is cross with him, fierce but cute, and she is going to pay him back.
 
 ACTIVE REFERENCES
 @Image1 — AOY: 26, Thai, pretty, long straight jet-black hair. 100% matches the reference, and @Image3 is the authority for what she is wearing today. HER FACE FROM THE FRONT.
@@ -47,22 +47,22 @@ ACTIVE REFERENCES
 @Audio1 — THE VOICES OF AOY AND PA JUANG, IN THE ORDER UNDER DIALOGUE.
 
 SHOT-BY-SHOT
-Shot 1 — 0.0–25.0 s — ONE CONTINUOUS SHOT: OPENS ON THE TWO-SHOT IN @Image8, THE CAMERA SLOWLY ORBITS AROUND AOY AND DOLLIES IN, AND AT THE END OF THE SHOT IT HOLDS ON A FULL-FRONT CLOSE-UP OF AOY, HER HEAD AND NECK IN FRAME · Aoy, Pa Juang
+Shot 1 — 0.0–25.0 s — ONE CONTINUOUS SHOT: OPENS ON THE TWO-SHOT IN @Image8, THE CAMERA SLOWLY ORBITS IN A WIDE ARC AROUND AOY TO HER FRONT AND DOLLIES IN, AND AT THE END OF THE SHOT IT HOLDS ON A FULL-FRONT CLOSE-UP OF AOY, HER HEAD AND NECK IN FRAME · Aoy, Pa Juang
 The video opens exactly on @Image8.
 - 1. Aoy gives a short dry laugh along with Pa Juang, smiling; then in an instant she catches on to what Pa Juang has just said and her smile drops away all at once, a comic beat, and she asks.
   - Aoy, to Pa Juang: "เอ่อ ยังไงนะคะ"
   - Aoy, emotion: 干笑两声，笑容瞬间收住，疑惑追问.
-- 2. Pa Juang tells her. In the first frame Aoy is seen from the side, so to reach her face from the front, as she talks the camera very slowly orbits around Aoy toward the front of her and dollies in closer to her at the same time, from her profile toward her face from the front, and Pa Juang slowly drifts out of the left of frame. Aoy listens, still working it all out in her head, putting together what Pa Juang is telling her with everything he has told her; her face stays calm and thoughtful.
+- 2. Pa Juang tells her. Aoy stays where she is, facing Pa Juang the whole time; it is the camera that moves. In the first frame Aoy is seen from the side, so to reach her face from the front, as Pa Juang talks the camera travels very slowly in a wide arc around Aoy, past Pa Juang's shoulder, round to the front of Aoy, and dollies in closer to her at the same time. Pa Juang slowly drifts out of the left of frame as the camera passes her, and the background behind Aoy slides from the mailbox wall to the street and the houses across the road. Aoy listens, still working it all out in her head, putting together what Pa Juang is telling her with everything he has told her; her face stays calm and thoughtful.
   - Pa Juang, to Aoy: "ป้าเพิ่งรู้นะเนี่ย ว่าแกเป็นประธานบริษัทอะไรกรุ๊ปๆ เนี่ย"
   - Pa Juang, emotion: 语气惊讶，亲切闲聊.
   - Pa Juang, to Aoy: "แล้วที่เขาลือกันน่ะจริงเปล่า ว่าแกเป็นพ่อม่ายเนื้อหอม สาวน้อยสาวใหญ่แย่งกันจับให้วุ่นแกไม่สน"
   - Pa Juang, emotion: 压低声音，好奇打听.
   - Pa Juang, to Aoy: "หนูนี่เก่งจริงๆ ไว้สอนลูกสาวป้ามั่งนะ ทำยังไงถึงจะได้มีแฟนรวยๆ แบบนี้"
   - Pa Juang, emotion: 语气赞赏，微笑调侃.
-- 3. As Pa Juang says her last words, it all falls into place for Aoy: she understands what has been going on. Aoy comes to and turns her head toward just left of the lens to answer her briefly.
+- 3. As Pa Juang says her last words, it all falls into place for Aoy: she understands what has been going on. Aoy comes to and answers her briefly, looking just to the left of the lens, where Pa Juang now stands.
   - Aoy, to Pa Juang: "เอ่อ ได้เลยค่ะป้า เดี๋ยวหนูสอนให้"
   - Aoy, emotion: 回过神来，随口应付.
-- 4. Meanwhile the camera has orbited all the way round to stand directly in front of Aoy and dollied in, and it holds still. Aoy turns back to the front, alone with her own thoughts: a full-front close-up, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, both eyes and both cheeks equally in view, looking at a point just past the lens, Aoy alone in the frame. She thinks of how he has been hiding the truth from her all along. She is cross with him, really fierce and still cute, and she reins it in; she draws one quiet breath in, and her mind is made up: she is going to pay him back. The video ends on this one beat.
+- 4. By now the camera has travelled all the way round to stand directly in front of Aoy and dollied in, and it holds still: a full-front close-up, framed from just above the top of her head to just below her neck, her whole head and her neck in frame, both eyes and both cheeks equally in view, Aoy alone in the frame, looking at a point just past the lens, alone with her own thoughts. She thinks of how he has been hiding the truth from her all along. She is cross with him, really fierce and still cute, and she reins it in; she draws one quiet breath in, and her mind is made up: she is going to pay him back. The video ends on this one beat.
   - Aoy, emotion: 压住怒气，凶巴巴又可爱，暗下决心要报复他.
 
 THE LAST FRAME
@@ -113,3 +113,4 @@ DIALOGUE, IN THIS ORDER
 - user "ต้องอธิบายมั้ยว่ากล้องต้อง orbit + dolly เพราะภาพแรกอลิซเป็นข้าง" → ข้อ 2 เติมเหตุ: "In the first frame Aoy is seen from the side, so to reach her face from the front, … orbits …"
 - user "ผ่าน ขอราคามา" + "ยิงเลย" → อัป: เฟรมแรก v3 asset 38ed7894 → `8c225bd0` (@Image8) · เสียง 21.80 วิ asset c1ae30e7 → `6ba1ac12` (@Audio1) · roles 9 ตัว · quote V3 = 221.8 pts · quote_id fdf42046 · key sb04-36-v3-q1-20261214 · ยิงแล้ว run d905e33e · 221.8 pts
 - V3 เสร็จ · asset a0aef3a2 · insert 5e811e7e · 25.06 วิ · `EP04/SB04-36_V3.mp4` · user ดูเอง
+- user ดู V3 "ไม่ผ่านอะ ไม่มี ออบิทมาที่อลิซเลย" → ผมดูเฟรม: กล้องแค่ดอลลี่เข้า · อลิซหันหัวมาหากล้องเองตอนท้าย (SD โกงหน้าตรงด้วยการให้ตัวละครหัน) · V4: ข้อ 2 "Aoy stays where she is, facing Pa Juang the whole time; it is the camera that moves" · กล้องอ้อม "past Pa Juang's shoulder" · บอกฉากหลังที่ต้องเปลี่ยน (ตู้จดหมาย → ถนนกับบ้านฝั่งตรงข้าม) · ข้อ 3: ตอบป้า "looking just to the left of the lens, where Pa Juang now stands" (ตัด "turns her head") · ข้อ 4: ตัด "turns back to the front" · หัวคัท "ORBITS IN A WIDE ARC AROUND AOY TO HER FRONT" · SCENE ตัด "turns back"
